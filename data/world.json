@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T23:29:43Z",
+ "generated": "2026-12-15T23:34:50Z",
  "cities": [
   {
    "id": "madrid",
@@ -11,7 +11,7 @@
    "tz": "Europe/Madrid",
    "weather": {
     "temp": 0,
-    "feels": -2,
+    "feels": -3,
     "code": 45,
     "wind": 3,
     "is_day": 0,
@@ -91,7 +91,7 @@
     "temp": 10,
     "feels": 8,
     "code": 3,
-    "wind": 13,
+    "wind": 12,
     "is_day": 0,
     "days": [
      {
@@ -131,7 +131,7 @@
     "feels": -13,
     "code": 3,
     "wind": 1,
-    "is_day": 0,
+    "is_day": 1,
     "days": [
      {
       "date": "2026-12-16",

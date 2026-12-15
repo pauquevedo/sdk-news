@@ -1,7 +1,7 @@
 {
  "id": "dsps",
  "title": "DSPs & networks",
- "generated": "2026-12-15T23:28:51Z",
+ "generated": "2026-12-15T23:33:59Z",
  "highlights": [
   {
    "id": "8e40a872bab1",
@@ -60,6 +60,16 @@
  ],
  "feed": [
   {
+   "id": "aa35e84dd598",
+   "title": "How Befit grew to 100K subscribers with Tenjin x RevenueCat",
+   "url": "https://www.revenuecat.com/blog/growth/befit-subscription-roas",
+   "source": "RevenueCat",
+   "published": "2026-12-15T23:29:30Z",
+   "image": "https://cdn.sanity.io/images/c3qnx9b0/production/3cf5744a62bdcd41c7f2e20eeb0ff5f43daa42a9-1774x887.png",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "fa107e9ad5d0",
    "title": "Do Any Mobile Attribution Platforms Offer a Real Free Trial?",
    "url": "https://www.airbridge.io/en/blog/mmp-free-trial",
@@ -86,16 +96,6 @@
    "source": "Airbridge",
    "published": "2026-12-15T23:23:32Z",
    "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/what-works-without-att-consent-banner-1796289025048.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "aa35e84dd598",
-   "title": "How Befit grew to 100K subscribers with Tenjin x RevenueCat",
-   "url": "https://www.revenuecat.com/blog/growth/befit-subscription-roas",
-   "source": "RevenueCat",
-   "published": "2026-12-15T23:21:19Z",
-   "image": "https://cdn.sanity.io/images/c3qnx9b0/production/3cf5744a62bdcd41c7f2e20eeb0ff5f43daa42a9-1774x887.png",
    "also": [],
    "sub": ""
   },
