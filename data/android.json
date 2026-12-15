@@ -1,7 +1,7 @@
 {
  "id": "android",
  "title": "Android",
- "generated": "2026-12-15T23:03:18Z",
+ "generated": "2026-12-15T23:08:06Z",
  "highlights": [
   {
    "id": "46facce21347",
@@ -9,7 +9,7 @@
    "url": "https://androidstudio.googleblog.com/2026/12/android-studio-stingray-1-rc-1-now.html",
    "source": "Android Studio",
    "published": "2026-12-15T15:08:19Z",
-   "image": "https://4.bp.blogspot.com/-mCmVQQTHNyY/WvXzt24fYAI/AAAAAAAAJIc/HPOvJli3pV4gemKxdMsHbzQ4x8x7TXriwCLcBGAs/s1600/studio-icon-canary-home_2x.png",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -56,12 +56,42 @@
  ],
  "feed": [
   {
+   "id": "09545d2149c3",
+   "title": "build-2.5.20-dev-8463",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-8463",
+   "source": "Kotlin releases",
+   "published": "2026-12-15T23:03:04Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "df088779cc60",
    "title": "Android Canary 2612 factory images start appearing on Google’s servers",
    "url": "https://www.androidauthority.com/android-canary-2612-3746938/",
    "source": "Android Authority",
    "published": "2026-12-15T22:19:02Z",
    "image": "https://www.androidauthority.com/wp-content/uploads/2026/08/google-pixel-11-pro-vs-pixel-10-pro-hands-on-3-scaled.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "4b8b190c595b",
+   "title": "build-2.5.20-dev-8453",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-8453",
+   "source": "Kotlin releases",
+   "published": "2026-12-15T22:03:59Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "98fb104b0d55",
+   "title": "build-2.5.20-dev-8452",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-8452",
+   "source": "Kotlin releases",
+   "published": "2026-12-15T21:43:56Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
    "also": [],
    "sub": ""
   },
@@ -82,6 +112,76 @@
    "source": "9to5Google",
    "published": "2026-12-15T20:58:23Z",
    "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/android-figures-mwc-2026-11.jpg?quality=82&strip=all&w=1600",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "fb3d778f06cf",
+   "title": "build-2.5.20-dev-8446",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-8446",
+   "source": "Kotlin releases",
+   "published": "2026-12-15T20:50:48Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "995981357f83",
+   "title": "build-2.5.20-dev-8447",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-8447",
+   "source": "Kotlin releases",
+   "published": "2026-12-15T20:47:28Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "75fa2b900776",
+   "title": "build-2.5.20-dev-8441",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-8441",
+   "source": "Kotlin releases",
+   "published": "2026-12-15T20:12:22Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "87c1cdc61cc6",
+   "title": "build-2.5.20-dev-8439",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-8439",
+   "source": "Kotlin releases",
+   "published": "2026-12-15T19:49:52Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "725dac7b52a3",
+   "title": "build-2.5.20-dev-8426",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-8426",
+   "source": "Kotlin releases",
+   "published": "2026-12-15T19:05:44Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "63fee69fe104",
+   "title": "build-2.5.20-dev-8425",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-8425",
+   "source": "Kotlin releases",
+   "published": "2026-12-15T18:45:03Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "15e77f8481bc",
+   "title": "build-2.5.20-dev-8420",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-8420",
+   "source": "Kotlin releases",
+   "published": "2026-12-15T18:23:29Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
    "also": [],
    "sub": ""
   },
@@ -131,7 +231,7 @@
    "url": "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling",
    "source": "Android Developers",
    "published": "2026-12-15T00:00:00Z",
-   "image": "https://developer.android.com/static/blog/assets/ABL_186_1_24313f7522_LhuQg.webp",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -141,7 +241,7 @@
    "url": "https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent",
    "source": "Android Developers",
    "published": "2026-12-15T00:00:00Z",
-   "image": "https://developer.android.com/static/blog/assets/blog_hero_2000x1000_f8bfada59e_1lCim6.webp",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -171,7 +271,7 @@
    "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/",
    "source": "Kotlin Blog",
    "published": "2026-12-14T16:18:54Z",
-   "image": "https://blog.jetbrains.com/wp-content/uploads/2026/12/KT-social-BlogSocialShare-1280x720-1-5.png",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -367,8 +467,5 @@
   }
  ],
  "sources": 18,
- "sources_failed": [
-  "Gradle releases",
-  "Kotlin releases"
- ]
+ "sources_failed": []
 }

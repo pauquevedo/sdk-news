@@ -1,18 +1,8 @@
 {
  "id": "pub-apac",
  "title": "Publishers · APAC",
- "generated": "2026-12-15T23:03:18Z",
+ "generated": "2026-12-15T23:08:06Z",
  "highlights": [
-  {
-   "id": "4ac96509f90f",
-   "title": "Deepfake Ads and Cloned Gaming Apps Cost Indian Users Money",
-   "url": "https://smestreet.in/online-gaming/deepfake-ads-and-cloned-gaming-apps-cost-indian-users-money-12911890",
-   "source": "SMEStreet",
-   "published": "2026-12-15T03:44:00Z",
-   "image": "https://img-cdn.publive.online/fit-in/1200x675/smstreet/media/media_files/cmraXKQVkmiSlN5ZqIbn.png",
-   "also": [],
-   "sub": ""
-  },
   {
    "id": "8f520abdf2f9",
    "title": "#2026InReview: Big player base, thin profits: India’s gaming industry confronts its next big test",
@@ -52,18 +42,6 @@
    "image": "https://www.bing.com/th?id=ONUT.0V43ddblX1OfKAX7XkQ8sg&w=640&h=360&c=14",
    "also": [],
    "sub": ""
-  }
- ],
- "feed": [
-  {
-   "id": "0dfafb844d65",
-   "title": "Google Play makes biometrics the default for purchases, and every face on the phone counts",
-   "url": "https://www.medianama.com/2026/12/223-google-play-biometrics-default-face-phone/",
-   "source": "MediaNama",
-   "published": "2026-12-15T11:08:25Z",
-   "image": "https://www.medianama.com/wp-content/uploads/2021/11/data-g4f3672225_1280.jpg",
-   "also": [],
-   "sub": ""
   },
   {
    "id": "342fde8efef7",
@@ -72,6 +50,28 @@
    "source": "ET BrandEquity",
    "published": "2026-12-15T09:50:14Z",
    "image": "https://etimg.etb2bimg.com/thumb/img-size-46006/136753277.cms",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "63277a2ea5ef",
+   "title": "Willie Pang Says AI Is Allowing Advertisers To ‘Build Credibility’ With Overseas Audiences",
+   "url": "https://www.bandt.com.au/willie-pang-says-ai-is-allowing-advertisers-to-build-credibility-with-overseas-audiences/",
+   "source": "B&T",
+   "published": "2026-12-15T23:06:12Z",
+   "image": "https://www.bandt.com.au/information/uploads/2026/12/Willie-Pang_MEDIACOM-copy-1260x840-1.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "0dfafb844d65",
+   "title": "Google Play makes biometrics the default for purchases, and every face on the phone counts",
+   "url": "https://www.medianama.com/2026/12/223-google-play-biometrics-default-face-phone/",
+   "source": "MediaNama",
+   "published": "2026-12-15T11:08:25Z",
+   "image": "https://www.medianama.com/wp-content/uploads/2021/11/data-g4f3672225_1280.jpg",
    "also": [],
    "sub": ""
   },
@@ -105,6 +105,16 @@
    "also": [
     "B&T"
    ],
+   "sub": ""
+  },
+  {
+   "id": "980fe18dbab2",
+   "title": "Luke Shliger gave the Tigers 18 games in Erie worth a second look",
+   "url": "https://sports.yahoo.com/mlb/articles/luke-shliger-gave-tigers-18-173425792.html",
+   "source": "Yahoo Sports",
+   "published": "2026-12-14T09:34:00Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/784173fe59f879f99c6805d0d01662949b405d5224e44043814a6d22384e8acf/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Froundtable_sports_detroit_tigers_articles_613%2Fe617c87f1bf544c31e925f4b2a783b39.jpg",
+   "also": [],
    "sub": ""
   },
   {
@@ -203,7 +213,7 @@
    "url": "https://www.animationxpress.com/latest-news/the-game-awards-2026-to-stream-live-on-jiohotstar-on-11-december/",
    "source": "Animation Xpress",
    "published": "2026-12-10T13:05:12Z",
-   "image": "https://www.animationxpress.com/wp-content/uploads/2026/12/The-Game-Awards.jpg",
+   "image": "",
    "also": [],
    "sub": ""
   },

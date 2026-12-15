@@ -1,7 +1,7 @@
 {
- "edition": "2026-12-15",
- "generated": "2026-12-15T22:58:11Z",
- "sources": 150,
+ "edition": "2026-12-16",
+ "generated": "2026-12-15T23:13:25Z",
+ "sources": 195,
  "blocks": {
   "competition": {
    "highlights": 5,
@@ -21,11 +21,19 @@
   },
   "pub-apac": {
    "highlights": 5,
-   "feed": 23
+   "feed": 24
   },
   "pub-china": {
    "highlights": 5,
-   "feed": 26
+   "feed": 17
+  },
+  "android": {
+   "highlights": 5,
+   "feed": 41
+  },
+  "ios": {
+   "highlights": 5,
+   "feed": 34
   },
   "tech": {
    "highlights": 5,
@@ -33,7 +41,7 @@
   },
   "dsps": {
    "highlights": 5,
-   "feed": 43
+   "feed": 44
   }
  }
 }

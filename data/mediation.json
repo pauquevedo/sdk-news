@@ -1,7 +1,7 @@
 {
  "id": "mediation",
  "title": "Mediation",
- "generated": "2026-12-15T23:03:18Z",
+ "generated": "2026-12-15T23:08:06Z",
  "highlights": [
   {
    "id": "6532d04ec366",
@@ -46,5 +46,7 @@
  ],
  "feed": [],
  "sources": 37,
- "sources_failed": []
+ "sources_failed": [
+  "Lancaric"
+ ]
 }

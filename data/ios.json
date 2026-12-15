@@ -1,7 +1,7 @@
 {
  "id": "ios",
  "title": "iOS",
- "generated": "2026-12-15T23:03:18Z",
+ "generated": "2026-12-15T23:08:06Z",
  "highlights": [
   {
    "id": "58587c71e361",
@@ -10,6 +10,16 @@
    "source": "Apple Developer",
    "published": "2026-12-15T18:00:13Z",
    "image": "https://developer.apple.com/news/images/og/apple-developer-og.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "0a1a29777e3a",
+   "title": "watchOS 27.3",
+   "url": "https://mjtsai.com/blog/2026/12/15/watchos-27-3/",
+   "source": "Michael Tsai",
+   "published": "2026-12-15T21:50:49Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -46,6 +56,48 @@
     "9to5Mac"
    ],
    "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "c603f5da325c",
+   "title": "macOS 26.7.4 and macOS 15.8.4",
+   "url": "https://mjtsai.com/blog/2026/12/15/macos-26-7-4-and-macos-15-8-4/",
+   "source": "Michael Tsai",
+   "published": "2026-12-15T21:51:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "1259bc41c50a",
+   "title": "visionOS 27.3",
+   "url": "https://mjtsai.com/blog/2026/12/15/visionos-27-3/",
+   "source": "Michael Tsai",
+   "published": "2026-12-15T21:50:33Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "2f4f7dfde25e",
+   "title": "audioOS 27.3",
+   "url": "https://mjtsai.com/blog/2026/12/15/audioos-27-3/",
+   "source": "Michael Tsai",
+   "published": "2026-12-15T21:50:25Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "07382acda488",
+   "title": "Everything new in iOS 27.4 beta 1 so far",
+   "url": "https://9to5mac.com/2026/12/15/everything-new-in-ios-27-4-beta-1-so-far/",
+   "source": "9to5Mac",
+   "published": "2026-12-15T20:16:31Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-hero-02.jpg?quality=82&strip=all&w=1600",
+   "also": [],
+   "sub": ""
   },
   {
    "id": "2ce7a0ad4ac1",
@@ -54,18 +106,6 @@
    "source": "Swift Forums",
    "published": "2026-12-15T19:32:25Z",
    "image": "https://global.discourse-cdn.com/swift/original/1X/0a90dde98a223f5841eeca49d89dc9f57592e8d6.png",
-   "also": [],
-   "sub": ""
-  }
- ],
- "feed": [
-  {
-   "id": "07382acda488",
-   "title": "Everything new in iOS 27.4 beta 1 so far",
-   "url": "https://9to5mac.com/2026/12/15/everything-new-in-ios-27-4-beta-1-so-far/",
-   "source": "9to5Mac",
-   "published": "2026-12-15T20:16:31Z",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-hero-02.jpg?quality=82&strip=all&w=1600",
    "also": [],
    "sub": ""
   },
@@ -180,12 +220,42 @@
    "sub": ""
   },
   {
+   "id": "e6d6df494700",
+   "title": "Christopher Curry, RIP",
+   "url": "https://mjtsai.com/blog/2026/12/14/chris-curry-rip/",
+   "source": "Michael Tsai",
+   "published": "2026-12-14T18:55:58Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "2f21200e22da",
+   "title": "Interarchy 27",
+   "url": "https://mjtsai.com/blog/2026/12/14/interarchy-27/",
+   "source": "Michael Tsai",
+   "published": "2026-12-14T18:55:52Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "695ad1be1775",
+   "title": "Apple Challenges $2 Billion EU Anti-Steering Fine",
+   "url": "https://mjtsai.com/blog/2026/12/14/apple-challenges-2-billion-eu-anti-steering-fine/",
+   "source": "Michael Tsai",
+   "published": "2026-12-14T18:54:16Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "0f57429d13c1",
    "title": "App Store Connect Update",
    "url": "https://developer.apple.com/news/releases/release-20261214i/",
    "source": "Apple Developer releases",
    "published": "2026-12-14T18:00:00Z",
-   "image": "https://developer.apple.com/news/images/og/apple-developer-og.png",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -195,7 +265,7 @@
    "url": "https://developer.apple.com/news/releases/release-20261214h/",
    "source": "Apple Developer releases",
    "published": "2026-12-14T18:00:00Z",
-   "image": "https://developer.apple.com/news/images/og/apple-developer-og.png",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -205,7 +275,7 @@
    "url": "https://developer.apple.com/news/releases/release-20261214g/",
    "source": "Apple Developer releases",
    "published": "2026-12-14T18:00:00Z",
-   "image": "https://developer.apple.com/news/images/og/apple-developer-og.png",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -270,6 +340,26 @@
    "sub": ""
   },
   {
+   "id": "320263a450f2",
+   "title": "swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-11-a",
+   "url": "https://github.com/swiftlang/swift/releases/tag/swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-11-a",
+   "source": "Swift releases",
+   "published": "2026-12-13T12:06:43Z",
+   "image": "https://avatars.githubusercontent.com/u/15467072?s=60&v=4",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "7d112fee935e",
+   "title": "STOP CSAM Act",
+   "url": "https://mjtsai.com/blog/2026/12/11/stop-csam-act/",
+   "source": "Michael Tsai",
+   "published": "2026-12-11T21:18:50Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "930a1b256bcc",
    "title": "[Pitch] Ergonomic improvements to Cell",
    "url": "https://forums.swift.org/t/pitch-ergonomic-improvements-to-cell/91611",
@@ -278,11 +368,38 @@
    "image": "",
    "also": [],
    "sub": ""
+  },
+  {
+   "id": "2829bd10e18d",
+   "title": "Backblaze Privacy",
+   "url": "https://mjtsai.com/blog/2026/12/10/backblaze-privacy/",
+   "source": "Michael Tsai",
+   "published": "2026-12-10T20:16:40Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a5e1002a395b",
+   "title": "Golden Gate Ignores Analytics Switch",
+   "url": "https://mjtsai.com/blog/2026/12/10/golden-gate-ignores-analytics-switch/",
+   "source": "Michael Tsai",
+   "published": "2026-12-10T20:12:57Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "2f33261d017f",
+   "title": "Enabling Post-Quantum Key Exchange for SSH",
+   "url": "https://mjtsai.com/blog/2026/12/10/enabling-post-quantum-key-exchange-for-ssh/",
+   "source": "Michael Tsai",
+   "published": "2026-12-10T20:12:44Z",
+   "image": "",
+   "also": [],
+   "sub": ""
   }
  ],
  "sources": 19,
- "sources_failed": [
-  "Michael Tsai",
-  "Swift releases"
- ]
+ "sources_failed": []
 }

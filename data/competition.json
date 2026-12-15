@@ -1,7 +1,7 @@
 {
  "id": "competition",
  "title": "Competition",
- "generated": "2026-12-15T23:03:18Z",
+ "generated": "2026-12-15T23:08:06Z",
  "highlights": [
   {
    "id": "9091cfe154ba",
@@ -46,14 +46,16 @@
    "sub": ""
   },
   {
-   "id": "4a8dd848b0a6",
-   "title": "Rohit Dosi Leads InMobi Accelerate as Vice President and General Manager",
-   "url": "https://hrtoday.in/rohit-dosi-leads-inmobi-accelerate-as-vice-president-and-general-manager/",
-   "source": "hrtoday.in",
-   "published": "2026-12-09T23:38:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.altGVI9FKOy1aqeaR86SmQ&w=640&h=360&c=14",
+   "id": "abaab738129f",
+   "title": "Rohit Dosi elevated to SVP & GM - InMobi Advertising",
+   "url": "https://www.exchange4media.com/people-movement-news/rohit-dosi-elevated-to-svp-gm-inmobi-advertising-161184.html",
+   "source": "exchange4media",
+   "published": "2026-12-10T02:59:00Z",
+   "image": "https://www.exchange4media.com/news-photo/161184-big8.jpg",
    "also": [
-    "Mediabrief"
+    "Mediabrief",
+    "Pitch",
+    "MediaNews4U"
    ],
    "sub": ""
   }
@@ -70,6 +72,16 @@
    "sub": ""
   },
   {
+   "id": "4a8dd848b0a6",
+   "title": "Rohit Dosi Leads InMobi Accelerate as Vice President and General Manager",
+   "url": "https://hrtoday.in/rohit-dosi-leads-inmobi-accelerate-as-vice-president-and-general-manager/",
+   "source": "hrtoday.in",
+   "published": "2026-12-09T23:38:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.altGVI9FKOy1aqeaR86SmQ&w=640&h=360&c=14",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "3d9a310aa07b",
    "title": "Tanmay Swarup Named Director – New Business (India) at Moloco",
    "url": "https://hrtoday.in/tanmay-swarup-named-director-new-business-india-at-moloco/",
@@ -77,18 +89,6 @@
    "published": "2026-12-09T16:00:00Z",
    "image": "https://www.bing.com/th?id=ONUT.H9RBQDdejSkdL2cSZe34Dg&w=640&h=360&c=14",
    "also": [],
-   "sub": ""
-  },
-  {
-   "id": "c80e164d33cc",
-   "title": "Rohit Dosi promoted to SVP & GM - InMobi Advertising",
-   "url": "https://www.pitchonnet.com/on-the-move/rohit-dosi-promoted-to-svp-gm-inmobi-advertising-41004.html",
-   "source": "Pitch",
-   "published": "2026-12-09T16:00:00Z",
-   "image": "https://storage.googleapis.com/pitchonnet-news-photo/news-photo/41004.pitch-(1).jpg",
-   "also": [
-    "MediaNews4U"
-   ],
    "sub": ""
   },
   {
@@ -127,7 +127,7 @@
    "url": "https://www.houstonchronicle.com/entertainment/movies_tv/article/ray-gunn-brad-bird-review-22572663.php",
    "source": "Houston Chronicle",
    "published": "2026-12-09T09:40:00Z",
-   "image": "https://s.hdnux.com/photos/01/70/12/43/31500528/5/rawImage.jpg",
+   "image": "https://www.bing.com/th?id=ONUT.1ougJkmRayFAS7xgeAx1gA&w=640&h=360&c=14",
    "also": [],
    "sub": ""
   },
@@ -153,5 +153,7 @@
   }
  ],
  "sources": 48,
- "sources_failed": []
+ "sources_failed": [
+  "Lancaric"
+ ]
 }

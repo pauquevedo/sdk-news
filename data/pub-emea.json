@@ -1,7 +1,7 @@
 {
  "id": "pub-emea",
  "title": "Publishers · EMEA",
- "generated": "2026-12-15T23:03:18Z",
+ "generated": "2026-12-15T23:08:06Z",
  "highlights": [
   {
    "id": "4014fabfe40f",
@@ -359,5 +359,7 @@
   }
  ],
  "sources": 16,
- "sources_failed": []
+ "sources_failed": [
+  "Tech.eu"
+ ]
 }
