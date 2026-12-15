@@ -35,7 +35,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 </style>
 <div class="meme" role="note" aria-live="polite"><div class="wrap">
 <span class="tag">Android lobby</span>
-<span class="txt"><strong id="memeN">Reason #84,700</strong> why Android is better than iOS: <span id="memeT">…</span></span>
+<span class="txt"><strong id="memeN">Reason #…</strong> why Android is better than iOS: <span id="memeT">…</span></span>
 <button type="button" id="memeB">Another reason</button>
 </div></div>
 
@@ -63,7 +63,7 @@ select{font:500 13px var(--sans);background:var(--card);border:1px solid var(--i
 <div class="sub"><span class="k" id="dateline">Loading today's edition…</span><span class="k">Mobile ad SDK · mediation · publishers · tech · demand</span><span class="k" id="edition"></span></div>
 </div>
 <div class="ctl">
-<span style="display:flex;gap:8px;align-items:center"><span class="k">Reading by</span><span class="seg" id="who"><button type="button" data-w="claude" aria-pressed="true">Claude</button><button type="button" data-w="gemini" aria-pressed="false">Gemini</button></span></span>
+<span style="display:flex;gap:8px;align-items:center"><span class="k">All readings by</span><span class="seg" id="who"><button type="button" data-w="claude" aria-pressed="true">Claude</button><button type="button" data-w="gemini" aria-pressed="false">Gemini</button><button type="button" data-w="both" aria-pressed="false">Both</button></span></span>
 
 </div>
 <nav class="tabs" id="tabs" aria-label="Sections"></nav>
@@ -75,6 +75,16 @@ main{padding:20px 0 40px}
 .reading p{font:italic 400 19px/1.5 var(--serif);margin:6px 0 0}
 .reading .watch{font:400 15px/1.45 var(--serif);font-style:normal;color:var(--ink2);margin-top:8px}
 .reading .foot{margin-top:8px}
+.mt{display:inline-flex;border:1px solid var(--rule);border-radius:3px;overflow:hidden;vertical-align:1px;margin-left:8px}
+.mt button{background:none;border:0;padding:2px 8px;font:500 11.5px/1.3 var(--sans);letter-spacing:.03em;color:var(--ink2)}
+.mt button+button{border-left:1px solid var(--rule)}
+.mt button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.rh{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.both{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:6px}.both>div{min-width:0}
+.both .who{font:600 11.5px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--red)}
+.both p{margin:2px 0 0}
+.why .both{grid-template-columns:1fr;gap:6px}
+@media(max-width:620px){.both{grid-template-columns:1fr}}
 .reading.empty p{color:var(--ink3);font-size:16px}
 .lead{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:26px;padding-bottom:22px;border-bottom:1px solid var(--ink)}
 .ph{position:relative;background:var(--paper2);overflow:hidden;aspect-ratio:16/9;display:block}
@@ -180,12 +190,12 @@ var REASONS=[
 "you can record calls in many countries without buying a second gadget.",
 "an Android phone survives a fall onto the Berlin U-Bahn platform for half the price of the repair."
 ];
-var START=Date.UTC(2026,11,16);
-var dayN=Math.max(0,Math.floor((Date.now()-START)/864e5));
-var memeIdx=dayN%REASONS.length,memeNum=84700+dayN;
+function rnd(n){return Math.floor(Math.random()*n)}
+var memeIdx=rnd(REASONS.length),memeNum=0;
+function newNum(){memeNum=10000+rnd(990000)}newNum();
 function showMeme(){document.getElementById("memeN").textContent="Reason #"+memeNum.toLocaleString("en-US");document.getElementById("memeT").textContent=REASONS[memeIdx];}
 showMeme();
-document.getElementById("memeB").addEventListener("click",function(){memeIdx=(memeIdx+1)%REASONS.length;memeNum++;showMeme();});
+document.getElementById("memeB").addEventListener("click",function(){var n;do{n=rnd(REASONS.length)}while(n===memeIdx&&REASONS.length>1);memeIdx=n;newNum();showMeme();});
 
 var TABS=[["front","Front page"],["competition","Competition"],["mediation","Mediation"],["publishers","Publishers"],["android","Android"],["ios","iOS"],["tech","Tech"],["radar","Radar"],["dsps","DSPs & networks"],["podcasts","Podcasts"]];
 var REG=[["pub-us","US"],["pub-emea","EMEA"],["pub-apac","APAC"],["pub-china","China"]];
@@ -205,16 +215,27 @@ return '<a class="ph" href="'+esc(safeUrl(it.url))+'" target="_blank" rel="noope
 function title(it,cls){var t=esc(it.title),tr="";if(cjk(it.title)){t='<span class="zh">ZH</span>'+t;tr='<a class="tr" href="https://translate.google.com/?sl=auto&tl=en&op=translate&text='+encodeURIComponent(it.title)+'" target="_blank" rel="noopener noreferrer">Translate</a>'}
 return '<a class="hl '+(cls||"")+'" href="'+esc(safeUrl(it.url))+'" target="_blank" rel="noopener noreferrer">'+t+'</a>'+tr}
 function meta(it){var also=it.also&&it.also.length?" · also "+esc(it.also.join(", ")):"";return '<span class="k">'+esc(it.source)+" · "+ago(it.published)+also+'</span>'}
-function model(){var m=R.models&&R.models[st.who];return m&&m.blocks?m:null}
+var OV={};
+function M(n){var m=R.models&&R.models[n];return m&&m.blocks&&fresh(m)?m:null}
 function fresh(m){return m&&(Date.now()-Date.parse(m.written))/36e5<40}
-function whoName(){return st.who==="claude"?"Claude":"Gemini"}
-function readBlock(b){var m=model(),r=m&&fresh(m)&&m.blocks[b];
-if(!r||!r.lead){var other=st.who==="claude"?"gemini":"claude",om=R.models[other];
-var msg=st.who==="gemini"&&!(R.models.gemini)?"Gemini's reading starts once its API key is added to the daily job. Until then, switch to Claude.":"No "+whoName()+" reading for this section today.";
-return '<div class="reading empty"><span class="k"><b>Reading</b> · '+whoName()+'</span><p>'+esc(msg)+'</p></div>'}
-return '<div class="reading"><span class="k"><b>Reading</b> · '+whoName()+'</span><p>'+esc(r.lead)+'</p>'+(r.watch?'<div class="watch"><span class="k">Watch</span> '+esc(r.watch)+'</div>':'')+
-'<div class="foot k" style="text-transform:none;letter-spacing:0">'+esc(m.model)+' · written '+new Date(m.written).toLocaleString("en-GB",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"Europe/Berlin"})+' · without seeing the other model</div></div>'}
-function why(b,id){var m=model(),w=m&&fresh(m)&&m.blocks[b]&&m.blocks[b].why&&m.blocks[b].why[id];return w?'<div class="why"><span class="k"><b>Why it matters</b> · '+whoName()+'</span>'+esc(w)+'</div>':""}
+function model(){return M(st.who)}
+function whoName(w){w=w||st.who;return w==="claude"?"Claude":w==="gemini"?"Gemini":"Both"}
+function mode(key){return OV[key]||st.who}
+function toggle(key){var m=mode(key);return '<span class="mt" role="group" aria-label="Choose model">'+["claude","gemini","both"].map(function(w){return '<button type="button" data-k="'+esc(key)+'" data-v="'+w+'" aria-pressed="'+(m===w)+'">'+whoName(w)+'</button>'}).join("")+'</span>'}
+function stamp(m){return esc(m.model)+' · written '+new Date(m.written).toLocaleString("en-GB",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"Europe/Berlin"})}
+function readOne(w,b){var m=M(w),r=m&&m.blocks[b];if(!r||!r.lead)return null;
+return {p:'<p>'+esc(r.lead)+'</p>'+(r.watch?'<div class="watch"><span class="k">Watch</span> '+esc(r.watch)+'</div>':''),foot:stamp(m)}}
+function readBlock(b,label){var key="r:"+b,m=mode(key),body,foot="";
+if(m==="both"){var c=readOne("claude",b),g=readOne("gemini",b);
+body='<div class="both"><div><span class="who">Claude</span>'+(c?c.p:'<p>No reading today.</p>')+'</div><div><span class="who">Gemini</span>'+(g?g.p:'<p>No reading today.</p>')+'</div></div>';foot="Written separately, without seeing each other";}
+else{var x=readOne(m,b);if(x){body=x.p;foot=x.foot+" · without seeing the other model"}else body='<p style="color:var(--ink3);font-size:16px">No '+whoName(m)+' reading for this section today.</p>'}
+return '<div class="reading"><div class="rh"><span class="k"><b>'+(label||"Reading")+'</b></span>'+toggle(key)+'</div>'+body+(foot?'<div class="foot k" style="text-transform:none;letter-spacing:0">'+foot+'</div>':'')+'</div>'}
+function why(b,id){var key="w:"+b+":"+id,m=mode(key);
+var get=function(w){var x=M(w);return x&&x.blocks[b]&&x.blocks[b].why&&x.blocks[b].why[id]};
+var c=get("claude"),g=get("gemini");if(!c&&!g)return "";
+var body;if(m==="both")body='<div class="both"><div><span class="who">Claude</span> '+(c?esc(c):"–")+'</div><div><span class="who">Gemini</span> '+(g?esc(g):"–")+'</div></div>';
+else{var t=m==="claude"?c:g;body=t?esc(t):'<span style="color:var(--ink3)">No '+whoName(m)+' note.</span>'}
+return '<div class="why"><span class="k"><b>Why it matters</b></span>'+toggle(key)+'<div style="margin-top:4px">'+body+'</div></div>'}
 function feed(items,b){if(!items.length)return '<p class="k">Nothing else in the last days.</p>';var g={},order=[];
 items.forEach(function(it){var l=dayLabel(it.published);if(!g[l]){g[l]=[];order.push(l)}g[l].push(it)});
 return '<div class="feed">'+order.map(function(l){return '<section class="day"><h3>'+esc(l)+'</h3>'+g[l].map(function(it){return '<div class="item">'+title(it)+meta(it)+(it.sub?'':'')+'</div>'}).join("")+'</section>'}).join("")+'</div>'}
@@ -235,7 +256,7 @@ if(picks.length){var b0=picks[0],a=D[b0].highlights[0];
 h+='<div class="lead"><div>'+photo(a)+'</div><div><span class="k"><b>'+esc(LABEL[b0])+'</b></span>'+title(a)+meta(a)+why(b0,a.id)+'</div></div>'}
 picks.slice(1).forEach(function(b){var it=D[b].highlights[0];h+='<div class="fstory">'+photo(it,LABEL[b])+'<div><span class="k"><b>'+esc(LABEL[b])+'</b></span>'+title(it)+meta(it)+why(b,it.id)+'</div></div>'});
 h+='</div><aside>'+ramen().replace('class="ramen"','class="ramen" style="margin:0 0 6px"')+holidays().replace('<h2 class="sec">','<h2 class="sec" style="margin-top:18px">');
-var m=model();if(m&&fresh(m)){var w=BLOCKS.concat(["radar"]).filter(function(b){return m.blocks[b]&&m.blocks[b].watch});
+var m=st.who==="both"?M("claude"):model();if(m&&fresh(m)){var w=BLOCKS.concat(["radar"]).filter(function(b){return m.blocks[b]&&m.blocks[b].watch});
 if(w.length)h+='<h2 class="sec" style="margin-top:0;border-top:0;padding-top:0">What to watch</h2><ul class="watchlist">'+w.map(function(b){return '<li><span class="k">'+esc(LABEL[b])+'</span><br>'+esc(m.blocks[b].watch)+'</li>'}).join("")+'</ul>'}
 if(RAD&&RAD.news.length)h+='<h2 class="sec">New SDK versions</h2>'+RAD.news.slice(0,8).map(verRow).join("")+'<p style="margin-top:8px"><a class="k" href="#radar"><b>Full radar →</b></a></p>';
 if(POD&&POD.episodes.length)h+='<h2 class="sec">On air</h2>'+POD.episodes.slice(0,3).map(epRow).join("")+'<p style="margin-top:8px"><a class="k" href="#podcasts"><b>All episodes →</b></a></p>';
@@ -243,9 +264,11 @@ h+='</aside></div>';
 h+='<h2 class="sec">Across the sections</h2><div class="feed">'+BLOCKS.filter(function(b){return D[b]}).map(function(b){var x=D[b].highlights.slice(1,3).concat(D[b].feed.slice(0,2));
 return '<section class="day"><h3><a href="#'+(b.indexOf("pub-")===0?"publishers":b)+'">'+esc(LABEL[b])+'</a></h3>'+x.map(function(it){return '<div class="item">'+title(it)+meta(it)+'</div>'}).join("")+'</section>'}).join("")+'</div>';
 return h}
-function readFront(){var m=model();if(!m||!fresh(m))return readBlock("front");
-var parts=["competition","mediation","pub-us","tech"].map(function(b){return m.blocks[b]&&m.blocks[b].lead}).filter(Boolean);
-return '<div class="reading"><span class="k"><b>Today in a minute</b> · '+whoName()+'</span><p>'+esc(parts.slice(0,2).join(" "))+'</p><div class="foot k" style="text-transform:none;letter-spacing:0">'+esc(m.model)+' · without seeing the other model · more in each section</div></div>'}
+function readFront(){var key="r:front",m=mode(key);
+var lead=function(w){var x=M(w);if(!x)return null;return ["competition","mediation","pub-us","android"].map(function(b){return x.blocks[b]&&x.blocks[b].lead}).filter(Boolean).slice(0,2).join(" ")};
+var body;if(m==="both"){body='<div class="both"><div><span class="who">Claude</span><p>'+esc(lead("claude")||"No reading today.")+'</p></div><div><span class="who">Gemini</span><p>'+esc(lead("gemini")||"No reading today.")+'</p></div></div>'}
+else{var t=lead(m);body='<p>'+esc(t||("No "+whoName(m)+" reading today."))+'</p>'}
+return '<div class="reading"><div class="rh"><span class="k"><b>Today in a minute</b></span>'+toggle(key)+'</div>'+body+'<div class="foot k" style="text-transform:none;letter-spacing:0">Written separately by Claude and Gemini · more in each section</div></div>'}
 function epRow(e){return '<div class="ep">'+(e.image?'<img src="'+esc(e.image)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility=\'hidden\'">':'<span class="ni"></span>')+
 '<div><span class="k">'+esc(e.show)+' · '+ago(e.published)+(e.duration?' · '+esc(fmtDur(e.duration)):'')+'</span><a class="hl" href="'+esc(safeUrl(e.link||e.audio))+'" target="_blank" rel="noopener noreferrer">'+esc(e.title)+'</a>'+
 '<audio controls preload="none" src="'+esc(safeUrl(e.audio))+'"></audio></div></div>'}
@@ -304,7 +327,8 @@ if(r==="front")h=front();else if(r==="publishers")h=subs(REG,st.region,"reg")+bl
 else if(r==="radar")h=radar();else if(r==="podcasts")h=podcasts();else h=block(r);
 document.getElementById("main").innerHTML=h;if(r==="front")drawMap();}
 document.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
-if(b.dataset.w){st.who=b.dataset.w;put("sn.who",st.who);document.querySelectorAll("#who button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});render()}
+if(b.dataset.k){OV[b.dataset.k]=b.dataset.v;var y=window.scrollY;render();window.scrollTo(0,y);return}
+if(b.dataset.w){st.who=b.dataset.w;OV={};put("sn.who",st.who);document.querySelectorAll("#who button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});render()}
 else if(b.dataset.reg){st.region=b.dataset.reg;render()}});
 document.querySelectorAll("#who button").forEach(function(x){x.setAttribute("aria-pressed",x.dataset.w===st.who)});
 window.addEventListener("hashchange",function(){render();window.scrollTo(0,0)});

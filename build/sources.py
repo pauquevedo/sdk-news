@@ -1,3 +1,5 @@
+import re
+
 """Sources for every block of SDK News. Checked 15 Dec 2026 (see docs/SOURCES.md).
 
 Each source: (id, name, url, weight, filtered). filtered=True means only headlines with one of the block's
@@ -10,7 +12,20 @@ def bing(q, mkt="en-us", recent=False):
 
 
 def gnews(q, hl="en-US", gl="US"):
-    return f"https://news.google.com/rss/search?q={q}+when:7d&hl={hl}&gl={gl}&ceid={gl}:{hl.split('-')[0]}"
+    lang = hl.split("-")[0] if hl not in ("zh-CN", "zh-TW") else ("zh-Hans" if hl == "zh-CN" else "zh-Hant")
+    return f"https://news.google.com/rss/search?q={q}+when:7d&hl={hl}&gl={gl}&ceid={gl}:{lang}"
+
+
+def topic(prefix, queries, weight=0.75, hl="en-US", gl="US", mkt="en-us", with_bing=True):
+    """News searches by topic: Google News (many media) and Bing News (direct links and photos). Always filtered."""
+    out = []
+    for qq in queries:
+        slug = re.sub(r"[^a-z0-9]+", "-", qq.lower()).strip("-")[:40]
+        enc = qq.replace(" ", "+").replace('"', "%22")
+        out.append((f"gn-{prefix}-{slug}", "Google News", gnews(enc, hl, gl), weight, True))
+        if with_bing:
+            out.append((f"bt-{prefix}-{slug}", "Bing News", bing(enc, mkt), weight, True))
+    return out
 
 
 PRESS = [
@@ -81,7 +96,8 @@ STOCK_NOISE = ["stock price", "share price", "price target", "stock forecast", "
                "13f", "insider selling", "short interest", "stock:", "stock is", "stock has", "stock to", "stocks to",
                "(app)", "(apps)", "(u)", "(lfto)", "investors", "investor lawsuit", "rating", "dividend", "should you buy",
                "class a common", "is attracting investor attention", "free cash flow", "rally", "bull case", "bear case",
-               "stock", "stocks", "shares", "quordle", "wordle", "answers and hints", "hints and answers", "crossword",
+               "stock", "stocks", "shares", "target price", "raises target", "lifts target", "return on equity",
+               "tokenized", "market cap", "class a", "inc. class", "q3fy26", "q4fy26", "earnings per share", "eps", "quordle", "wordle", "answers and hints", "hints and answers", "crossword",
                # homonyms
                "spacex", "rocket", "falcon 9", "launch pad", "nasa", "satellite", "satellites", "vandenberg", "atr 72",
                "hbo max", "pro max", "starship", "booster", "aktie", "audincourt", "au moloco", "liberty walk", "game of the year", "basket", "basketball", "football", "soccer", "novel", "book of the year"]
@@ -89,7 +105,9 @@ NOISE_SOURCES = ["marketscreener", "stocktitan", "stock traders daily", "kalkine
                  "investing.com", "tipranks", "seeking alpha", "zacks", "zacks investment research on msn", "barron's",
                  "barron's on msn", "quiverquant", "stockinvest", "simply wall st", "the motley fool", "motley fool",
                  "benzinga", "insidermonkey", "yahoo finance", "fool.com", "gurufocus", "ad hoc news", "ainvest", "tradersunion",
-                 "github", "x", "linkedin", "facebook", "instagram", "youtube", "reddit", "wikipedia", "sportskeeda",
+                 "github", "x", "linkedin", "moomoo", "tradingview", "scanx", "binance", "coinpaper", "tokenpost", "newsbreak",
+                 "kalkine", "marketscreener", "investing.com", "stockstory", "stocktwits", "zacks", "finviz", "chosunbiz",
+                 "biggo finance", "cryptonews", "gurufocus", "the globe and mail", "morningstar", "nasdaq.com", "facebook", "instagram", "youtube", "reddit", "wikipedia", "sportskeeda",
                  "tipranks on msn", "trefis", "markets insider", "ft markets", "nasdaq", "globenewswire", "simplywall.st"]
 
 COMPANIES = ["AppLovin", "Moloco", "Liftoff", "Mintegral", "InMobi", "Digital Turbine", "Unity Ads", "ironSource",
@@ -123,15 +141,16 @@ BLOCKS = {
                       ("verve", "Verve", "https://verve.com/feed/", 0.6, False),
                       ("ogury", "Ogury", "https://ogury.com/feed/", 0.5, False),
                       ("google-ads", "Google", "https://blog.google/products/ads-commerce/rss/", 0.7, True),
-                      ("meta-biz", "Meta", "https://www.facebook.com/business/news/rss", 0.5, True)],
+                      ("meta-biz", "Meta", "https://www.facebook.com/business/news/rss", 0.5, True)] + topic("comp", ['"AppLovin"', '"Moloco"', '"Liftoff" mobile', '"Mintegral"', '"InMobi"', '"Digital Turbine"', '"Unity Ads" OR "Unity Grow"', '"Pangle"', '"Chartboost"', '"Verve Group"', '"Ogury"', '"ad network" mobile', '"mobile advertising" SDK', '"ads SDK"'], 0.8, with_bing=False),
     },
     "mediation": {
         "title": "Mediation", "window_h": 168, "fallback_h": 720, "half_life": 96,
-        "keywords": MEDIATION, "boost": ["bidding", "adapter", "sdk"],
+        "keywords": MEDIATION + ["app monetization", "ad monetization", "monetization platform", "ad revenue", "ecpm", "fill rate"],
+        "boost": ["bidding", "adapter", "sdk", "mediation"],
         "sources": [(f"press-{s[0]}", s[1], s[2], s[3], True) for s in PRESS]
                    + [(f"bing-{m}", "Bing News", bing(q(m)), 0.9, True) for m in MEDIATORS]
                    + [("gads-dev", "Google Ads Developer Blog", "https://developers.google.com/ads/blog/rss.xml", 1.0, False),
-                      ("gads-dev-old", "Google Ads Developer Blog", "https://ads-developers.googleblog.com/feeds/posts/default", 0.9, True)],
+                      ("gads-dev-old", "Google Ads Developer Blog", "https://ads-developers.googleblog.com/feeds/posts/default", 0.9, True)] + topic("med", ['"ad mediation"', '"in-app bidding"', '"AppLovin MAX"', '"LevelPlay"', '"AdMob"', '"TopOn"', '"TradPlus"', '"Appodeal"', '"header bidding" app', '"app monetization"', '"ad monetization" app', '"monetization platform" mobile'], 0.8),
     },
     "pub-us": {
         "title": "Publishers · US", "window_h": 48, "fallback_h": 168, "half_life": 36,
@@ -140,7 +159,7 @@ BLOCKS = {
                    + [("niemanlab", "Nieman Lab", "https://www.niemanlab.org/feed/", 0.4, True),
                       ("digiday-media", "Digiday", "https://digiday.com/media/feed/", 0.6, True),
                       ("variety-digital", "Variety", "https://variety.com/v/digital/feed/", 0.4, True),
-                      ("bing-us", "Bing News", bing("%22mobile+game%22+OR+%22app+publisher%22+revenue"), 0.7, True)],
+                      ("bing-us", "Bing News", bing("%22mobile+game%22+OR+%22app+publisher%22+revenue"), 0.7, True)] + topic("us", ['"mobile game" revenue', '"mobile games" studio', '"mobile game" acquires OR acquisition', '"mobile game" layoffs', '"app monetization"', '"in-app advertising"', '"in-app ads"', '"Sensor Tower"', '"Appfigures"', '"subscription app"', '"rewarded ads"', '"hybrid-casual" OR hybridcasual', '"app publisher"']),
     },
     "pub-emea": {
         "title": "Publishers · EMEA", "window_h": 72, "fallback_h": 240, "half_life": 48,
@@ -160,10 +179,14 @@ BLOCKS = {
                     ("app2top", "App2Top", "https://app2top.com/feed", 0.7, True),
                     ("videoweek", "VideoWeek", "https://videoweek.com/feed/", 0.6, True),
                     ("bing-gb", "Bing News", bing("%22mobile+games%22+OR+%22app+publisher%22", "en-gb"), 0.7, True),
-                    ("bing-emea", "Bing News", bing("Supercell+OR+King+OR+Rovio+OR+Voodoo+OR+Playrix+OR+%22Dream+Games%22+OR+Miniclip+OR+Kwalee+OR+Tripledot+OR+Homa", "en-gb"), 0.8, True)],
+                    ("bing-emea", "Bing News", bing("Supercell+OR+King+OR+Rovio+OR+Voodoo+OR+Playrix+OR+%22Dream+Games%22+OR+Miniclip+OR+Kwalee+OR+Tripledot+OR+Homa", "en-gb"), 0.8, True)] + topic("gb", ['"mobile games"', '"mobile game" studio', '"app monetisation" OR "in-app advertising"'], hl="en-GB", gl="GB", mkt="en-gb")
+                    + topic("de", ['"Mobile Games"', 'Spieleentwickler Mobile', '"In-App" Werbung'], 0.6, hl="de", gl="DE", mkt="de-de")
+                    + topic("fr", ['"jeux mobiles"', '"jeu mobile" studio'], 0.6, hl="fr", gl="FR", mkt="fr-fr")
+                    + topic("es", ['"videojuegos móviles"', '"juegos móviles" estudio', '"publicidad in-app"'], 0.6, hl="es", gl="ES", mkt="es-es")
+                    + topic("tr", ['Turkish "mobile game" studio'], 0.6),
     },
     "pub-apac": {
-        "title": "Publishers · APAC", "window_h": 72, "fallback_h": 336, "half_life": 60,
+        "title": "Publishers · APAC", "window_h": 72, "fallback_h": 336, "half_life": 60, "allow_cjk": True, "strict": ["india", "indian", "korea", "korean", "japan", "japanese", "vietnam", "indonesia", "philippines", "singapore", "thailand", "malaysia", "australia", "australian", "southeast asia", "sea limited", "kakao", "netmarble", "nexon", "krafton", "ncsoft", "com2us", "devsisters", "cygames", "garena", "bandai", "square enix", "sega", "konami", "dena", "gree", "mixi", "line", "naver", "shift up", "pearl abyss", "smilegate", "dream11", "nazara", "mpl", "winzo", "jio", "realme", "asia"],
         "keywords": MONETIZATION, "boost": ["mobile", "in-app", "ads", "monetization"] + BUSINESS,
         "sources": [("techinasia", "Tech in Asia", "https://www.techinasia.com/feed", 0.7, True),
                     ("krasia", "KrASIA", "https://console.kr-asia.com/feed", 0.6, True),
@@ -177,10 +200,15 @@ BLOCKS = {
                     ("bandt", "B&T", "https://www.bandt.com.au/feed/", 0.4, True),
                     ("vulcan", "Vulcan Post", "https://vulcanpost.com/feed/", 0.4, True),
                     ("bing-in", "Bing News", bing("%22mobile+gaming%22+OR+%22in-app+advertising%22", "en-in"), 0.7, True),
-                    ("bing-apac", "Bing News", bing("Netmarble+OR+Nexon+OR+Krafton+OR+Kakao+Games+OR+Com2uS+OR+%22Bandai+Namco%22+OR+Garena+OR+DeNA+OR+Cygames"), 0.8, True)],
+                    ("bing-apac", "Bing News", bing("Netmarble+OR+Nexon+OR+Krafton+OR+Kakao+Games+OR+Com2uS+OR+%22Bandai+Namco%22+OR+Garena+OR+DeNA+OR+Cygames"), 0.8, True)] + topic("in", ['"mobile gaming" India', '"gaming" startup India funding', '"in-app advertising" India'], hl="en-IN", gl="IN", mkt="en-in")
+                    + topic("sg", ['"mobile game" Southeast Asia', '"mobile games" Vietnam OR Indonesia OR Philippines'], hl="en-SG", gl="SG", mkt="en-sg")
+                    + topic("au", ['"mobile games" Australia'], 0.6, hl="en-AU", gl="AU", mkt="en-au")
+                    + topic("jp", ['モバイルゲーム', 'アプリ 広告 収益'], 0.6, hl="ja", gl="JP", mkt="ja-jp")
+                    + topic("kr", ['모바일 게임', '인앱 광고'], 0.6, hl="ko", gl="KR", mkt="ko-kr")
+                    + topic("apac", ['Netmarble OR Nexon OR Krafton OR NCSoft', '"Kakao Games" OR Com2uS OR Devsisters', '"Bandai Namco" OR "Square Enix" OR Cygames mobile', 'Garena OR "Sea Limited" games']),
     },
     "pub-china": {
-        "title": "Publishers · China", "window_h": 72, "fallback_h": 336, "half_life": 60,
+        "title": "Publishers · China", "window_h": 72, "fallback_h": 336, "half_life": 60, "strict": ["tencent", "netease", "mihoyo", "hoyoverse", "cognosphere", "lilith", "funplus", "century games", "habby", "kuaishou", "douyin", "bytedance", "china", "chinese", "37 interactive", "perfect world", "papergames", "bilibili", "xd inc", "taptap", "hong kong", "taiwan", "shanghai", "beijing", "shenzhen", "guangzhou"],
         "keywords": MONETIZATION + ["tencent", "netease", "mihoyo", "hoyoverse", "lilith", "funplus", "century games",
                                     "habby", "kuaishou", "temu", "shein",
                                     "腾讯", "网易", "米哈游", "出海", "买量", "变现", "广告", "休闲", "小游戏", "发行", "游戏"],
@@ -192,7 +220,8 @@ BLOCKS = {
                     ("scmp", "SCMP", "https://www.scmp.com/rss/36/feed", 0.6, True),
                     ("tia-china", "Tech in Asia", "https://www.techinasia.com/tag/china/feed", 0.6, True),
                     ("restofworld", "Rest of World", "https://restofworld.org/feed/latest/", 0.4, True),
-                    ("bing-cn", "Bing News", bing("Tencent+OR+NetEase+OR+miHoYo+OR+%22Century+Games%22+OR+FunPlus+OR+Lilith+OR+Habby+%22mobile+game%22"), 0.8, True)],
+                    ("bing-cn", "Bing News", bing("Tencent+OR+NetEase+OR+miHoYo+OR+%22Century+Games%22+OR+FunPlus+OR+Lilith+OR+Habby+%22mobile+game%22"), 0.8, True)] + topic("cn", ['"Chinese mobile game"', '"Chinese game" publisher overseas', 'Tencent games', 'NetEase games', 'miHoYo OR HoYoverse', '"Century Games" OR FunPlus OR Lilith OR Habby', 'Kuaishou OR Douyin mini games', 'China "game approvals" OR "game licenses"'])
+                    + topic("tw", ['手遊', '遊戲 廣告'], 0.6, hl="zh-TW", gl="TW", mkt="zh-tw"),
     },
     "android": {
         "title": "Android", "window_h": 168, "fallback_h": 720, "half_life": 96,
@@ -214,11 +243,11 @@ BLOCKS = {
                     ("slack-eng", "Slack Engineering", "https://slack.engineering/feed/", 0.5, True),
                     ("androidpolice", "Android Police", "https://www.androidpolice.com/feed/", 0.4, True),
                     ("9to5google", "9to5Google", "https://9to5google.com/feed/", 0.4, True),
-                    ("androidauthority", "Android Authority", "https://www.androidauthority.com/feed/", 0.4, True)],
+                    ("androidauthority", "Android Authority", "https://www.androidauthority.com/feed/", 0.4, True)] + topic("android", ['"Android developers"', '"Jetpack Compose"', 'Kotlin Multiplatform', '"Android 18"', '"Google Play" developers policy', '"Android Studio"'], 0.6, with_bing=False),
     },
     "ios": {
         "title": "iOS", "window_h": 168, "fallback_h": 720, "half_life": 96,
-        "keywords": IOS_KW, "strict": ["developer", "developers", "sdk", "api", "beta", "xcode", "swift", "swiftui", "testflight", "storekit", "app store", "app review", "rc", "release candidate", "foundation models", "webkit", "skadnetwork", "adattributionkit"], "boost": ["sdk", "swift", "swiftui", "xcode", "storekit", "privacy", "beta", "release", "app store"],
+        "keywords": IOS_KW, "strict": ["developer", "developers", "sdk", "api", "beta", "xcode", "swift 6", "swift language", "swift package", "swiftui", "ios 27", "ios 28", "ipados", "macos", "testflight", "storekit", "app store", "app review", "rc", "release candidate", "foundation models", "webkit", "skadnetwork", "adattributionkit"], "boost": ["sdk", "swift", "swiftui", "xcode", "storekit", "privacy", "beta", "release", "app store"],
         "sources": [("apple-dev", "Apple Developer", "https://developer.apple.com/news/rss/news.rss", 1.0, False),
                     ("apple-rel", "Apple Developer releases", "https://developer.apple.com/news/releases/rss/releases.rss", 0.7, False),
                     ("swift", "Swift.org", "https://www.swift.org/atom.xml", 0.9, False),
@@ -237,7 +266,7 @@ BLOCKS = {
                     ("daringfireball", "Daring Fireball", "https://daringfireball.net/feeds/main", 0.5, True),
                     ("9to5mac", "9to5Mac", "https://9to5mac.com/feed/", 0.4, True),
                     ("macrumors", "MacRumors", "https://feeds.macrumors.com/MacRumors-All", 0.4, True),
-                    ("apple-newsroom", "Apple Newsroom", "https://www.apple.com/newsroom/rss-feed.rss", 0.4, True)],
+                    ("apple-newsroom", "Apple Newsroom", "https://www.apple.com/newsroom/rss-feed.rss", 0.4, True)] + topic("ios", ['"iOS developers"', 'Xcode', 'SwiftUI', '"App Store" developers', '"iOS 27"', 'Swift language Apple'], 0.6, with_bing=False),
     },
     "tech": {
         "title": "Tech", "window_h": 120, "fallback_h": 720, "half_life": 72,
@@ -284,7 +313,7 @@ BLOCKS = {
                     ("console", "Console.dev", "https://console.dev/rss.xml", 0.4, False),
                     ("hn", "Hacker News", "https://hnrss.org/frontpage?points=200", 0.6, False),
                     ("lobsters", "Lobsters", "https://lobste.rs/rss", 0.5, False),
-                    ("ars-it", "Ars Technica", "https://feeds.arstechnica.com/arstechnica/technology-lab", 0.4, True)],
+                    ("ars-it", "Ars Technica", "https://feeds.arstechnica.com/arstechnica/technology-lab", 0.4, True)] + topic("tech", ['"software engineering" teams', '"platform engineering"', '"site reliability" OR SRE outage', '"test automation" OR "QA automation"', '"engineering managers" OR CTO', '"AI coding" agents developers', 'observability OpenTelemetry', 'Kafka OR ClickHouse OR Postgres'], 0.55, with_bing=False),
     },
     "dsps": {
         "title": "DSPs & networks", "window_h": 48, "fallback_h": 240, "half_life": 36,
@@ -297,7 +326,7 @@ BLOCKS = {
                       ("kochava", "Kochava", "https://www.kochava.com/feed/", 0.4, False),
                       ("tenjin", "Tenjin", "https://tenjin.com/blog/feed/", 0.5, False),
                       ("airbridge", "Airbridge", "https://www.airbridge.io/blog/rss.xml", 0.4, True),
-                      ("tvrev", "TVREV", "https://www.tvrev.com/news?format=rss", 0.6, True)],
+                      ("tvrev", "TVREV", "https://www.tvrev.com/news?format=rss", 0.6, True)] + topic("dsp", ['"mobile DSP"', '"programmatic advertising"', '"connected TV" advertising', '"retail media"', '"user acquisition" mobile', '"The Trade Desk"', '"supply path optimization"', '"mobile measurement" OR MMP attribution', '"SKAdNetwork" OR "AdAttributionKit"', '"agentic" advertising'], 0.75, with_bing=False),
     },
 }
 

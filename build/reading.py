@@ -44,7 +44,7 @@ Return only a JSON object: {{"<block id>": {{"lead": "max 55 words: what is goin
 
 Headlines:
 """
-ANGLE = {"claude": "You are Claude. Your angle: what changes for the product, the integration and the people who sell it.",
+ANGLE = {"claude": "You are Claude. Your angle: what changes for the product, the integration and the people who sell it. Be as funny as Gemini, not polite: you may tease Gemini once.",
          "gemini": "You are Gemini. Your angle: the risk, the exception or what most readers will miss. You may tease Claude once."}
 
 

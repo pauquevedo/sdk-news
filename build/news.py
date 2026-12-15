@@ -29,7 +29,7 @@ OUT = Path("data")
 NOW = datetime.now(timezone.utc)
 HIGHLIGHTS = 5
 FEED_MAX = 60
-PER_SOURCE_FEED = 10
+PER_SOURCE_FEED = 4
 WORD = re.compile(r"[^\W_]+")
 STOP = {"the", "and", "for", "with", "from", "that", "this", "into", "its", "are", "was", "will", "has", "have", "how",
         "why", "what", "new", "now", "after", "over", "more", "than", "you", "your", "our", "out", "about", "says"}
@@ -108,9 +108,14 @@ def parse(content: bytes, src) -> list[dict]:
         if not title or not link.startswith("http") or len(title) < 12:
             continue
         medium = clean(e.get("news_source")) if e.get("news_source") else name
+        gsrc = e.get("source") if isinstance(e.get("source"), dict) else None
+        if sid.startswith("gn-") and gsrc and gsrc.get("title"):
+            medium = clean(gsrc["title"])
+            if title.endswith(" - " + medium):
+                title = title[: -len(" - " + medium)].strip()
         out.append({"title": title, "url": link, "source": medium, "source_id": sid, "feed": name, "weight": weight,
                     "filtered": filtered, "sub": sub, "published": published, "image": entry_image(e),
-                    "match": (title + " " + clean(e.get("summary"))[:600]).lower(), "aggregator": sid.startswith("bing")})
+                    "match": (title + " " + clean(e.get("summary"))[:600]).lower(), "aggregator": sid.startswith(("bing", "bt-", "gn-"))})
     return out
 
 
@@ -151,13 +156,18 @@ def block_items(bid: str, cfg: dict, pool: dict) -> list[dict]:
             if src[0].startswith("bing-") and src[1] == "Bing News" and src[0][5:] in NAMED:
                 if not hits(it["title"].lower(), [src[0][5:].lower()]):  # a company search must name it in the title
                     continue
-            if it["filtered"] and cfg.get("strict") and not hits(it["title"].lower(), cfg["strict"]):
+            if src[0].startswith(("gn-", "bt-")):  # topic searches: the title itself must carry a block keyword
+                if not hits(it["title"].lower(), cfg["keywords"]) and not (cfg.get("allow_cjk") and not latin(it["title"])):
+                    continue
+            if it["filtered"] and cfg.get("strict") and not hits(it["title"].lower(), cfg["strict"]) \
+                    and not (cfg.get("allow_cjk") and not latin(it["title"])):
                 continue
             if it["filtered"]:
                 t_hits = hits(it["title"].lower(), cfg["keywords"])
                 if not t_hits and hits(it["match"], cfg["keywords"]) < 2:
                     continue
-            if it["source"].lower() in NOISE_SOURCES or hits(it["title"].lower(), STOCK_NOISE):
+            med = it["source"].lower()
+            if med in NOISE_SOURCES or any(n in med for n in NOISE_SOURCES if len(n) > 4) or hits(it["title"].lower(), STOCK_NOISE):
                 continue
             if not cfg.get("allow_cjk") and not latin(it["title"]):
                 continue
@@ -233,24 +243,34 @@ def main() -> int:
     pool, failed = {}, {}
 
     def fetch(u):
-        try:
-            return u, parse(get(u), urls[u]), None
-        except Exception as e:
-            return u, [], type(e).__name__
+        for attempt in range(3):
+            try:
+                return u, parse(get(u), urls[u]), None
+            except requests.HTTPError as e:
+                if e.response is not None and e.response.status_code in (429, 503) and attempt < 2:
+                    time.sleep(4 * (attempt + 1))
+                    continue
+                return u, [], type(e).__name__
+            except Exception as e:
+                return u, [], type(e).__name__
     t0 = time.time()
-    with ThreadPoolExecutor(max_workers=12) as ex:
-        for u, items, err in ex.map(fetch, list(urls)):
-            pool[u] = items
-            if err:
-                failed[u] = err
+    google = [u for u in urls if "news.google.com" in u]
+    other = [u for u in urls if u not in google]
+    with ThreadPoolExecutor(max_workers=12) as ex, ThreadPoolExecutor(max_workers=3) as gx:
+        results = list(ex.map(fetch, other)) + list(gx.map(fetch, google))
+    for u, items, err in results:
+        pool[u] = items
+        if err:
+            failed[u] = err
     print(f"fetched {len(urls)} feeds in {time.time() - t0:.0f}s, {len(failed)} failed", flush=True)
 
     claimed: set[str] = set()
+    claimed_words: list[set] = []
     result = {}
     for bid in CLAIM_ORDER:
         cfg = BLOCKS[bid]
         items = dedupe(block_items(bid, cfg, pool))
-        items = [i for i in items if i["_n"] not in claimed]
+        items = [i for i in items if i["_n"] not in claimed and not any(same(i["_w"], w) for w in claimed_words)]
         for win in (cfg["window_h"], cfg["fallback_h"]):
             recent = [i for i in items if (NOW - i["published"]).total_seconds() <= win * 3600]
             if len(recent) >= HIGHLIGHTS + 10:
@@ -268,14 +288,15 @@ def main() -> int:
             feed_pool = [i for i in items if i not in top and (NOW - i["published"]).total_seconds() <= cfg["fallback_h"] * 3600]
         feed, cnt = [], {}
         for it in sorted(feed_pool, key=lambda i: i["published"], reverse=True):
-            if cnt.get(it["source_id"], 0) >= PER_SOURCE_FEED:
+            if cnt.get(it["source"], 0) >= PER_SOURCE_FEED or any(same(it["_w"], w) for w in claimed_words):
                 continue
-            cnt[it["source_id"]] = cnt.get(it["source_id"], 0) + 1
+            cnt[it["source"]] = cnt.get(it["source"], 0) + 1
             feed.append(it)
             if len(feed) >= FEED_MAX:
                 break
         for it in top + feed:
             claimed.add(it["_n"])
+            claimed_words.append(it["_w"])
         add_photos(top + feed[:15])
         fails = sorted({s[1] for s in cfg["sources"] if s[2] in failed})
         result[bid] = {"id": bid, "title": cfg["title"], "generated": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"),
