@@ -1,7 +1,7 @@
 {
  "id": "tech",
  "title": "Tech",
- "generated": "2026-12-15T23:39:49Z",
+ "generated": "2026-12-15T23:54:16Z",
  "highlights": [
   {
    "id": "1fb6862d6253",
@@ -48,47 +48,20 @@
    "sub": ""
   },
   {
-   "id": "82bc112152e4",
-   "title": "Agentic Testing: How Coding Agents Prove UI Changes Work",
-   "url": "https://maestro.dev/blog/agentic-testing-mobile-ui",
-   "source": "Maestro",
-   "published": "2026-12-14T10:00:00Z",
-   "image": "https://maestro.dev/_astro/agentic-testing-cover.DTxWfs1C_Z1w2N0m.png",
-   "also": [],
+   "id": "ee80c8b267d0",
+   "title": "Go Contributions in the LLM Era",
+   "url": "https://go.dev/blog/llm-era",
+   "source": "Hacker News",
+   "published": "2026-12-15T14:53:47Z",
+   "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
+   "also": [
+    "Go blog",
+    "Lobsters"
+   ],
    "sub": ""
   }
  ],
  "feed": [
-  {
-   "id": "6edfc33aa536",
-   "title": "Computing an inverse modulo a power of two",
-   "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
-   "source": "Lobsters",
-   "published": "2026-12-15T23:36:43Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "4c08781318b2",
-   "title": "The one ring",
-   "url": "https://joeyh.name/blog/entry/the_one_ring/",
-   "source": "Lobsters",
-   "published": "2026-12-15T23:31:22Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "cf20e45e93e3",
-   "title": "modus: bare metal lisp for sovereign computing in the infinite zero-day future",
-   "url": "https://modus-lisp.github.io/",
-   "source": "Lobsters",
-   "published": "2026-12-15T22:52:29Z",
-   "image": "https://modus-lisp.github.io/assets/og/card.png",
-   "also": [],
-   "sub": ""
-  },
   {
    "id": "961541ced545",
    "title": "AI rewrote legacy code and passed 4,339 tests — but the job wasn’t done",
@@ -96,6 +69,16 @@
    "source": "The New Stack",
    "published": "2026-12-15T22:21:04Z",
    "image": "https://cdn.thenewstack.io/media/2026/12/2c4a98c4-getty-images-fmx5m3lg8oi-unsplash-1024x576.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "9858d4eb6966",
+   "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+   "url": "https://www.namtao.com/it-s-not-wasted-data",
+   "source": "Lobsters",
+   "published": "2026-12-15T22:02:29Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -116,6 +99,16 @@
    "source": "The New Stack",
    "published": "2026-12-15T21:26:23Z",
    "image": "https://cdn.thenewstack.io/media/2026/12/8b66bce9-thumbnail-37-1024x576.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "d2a768c17a07",
+   "title": "Open Source, Inc: The World's Largest Company Doesn't Even Exist",
+   "url": "https://maevyn.codes/open-source-inc",
+   "source": "Lobsters",
+   "published": "2026-12-15T21:25:31Z",
+   "image": "https://maevyn.codes/open-source-inc/open-source-inc-social.png",
    "also": [],
    "sub": ""
   },
@@ -180,22 +173,22 @@
    "sub": ""
   },
   {
-   "id": "ae68c6ccf2f4",
-   "title": "Wrangle domain complexity with Foobara (2025)",
-   "url": "https://www.youtube.com/watch?v=xu09IkchT_I&t=3602s",
-   "source": "Lobsters",
-   "published": "2026-12-15T18:45:34Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "c57a6db038fa",
    "title": "Kyber — a reactivity engine for live queries in Postgres",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5aMHVHZnFrUmctd1NxaVEzX3FtV2FUcnFMUFRjYzdxc3Y3UWxmNzVmcWV6ZGc2UjRtRHpR?oc=5",
    "source": "Howl.Link",
    "published": "2026-12-15T18:18:29Z",
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "fc49e09c3849",
+   "title": "T+973 by p01",
+   "url": "http://www.p01.org/T%2B973/",
+   "source": "Lobsters",
+   "published": "2026-12-15T18:09:15Z",
+   "image": "https://www.p01.org/T%2B973/T+973.jpg",
    "also": [],
    "sub": ""
   },
@@ -210,6 +203,16 @@
    "sub": ""
   },
   {
+   "id": "0726049fe539",
+   "title": "NeonTerm - A new terminal emulator for DOS, with support for Unicode",
+   "url": "https://luke8086.dev/neonterm/",
+   "source": "Lobsters",
+   "published": "2026-12-15T17:59:09Z",
+   "image": "https://luke8086.dev/neonterm/images/neonterm-og.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "1419fcff26ac",
    "title": "Precisely Unlocks Critical IBM Systems Data for Modern AI and Observability Environments",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVy03TDFFVVlPbEJ5aWszcGJ5MWI1cTZMR2U1M3YxcUxoZGt4SU5nc3V0UnFLZmVoMjJoV05hODhRZ1Z5NThoeDNHUzhLZ3JKV0ZweHAtNWtKXzM3aUVWWFJNSUFhR0syQWNvdTRuR3JBLW5uaF90bXR1MFBZUEtMRkI0ODh6M2tjNWlHbnlraEJtMENKeW9iNVFwNVN5d0huel9yREkxLTI5ejV2dWhQZ3B2c2xTTWZKTGNVSXFNSUFuRkFOX1psT3lpbExTcklnLUEybA?oc=5",
@@ -220,22 +223,22 @@
    "sub": ""
   },
   {
-   "id": "253a779797d8",
-   "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
-   "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
-   "source": "Google Cloud",
-   "published": "2026-12-15T17:00:00Z",
-   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/hero_2436x1200.max-600x600.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "32bce600cc28",
    "title": "Introducing source-based NAT rules: Deterministic egress on one managed gateway",
    "url": "https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules/",
    "source": "Google Cloud",
    "published": "2026-12-15T17:00:00Z",
    "image": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/Cloud_NAT__Public__Private_Hybrid_Architecture.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "253a779797d8",
+   "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
+   "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
+   "source": "Google Cloud",
+   "published": "2026-12-15T17:00:00Z",
+   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/hero_2436x1200.max-600x600.jpg",
    "also": [],
    "sub": ""
   },
@@ -278,18 +281,6 @@
    "image": "",
    "also": [
     "Hacker News"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "ee80c8b267d0",
-   "title": "Go Contributions in the LLM Era",
-   "url": "https://go.dev/blog/llm-era",
-   "source": "Hacker News",
-   "published": "2026-12-15T14:53:47Z",
-   "image": "",
-   "also": [
-    "Go blog"
    ],
    "sub": ""
   },
@@ -344,11 +335,21 @@
    "sub": ""
   },
   {
-   "id": "f2adeaaa05ee",
+   "id": "448d59bce58d",
+   "title": "Principles of Loop Engineering",
+   "url": "https://jonathannen.com/principles-of-loop-engineering/",
+   "source": "Hacker News",
+   "published": "2026-12-15T11:35:41Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "096e1b3349e7",
    "title": "dbForge 2026.3 Adds Built-in MCP Servers, Expands AI Capabilities and Introduces PostgreSQL Database Design",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPLXVXalhPNmlwVC1tWWs2cWdQSzJPZVpfV0R6dGtoRjROMXdmNTVmNHlKU3Q4dDdtVGlvNm1FY0pMYV9MWUViVlBITkRXOG1yOEU5ZGtKOXdQNlNtVHZKdURQNHJ6RUtmaXV2VnFEZVJldEg1ZkdnWV9SSDlHeVRBX2M5dERWcWRIdGt2UDIybC1aSzNTeWtKRko3WXZLcDN5djJsWEpMZlRJM3N3VnRLRFZZb1RpekNWR2VCVlU0ZnY5U092LVM4SnZaZGFwREk3cnlKaTNuMGJLTTNoOXRBUnVpSXNMU1NSR1E4dUh4cXJkUQ?oc=5",
-   "source": "Canton Repository",
-   "published": "2026-12-15T11:33:21Z",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNS2o5cUFnTXg0ZzNJeWRJWG1RaVlwd2dVQWVXRUJaNkxaN3hkOG51dmlfenBxa2tNSTY1dmliYnJKS29UZHVlaGVFUnc5LWd4QnI1Z0ZLOEl3UFEtanpkaV9HSGVOTDVXZUc4WTdNV3FXbW40R3pkTHBGcUFMckN0TUd4X1pDM2UtN01iTTBaY3V1MjlIYm5jN0l0ZTdMelV3dlZ1UlUwZFdWVjlvdmNud1NEa3gtdFB1a1JiLTRabmRFekdKbW1NdWtHb254YnhReDVpTHh3Y0x4VDVMUG51YlFIS3UzM0VwbUt0Tk5INF9OYXoz?oc=5",
+   "source": "The Detroit News",
+   "published": "2026-12-15T11:22:08Z",
    "image": "",
    "also": [],
    "sub": ""

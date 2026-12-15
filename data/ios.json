@@ -1,7 +1,7 @@
 {
  "id": "ios",
  "title": "iOS",
- "generated": "2026-12-15T23:39:49Z",
+ "generated": "2026-12-15T23:54:16Z",
  "highlights": [
   {
    "id": "e7cbc2d6cde3",
@@ -66,6 +66,16 @@
   }
  ],
  "feed": [
+  {
+   "id": "2d73273e42e3",
+   "title": "9to5Mac Daily: December 15, 2026 – iOS 27.3 now available, here’s what’s new",
+   "url": "https://9to5mac.com/2026/12/15/daily-december-15-2026/",
+   "source": "9to5Mac",
+   "published": "2026-12-15T23:45:38Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&strip=all&w=1600",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "14ec3558cc5d",
    "title": "Friendly iOS 27.3 Update Reminder: Apple Patched More Than 100 iPhone Bugs Again",
@@ -167,18 +177,6 @@
    "published": "2026-12-15T19:15:00Z",
    "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/siri-27-dark.jpg?quality=82&strip=all&w=1600",
    "also": [],
-   "sub": ""
-  },
-  {
-   "id": "65f1bc8dcf18",
-   "title": "iOS 27.4 adds new Image Search feature to Safari",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOGhXQU1icDlhREN0N2lROW5SbG85bXloaUYtYmxqOTFQZjhfa1hlVmdPMjNodk5aWjBIM2l6UDFTZEVxQnNYNkNXYVhYY2NObmpSSVZ3eHlyMzZIdDFEcjRQc1REVnBhSFdKLVFmSmRUX3pRcmN5UG5Ic0J6OWJ4eUtqem9SLVk?oc=5",
-   "source": "9to5Mac",
-   "published": "2026-12-15T19:00:00Z",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/image-search.webp?w=1600",
-   "also": [
-    "MacRumors"
-   ],
    "sub": ""
   },
   {
@@ -329,16 +327,6 @@
    "sub": ""
   },
   {
-   "id": "b6d5229d0012",
-   "title": "Verizon Brings iPhone Handoff to iOS 27.3 for $10 per Month",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT3gtRUstTl82dGpTWmZ3M09NMFFJckVtbk1wdW5kV2c0RGdqaU9tOGI1SWdRZzNoaFZQeU52UjZwbUZkellxTFEwY0h2dG5XVWhNU0Vub2lqNmZNUlpfeTM1UV9fMEZBXzhBd1VfcTZYeGJFMldaZHp5dElkeFpiNTNSQms0emF2akZ6dDJJVUJVbVEtX3lF?oc=5",
-   "source": "The Mac Observer",
-   "published": "2026-12-15T14:25:23Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "6cf799967f70",
    "title": "Hackintosh Returns? macOS 27 Can Seemingly Run on a Lenovo Laptop",
    "url": "https://www.macrumors.com/2026/12/15/hackintosh-returns/",
@@ -358,6 +346,7 @@
    "published": "2026-12-15T12:40:34Z",
    "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/Apple-faces-class-action-lawsuit-for-fraud-over-iCloud-Private-Relay-flaw.webp?w=1500",
    "also": [
+    "CNET",
     "9to5Mac"
    ],
    "sub": ""
@@ -375,9 +364,9 @@
    "sub": ""
   },
   {
-   "id": "d3f9ff432fb9",
+   "id": "fd29f599dc8e",
    "title": "Apple has released Xcode 27.3, adding three new features",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdHI4NlVab2FLRVdUbWYtSG5iMEFTeEJUb3VKVDduazB3QXhhYWo0Q0t4clk3Vm1QWkNVc3prQ0x0am1LdFhRN25sUHNOUEd5OVc4UE12OHZrcVUzUTBTYlVaVUdLQzh3TEJNMjRRUGZlN2k2dHB5Mkp5TmZ0Smhxa0QwcGVEQnkxWE42eXl5SGRBZHJVU3c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVVNQYTl1eGZvVXRvUkFQYnBWV2tsblcwWlB0YUZTZDQ2X1VNVFJaQTBsMGVIMENFU1pDU3lxeEE3T2o3cjJzZjJ2cFVoaWVWcUZxZUtfaF81YTlUN1BuUFBEZ2VpQTl3LWtJMWkwcXFoYk02bzlmaTFTbTJ2NTFSd2NwbDRpM0wtdUdmRmVvWC1BYWI5eTVLQkEwZw?oc=5",
    "source": "MacTech.com",
    "published": "2026-12-15T12:03:00Z",
    "image": "",
@@ -390,16 +379,6 @@
    "url": "https://forums.swift.org/t/pitch-5-delayed-enqueuing-for-executors/91731",
    "source": "Swift Forums",
    "published": "2026-12-15T11:58:59Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "e3fae52440e9",
-   "title": "iOS 27.3 Fixes 137 Security Flaws: Should You Update Now?",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wbXhTbmxPUzZlbUI0QUZ4SHY3Rzg2aEJ1YV9FbHF2TkZFb0l1eE1XN2tKd3czaDc0SEJxcm1PZUF3Ynl2YTFJa2drQ1ZlSkt1amZpUW94S0xiVXRfVENmRGR1VTY?oc=5",
-   "source": "Digital Boom",
-   "published": "2026-12-15T10:19:22Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -420,6 +399,16 @@
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRUd3TVl1aFVGWDN0bTVZSmQ1S3VaeGxNZGJETXdETEloYnNzNUotNXF6OVZRemczb0dVcThXT25Odkp0LUZoLWJpdlo1Rk5mc3NvNGpZby1JRlVlbkdCbDBLcG51enM3NGNicXJRSkZFM3h6TVItLXQzRURCMzd6WjZwLThNN3h1ZGEyRFlmSkRuRFUtbXdWa2NsWFBJdHJQeU9zREZuSFNFUjdrRUhEd055Y3hSa3ZrQW9HcE0zRDJsV3hSUFRiQlFJTGNnOE5oakdRN3VYNTdia0NRVnM4djBOYU15ZUVoSkF0d0pXZ2lRd3Q4UEVzeQ?oc=5",
    "source": "Prefeitura de Lorena",
    "published": "2026-12-15T07:13:37Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "d5b10957e770",
+   "title": "Safari picks up 27 security fixes with iOS 27.3 and iPadOS 27.3",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iaGlHaTN0QWpZZnNTUzZTSG5qcEJiUkJKdTVYSGpybDI3elNrdHhaV0lzd3p0WkE2RnZ4enBmb0NLdEdJSlFuQUJROXRuNDVRdms2T3ZTRmtxUUY4cHd2VC1lV0FGMzZaYm5pS1BXVi1zdFBwaXhj?oc=5",
+   "source": "PiunikaWeb",
+   "published": "2026-12-15T05:48:15Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -534,6 +523,16 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUjgwYUtxNVFXUG9jQXJyZi1SQ1BaUXFINkEtaFI3YkN2UXJqcTlXRklKR0pTM1Rwck9qcnlrN3pvdUgwNkFFNlN1WkNVcG9zcmdCMWRTVkp2ZThrQm9VZ2wwbVhsYTd4VmwtOEJMQnJabDY3TVdsSTA0NzMxRXRMRG1iVmUwYzN3YVFyUVdtRW9Gc25GVTlRVTR4b0NYRkpwWDVoWng4MA?oc=5",
    "source": "AppleInsider",
    "published": "2026-12-14T21:26:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "eb26bf6712a7",
+   "title": "New York Yankees Baseball Score - Quick App Launcher For Android - App Store",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNzBDclB4SUkyc0d0cWI3UGNHTjVSOUJsQ3dBUWxiVWlPRG1sc1ByTC1xMEdVY0tpb0lhczFRM3BkaW9IamVPOWV5eDV2QkRHd08wbkpmdUl2RXl1MjNaWE41bW01NjFIQzFUZ1VWRmthMHRESWhOVHdHQ0RtWWRNcVpBTkdWZEVGS3dZQ0M3QnBKSWVGRXR6cDAwcTRMZUt2LWhfNGVWUQ?oc=5",
+   "source": "Prefeitura de Lorena",
+   "published": "2026-12-14T21:22:46Z",
    "image": "",
    "also": [],
    "sub": ""
