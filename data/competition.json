@@ -1,8 +1,20 @@
 {
  "id": "competition",
  "title": "Competition",
- "generated": "2026-12-15T23:33:59Z",
+ "generated": "2026-12-15T23:39:49Z",
  "highlights": [
+  {
+   "id": "7cda503ad7d6",
+   "title": "Liftoff's GameRefinery Launches Creative Intelligence to Close the Gap Between User Motivations and Ad Strategy",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNWw2QjR2cHBrZ29hdG5xWTNITE1CU09CNTdrbFVJOXFPT0g3Q2VYWGVDTzdfcDZodER5bW5WLWlTUm45czRvc1FGS2wxR0VncHJqelkxVDB3RVpUMGJxQm1lZ3BUNDVLZ05kNU0tZ1hBaUZNQ21Wcm05dFlKLXVBRkY2Ry1uX1ExeGhpNGhmNkUxTk9reTZYa1RxSjVvV1l3VWk5bWZKM3k3NThxUzlGYlRhbEctdXVaUHRsUg?oc=5",
+   "source": "Quantisnow",
+   "published": "2026-12-15T16:58:55Z",
+   "image": "https://gamesbeat.com/wp-content/uploads/2026/12/liftoff-1024x639.jpg",
+   "also": [
+    "GamesBeat"
+   ],
+   "sub": ""
+  },
   {
    "id": "9091cfe154ba",
    "title": "Padmasree Warrior joins Moloco board as director",
@@ -11,17 +23,18 @@
    "published": "2026-12-15T07:59:00Z",
    "image": "https://podcastingtoday.co.uk/wp-content/uploads/2026/12/padmasree-warrior.jpg",
    "also": [
-    "citybiz"
+    "citybiz",
+    "PodcastingToday"
    ],
    "sub": ""
   },
   {
-   "id": "eba05381691a",
-   "title": "Liftoff launches AI-based Creative Intelligence to close gap between user motivations and ad strategy",
-   "url": "https://gamesbeat.com/liftoff-launches-ai-based-creative-intelligence-to-close-gap-between-user-motivations-and-ad-strategy/",
-   "source": "GamesBeat",
-   "published": "2026-12-15T13:45:00Z",
-   "image": "https://gamesbeat.com/wp-content/uploads/2026/12/liftoff-1024x639.jpg",
+   "id": "8ec9801c6f9b",
+   "title": "Moloco Enlists DCX To 'Grow' Business 12/16/2026",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTWJyb0ZpcnF1YVVwZDAzT2JoQ0taS0R2Tl9xZkREZjVPVE9Ib0pUVUQ5cjF4c0s5Q3lROXJTdHdVek4wOTBOWnU3MXExTDFaRi14bjFJWkNjS1prLW51aUNOTmN5ZEl3ZTVUVlFyb0JMZVBadUFuUmd6SEdWSDR5UV84cWhRWWpIQW42RUh2X3BYdkpNTG1FRUlQMW5lSzdOdXVTOTExaVh2aHRiRUE?oc=5",
+   "source": "MediaPost",
+   "published": "2026-12-15T16:52:24Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": ""
   },
@@ -32,6 +45,40 @@
    "source": "MobileGamer.biz",
    "published": "2026-12-14T10:48:27Z",
    "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/12/jobs-digest.jpg?fit=1200%2C553&ssl=1",
+   "also": [
+    "Mobilegamer.biz"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "c8c383a74f95",
+   "title": "Beast Industries Builds an Ad Network Beyond MrBeast",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wRF91WkRjcFB5bmJHb2JoUW9lMncwSzVGeWlrbWNkaDFHNVNNZEM1Z3B5cEU3ZGN5OG95Qm1YN19oRXhMSjhPOHplNXBHSU9hNFFFczZvN042Z0huMndCR0NGSzc?oc=5",
+   "source": "K-EnterTech Hub",
+   "published": "2026-12-15T07:01:45Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "42668a558f68",
+   "title": "AppLovin",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBSZVNNRHlPcDVzTWVTd1dFWGZrQldNNnhYby0yTTBmUDE3NTRISEFkRjAyR05IbkdKdWFzUlpHeGprQlBOU25F?oc=5",
+   "source": "Ticker News",
+   "published": "2026-12-14T17:11:45Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "69be3786a70e",
+   "title": "Australia remembers Bondi shooting victims as calls for unity grow",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzJyaEFtbGZEb3NsUEVIajBKSThhQTRNaXNSamZBNVB6YlAtd1M3SHF6ekZpd1ZtSHRlcG4tTm1BanVyMjR1UnJKTUZfcjhOVlBZX1dWNXV0dWowcGVyZGFoQlBpLTh6MGR4TkhkU09uSzFnU0pCUnF5N0R4bDB0NTZpMnVRTTdvVnYycXlvUFk?oc=5",
+   "source": "Latest news from Azerbaijan",
+   "published": "2026-12-14T04:30:51Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": ""
   },
@@ -46,21 +93,97 @@
    "sub": ""
   },
   {
-   "id": "abaab738129f",
-   "title": "Rohit Dosi elevated to SVP & GM - InMobi Advertising",
-   "url": "https://www.exchange4media.com/people-movement-news/rohit-dosi-elevated-to-svp-gm-inmobi-advertising-161184.html",
-   "source": "exchange4media",
-   "published": "2026-12-10T02:59:00Z",
-   "image": "https://www.exchange4media.com/news-photo/161184-big8.jpg",
+   "id": "3374521a1c58",
+   "title": "Arizona is ready for liftoff with a 5-year space plan",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbFBZU0w4czJFZmFQZHFzZ1p2ZlFpRE85bnhidDNNQjhYM0Z6MnA5aE40ckF1V0xDRGpsc2dqQnZNZDg0MHVkTTFVeExya0E0c2FLZFhkVllpaklRLWl0MmVzLU1KaW5ZNjZoTXJ1VTJmR0NITVhGdGktdXh0b1FZLTVaOVYxaFVGT2Y5UNIBoAFBVV95cUxPN0hBMXFObTJPQW05NVBGV19aUmpkSU5TM09oTHFBOG85c1dyQm9UNHFWYm53NjFHVktaV2NQcHR1czlFbkRENmdTczVxeVpqN3I5WHE1NUxZeV8tc09CcktCNVl1VEV0VkF6TDBNRmFSblNVclZOV2xWMl8wTXl2WHNzOUpVczFqUUV4TTlBSjFxNDBkMGRMR0t4dHRPZEZI?oc=5",
+   "source": "AZ Family",
+   "published": "2026-12-13T21:16:00Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "2db3998b9855",
+   "title": "After Nvidia, short-seller sets sights on AppLovin",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVTdBOGRiRnQ1SnhwWG5zd1hlaGxvcW96Y1RiaFZ3czRvSnMyUE5ESmZjOXJmR0xFRHJSMlJmU3JPZ2hYNk9NbUI0SjZIeUFpODFMWl8zelFJaWxKLVYybGxxbS1IcjFvZ0ZxZm1meC1QT2hHVzVkaC1NY1pIeHlGT0lFNDlkZ3dL?oc=5",
+   "source": "Ink.com",
+   "published": "2026-12-13T08:31:00Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "849434ee0e7d",
+   "title": "ULA starts stacking Starliner-1’s ride, with liftoff still TBA",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBOay1qSTNkcWRad0FZcms5ZkliRWRtNDVIRFpxOGxVVHBHREhZaTYyVEtvWUlyTlhWcGVsekJRa3ZYenNvaXNQTQ?oc=5",
+   "source": "Digg",
+   "published": "2026-12-13T08:22:17Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "69f351354450",
+   "title": "AppLovin Soars 16% in a Week as Wall Street Shrugs Off a Short Seller’s “Scam Storefronts” Claim",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQclFuVHlFaXlzbWREeDBEVFMtdXRHNzZ6M2pOMW5XQ2JGQXZGdmw1MkMyTGV3ZXhBQU0wSjdZMFc0aWhQSUdmQldZZ3JKRkFQalZJVXlYaW4ybVZ4ZkVOYnRZTjRXRW9RMHJKbWJ6a0lwYk8ta0t3OWtXTjRGR3pibElYbThrTmlwN19nUjgxdVRlbXV3aEwxUnFxNWc0MGhacTBVLU53WjQ0ZGFZdkNoeUhsM1NmUUhEeHc?oc=5",
+   "source": "TIKR.com",
+   "published": "2026-12-12T17:13:17Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [
-    "Mediabrief",
-    "Pitch",
-    "MediaNews4U"
+    "Dealroom"
    ],
    "sub": ""
-  }
- ],
- "feed": [
+  },
+  {
+   "id": "18950cf73963",
+   "title": "Netflix Won the World Cup With a Bid No Ad Network Could Pay",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT0RWOVlCaFViX280aTZ1VGhDRGFqMGhJaWlqeXVCR0Q4Wi1BdlZtanVwaHdkcTVRTzlHN2V5QXA1cTVLMU1tY0UwektWZEZ0M19teFE4VUl0eng0R2JoWHVEeUdQcEd6a3RGa0RzVUVROHRvZ3VaTjlyUFI2emx6Tk45RVhIUQ?oc=5",
+   "source": "Business Model Analyst",
+   "published": "2026-12-12T13:00:00Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "682d720a6042",
+   "title": "$1,000 in AppLovin When ChatGPT Launched Is Now $31,126",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSW1PZmNFcnExcGZNMF9TVHExdFhlOEdlaGZ2Y3Y3bFdjeDlZV3l0UmFqOVpCV0s3TVJnSG9LSGFGa24zREQ1MmJROFpsMkJ3UmF1OUwycXRkcXBEOWxseTQ1SGhwbU9lQnUtMm0xal95MmtMVWtkR2RvV0tkRVZmdVJLd0Y5dw?oc=5",
+   "source": "FourWeekMBA",
+   "published": "2026-12-12T09:27:25Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "cb44e8af898d",
+   "title": "PUBM vs STRC - PubMatic Inc. vs Palladyne AI Corp.",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iSmRfVzJKS0laVjRVdnN6UkhpQXJVTnVjYXZrZU5ad1NzSWVGLXdickNPNVA4WXpKdTBIRm14VEh6RzN1OGhlWEc5cnczS0RrOTB5RFVBV0dDNFU?oc=5",
+   "source": "Quantisnow",
+   "published": "2026-12-11T12:45:27Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "5c7344f29861",
+   "title": "AppLovin (NASDAQ:APP) Fits the Affordable Growth Framework With Strong Profitability",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObVBJTGlqd0JMOEtFc1VGSEdPcFlCSF9pMjZYTjMzRTdsLWJoRU5RMWhTamJfNk5KbHJuaC1QLTZuVloyQTI5VjB2bWJRUnJEajRaQWRKcGhtekFNYVJpSW5LbHVoQVgyZVR1SWhsMFM3NE5DZms0RkxIUWVEeG40NloxbnRqU1FrbGhUYnVKV2JYa0hic0JiZGI5OWtocHljSFVxY3hiVTllcXBBZ1B0T1dVZWlfRThwQkdwVGVSVGFrcGJjSjlSWFRpQ0g?oc=5",
+   "source": "ChartMill",
+   "published": "2026-12-11T11:00:36Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "37c1616888b1",
+   "title": "AppLovin joins Wedbush's Best Ideas list on sustained consumer growth prospects",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ0NrbzV0X0RSc0FkNzhjbTBHXzZHV29uMkFCUGFUbU0xSmJLN1BoLWtwUTZJQkUtN0g0eGJlNzcybnVfT1Q3MUZKQWROa203bF8zSllwZF9MbWstNFZDMm42NTNhNGVvdVVZdUoySVlFb21OdnFBTEhiLUFsSExaaV9YcFFPSi1YSTln?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-10T18:05:00Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "2050040b0731",
    "title": "Verve Names Former IAS Chairman Samuel Nasso Chief Strategy Officer and Index Exchange Veteran Evan Krauss President of Advertiser Business",
@@ -72,13 +195,27 @@
    "sub": ""
   },
   {
+   "id": "c95e60272546",
+   "title": "Nvidia rebounds 2.28% as Bridgewater’s AppLovin stake draws attention",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbzNxcklESkI0NjEyNGJZOW1iQWVXcUFaM1h0WEJmbEFCSGNxaU9ZQ0ZyaDBMaUZzcmt1bGladDgxZzNNRmh1UFpneE5iQ1hOUU5KdExlX251NkUxYUpUNjVQbzBLR2lhNFlIWjEtOXhEUjdpMnJPWTlFZUNGVzZoMTg1Zlh0TjNkSXRQQlNYZ1IyeDBYYXF2Zkdwblg0ZXZoT3VpOHBOZlhjdw?oc=5",
+   "source": "JournalArta",
+   "published": "2026-12-10T11:23:48Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "4a8dd848b0a6",
    "title": "Rohit Dosi Leads InMobi Accelerate as Vice President and General Manager",
    "url": "https://hrtoday.in/rohit-dosi-leads-inmobi-accelerate-as-vice-president-and-general-manager/",
    "source": "hrtoday.in",
    "published": "2026-12-09T23:38:00Z",
    "image": "https://www.bing.com/th?id=ONUT.altGVI9FKOy1aqeaR86SmQ&w=640&h=360&c=14",
-   "also": [],
+   "also": [
+    "Mediabrief",
+    "https://hrtoday.in/",
+    "MediaBrief"
+   ],
    "sub": ""
   },
   {
@@ -87,7 +224,30 @@
    "url": "https://hrtoday.in/tanmay-swarup-named-director-new-business-india-at-moloco/",
    "source": "hrtoday.in",
    "published": "2026-12-09T16:00:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.H9RBQDdejSkdL2cSZe34Dg&w=640&h=360&c=14",
+   "image": "https://www.bing.com/th?id=ONUT.H9RBQDdejSkdL2cSZe34Dg&pid=News",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c80e164d33cc",
+   "title": "Rohit Dosi promoted to SVP & GM - InMobi Advertising",
+   "url": "https://www.pitchonnet.com/on-the-move/rohit-dosi-promoted-to-svp-gm-inmobi-advertising-41004.html",
+   "source": "Pitch",
+   "published": "2026-12-09T16:00:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.YBi5vWpGGcNI4FGKk1bLkA&pid=News",
+   "also": [
+    "MediaNews4U",
+    "Indian Television Dot Com"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "3b06336bb0d5",
+   "title": "AppLovin Jumped 11% Despite Culper’s Short Report. Is It Time to Sell, or Load Up?",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeEpBTzNON0EzQW9yUHE2NkVYZ0FIaEVqNm9hRS1ZR0dPeERReThBRXpUS1JBYnQtT0VuOTJHbkc1VGh4S05WclF6Q2d1RjBTbDM4RldxQkNXTDFsNE5SSTR6dlF4eE41eld4NWNSQ2IyQ3J6a1RpMlV4eG1JOUl6eUhBZ244TDJIQU1Cdy02NVM4WEZrS25PNG5MbmhqU0ZWeGNhM0cxVQ?oc=5",
+   "source": "TIKR.com",
+   "published": "2026-12-09T15:48:29Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -97,7 +257,7 @@
    "url": "https://cxotoday.com/media-coverage/inmobi-and-up-governments-ai-kaushal-hackathon-unveils-five-winning-ai-solutions-for-public-good/",
    "source": "CXOtoday",
    "published": "2026-12-09T14:51:00Z",
-   "image": "https://cxotoday.com/wp-content/uploads/2026/12/i1-2.png",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -107,17 +267,17 @@
    "url": "https://www.ogury.com/nicolas-bidon-programmatic-predictions-2027/",
    "source": "Ogury",
    "published": "2026-12-09T13:55:19Z",
-   "image": "https://cdn.exchangewire.com/wp-content/uploads/2026/12/ExchangeWire-header-2048x1374-2x.png",
+   "image": "",
    "also": [],
    "sub": ""
   },
   {
-   "id": "4fc61898a900",
-   "title": "PubMatic, Inc. Class A",
-   "url": "https://www.cnn.com/markets/stocks/PUBM",
-   "source": "CNN",
-   "published": "2026-12-09T11:21:00Z",
-   "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg",
+   "id": "64dc2a674bc3",
+   "title": "The Stifel call does not fully explain AppLovin's 11% jump, and two peers rallied the same day",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU1BBQnhhYWdYTXdNQTM1YUdTUWd6ekFSUTVpUGZBTDN1cVptc016aWlscVNUWFNSMXV0eEhtNlk3cU1keTdpcGwxdHZfcWpIbXhVT0liRzh5Q0F4VXdWS3AzWGNNX21fblQxWTRnZGdqZnJOVURHLUxQdGxqMWJUZ3VfS28zc2ZzaHV0ZTB1aG00TXoyTGRhNU5BX18yT015OU5WSERReGltcHU0emRiUTZVckhLM19lU2xDcQ?oc=5",
+   "source": "Quantisnow",
+   "published": "2026-12-09T13:28:22Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -127,32 +287,22 @@
    "url": "https://www.houstonchronicle.com/entertainment/movies_tv/article/ray-gunn-brad-bird-review-22572663.php",
    "source": "Houston Chronicle",
    "published": "2026-12-09T09:40:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.1ougJkmRayFAS7xgeAx1gA&w=640&h=360&c=14",
+   "image": "https://www.bing.com/th?id=ONUT.1ougJkmRayFAS7xgeAx1gA&pid=News",
    "also": [],
    "sub": ""
   },
   {
-   "id": "3435bd1dba21",
-   "title": "PubMatic mise sur l’IA agentique et veut rapprocher les algorithmes des acheteurs de la supply",
-   "url": "https://www.mntd.fr/pubmatic-mise-sur-lia-agentique-et-veut-rapprocher-les-algorithmes-des-acheteurs-de-la-supply/",
-   "source": "Minted",
-   "published": "2026-12-08T16:01:00Z",
-   "image": "https://www.mntd.fr/app/uploads/2026/12/pubmatic-mise-sur-lia-agentique-et-veut-rapprocher-les-algorithmes-des-acheteurs-de-la-supply.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "c92e3d5b1234",
-   "title": "Interview with Mamie Cate Pangle after Greenbrier's state championship win",
-   "url": "https://www.wrdw.com/video/2026/12/08/interview-with-mamie-cate-pangle-after-greenbriers-state-championship-win/",
-   "source": "WRDW",
-   "published": "2026-12-08T15:51:00Z",
-   "image": "https://gray-wrdw-prod.gtv-cdn.com/resizer/v2/https%3A%2F%2Fdo0bihdskp9dy.cloudfront.net%2F12-08-2026%2Ft_c94f6dc903a34c32a105edcd2158e53d_name_Image__14__scaled.jpg?auth=c190c9dfad37262e9b54c4b952eb85737d62080438ededfb19e62f0d53f70028&width=1200&height=600&smart=true",
+   "id": "6591c870af4a",
+   "title": "Culper bets against AppLovin, citing 14,062 'shell and scam' stores",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNFV1Zm5PUUZCWTZoWG5ZN2hldDg4U2pPYkljSEtBUTJGQ0dhOWZUZmNiTlpRSnVtdUpiQ2VrWGwyRU9yNHRsNUJWVnNMR3EtckVlN0VEcy1yeXFrRWdkWWczdGZ6LTVpaXpPSFpFS3VEQXpJVWxPSl80LTRQZko4Rk16amxxM0VtY2c?oc=5",
+   "source": "PPC Land",
+   "published": "2026-12-09T06:42:15Z",
+   "image": "",
    "also": [],
    "sub": ""
   }
  ],
- "sources": 48,
+ "sources": 62,
  "sources_failed": [
   "Lancaric"
  ]

@@ -1,7 +1,7 @@
 {
  "id": "mediation",
  "title": "Mediation",
- "generated": "2026-12-15T23:33:59Z",
+ "generated": "2026-12-15T23:39:49Z",
  "highlights": [
   {
    "id": "6532d04ec366",
@@ -24,6 +24,26 @@
    "sub": ""
   },
   {
+   "id": "73ae7c85a4dd",
+   "title": "Google buys silicon valley start up Admob for $750m",
+   "url": "https://www.datacenterdynamics.com/en/news/google-buys-silicon-valley-start-up-admob-for-750m/",
+   "source": "Datacenter Dynamics",
+   "published": "2026-12-08T16:01:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "2662b40d2ae3",
+   "title": "OpenAI’s $3 Billion Ad Revenue Claim Sparks Debate",
+   "url": "https://adtechradar.com/2026/12/05/openai-3-billion-ad-revenue-claim/",
+   "source": "AdTechRadar",
+   "published": "2026-12-05T17:48:17Z",
+   "image": "https://i0.wp.com/adtechradar.com/wp-content/uploads/2026/12/CFFF0676-23FE-4E1A-94AB-12C82A0FBAF3-photo-FC0A840C-A75B-4810-8ED3-C2C0CBB8424F.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "a47b3018c356",
    "title": "Promoting Display & Video 360 API v5 to general availability",
    "url": "https://developers.google.com/ads/blog/posts/2026/12/promoting-display-video-360-api-v5",
@@ -32,7 +52,9 @@
    "image": "https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/developers/images/opengraph/white.png",
    "also": [],
    "sub": ""
-  },
+  }
+ ],
+ "feed": [
   {
    "id": "0bc5f2f46deb",
    "title": "The Google Ad Manager API is now generally available",
@@ -44,8 +66,7 @@
    "sub": ""
   }
  ],
- "feed": [],
- "sources": 37,
+ "sources": 61,
  "sources_failed": [
   "Lancaric"
  ]

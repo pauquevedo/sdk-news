@@ -1,7 +1,7 @@
 {
  "id": "pub-emea",
  "title": "Publishers · EMEA",
- "generated": "2026-12-15T23:33:59Z",
+ "generated": "2026-12-15T23:39:49Z",
  "highlights": [
   {
    "id": "4014fabfe40f",
@@ -10,46 +10,52 @@
    "source": "Kotaku",
    "published": "2026-12-15T06:01:00Z",
    "image": "https://kotaku.com/app/uploads/2024/04/17663f62fa48b48e4f6d10527b1bbefc.jpg",
+   "also": [
+    "games.gg",
+    "Windows Report",
+    "GameDev.net"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "b17013dd3d4e",
+   "title": "Futura Digital launches legal platform to help game studios tackle infringements",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR3cxWUowc3NNcWR5M1RzeXVuWlRCRDd6RHlFc0NkZUhVSzQxSVU1WTFvWHpIdW5tbGZyMjlJX1ljSEwyd05fa0ZWUkRrNTFObHpLWEM5ODlSNFdNc3F3QU1UQUVSUnlvakJnVEZjTDRmVkQ3U29fLTg3bW9TRU5iNzBKTy1vemIxVTRtMDNaLThDczlWdXE5dVJFS2dQRjlrdy1YNXUtRXVpaFJtVXc?oc=5",
+   "source": "PocketGamer.biz",
+   "published": "2026-12-15T10:35:00Z",
+   "image": "https://app2top.com/wp-content/uploads/2026/12/futura-beat-768x404.jpg",
+   "also": [
+    "App2Top"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "34b31ed21606",
+   "title": "The great in-app comeback: Why major brands should reclaim mobile advertising",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcURDUFJwWUYxd1U2dmtyYXBTalZvWVUyVUpvX0R5c2RkS1I0VUxNV1hLU3FZR1hsWXlUQWhwdTVPUTBUR0Q1d1N3c3J0UkJiOW5BTEFaWTk2MnAtcGJFakxQVFF3S0JFUUctazlpVG0yS2lrSHl0VXM2dXBxQjE2clg0ME4zOElrUEwyVEpXVEE?oc=5",
+   "source": "https://www.thecurrent.com/",
+   "published": "2026-12-15T11:05:49Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": ""
   },
   {
-   "id": "9b2506cf1fb7",
-   "title": "The EU has imposed sanctions for the first time on a Russian gaming studio, targeting Cats Who Play",
-   "url": "https://app2top.com/news/the-eu-has-imposed-sanctions-for-the-first-time-on-a-russian-gaming-studio-targeting-cats-who-play-300090.html",
-   "source": "App2Top",
-   "published": "2026-12-15T06:06:17Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/Gostomel-skie-bogaty-ri-768x432.jpg",
+   "id": "a648f7e7f385",
+   "title": "Demon Slayer: Kimetsu no Yaiba Mobile Kengeki Game Announced For 2027",
+   "url": "https://gamerant.com/demon-slayer-kimetsu-no-yaiba-mobile-kengeki-game-2027/",
+   "source": "Game Rant",
+   "published": "2026-12-15T08:14:00Z",
+   "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/demon-slayer-kengeki-mobile-game-spring-2027-release-1.jpeg?w=1600&h=900&fit=crop",
    "also": [],
    "sub": ""
   },
   {
-   "id": "9d196bf67a77",
-   "title": "[Industry news] Anzu Partners with GeoEdge to Strengthen Ad Quality & Safety for Game and App Publishers",
-   "url": "https://mcvuk.com/business-news/industry-news-anzu-partners-with-geoedge-to-strengthen-ad-quality-safety-for-game-and-app-publishers/",
-   "source": "MCV/Develop",
-   "published": "2026-12-15T03:00:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.Q9PMTHYUIPSvG9p83HcPFg&w=640&h=360&c=14",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "b360fe8e9da3",
-   "title": "AVOW named UMIADS Global Agency Partner of the Year: Xiaomi gaming reach in Türkiye",
-   "url": "https://mobidictum.com/avow-umiads-global-agency-partner-year/",
-   "source": "Mobidictum",
-   "published": "2026-12-14T09:23:35Z",
-   "image": "https://mobidictum.com/wp-content/uploads/2026/12/avow-umiads-global-agency-partner-year.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "af0872a9d676",
-   "title": "Nordmedia: Die neue Games-Förderung für Bremen und Niedersachsen",
-   "url": "https://www.gameswirtschaft.de/politik/nordmedia-games-foerderung-2027-bremen-niedersachsen-151226/",
-   "source": "GamesWirtschaft",
-   "published": "2026-12-15T15:31:19Z",
-   "image": "https://www.gameswirtschaft.de/wp-content/uploads/2026/12/Nordmedia-Games-Foerderung-2027-151226-150x150.jpg",
+   "id": "b6f9c36181f9",
+   "title": "Sensor Tower: Roblox, Gossip Harbor and Monopoly Go top November grossing charts",
+   "url": "https://www.pocketgamer.biz/sensor-tower-roblox-gossip-harbor-and-monopoly-go-top-november-grossing-charts/",
+   "source": "Pocket Gamer.biz",
+   "published": "2026-12-15T07:43:00Z",
+   "image": "https://media.pocketgamer.biz/images/142698/90491/top-grossing-games-november-2026_l1200.jpg",
    "also": [],
    "sub": ""
   }
@@ -66,6 +72,106 @@
    "sub": ""
   },
   {
+   "id": "3e23cf89036e",
+   "title": "Skylink Studio conclut un partenariat stratégique avec PvX Partners.",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd3RpWjByaHZjMWpYSTliOXplTko1alZkZi1QekRkbEN3OEJ0MnJGS1NBa0R3Mm9HZFlEc3k2ZWZtVnRaY0hVdS1ZUllPLUlpYm0tZ185enNKeE9KU1R2dFFRc3RTRjkyNF81R1JCNUVwWnZPVHE0MFZIeFZ3WnZ6Tk9SWQ?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-15T22:09:51Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a5f6253c243b",
+   "title": "Gaming Reloaded 2026: A Look Back on the Year in Gaming",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ1pyUzk5V3NhbzVGX2w5b0VSYlRwdE1CcnZNb2U4NkExMmdyRjRMRVNZRHJaU2hMb1lfYVplNmVranVKdzQ4Q3F5a0g3bVoyNW9OMlQ0MjVVYWlLMGNlUXVTT3UxZmhVX0E2dTVFQlFBUEIzYTVOSC1nbzBvdXNEYmkxRk9oNHZmbDBr?oc=5",
+   "source": "Sensor Tower",
+   "published": "2026-12-15T19:23:26Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "093bf3613cb7",
+   "title": "The rise of merge-2 and what's driving competition in the $2.7bn market",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc1k2U1B0aG5QQjR4UExERmZoVEV4R2dWUUF4eTZMZHJGcFBQbFkwQWdvZjJEV3djUnlwTU5uSzdwNDc5ZDY5Sml2QnhOOXNTVHFlNUEzejgzR3FXWlVQYmNFNktFNFFNdDdJTVJ1TGdjVTdxUjctMk5sbFplOHJjajB4NVFPZzN5a3N1QTJMajNmMndkdGtRSS0wdkFHUQ?oc=5",
+   "source": "PocketGamer.biz",
+   "published": "2026-12-15T15:45:00Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "17a05d02d13d",
+   "title": "Thunderbirds Roblox launch brings free game to PC, mobile and console",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSjJoWVBwYWNiOEFycTZ0a3BLRGd2amRLMF9LenFoMDVxZHcwakJJUkxhVFB3a3duRXVnbHoycFFtWS03OWlnbzBUMlJ0Tm1pUzZzMUpPQUhoQlg4TE1NYVYzdFRSamRjY2FHeWRjbGhuOF9KNG9fUGFYRXJQOUk5dzlldUlLTTNnSHc2aldmZi1ERURxY1E?oc=5",
+   "source": "games.gg",
+   "published": "2026-12-15T15:42:07Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b8b47b0bbb58",
+   "title": "IPO Databook: Game Foundry Ai (US) - Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaFpZNlpzdjd2QlBMbS0xc3E0QTZlSExUSlBqYjM2clNmd212QzFPemt2MHVqMzROMkNYaUs2Y0tZYUJJR202QUdsTnhyS085XzZDc3lMcnF3S0xFcVNOTWNqMDgwbk5rN1dGamFIWk9IWHFxX3FCUVkxSzdiX19ra0x3?oc=5",
+   "source": "Smartkarma",
+   "published": "2026-12-15T15:32:13Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "af0872a9d676",
+   "title": "Nordmedia: Die neue Games-Förderung für Bremen und Niedersachsen",
+   "url": "https://www.gameswirtschaft.de/politik/nordmedia-games-foerderung-2027-bremen-niedersachsen-151226/",
+   "source": "GamesWirtschaft",
+   "published": "2026-12-15T15:31:19Z",
+   "image": "https://www.gameswirtschaft.de/wp-content/uploads/2026/12/Nordmedia-Games-Foerderung-2027-151226-150x150.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c06eee877fc4",
+   "title": "Roblox: Videoanzeigen vor Mobile Games ab Dienstag",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb1pkTENyX0ZWNEdmSTB0bjRwRWxlaHhxb1pXcEZDVEVIS3cxVjNtd0dMWDN6em83SUdkX1ZjbnJJSUwyWVdjNnBGVERkVUVKeDhuY0dzVmR6emdiVGducGhOd3h3Z1ZNZ01QMHh4WXFLbmVhcDBNWEV0X1ZJQ3FUQVdDU3FqUDJYcTlkaHFjYkFOZUxxT3pmaF9SMk91aVFf?oc=5",
+   "source": "games.gg",
+   "published": "2026-12-15T15:30:22Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "4919c2271687",
+   "title": "Roblox diffuse des pubs avant le lancement de certains jeux mobiles dès mardi",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVGRPcWpabGFlaVZwV1BkRGFFUGtrMHBQcjU0NjhOYlM5M1A1Y1Nmbl9TWWVUR0VZZGkxZEtfZ1F0ZkYwNldFc0lwRkd5TGRGVHBhMGhLZUxPSlZTSWh0Mi1CRGJVcmpBdmYtYTk3OFF4bFkxUC1zVFJUeGFVNFhUdjd0dmZGb0l0d056NGQzYUljeUQwZ21EVWdTUWJFdno3VVMwc3YyYWJoN2xR?oc=5",
+   "source": "games.gg",
+   "published": "2026-12-15T15:30:22Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "1857a317d0cf",
+   "title": "Roblox sumará anuncios pre-roll a juegos móviles el martes",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRDBxZGZUOTlkaEdTUk0tS1lrYnJvX2R1YllmdE9NdjkyZ2R2VDhLOG5GTEEtc0piU0hyZ19Jdm5seUxVdmJFMVIxbzE0aFloTjU0dnpLS0djb3A3Z2RFTHhlV2ZQVnI4VUxLeFZob1F1cTd1ZG5wZEpNQThFRWliZkx4Mi05TDlxNGd3QWhYTkF4VUZzOUF5bFZkQmJKMnJIS1BNMC1rRnpkU3Zj?oc=5",
+   "source": "games.gg",
+   "published": "2026-12-15T15:30:22Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "04b686a3f777",
+   "title": "This Week in Mobile Games - Chasing Down the Gold",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN1p2NnZYR2JyRF9WcTZMVndzUHRVcHJXemVaN2JnUDdMd2NmN0o0ZEIxWFJTNnNHZUgyUEt1dHUyX1F2Smc4bGRLUDdoMDNiX05mVl9kQTRHMEtsT09hY2hyMjZIQkFpM3VvOEtZUmxUclp4cFFPZzJqY2U3NGd2TkpVcw?oc=5",
+   "source": "Anime News Network",
+   "published": "2026-12-15T14:00:00Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "509646a95a6d",
    "title": "The Application of AI in Gameplay: An Interview with Roman Bronitsky on the Turn-Based Strategy Game Salt and Soil",
    "url": "https://app2top.com/news/the-application-of-ai-in-gameplay-an-interview-with-roman-bronitsky-on-the-turn-based-strategy-game-salt-and-soil-300134.html",
@@ -73,6 +179,18 @@
    "published": "2026-12-15T13:51:57Z",
    "image": "https://app2top.com/wp-content/previews/post/the-application-of-ai-in-gameplay-an-interview-with-roman-bronitsky-on-the-turn-based-strategy-game-salt-and-soil.png",
    "also": [],
+   "sub": ""
+  },
+  {
+   "id": "50e4ed0ba31e",
+   "title": "Roblox begins rolling out pre-roll video ads on mobile",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeU1MVmYtbG4tY1o5QkphaGxDQ1NRSi1HSTdQNmNEM1ViLTJMSXdIdWpMMlBCaUVsLU1LTHpraFFuamRVN1lib2gxdTFUcEFoZnJqOTBDV013cm9LdkQ0eUhyVV90eWtCTzRQNUMzcFdxc1dVNTdER0lHWGJqYTA4ZXh4MkNsNDlueGRB?oc=5",
+   "source": "PocketGamer.biz",
+   "published": "2026-12-15T13:38:00Z",
+   "image": "https://app2top.com/wp-content/uploads/2026/12/roblox-768x427.jpg",
+   "also": [
+    "App2Top"
+   ],
    "sub": ""
   },
   {
@@ -86,12 +204,12 @@
    "sub": ""
   },
   {
-   "id": "8936da63de10",
-   "title": "Pre-roll ads have appeared in Roblox — developers are unhappy",
-   "url": "https://app2top.com/news/pre-roll-ads-have-appeared-in-roblox-developers-are-unhappy-300120.html",
-   "source": "App2Top",
-   "published": "2026-12-15T12:02:38Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/roblox-768x427.jpg",
+   "id": "5ceb6c31283d",
+   "title": "Decoding the Success of New Mobile Game Debuts in 2026",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVE1nLTN6QUduaFVFbjBvVXdiVkF5QnZoUnl1aHJGbXkyeFFqMlpOaGk1VjFSWlh4UEEyQjZHeFRQSjlmQ0JiR2wtMV9FZ2pHMHR3TlE2Sjk1SUE4VzZZN09fV3J3d0ZZRmV1YWlMMDNOYlBJNm02NFRzaVNCQmF4WjlMMm4wRTFqeE5n?oc=5",
+   "source": "Sensor Tower",
+   "published": "2026-12-15T11:21:24Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": ""
   },
@@ -136,42 +254,84 @@
    "sub": ""
   },
   {
-   "id": "fb308892a7ba",
-   "title": "Media: Scopely Acquired a Stake in Fateless Studio for $14 Million",
-   "url": "https://app2top.com/news/media-scopely-acquired-a-stake-in-fateless-studio-for-14-million-300105.html",
-   "source": "App2Top",
-   "published": "2026-12-15T08:46:54Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/Godforge-768x426.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "094984ce55c9",
-   "title": "Nintendo is tightening the rules of the eShop—the company has taken on the fight against clones and low-quality games",
-   "url": "https://app2top.com/news/nintendo-is-tightening-the-rules-of-the-eshop-the-company-has-taken-on-the-fight-against-clones-and-low-quality-games-300100.html",
-   "source": "App2Top",
-   "published": "2026-12-15T08:06:06Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/switch-768x403.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "ba8877f29600",
-   "title": "Futura Digital has launched a platform for detecting and resolving legal violations in games",
-   "url": "https://app2top.com/news/futura-digital-has-launched-a-platform-for-detecting-and-resolving-legal-violations-in-games-300095.html",
-   "source": "App2Top",
-   "published": "2026-12-15T06:15:30Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/futura-beat-768x404.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "a1a72cf0c53d",
    "title": "Roblox to introduce ads at the start of video games on Dec 15",
    "url": "https://www.straitstimes.com/life/roblox-to-introduce-ads-at-the-start-of-video-games-on-dec-15",
    "source": "The Straits Times",
    "published": "2026-12-15T03:30:00Z",
-   "image": "https://cassette.sphdigital.com.sg/image/straitstimes/d561060a8f5b8f3db40ffb63f0f27295067f09ccbd19700e6d4553135449d4f1?t=og",
+   "image": "https://www.bing.com/th?id=ONUT.0SPWlSPTalC2y1WqSDL_pw&pid=News",
+   "also": [
+    "Bloomberg.com"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "9d196bf67a77",
+   "title": "[Industry news] Anzu Partners with GeoEdge to Strengthen Ad Quality & Safety for Game and App Publishers",
+   "url": "https://mcvuk.com/business-news/industry-news-anzu-partners-with-geoedge-to-strengthen-ad-quality-safety-for-game-and-app-publishers/",
+   "source": "MCV/Develop",
+   "published": "2026-12-15T03:00:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.Q9PMTHYUIPSvG9p83HcPFg&pid=News",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "fe45eeb948a6",
+   "title": "Fine Print: Poster Restoration Is a Cozy Restoration Game About Real Vintage Posters",
+   "url": "https://www.droidgamers.com/news/fine-print-poster-restoration/",
+   "source": "Droid Gamers",
+   "published": "2026-12-15T00:49:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.Ho87041WqTUzZf4VGHMVdw&pid=News",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "54f2404e6f1f",
+   "title": "48 unterschiedliche Gehälter für dieselbe Schicht: Die amerikanische App, die entscheidet, wie viel eine Krankenschwester verdient.",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMERDY2xyRnhwX2c1UkVSTDNrS0NlRE9qemg5bllOenBQMzlFa3B3dUx0RjVLWFF4WHdRSTF0QVlkVkVtOHh2dkxwVm9aaldNeUFOUUgzZGdxR2pHQmM1MURlLWFVZ2l5cUFyamlZZ3ZPSHR1ek55U2owbDkxOU5FQ0Y5cTM3Mkc3dnZKcF9wanZhZ2dWSkh0a3d0LWZiUkJyQ1FGX2lTM2Itb0ZIME9VNnpjeEhabVFYclNCNnh3Z1NXY1RBQWpSQQ?oc=5",
+   "source": "Futuro Prossimo",
+   "published": "2026-12-14T19:22:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "3aa1cedb56ee",
+   "title": "Rhône. Après les jeux vidéo mobiles, Old Skull Games vise le marché des consoles",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMmJoSTMxMGZxY0Rxdk9WMmJBdnBlMlRpTjBIal9Ubk43Mk5hWTBCLWpIMHFTVjR3dlhOYjlKcjdYYkcxNWYxY01rLTVYQW14MTAwTnN1SWpWdDYwcWZZZ29OWkd5bVN3dFlfYjhoU1p3QjlUSGVlalVjUThYSlJYSUgwdURtY2FjMWFKNWdfS21qRlFJZ05RQXVZZWlSbHpzZGoxY2tZTUQ3ZklnNzczUENWckk2d0tQ?oc=5",
+   "source": "Le Progrès",
+   "published": "2026-12-14T18:00:49Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "54912984a51f",
+   "title": "Why classic games are finding new audiences on smartphones",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYTNITkpnSml4MjM0R2tsOUpLbmt4MUhYRXAtV21xcEtpMXFqOWtfU1hGck5hVVVPT0ZkQ05TLWlYLTdJQUk2c28zSm5tLXNSTWp2UXBQRDl4U0MyMG5xc1ZfamFCY0xDZ1Vuc25kbk5Ta0dmVlN5NU5iVi1tZU1PY2lKSGRXenNrdWZoY0JvR19hdXNnWHJRNUdCb0psZDVH?oc=5",
+   "source": "Augusta Free Press",
+   "published": "2026-12-14T16:50:13Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "fb32af7ba179",
+   "title": "The Mobile Mavens’ standout games companies of 2026 | Part 2",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQakVKaXpsRWN1cm50TWF4VXI2ZDJsWk9DcXhhN3BrbENsUmZKbUlfWkJkZ0RXblJOU2VxRFFfcEhsWG5La1N5YnBOVGNEeVNScmlEalQ4b3hHWDhQU3hFVHRXdzl0a0xhdXhkUGl4aVlaTUxQcU11RC05Vy1VaWxiaDA5OE41OWNVYkJLYzFESQ?oc=5",
+   "source": "PocketGamer.biz",
+   "published": "2026-12-14T15:43:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c97e2f3c4b39",
+   "title": "Washington Woman Launches Four Mobile Games With Help From AI",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS1JJSWhodnlRVTVDcXZVSEt3QzU2anJpdGZ1d2Q4X2ZSYjBLM2ZaSVlabHVrQWltNTM3VEZBOTBrRG1feGRJUmNQdjJfRWxxUW03eVFicnVQeXFlbVV1ZmhZcWtZYmNmLXY5RzY5ci0wZVlTMkIxMVhaYlBfSENLazY3MmcxX0szYnBuRTUyUDN4MG40S1VDSjNjZ3pfby1MZ2o1c0NxdW1YQzNJNzFNaHZFdl9BY1MzN2JKUjFEQms?oc=5",
+   "source": "The Des Moines Register",
+   "published": "2026-12-14T14:38:01Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -181,7 +341,7 @@
    "url": "https://newdigitalage.co/ctv/nda-2027-predictions-streaming-gets-down-to-business/",
    "source": "New Digital Age",
    "published": "2026-12-14T14:36:45Z",
-   "image": "https://newdigitalage.co/wp-content/uploads/2026/12/nda-2027-predictions-3-streaming.avif",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -201,27 +361,17 @@
    "url": "https://uk.themedialeader.com/why-advertisers-must-understand-what-each-video-channel-brings-to-the-mix/",
    "source": "The Media Leader",
    "published": "2026-12-14T14:04:46Z",
-   "image": "https://uk.themedialeader.com/wp-content/uploads/2026/12/55702256956_f37c34b8b7_o.jpg",
+   "image": "",
    "also": [],
    "sub": ""
   },
   {
-   "id": "ff67638ce33e",
-   "title": "“One of the main challenges for a publisher without any releases yet is gaining developers’ trust,” said the Inner Pocket team about the results of 2026",
-   "url": "https://app2top.com/itogi-2026/one-of-the-main-challenges-for-a-publisher-without-any-releases-yet-is-gaining-developers-trust-said-the-inner-pocket-team-about-the-results-of-2026-300074.html",
-   "source": "App2Top",
-   "published": "2026-12-14T13:04:45Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/Inner-Pocket-768x403.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "11f0b713015c",
-   "title": "At Inner Pocket, they expect to break even on games with as few as 500 reviews on Steam",
-   "url": "https://app2top.com/news/at-inner-pocket-they-expect-to-break-even-on-games-with-as-few-as-500-reviews-on-steam-300069.html",
-   "source": "App2Top",
-   "published": "2026-12-14T12:29:45Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/Burn-With-Me-768x403.jpg",
+   "id": "33a23ce43d99",
+   "title": "Hot Five: Playrix reportedly cutting staff, Infinity Nikki’s second anniversary, and UK social media ban excludes games",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbFRKUTNZYVhicWg5UzJlYWUxTUVGaWFvZlltYTBMSGU3Zlp6X21iUHhTcHlDWnBzZEZ3Rjk5aS02bUg2X1QwbEZsQVpfS2NiTW1yNjVLVzlvNEhHX1hoeG01ZTNvMnJZS1dzZW9xaml3aG80bUdyVnZxX2k2ZVlKTzRwSmg0ZS1zMDg0ZFBvVE1RMEtiRmNpYnRiQnlQeHljNkNpN2JYOGtqbUg5NlRMZ2QwUWI2MWJZcjA3azFRZmhPTEFmRmpYa0NGNTA3Y3Ffc1FRU1VnVU5UVnBp?oc=5",
+   "source": "PocketGamer.biz",
+   "published": "2026-12-14T13:23:00Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -236,11 +386,71 @@
    "sub": ""
   },
   {
+   "id": "f0bad15da912",
+   "title": "S’Up: Planungs-App für Treffen mit Freund:innen startet in Österreich",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMDczaWsyY3Yxam1QVUpRZGt6SlJaMzVEM20zSm9NdHhyUGU1SzFIX1JTNG12a0hKRTBBb1cwTkRGMi1kRkhQbjcxaW9UR3hjUEFfY0I1WHdNeTFWd3FfZTQ3MFBzRWg3ZEZiNkxrdVlFWkRYWFZ6RjN2YTJIZEcwM243ZHhwS2pLUkxhVTJXZ3g0SVhZTVJwNFIwTWd0TzZ5?oc=5",
+   "source": "Trending Topics",
+   "published": "2026-12-14T10:29:37Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b360fe8e9da3",
+   "title": "AVOW named UMIADS Global Agency Partner of the Year: Xiaomi gaming reach in Türkiye",
+   "url": "https://mobidictum.com/avow-umiads-global-agency-partner-year/",
+   "source": "Mobidictum",
+   "published": "2026-12-14T09:23:35Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "7a755ef82a83",
    "title": "Top five predictions for digital advertising in 2027 in the Middle East",
    "url": "https://newdigitalage.co/nda-mena/top-five-predictions-for-digital-advertising-in-2027-in-the-middle-east/",
    "source": "New Digital Age",
    "published": "2026-12-14T08:44:04Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "bc1b6251018a",
+   "title": "Gaming : comment l’industrie du jeu vidéo a évolué en Afrique entre GTA 5 et 6",
+   "url": "https://www.agenceecofin.com/actualites-industries/1412-144411-gaming-comment-l-industrie-du-jeu-video-a-evolue-en-afrique-entre-gta-5-et-6",
+   "source": "Agence Ecofin",
+   "published": "2026-12-14T06:55:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.1OrHh7eFo0N7gKuLt6X8Vw&pid=News",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e7eb2bb38196",
+   "title": "Ubisoft to close Rainbow Six game servers in 2027",
+   "url": "https://www.msn.com/en-in/gaming/mobile-games/ubisoft-to-close-rainbow-six-game-servers-in-2027/ar-AA2jvQTl",
+   "source": "Skoar! on MSN",
+   "published": "2026-12-14T04:08:02Z",
+   "image": "https://www.bing.com/th?id=ONUT.HQk5qUBhPTdnLI2ONaUnrw&pid=News",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "ebd84e0e7e28",
+   "title": "PUBG Mobile Announces Exciting New Changes and 2027 Esports Season",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMUdOTEl2Y3lJeDJfWXBOUGNkdWJ3NVIwbV9xLVNtNUhLb19nTktId2xJaXhHd0ZRalFFcHAzRnlWOEtpa21kVi0yQXFROEl6UHF1dERuUWNwVFlwdjNSZjhCYkxCdEhNQ1huMzJ3N1VCVktfVnlockc3NllVQ09OVjRQbGswYzEwdUh2Sy1pMWM3OWU0ZVJqdlR2U28?oc=5",
+   "source": "DualShockers",
+   "published": "2026-12-13T14:18:33Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "4743885916c2",
+   "title": "MLBB Lapu-Lapu \"Aurora Gaming PH\" M7 and Grock Finals MVP skin release date delayed to January 2027",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2UVZPQ2NwTkt0MHY4amV0c2R1NVNfVnpfSW9FTDQ1ejJhRVREekpjYlBDN3BiZ3d0S0xSdEpRay1ZenFUNjltTXhYYUh1WFhMYnZ2RzVMU0djRndvdXptTWExRm1SWjl2TTV4WVR0WW9IcDRJ?oc=5",
+   "source": "Esports.gg",
+   "published": "2026-12-13T12:08:41Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -256,6 +466,168 @@
    "sub": ""
   },
   {
+   "id": "7c5e112a01fc",
+   "title": "Este es el equipo de eSports de Free Fire más destacado en México: es el actual campeón de Latinoamérica y está entre los mejores a nivel mundial",
+   "url": "https://www.msn.com/es-mx/noticias/otras/este-es-el-equipo-de-esports-de-free-fire-m%C3%A1s-destacado-en-m%C3%A9xico-es-el-actual-campe%C3%B3n-de-latinoam%C3%A9rica-y-est%C3%A1-entre-los-mejores-a-nivel-mundial/ar-AA2jt48h",
+   "source": "3DJuegos Mexico on MSN",
+   "published": "2026-12-13T10:31:21Z",
+   "image": "https://www.bing.com/th?id=ONUT.q4xuvmtnJizNnataOKeDBg&pid=News",
+   "also": [
+    "3DJuegos México"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "c1991d8234bd",
+   "title": "BGMI Air Proves Lite-First Is the New Battleground for mobile Games",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc1dhN05SM0lEajNpcWVXenRfNjU2UkJHdEs1MHgwOWx1ZVUxMmVoVXJiOW5jWUFSTzNIU1dEWXVjU2lhaEVUUENOall4SHpPaU15Rk5aaTdhNTJacGNsaGlKY3VGZ1VBOU5sMXZwTU9IUi1ZNjhpNzlCN0xENS1SYmtIWGJYYlYya1Rab3V6S1N6U2xJVnBwRVhBZ2dmMkF4OWtv?oc=5",
+   "source": "Spiel Times",
+   "published": "2026-12-13T10:25:04Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "da1a8961679d",
+   "title": "Outdoor games teach you things that a mobile screen cannot: Rohit Chandel",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb01OTTVYdnRuVWt3eVBhX1RZY1htMS1UVE84TTVweFdCeXBnWVZYX1BFT0dLXzhZajBtbkdEZmtGTlgwTU1IZXRHcy1ZZW83dkhNTEhmRHNPSmhDSlNLNW1QaFV5eXQzN2NBOWEtbHBoT2YtakRZQWlzcEZWbEVUbDJiSng0SlpmOHBUX2l6NzhwUElaWURrYm1VbnpLeEZaRVBENms1TnhwRERfTlY4?oc=5",
+   "source": "Saachi Baat",
+   "published": "2026-12-13T04:22:40Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "9554467a2d58",
+   "title": "iOS 27 Runs Inside GTA VI’s Phone: 3 Games, 1 Browser",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRXFjMFZLMnRrXzBSZUZtVU5MYWJTSjZXY1dEQnhLZEI0cGRCY0ZyTGRBeXJJTE1YSVVnVDBsdEZ6RjFSa1V0MEhoREZxckh3anYtY3ZrSkp3V0dOeWludjNYMDRhbnNUSkpRY2FTSzVUOXpRbVBrUTdIZUJNWVNYcnBMNmx0Z05iQ3VXN1RJOHk0SS1oNkMxUFd3?oc=5",
+   "source": "shattered.io",
+   "published": "2026-12-13T01:50:53Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "1bf295faa1fb",
+   "title": "Convierte tu Android en una Steam Deck para jugar a juegos de Windows con esta app gratuita",
+   "url": "https://hipertextual.com/guias/instalar-steamos-en-android-jugar-juegos-windows-droiddeck/",
+   "source": "Hipertextual",
+   "published": "2026-12-13T00:00:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.SUMvTSPd8VcyMLcRAI3VSQ&pid=News",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "532a59313536",
+   "title": "Injustice 3 recibe primeras críticas negativas tras su anuncio en The Game Awards 2026",
+   "url": "https://www.excelsior.com.mx/tecnologia/injustice-3-recibe-primeras-criticas-negativas-tras-anuncio-the-game-awards-2026",
+   "source": "Excélsior",
+   "published": "2026-12-12T19:27:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.3cDZrvro7EJWkkcE8ZkCuw&pid=News",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "223ab2e58291",
+   "title": "8 Way: Classic eight-way games on mobile devices",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS3AyNFFNdk9HSHpBQTFBV21RTmt4SGpqS2JQU2ZEeEFqQlBxSVhDLTFUejJIaXE0UTZoY3ptSmtiRTRxZVZCenItZlFXWlFLX3RLd0lMN2tnUHByeUo4RkptVHZzd2FValJ1WDlZUmtjSDVHQTVQaVpXMlFwOHRKWFB2bWg?oc=5",
+   "source": "virus.hr",
+   "published": "2026-12-12T14:03:23Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "9ae0c1f31742",
+   "title": "Injustice 3 Criticized Over Comic-Like Visuals As Some Call It A Mobile Game",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa1Nyck1xWFRqT0Qyb2RLRlpidG0tMGw5aWpoYkZ3UGxnSkFVVHpjVnZWY2hFSDh3bE1pbkxsaXBacmM5bkdvRC05QkNud091N0dLTml1MjFkcDZaajBOSUJkSWdweVdQdkJjdlpsTEpsVFlYN3NxLUpLZ2VPVk1ZNzR2WQ?oc=5",
+   "source": "Tech4Gamers",
+   "published": "2026-12-12T09:59:44Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "09a2bfba8956",
+   "title": "Wasteland Tycoon: New Hope llega a Android con soft launch en siete mercados",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYUZuTjVKSzNBLW0tTGNva0RyZ2RubC1jOWpYc0NoOGVEREdpXzF2eHhXbjNpUzgtQ0hFSmItRjJxVDk1MDg2eVBrWHJscmkxaU5ISEJ6aEJ6WUI2Nk15ekhpU2ZjLUR2S0VkUlZJOXdoN0ZMLVZFbU1KR3BMUFpnNlhtdFhNSWpCUkpFSWwza19TY0tlZ3otRUNreHRUcVBVVnB3YUI0RUROY1VVQnc?oc=5",
+   "source": "Foro3D",
+   "published": "2026-12-12T05:51:11Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b66b2ed3cb35",
+   "title": "Game Of Thrones: Winterfell Fugitive Officially Releases December 23",
+   "url": "https://opencritic.com/news/41375/game-of-thrones-winterfell-fugitive-officially-releases-december-23",
+   "source": "opencritic",
+   "published": "2026-12-11T15:59:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.6QxPWj678OCMtJgEoijdJQ&pid=News",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "08e0e14dd2b4",
+   "title": "Schweizer Game News",
+   "url": "https://www.games.ch/schweiz/news.html",
+   "source": "GAMES.CH",
+   "published": "2026-12-11T15:59:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e21c94c350d8",
+   "title": "GTA VI modders get GTA Vice City running on the in-game smartphone",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb0YtVWdZXzFRQnlsSy14NjlSQThrQ1lLZ09LelAwRko2cFRPejBNVGR1THdGUm42LUp5TENwTzgtT2hTZkFva1MwWWszeFFmZUN2eXRsNzcxWXJQQWxzTndZUHNzcmZVRnlDZDI3aDF4eW9TVGJPeWNmNGVRbklHa2dPQk1rZ2JWU2dGOVdHSjNtNnNCdUNXU1hB?oc=5",
+   "source": "VideoCardz.com",
+   "published": "2026-12-11T14:44:44Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "70e2c5ee8e8c",
+   "title": "Hamburg Streetwars: Neues Indie-Game spielt auf St. Pauli",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOWN0MDRORmJ5MU02VE9vMm5zdlVTX2JHUkFUMmN2STNLVWZ2NjJxMWtJaVVQR3p6UFc1bWxiYjdXU1ZjS1F6a2s0aTV2bG93VGRvWjd0M3BzaDgzNkotdkpTX0U4eTFzX0lNN2VnXzlqTm1uaG4yaHY3b2NiS3ExZElhZmR6REpjRHhwbDdZaGIzUQ?oc=5",
+   "source": "iTopnews",
+   "published": "2026-12-11T14:02:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c010a8f45043",
+   "title": "Travian Games: Strathaus geht in den Ruhestand – Pulz übernimmt",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaDV3VFZQcW42Y09TZllVZmlfR3hEQWJ5c21PbzNRcVBGYS1SSGZONjJmUkxPSENYeTY1V1BXcm92M0J3aVQ3YUlPdWxvNGdZYkk5OGR5M09yUGswN0NpX0NYbURiWHVGaW1aU05mT19UWG9ZLUdKX3J4RnFFaUZieVctc2VOUmkyS0xpcWR0Q3FyTjV2VHVV?oc=5",
+   "source": "GamesWirtschaft.de",
+   "published": "2026-12-11T13:18:20Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "04064bcd9703",
+   "title": "Epic Games Holiday Sale 2026: Rabatte von bis zu 75 Prozent auf PC-Spiele",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNUd6bkVCQ1hSYzRwNUtTSC1kWGY2b245ZERDaHFyUEgwTTlsdnVLdWpsTmlGYVQ2MnFyUGRQZ19UTlA5SG1qUy0tRGt3Z0xpMElEcGtPa1lhOFBfRndIMGVsUC1lU3RvdlN0dkVXU010TUxuUFVEMTROempBc1dRY3owZG9XTWt5OFpZZ3psNTE4U3NKdkJwbjFvaTJDUnMySWtJSXhnWnhaRnJCcE1CQUtvRTlleFpRRDR5VE5R?oc=5",
+   "source": "Hardware Journal",
+   "published": "2026-12-11T13:08:52Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "d31769dda5dd",
+   "title": "Spiele: Unsere Highlights im Dezember 2026 im App Store, bei Steam und Co.",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMVhEZEc0WHROaEhPdFVyMDA4SnpuNmFWbVVVMUlWTExkUHFlRHo5OTMyb3JRRDdJZFpIMjhiNmxFWFUyVUNKOGhUMVlENENGcjZiOVZXd1JlZkRRNmZVMk5jcmhwLWdadjRvb0ZLMkMwQkVZOHZmXzY2ZnNWYWYtbFNLM2R2bGg1RVMzcE9ibDJwV2Y0WXU0SFRHTy0yUEpR?oc=5",
+   "source": "Mac Life",
+   "published": "2026-12-11T13:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "fed5724e6b7e",
    "title": "Canal+ explora el fenómeno del FOMO en el streaming en un perturbador spot infestado de zombis",
    "url": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/canal-explora-fenomeno-fomo-streaming-perturbador-spot-infestado-zombis",
@@ -266,109 +638,41 @@
    "sub": ""
   },
   {
-   "id": "95da3a75c60a",
-   "title": "The Best Mobile Games Of 2026 For iOS And Android",
-   "url": "https://www.gamespot.com/articles/the-best-mobile-games-of-2026-for-ios-and-android/",
-   "source": "GameSpot",
-   "published": "2026-12-11T09:00:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.yIBQSNCUAc3eDZEUadVzPg&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "f3647e2756a6",
-   "title": "What’s Next for Retail & Commerce Media? 2027 Predictions from Industry Leaders - Part 2",
-   "url": "https://iabeurope.eu/whats-next-for-retail-commerce-media-2027-predictions-from-industry-leaders-part-2/",
-   "source": "IAB Europe",
-   "published": "2026-12-11T08:00:00Z",
-   "image": "https://iabeurope.eu/wp-content/uploads/Pat-Copeland-1-150x150.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "7f5e1dbc9828",
-   "title": "TF1 veut racheter M6 et mise sur le streaming gratuit",
-   "url": "https://www.frenchweb.fr/tf1-veut-racheter-m6-et-mise-sur-le-streaming-gratuit/900000112?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "source": "FrenchWeb",
-   "published": "2026-12-10T11:08:17Z",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/ff7172c21d9f8f73fa885b9c54f81fc15ef872b344e17d48e141bfe8870d1700.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "e7447b282fcb",
-   "title": "IAB Europe’s Roundtable on the Digital Omnibus and the Launch of the Informational Hub on Digital Advertising",
-   "url": "https://iabeurope.eu/iab-europes-roundtable-on-the-digital-omnibus-and-the-launch-of-the-informational-hub-on-digital-advertising/",
-   "source": "IAB Europe",
-   "published": "2026-12-10T10:51:55Z",
-   "image": "https://iabeurope.eu/wp-content/uploads/1960-0556_Web-1024x683.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "80d8f2ee4d2f",
-   "title": "Sony Becomes Biggest Shareholder of Japanese Publisher and Developer GungHo",
-   "url": "https://www.pushsquare.com/news/2026/12/sony-becomes-biggest-shareholder-of-japanese-publisher-and-developer-gungho",
-   "source": "Push Square",
-   "published": "2026-12-09T22:59:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.gaH2cHbvD0Df7hXoPFzzeg&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "0b451e0dc5f1",
-   "title": "How AI is Helping Balance Media and Marketing KPIs",
-   "url": "https://videoweek.com/2026/12/09/how-ai-is-helping-balance-media-and-marketing-kpis/",
-   "source": "VideoWeek",
-   "published": "2026-12-09T16:12:38Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "0d86ba866d39",
-   "title": "APPLE conteste devant le Tribunal de l’UE son amende de 1,84 milliard d’euros dans le dossier du streaming musical",
-   "url": "https://www.frenchweb.fr/breaking-news/apple-conteste-devant-le-tribunal-de-l-ue-son-amende-de-1-84-milliard-d-euros-dans-le-dossier-du-streaming-mus/264a5fd8-e316-4f9a-8b07-86ae9308e229?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-   "source": "FrenchWeb",
-   "published": "2026-12-09T15:05:23Z",
-   "image": "https://www.frenchweb.fr/breaking-news/images/r23/media.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "62dd04fdb9a1",
-   "title": "Twin Peaks video game being developed in partnership with David Lynch estate",
-   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/09/twin-peaks-video-game-david-lynch",
-   "source": "The Guardian",
-   "published": "2026-12-09T12:43:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "d3df9fc183b6",
-   "title": "Magnite to acquire Yospace, adding Dynamic Ad Insertion tech to its full stack CTV platform",
-   "url": "https://newdigitalage.co/general/magnite-to-acquire-yospace-adding-dynamic-ad-insertion-tech-to-its-full-stack-ctv-platform/",
-   "source": "New Digital Age",
-   "published": "2026-12-09T09:27:05Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "75ebcca1bd70",
-   "title": "Grand Games has been named Europe’s fastest-growing startup across all sectors in the Future 50 ranking by Sifted",
-   "url": "https://mobidictum.com/grand-games-europe-fastest-growing-startup/",
-   "source": "Mobidictum",
-   "published": "2026-12-09T06:51:31Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/Magic-Sort-768x403.png",
+   "id": "3e2e2c6061c1",
+   "title": "The Game Awards 2026 Winners – TGA 2026 Results",
+   "url": "https://www.msn.com/en-us/news/other/the-game-awards-2026-winners-tga-2026-results/ar-AA2jneAB",
+   "source": "ClutchPoints on MSN",
+   "published": "2026-12-11T11:18:43Z",
+   "image": "https://www.bing.com/th?id=ORMS.727df19d153293addf56546bf4cd3d40&pid=News",
    "also": [
-    "App2Top"
+    "Gaming Age",
+    "Billboard",
+    "Wccftech"
    ],
+   "sub": ""
+  },
+  {
+   "id": "df45a743ff2f",
+   "title": "The Game Awards 2026: Alle Sieger",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNejBkNDhncFdDWWQzN3phcjZraVY1OFkyUGRlc3lYNVNYcWZZaWxPVkJLUXp3dFdWVlhvNm5VbmFLazM3RHdla3BEOXY2eGV3WGU5MVBNNm5uTjJ2NjdSLTlXejhZa3E1UEtzMUJJdTcwWDlMRGZhdUpQOHYzZzlBU2w0elc?oc=5",
+   "source": "IGN Deutschland",
+   "published": "2026-12-11T11:01:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "88d1406a4330",
+   "title": "Stratosphere Games stellt Insolvenzantrag",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc1dWcDZ3MHpwT2RYQzEwZEhwS2pqUUVkRDlpd2xpNzVVRDBiN0VlOFNXYmFaOC1pdzZIYURzWExvamlpTmdFOWdvUVdIWlMzTVlxanBwMXhJUmcyLXZqSGhFSDZSV25ET2JMQzBxZnlrU0o1WHU5cnJBV2ktbm1vc1lwTHlPYk5LdVd0aWlOZEZ1c0hrNHc?oc=5",
+   "source": "GamesWirtschaft.de",
+   "published": "2026-12-11T10:32:00Z",
+   "image": "",
+   "also": [],
    "sub": ""
   }
  ],
- "sources": 16,
+ "sources": 40,
  "sources_failed": [
   "Tech.eu"
  ]
