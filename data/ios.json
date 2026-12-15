@@ -1,0 +1,288 @@
+{
+ "id": "ios",
+ "title": "iOS",
+ "generated": "2026-12-15T23:03:18Z",
+ "highlights": [
+  {
+   "id": "58587c71e361",
+   "title": "Get ready with the latest beta releases",
+   "url": "https://developer.apple.com/news/get-ready-with-latest-beta-27-4",
+   "source": "Apple Developer",
+   "published": "2026-12-15T18:00:13Z",
+   "image": "https://developer.apple.com/news/images/og/apple-developer-og.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e268832381e2",
+   "title": "iOS 27.4 beta (24D5036h)",
+   "url": "https://developer.apple.com/news/releases/release-20261215f/",
+   "source": "Apple Developer releases",
+   "published": "2026-12-15T18:00:00Z",
+   "image": "https://developer.apple.com/news/images/og/apple-developer-og.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "8ea303fd2d60",
+   "title": "Apple testing new AI search experience for Apple Music and App Store",
+   "url": "https://9to5mac.com/2026/12/15/apple-testing-new-ai-search-experience-for-apple-music-and-app-store/",
+   "source": "9to5Mac",
+   "published": "2026-12-15T20:14:07Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ios-27-4-ask-music-app-store-ai.jpg?quality=82&strip=all&w=1600",
+   "also": [
+    "MacRumors"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "34e2341f31af",
+   "title": "Apple Releases First macOS Golden Gate 27.4 Beta",
+   "url": "https://www.macrumors.com/2026/12/15/apple-first-macos-golden-gate-27-4-beta/",
+   "source": "MacRumors",
+   "published": "2026-12-15T18:07:52Z",
+   "image": "https://images.macrumors.com/article-new/2026/06/macOS-27-next-to-MacBook-Pro-Running-macOS-27.jpg",
+   "also": [
+    "9to5Mac"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "2ce7a0ad4ac1",
+   "title": "[Pitch] Guaranteed tail calls with `become`",
+   "url": "https://forums.swift.org/t/pitch-guaranteed-tail-calls-with-become/91738",
+   "source": "Swift Forums",
+   "published": "2026-12-15T19:32:25Z",
+   "image": "https://global.discourse-cdn.com/swift/original/1X/0a90dde98a223f5841eeca49d89dc9f57592e8d6.png",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "07382acda488",
+   "title": "Everything new in iOS 27.4 beta 1 so far",
+   "url": "https://9to5mac.com/2026/12/15/everything-new-in-ios-27-4-beta-1-so-far/",
+   "source": "9to5Mac",
+   "published": "2026-12-15T20:16:31Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-hero-02.jpg?quality=82&strip=all&w=1600",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "496b7fffa38b",
+   "title": "iOS 27.4 Beta Adds Image Search to Safari",
+   "url": "https://www.macrumors.com/2026/12/15/ios-27-4-safari-image-search/",
+   "source": "MacRumors",
+   "published": "2026-12-15T18:50:32Z",
+   "image": "https://images.macrumors.com/article-new/2026/12/safari-image-search.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "cfbeae0777e8",
+   "title": "Apple releases beta 1 for iPadOS 27.4, watchOS 27.4, more",
+   "url": "https://9to5mac.com/2026/12/15/apple-releases-beta-1-for-ipados-27-4-watchos-27-4-more/",
+   "source": "9to5Mac",
+   "published": "2026-12-15T18:10:42Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iPadOS-27.4-b1.jpg?quality=82&strip=all&w=1600",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "469eb82d4a75",
+   "title": "First iOS 27.4 Beta Now Available",
+   "url": "https://www.macrumors.com/2026/12/15/first-ios-27-4-beta-now-available/",
+   "source": "MacRumors",
+   "published": "2026-12-15T18:07:13Z",
+   "image": "https://images.macrumors.com/article-new/2026/12/iOS-27.4-General-Feature.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "91ab97544927",
+   "title": "iPadOS 27.4 beta (24D5036h)",
+   "url": "https://developer.apple.com/news/releases/release-20261215e/",
+   "source": "Apple Developer releases",
+   "published": "2026-12-15T18:00:00Z",
+   "image": "https://developer.apple.com/news/images/og/apple-developer-og.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "2ba1cef37ae9",
+   "title": "macOS 27.4 beta (26D5036g)",
+   "url": "https://developer.apple.com/news/releases/release-20261215d/",
+   "source": "Apple Developer releases",
+   "published": "2026-12-15T18:00:00Z",
+   "image": "https://developer.apple.com/news/images/og/apple-developer-og.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "22ac1334f5c6",
+   "title": "tvOS 27.4 beta (24K5531f)",
+   "url": "https://developer.apple.com/news/releases/release-20261215c/",
+   "source": "Apple Developer releases",
+   "published": "2026-12-15T18:00:00Z",
+   "image": "https://developer.apple.com/news/images/og/apple-developer-og.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "62d640cb61ce",
+   "title": "visionOS 27.4 beta (24N5531g)",
+   "url": "https://developer.apple.com/news/releases/release-20261215b/",
+   "source": "Apple Developer releases",
+   "published": "2026-12-15T18:00:00Z",
+   "image": "https://developer.apple.com/news/images/og/apple-developer-og.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "2d69f0fcc1f5",
+   "title": "watchOS 27.4 beta (24S5531e)",
+   "url": "https://developer.apple.com/news/releases/release-20261215a/",
+   "source": "Apple Developer releases",
+   "published": "2026-12-15T18:00:00Z",
+   "image": "https://developer.apple.com/news/images/og/apple-developer-og.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "3e0a8097ee9c",
+   "title": "[Pitch 5] Delayed Enqueuing for Executors",
+   "url": "https://forums.swift.org/t/pitch-5-delayed-enqueuing-for-executors/91731",
+   "source": "Swift Forums",
+   "published": "2026-12-15T11:58:59Z",
+   "image": "https://global.discourse-cdn.com/swift/original/1X/0a90dde98a223f5841eeca49d89dc9f57592e8d6.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "35acdfea772e",
+   "title": "Report: Apple’s enforcement of EU sanctions hits developers who left Russia years ago [U]",
+   "url": "https://9to5mac.com/2026/12/14/report-apples-enforcement-of-eu-sanctions-hits-developers-who-left-russia-years-ago/",
+   "source": "9to5Mac",
+   "published": "2026-12-15T03:01:19Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/Apple-reportedly-broke-the-law-by-ignoring-US-sanctions-on-apps.png?w=1600",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "8dedc8fff854",
+   "title": "Xcode 27.3 adds GitHub Copilot support, expands agentic coding tools and skills, more",
+   "url": "https://9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant/",
+   "source": "9to5Mac",
+   "published": "2026-12-14T21:02:11Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/xcode.webp?w=1600",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "0f57429d13c1",
+   "title": "App Store Connect Update",
+   "url": "https://developer.apple.com/news/releases/release-20261214i/",
+   "source": "Apple Developer releases",
+   "published": "2026-12-14T18:00:00Z",
+   "image": "https://developer.apple.com/news/images/og/apple-developer-og.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "94a1b32e8c58",
+   "title": "Xcode 27.3 (27C47)",
+   "url": "https://developer.apple.com/news/releases/release-20261214h/",
+   "source": "Apple Developer releases",
+   "published": "2026-12-14T18:00:00Z",
+   "image": "https://developer.apple.com/news/images/og/apple-developer-og.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "d81ab0d2c150",
+   "title": "iOS 27.3 (24C69)",
+   "url": "https://developer.apple.com/news/releases/release-20261214g/",
+   "source": "Apple Developer releases",
+   "published": "2026-12-14T18:00:00Z",
+   "image": "https://developer.apple.com/news/images/og/apple-developer-og.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "57633c9a2cdf",
+   "title": "iPadOS 27.3 (24C69)",
+   "url": "https://developer.apple.com/news/releases/release-20261214f/",
+   "source": "Apple Developer releases",
+   "published": "2026-12-14T18:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "3ab4da03a662",
+   "title": "macOS 27.3 (26C62)",
+   "url": "https://developer.apple.com/news/releases/release-20261214e/",
+   "source": "Apple Developer releases",
+   "published": "2026-12-14T18:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a5a959135c7c",
+   "title": "Scale your subscriptions with Group Purchases",
+   "url": "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
+   "source": "Apple Developer",
+   "published": "2026-12-14T17:00:52Z",
+   "image": "https://devimages-cdn.apple.com/wwdc-services/articles/images/00B50746-8502-47F4-941A-E10281C4C519/1024.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "31cf78071e7b",
+   "title": "Migrate your current users to a new app with App Replacement",
+   "url": "https://developer.apple.com/news/migrate-users-with-app-replacement",
+   "source": "Apple Developer",
+   "published": "2026-12-14T17:00:24Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "9cf10c074258",
+   "title": "Generate App Store Screenshots with RocketSim and HTML",
+   "url": "https://www.avanderlee.com/workflow/generate-app-store-screenshots-rocketsim-html-template/",
+   "source": "SwiftLee",
+   "published": "2026-12-14T11:50:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "3a09a7ddb085",
+   "title": "Post-Quantum Cryptography on Apple Platforms",
+   "url": "https://nshipster.com/post-quantum-cryptography-on-apple-platforms",
+   "source": "NSHipster",
+   "published": "2026-12-14T08:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "930a1b256bcc",
+   "title": "[Pitch] Ergonomic improvements to Cell",
+   "url": "https://forums.swift.org/t/pitch-ergonomic-improvements-to-cell/91611",
+   "source": "Swift Forums",
+   "published": "2026-12-11T17:58:39Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "sources": 19,
+ "sources_failed": [
+  "Michael Tsai",
+  "Swift releases"
+ ]
+}

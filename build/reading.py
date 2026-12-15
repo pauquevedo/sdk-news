@@ -20,7 +20,7 @@ NOW = datetime.now(timezone.utc)
 DATA = Path("data")
 GROUPS = {"business": ["competition", "mediation", "dsps"],
           "publishers": ["pub-us", "pub-emea", "pub-apac", "pub-china"],
-          "tech": ["tech", "radar"]}
+          "tech": ["android", "ios", "tech", "radar"]}
 ADVICE = re.compile(r"\b(buy|sell|you should|we recommend|investors should|go long|go short)\b", re.I)
 NUM = re.compile(r"(?<![\w.])\d+(?:,\d{3})*(?:\.\d+)?")
 

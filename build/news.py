@@ -35,7 +35,7 @@ STOP = {"the", "and", "for", "with", "from", "that", "this", "into", "its", "are
         "why", "what", "new", "now", "after", "over", "more", "than", "you", "your", "our", "out", "about", "says"}
 
 
-def get(url: str, timeout: int = 20) -> bytes:
+def get(url: str, timeout: int = 30) -> bytes:
     r = requests.get(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, text/html;q=0.8, */*;q=0.5"},
                      timeout=timeout)
     r.raise_for_status()
@@ -87,7 +87,7 @@ def entry_image(e) -> str:
         cands.append(html.unescape(m.group(1)))
     for c in cands:
         u = https(c)
-        if u and not re.search(r"(feedburner|pixel|tracking|gravatar|1x1|spacer|emoji)", u, re.I):
+        if u and not re.search(r"(feedburner|pixel\.|tracking|gravatar|1x1|spacer|emoji|-mCmVQQTHNyY)", u, re.I):
             return u
     return ""
 
@@ -151,6 +151,8 @@ def block_items(bid: str, cfg: dict, pool: dict) -> list[dict]:
             if src[0].startswith("bing-") and src[1] == "Bing News" and src[0][5:] in NAMED:
                 if not hits(it["title"].lower(), [src[0][5:].lower()]):  # a company search must name it in the title
                     continue
+            if it["filtered"] and cfg.get("strict") and not hits(it["title"].lower(), cfg["strict"]):
+                continue
             if it["filtered"]:
                 t_hits = hits(it["title"].lower(), cfg["keywords"])
                 if not t_hits and hits(it["match"], cfg["keywords"]) < 2:

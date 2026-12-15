@@ -1,7 +1,7 @@
 {
  "id": "dsps",
  "title": "DSPs & networks",
- "generated": "2026-12-15T22:53:48Z",
+ "generated": "2026-12-15T23:03:18Z",
  "highlights": [
   {
    "id": "8e40a872bab1",
@@ -11,6 +11,7 @@
    "published": "2026-12-15T08:14:00Z",
    "image": "https://cdn.pulse2.com/cdn/2026/12/Magnite-Logo.jpeg",
    "also": [
+    "content-technology",
     "Mobile Marketing Reads",
     "Magnite"
    ],
@@ -63,7 +64,7 @@
    "title": "How Befit grew to 100K subscribers with Tenjin x RevenueCat",
    "url": "https://www.revenuecat.com/blog/growth/befit-subscription-roas",
    "source": "RevenueCat",
-   "published": "2026-12-15T22:49:43Z",
+   "published": "2026-12-15T22:57:45Z",
    "image": "https://cdn.sanity.io/images/c3qnx9b0/production/3cf5744a62bdcd41c7f2e20eeb0ff5f43daa42a9-1774x887.png",
    "also": [],
    "sub": ""
@@ -73,7 +74,7 @@
    "title": "Do Any Mobile Attribution Platforms Offer a Real Free Trial?",
    "url": "https://www.airbridge.io/en/blog/mmp-free-trial",
    "source": "Airbridge",
-   "published": "2026-12-15T22:40:06Z",
+   "published": "2026-12-15T22:54:03Z",
    "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/mmp-free-trial-blog-banner2x-1793860261329.png",
    "also": [],
    "sub": ""
@@ -83,7 +84,7 @@
    "title": "What Changed in App Attribution in 2026, and What to Check Before 2027",
    "url": "https://www.airbridge.io/en/blog/app-attribution-2026-changes",
    "source": "Airbridge",
-   "published": "2026-12-15T22:40:06Z",
+   "published": "2026-12-15T22:54:03Z",
    "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/app-attribution-2026-changes-banner-1796288893509.png",
    "also": [],
    "sub": ""
@@ -93,7 +94,7 @@
    "title": "What Still Works When Users Deny ATT? SKAdNetwork, AdAttributionKit and AdServices Explained",
    "url": "https://www.airbridge.io/en/blog/what-works-without-att-consent",
    "source": "Airbridge",
-   "published": "2026-12-15T22:40:06Z",
+   "published": "2026-12-15T22:54:03Z",
    "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/what-works-without-att-consent-banner-1796289025048.png",
    "also": [],
    "sub": ""
@@ -490,7 +491,5 @@
   }
  ],
  "sources": 44,
- "sources_failed": [
-  "Lancaric"
- ]
+ "sources_failed": []
 }
