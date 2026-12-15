@@ -1,7 +1,7 @@
 {
  "id": "android",
  "title": "Android",
- "generated": "2026-12-15T23:08:06Z",
+ "generated": "2026-12-15T23:28:51Z",
  "highlights": [
   {
    "id": "46facce21347",
@@ -9,7 +9,7 @@
    "url": "https://androidstudio.googleblog.com/2026/12/android-studio-stingray-1-rc-1-now.html",
    "source": "Android Studio",
    "published": "2026-12-15T15:08:19Z",
-   "image": "",
+   "image": "https://4.bp.blogspot.com/-mCmVQQTHNyY/WvXzt24fYAI/AAAAAAAAJIc/HPOvJli3pV4gemKxdMsHbzQ4x8x7TXriwCLcBGAs/s1600/studio-icon-canary-home_2x.png",
    "also": [],
    "sub": ""
   },
@@ -55,6 +55,16 @@
   }
  ],
  "feed": [
+  {
+   "id": "82e7db0c61b4",
+   "title": "build-2.5.20-dev-8461",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-8461",
+   "source": "Kotlin releases",
+   "published": "2026-12-15T23:23:06Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "09545d2149c3",
    "title": "build-2.5.20-dev-8463",
@@ -171,16 +181,6 @@
    "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-8425",
    "source": "Kotlin releases",
    "published": "2026-12-15T18:45:03Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "15e77f8481bc",
-   "title": "build-2.5.20-dev-8420",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-8420",
-   "source": "Kotlin releases",
-   "published": "2026-12-15T18:23:29Z",
    "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
    "also": [],
    "sub": ""

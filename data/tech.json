@@ -1,7 +1,7 @@
 {
  "id": "tech",
  "title": "Tech",
- "generated": "2026-12-15T23:08:06Z",
+ "generated": "2026-12-15T23:28:51Z",
  "highlights": [
   {
    "id": "d6ee4c6787fd",
@@ -65,6 +65,16 @@
    "source": "The New Stack",
    "published": "2026-12-15T22:21:04Z",
    "image": "https://cdn.thenewstack.io/media/2026/12/2c4a98c4-getty-images-fmx5m3lg8oi-unsplash-1024x576.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "9858d4eb6966",
+   "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+   "url": "https://www.namtao.com/it-s-not-wasted-data",
+   "source": "Lobsters",
+   "published": "2026-12-15T22:02:29Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -456,16 +466,6 @@
    "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
    "source": "Lobsters",
    "published": "2026-12-15T13:41:36Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "62bc1422dee0",
-   "title": "MNT Research: AI Policy",
-   "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
-   "source": "Lobsters",
-   "published": "2026-12-15T13:21:48Z",
    "image": "",
    "also": [],
    "sub": ""
