@@ -1,8 +1,18 @@
 {
  "id": "pub-apac",
  "title": "Publishers · APAC",
- "generated": "2026-12-15T22:39:57Z",
+ "generated": "2026-12-15T22:53:48Z",
  "highlights": [
+  {
+   "id": "4ac96509f90f",
+   "title": "Deepfake Ads and Cloned Gaming Apps Cost Indian Users Money",
+   "url": "https://smestreet.in/online-gaming/deepfake-ads-and-cloned-gaming-apps-cost-indian-users-money-12911890",
+   "source": "SMEStreet",
+   "published": "2026-12-15T03:44:00Z",
+   "image": "https://img-cdn.publive.online/fit-in/1200x675/smstreet/media/media_files/cmraXKQVkmiSlN5ZqIbn.png",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "8f520abdf2f9",
    "title": "#2026InReview: Big player base, thin profits: India’s gaming industry confronts its next big test",
@@ -24,32 +34,22 @@
    "sub": ""
   },
   {
+   "id": "d0404f090ebb",
+   "title": "North Dakota sports betting: Guide to legal sportsbooks, apps and betting promos",
+   "url": "https://www.sportingnews.com/us/betting/news/north-dakota-sports-betting-guide/8fd71225a417681429ee23bb",
+   "source": "Sporting News",
+   "published": "2026-12-15T14:37:00Z",
+   "image": "https://library.sportingnews.com/styles/crop_style_16_9_1280_webp/s3/2025-10/USATSI_25041392.jpg.webp?itok=yTTO9GQj",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "14c3b12b4926",
    "title": "realme puts mobile gaming at the centre of ‘Own Your Game’ brand refresh",
    "url": "https://bestmediainfo.com/mediainfo/mediainfo-marketing/realme-puts-mobile-gaming-at-the-centre-of-own-your-game-brand-refresh-12906777",
    "source": "Best Media Info",
    "published": "2026-12-14T00:22:00Z",
    "image": "https://www.bing.com/th?id=ONUT.0V43ddblX1OfKAX7XkQ8sg&w=640&h=360&c=14",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "342fde8efef7",
-   "title": "Is it your phone or is the app down? How to check in 10 seconds, and why Instagram reports jumped from 14 to 32,900 overnight",
-   "url": "https://brandequity.economictimes.indiatimes.com/news/digital/is-it-your-phone-or-is-the-app-down-how-to-check-in-10-seconds-and-why-instagram-reports-jumped-from-14-to-32900-overnight/136753277",
-   "source": "ET BrandEquity",
-   "published": "2026-12-15T09:50:14Z",
-   "image": "https://etimg.etb2bimg.com/thumb/img-size-46006/136753277.cms",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "68dfdb75e511",
-   "title": "Google rolls out free Gemini Agent to run tasks across apps",
-   "url": "https://www.techinasia.com/google-test-gemini-assistant-admob-app-developers",
-   "source": "Tech in Asia",
-   "published": "2026-12-15T03:35:03Z",
-   "image": "https://cdn.techinasia.com/wp-content/uploads/2026/12/1797302180_1796776647_1794528765_1793236055_1791157476_1790034822_1788480495_1784072519_1782951883_1778116451_1751973140_1739937119_shutterstock_2429974051-scaled-1-1.png",
    "also": [],
    "sub": ""
   }
@@ -66,12 +66,32 @@
    "sub": ""
   },
   {
+   "id": "342fde8efef7",
+   "title": "Is it your phone or is the app down? How to check in 10 seconds, and why Instagram reports jumped from 14 to 32,900 overnight",
+   "url": "https://brandequity.economictimes.indiatimes.com/news/digital/is-it-your-phone-or-is-the-app-down-how-to-check-in-10-seconds-and-why-instagram-reports-jumped-from-14-to-32900-overnight/136753277",
+   "source": "ET BrandEquity",
+   "published": "2026-12-15T09:50:14Z",
+   "image": "https://etimg.etb2bimg.com/thumb/img-size-46006/136753277.cms",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "901a86260c41",
    "title": "The Promise And Perils Of Grocery Subscriptions",
    "url": "https://inc42.com/features/the-promise-and-perils-of-grocery-subscriptions/",
    "source": "Inc42",
    "published": "2026-12-15T05:30:16Z",
    "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Online-Grocery_Checkout_ftr.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "68dfdb75e511",
+   "title": "Google rolls out free Gemini Agent to run tasks across apps",
+   "url": "https://www.techinasia.com/google-test-gemini-assistant-admob-app-developers",
+   "source": "Tech in Asia",
+   "published": "2026-12-15T03:35:03Z",
+   "image": "https://cdn.techinasia.com/wp-content/uploads/2026/12/1797302180_1796776647_1794528765_1793236055_1791157476_1790034822_1788480495_1784072519_1782951883_1778116451_1751973140_1739937119_shutterstock_2429974051-scaled-1-1.png",
    "also": [],
    "sub": ""
   },
@@ -193,7 +213,7 @@
    "url": "https://www.animationxpress.com/latest-news/sachin-tendulkar-joins-jetsynthesys-as-corporate-brand-ambassador/",
    "source": "Animation Xpress",
    "published": "2026-12-10T07:36:58Z",
-   "image": "https://www.animationxpress.com/wp-content/uploads/2026/12/Jetsynthesys.jpg",
+   "image": "",
    "also": [],
    "sub": ""
   },

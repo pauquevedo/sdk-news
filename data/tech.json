@@ -1,7 +1,7 @@
 {
  "id": "tech",
  "title": "Tech",
- "generated": "2026-12-15T22:39:57Z",
+ "generated": "2026-12-15T22:53:48Z",
  "highlights": [
   {
    "id": "58587c71e361",
@@ -55,6 +55,16 @@
   }
  ],
  "feed": [
+  {
+   "id": "23aa94519095",
+   "title": "Magic Keyboard, Mouse, and Trackpad get new firmware updates",
+   "url": "https://9to5mac.com/2026/12/15/magic-keyboard-mouse-and-trackpad-get-new-firmware-updates/",
+   "source": "9to5Mac",
+   "published": "2026-12-15T22:44:13Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-Magic-Keyboard-Mouse-Trackpad.jpg?quality=82&strip=all&w=1600",
+   "also": [],
+   "sub": "iOS"
+  },
   {
    "id": "ef0347333c7b",
    "title": "iOS 27.3 gives Apple Notes a powerful new advantage",
@@ -201,7 +211,7 @@
    "url": "https://developer.apple.com/news/releases/release-20261215d/",
    "source": "Apple Developer",
    "published": "2026-12-15T18:00:00Z",
-   "image": "https://developer.apple.com/news/images/og/apple-developer-og.png",
+   "image": "",
    "also": [],
    "sub": "iOS"
   },
@@ -264,16 +274,6 @@
    "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/hero_2436x1200.max-600x600.jpg",
    "also": [],
    "sub": "Backend"
-  },
-  {
-   "id": "e3ad005bd3b1",
-   "title": "Apple Music’s latest feature in iOS 27.3 requires newer iPhone model",
-   "url": "https://9to5mac.com/2026/12/15/apple-musics-latest-feature-in-ios-27-3-requires-newer-iphone-model/",
-   "source": "9to5Mac",
-   "published": "2026-12-15T16:02:24Z",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/selfie-sing-apple-music-ios-27-3.jpg?quality=82&strip=all&w=1600",
-   "also": [],
-   "sub": "iOS"
   },
   {
    "id": "252a60aad160",
