@@ -1,7 +1,7 @@
 {
  "id": "dsps",
  "title": "DSPs & networks",
- "generated": "2026-12-15T22:31:09Z",
+ "generated": "2026-12-15T22:39:57Z",
  "highlights": [
   {
    "id": "8e40a872bab1",
@@ -63,7 +63,7 @@
    "title": "How Befit grew to 100K subscribers with Tenjin x RevenueCat",
    "url": "https://www.revenuecat.com/blog/growth/befit-subscription-roas",
    "source": "RevenueCat",
-   "published": "2026-12-15T22:26:12Z",
+   "published": "2026-12-15T22:36:42Z",
    "image": "https://cdn.sanity.io/images/c3qnx9b0/production/3cf5744a62bdcd41c7f2e20eeb0ff5f43daa42a9-1774x887.png",
    "also": [],
    "sub": ""
@@ -470,5 +470,7 @@
   }
  ],
  "sources": 44,
- "sources_failed": []
+ "sources_failed": [
+  "Lancaric"
+ ]
 }

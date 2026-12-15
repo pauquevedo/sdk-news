@@ -1,7 +1,7 @@
 {
  "id": "pub-emea",
  "title": "Publishers · EMEA",
- "generated": "2026-12-15T22:31:09Z",
+ "generated": "2026-12-15T22:39:57Z",
  "highlights": [
   {
    "id": "4014fabfe40f",
@@ -55,6 +55,16 @@
   }
  ],
  "feed": [
+  {
+   "id": "b7137e9b9c3b",
+   "title": "Wenn der Staat über Geldfragen informiert: Gut für Agenturen – schlecht für Publisher?",
+   "url": "https://www.horizont.net/medien/wenn-der-staat-ueber-geldfragen-informiert-gut-fuer-agenturen-schlecht-fuer-publisher-675636",
+   "source": "Horizont",
+   "published": "2026-12-15T22:31:52Z",
+   "image": "https://images.horizont.net/jpeg_1488/4000_2250_0_0/2026/11/12/e5757110-0775-42b2-aa33-5b0efd42d025.jpg",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "509646a95a6d",
    "title": "The Application of AI in Gameplay: An Interview with Roman Bronitsky on the Turn-Based Strategy Game Salt and Soil",
@@ -349,5 +359,7 @@
   }
  ],
  "sources": 16,
- "sources_failed": []
+ "sources_failed": [
+  "Tech.eu"
+ ]
 }

@@ -1,7 +1,7 @@
 {
  "id": "tech",
  "title": "Tech",
- "generated": "2026-12-15T22:31:09Z",
+ "generated": "2026-12-15T22:39:57Z",
  "highlights": [
   {
    "id": "58587c71e361",
@@ -246,22 +246,22 @@
    "sub": "iOS"
   },
   {
-   "id": "253a779797d8",
-   "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
-   "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
-   "source": "Google Cloud",
-   "published": "2026-12-15T17:00:00Z",
-   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/hero_2436x1200.max-600x600.jpg",
-   "also": [],
-   "sub": "Backend"
-  },
-  {
    "id": "32bce600cc28",
    "title": "Introducing source-based NAT rules: Deterministic egress on one managed gateway",
    "url": "https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules/",
    "source": "Google Cloud",
    "published": "2026-12-15T17:00:00Z",
    "image": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/Cloud_NAT__Public__Private_Hybrid_Architecture.jpg",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "253a779797d8",
+   "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
+   "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
+   "source": "Google Cloud",
+   "published": "2026-12-15T17:00:00Z",
+   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/hero_2436x1200.max-600x600.jpg",
    "also": [],
    "sub": "Backend"
   },
