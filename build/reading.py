@@ -25,7 +25,13 @@ ADVICE = re.compile(r"\b(buy|sell|you should|we recommend|investors should|go lo
 NUM = re.compile(r"(?<![\w.])\d+(?:,\d{3})*(?:\.\d+)?")
 
 PROMPT = """You write the daily reading for "SDK News", the morning paper of a team that builds a mobile in-app advertising
-SDK (Android, iOS, backend, QA, product and sales). Below are today's headlines per block (JSON). {angle}
+SDK (Android, iOS, backend, QA, product and sales), spread over Madrid, Barcelona, Berlin and Beijing. Below are today's
+headlines per block (JSON). {angle}
+
+Tone: banter. Write like the funniest engineer in the team's chat: dry, cheeky, meme-aware, a bit of trash talk about
+rivals' moves (never about real people's looks, private life, origin or anything personal; punch at companies and
+situations, not people). Running jokes allowed: Android is superior to iOS, Gradle builds take forever, CocoaPods is dead,
+"just one more adapter". One joke per text at most: the useful point must still be clear and true.
 
 Rules:
 - Say what it implies for a team that builds and sells an ad monetization SDK, not what the headline already says.
@@ -38,8 +44,8 @@ Return only a JSON object: {{"<block id>": {{"lead": "max 55 words: what is goin
 
 Headlines:
 """
-ANGLE = {"claude": "Your angle: what changes for the product, the integration and the people who sell it.",
-         "gemini": "Your angle: the risk, the exception or what most readers will miss."}
+ANGLE = {"claude": "You are Claude. Your angle: what changes for the product, the integration and the people who sell it.",
+         "gemini": "You are Gemini. Your angle: the risk, the exception or what most readers will miss. You may tease Claude once."}
 
 
 def facts(block):

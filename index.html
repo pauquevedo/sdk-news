@@ -121,6 +121,21 @@ table.radar td{border-bottom:1px dotted var(--rule);padding:7px 8px 7px 0;vertic
 .new{font:600 10.5px var(--sans);background:var(--green);color:#fff;border-radius:2px;padding:1px 5px;margin-left:6px;vertical-align:1px}
 @media(max-width:900px){.front{grid-template-columns:1fr}.front aside{border-left:0;padding-left:0;border-top:3px double var(--ink)}}
 @media(max-width:620px){.fstory{grid-template-columns:96px minmax(0,1fr)}.radar-wrap{overflow-x:auto}}
+.offices{border:1px solid var(--ink);background:var(--card);margin:0 0 24px}
+.offices .map{position:relative;background:#e6dfcf}
+.offices svg{display:block;width:100%;height:auto;overflow:hidden}
+.offices .cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink)}
+.offices .c{padding:12px 14px;border-right:1px solid var(--rule)}.offices .c:last-child{border-right:0}
+.offices .t{font:700 34px/1 var(--display)}.offices .ic{font-size:26px;margin-left:6px;vertical-align:4px}
+.offices .lt{font:400 13px/1.4 var(--sans);color:var(--ink2);margin-top:4px}
+.offices .quip{padding:9px 14px;border-top:1px dotted var(--rule);font:italic 15px/1.4 var(--serif);color:var(--ink2)}
+.hol{display:grid;grid-template-columns:58px minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px dotted var(--rule);align-items:center}
+.hol .d{font:700 22px/1 var(--display);text-align:center}.hol .d small{display:block;font:600 11px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--red)}
+.hol .n{font:600 15px/1.3 var(--serif)}.hol.today{background:#efe6cf;margin:0 -8px;padding:8px}
+.ramen{display:block;background:var(--ink);color:var(--paper);padding:14px 16px;margin:20px 0 0;border-left:4px solid #e8a33d}
+.ramen b{font:700 20px/1.2 var(--display);display:block;margin:2px 0}.ramen span{font:400 14px/1.4 var(--sans);color:#d7cfbf}
+.ramen:hover b{text-decoration:underline}
+@media(max-width:760px){.offices .cards{grid-template-columns:repeat(2,minmax(0,1fr))}.offices .c:nth-child(2){border-right:0}.offices .c:nth-child(-n+2){border-bottom:1px solid var(--rule)}}
 footer{border-top:3px double var(--ink);padding:16px 0 40px;color:var(--ink3);font:400 13px/1.5 var(--sans)}
 </style>
 <footer class="wrap" id="foot"></footer>
@@ -222,12 +237,12 @@ if(b==="mediation"&&RAD){var mv=RAD.rows.filter(function(r){return r.mediation&&
 h+='<h2 class="sec">More from the last days</h2>'+feed(fd,b);return h}
 function verRow(r){var isNew=RAD.news.indexOf(r)>=0||RAD.news.some(function(n){return n.name===r.name&&n.platform===r.platform&&n.version===r.version});
 return '<div class="ver"><span><b>'+esc(r.name)+'</b> · '+esc(r.platform)+(isNew?'<span class="new">NEW</span>':'')+'</span><a href="'+esc(safeUrl(r.link))+'" target="_blank" rel="noopener noreferrer">'+esc(r.version)+(r.when?" · "+esc(r.when):"")+'</a></div>'}
-function front(){var h=readFront();h+='<div class="front"><div>';
+function front(){var h=readFront()+offices();h+='<div class="front"><div>';
 var picks=BLOCKS.filter(function(b){return D[b]&&D[b].highlights[0]});
 if(picks.length){var b0=picks[0],a=D[b0].highlights[0];
 h+='<div class="lead"><div>'+photo(a)+'</div><div><span class="k"><b>'+esc(LABEL[b0])+'</b></span>'+title(a)+meta(a)+why(b0,a.id)+'</div></div>'}
 picks.slice(1).forEach(function(b){var it=D[b].highlights[0];h+='<div class="fstory">'+photo(it,LABEL[b])+'<div><span class="k"><b>'+esc(LABEL[b])+'</b></span>'+title(it)+meta(it)+why(b,it.id)+'</div></div>'});
-h+='</div><aside>';
+h+='</div><aside>'+ramen().replace('class="ramen"','class="ramen" style="margin:0 0 6px"')+holidays().replace('<h2 class="sec">','<h2 class="sec" style="margin-top:18px">');
 var m=model();if(m&&fresh(m)){var w=BLOCKS.concat(["radar"]).filter(function(b){return m.blocks[b]&&m.blocks[b].watch});
 if(w.length)h+='<h2 class="sec" style="margin-top:0;border-top:0;padding-top:0">What to watch</h2><ul class="watchlist">'+w.map(function(b){return '<li><span class="k">'+esc(LABEL[b])+'</span><br>'+esc(m.blocks[b].watch)+'</li>'}).join("")+'</ul>'}
 if(RAD&&RAD.news.length)h+='<h2 class="sec">New SDK versions</h2>'+RAD.news.slice(0,8).map(verRow).join("")+'<p style="margin-top:8px"><a class="k" href="#radar"><b>Full radar →</b></a></p>';
@@ -254,13 +269,49 @@ return '<td><a href="'+esc(safeUrl(r.link))+'" target="_blank" rel="noopener nor
 h+='<p class="k" style="text-transform:none;letter-spacing:0;margin-top:12px">Android from Maven, iOS from Swift Package Manager tags ('+esc(RAD.note)+'), wrappers from GitHub, pub.dev and npm.</p>';return h}
 function podcasts(){if(!POD)return '<p>Loading…</p>';return '<p class="k" style="text-transform:none;letter-spacing:0;margin:0 0 6px">Latest episodes of ad tech, mobile growth, games business and Android/iOS dev shows. Press play to listen here.</p>'+POD.episodes.map(epRow).join("")}
 function subs(list,cur,attr){return '<div class="subs">'+list.map(function(x){var v=x[0]||x,l=x[1]||x;return '<button type="button" data-'+attr+'="'+esc(v)+'" aria-pressed="'+(v===cur)+'">'+esc(l)+'</button>'}).join("")+'</div>'}
+var WX={0:["☀️","Clear"],1:["🌤️","Mostly clear"],2:["⛅","Partly cloudy"],3:["☁️","Overcast"],45:["🌫️","Fog"],48:["🌫️","Freezing fog"],51:["🌦️","Light drizzle"],53:["🌦️","Drizzle"],55:["🌧️","Heavy drizzle"],56:["🌧️","Freezing drizzle"],57:["🌧️","Freezing drizzle"],61:["🌧️","Light rain"],63:["🌧️","Rain"],65:["🌧️","Heavy rain"],66:["🧊","Freezing rain"],67:["🧊","Freezing rain"],71:["🌨️","Light snow"],73:["🌨️","Snow"],75:["❄️","Heavy snow"],77:["🌨️","Snow grains"],80:["🌦️","Showers"],81:["🌧️","Showers"],82:["⛈️","Violent showers"],85:["🌨️","Snow showers"],86:["❄️","Snow showers"],95:["⛈️","Thunderstorm"],96:["⛈️","Thunderstorm, hail"],99:["⛈️","Thunderstorm, hail"]};
+var WORLD=null,LIVE={};
+function wx(c){var w=LIVE[c.id]||c.weather||{};return w}
+function icon(w){var x=WX[w.code]||["·",""];return (w.is_day===0&&(w.code===0||w.code===1))?"🌙":x[0]}
+function localTime(tz){try{return new Date().toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit",timeZone:tz})}catch(e){return ""}}
+function quip(cs){var v=cs.filter(function(c){return typeof wx(c).temp==="number"});if(v.length<2)return "";
+v.sort(function(a,b){return wx(a).temp-wx(b).temp});var cold=v[0],warm=v[v.length-1],d=wx(warm).temp-wx(cold).temp;
+var rain=cs.filter(function(c){var w=wx(c);return w.code>=51&&w.code<=82});
+var l=[warm.name+" is "+d+"° warmer than "+cold.name+". "+(cold.id==="beijing"?"Beijing team: thermal underwear is a valid ad format.":cold.id==="berlin"?"Berlin team: classic. Grey sky, warm Club-Mate.":"Someone in "+cold.name+" is wearing a coat and complaining. Respect.")];
+if(rain.length)l.push(rain.map(function(c){return c.name}).join(" and ")+" "+(rain.length>1?"get":"gets")+" rain today. Fill rate: 100%.");
+return l.join(" ")}
+function offices(){if(!WORLD)return "";var cs=WORLD.cities;
+return '<section class="offices" aria-label="Weather in our four offices"><div class="map" id="map"><svg viewBox="0 0 960 330" id="mapsvg" role="img" aria-label="Map with Madrid, Barcelona, Berlin and Beijing"></svg></div>'+
+'<div class="cards">'+cs.map(function(c){var w=wx(c),x=WX[w.code]||["",""];var t=w.days&&w.days[0];
+return '<div class="c"><span class="k"><b>'+esc(c.name)+'</b> · '+esc(localTime(c.tz))+'</span><div style="margin-top:6px"><span class="t">'+(typeof w.temp==="number"?w.temp+"°":"–")+'</span><span class="ic">'+icon(w)+'</span></div>'+
+'<div class="lt">'+esc(x[1])+(typeof w.feels==="number"?" · feels "+w.feels+"°":"")+(t?"<br>Today "+t.min+"° / "+t.max+"°"+(t.rain?" · rain "+t.rain+"%":""):"")+'</div></div>'}).join("")+'</div>'+
+'<div class="quip">'+esc(quip(cs))+'</div></section>'}
+function drawMap(){var el=document.getElementById("mapsvg");if(!el||!WORLD||!window.d3||!window.topojson||!window.LAND)return;
+var W=960,H=330,proj=d3.geoEquirectangular().fitExtent([[10,10],[W-10,H-10]],{type:"MultiPoint",coordinates:[[-26,28],[138,28],[138,60],[-26,60]]});
+var path=d3.geoPath(proj),svg=d3.select(el);svg.selectAll("*").remove();
+svg.append("path").datum(window.LAND).attr("d",path).attr("fill","#cfc4ac").attr("stroke","#b3a88f").attr("stroke-width",.6);
+var pts=WORLD.cities.map(function(c){var p=proj([c.lon,c.lat]);return {c:c,x:p[0],y:p[1]}});
+pts.forEach(function(p){var w=wx(p.c),dy=p.c.id==="madrid"?24:p.c.id==="barcelona"?24:-12,dx=p.c.id==="madrid"?-8:p.c.id==="beijing"?-10:8,anchor=(p.c.id==="madrid"||p.c.id==="beijing")?"end":"start";
+var g=svg.append("g");g.append("circle").attr("cx",p.x).attr("cy",p.y).attr("r",5).attr("fill","#b3261e").attr("stroke","#fbf8f1").attr("stroke-width",2);
+g.append("text").attr("x",p.x+dx).attr("y",p.y+dy).attr("text-anchor",anchor).attr("font-family","IBM Plex Sans Condensed, sans-serif").attr("font-weight",600).attr("font-size",15).attr("fill","#17140f")
+.text(p.c.name+"  "+icon(w)+" "+(typeof w.temp==="number"?w.temp+"°":""))})}
+function holidays(){if(!WORLD||!WORLD.holidays.length)return "";var by={},order=[];
+WORLD.holidays.forEach(function(h){if(!by[h.date]){by[h.date]=[];order.push(h.date)}by[h.date].push(h)});
+var today=new Date().toLocaleDateString("en-CA",{timeZone:"Europe/Berlin"});
+return '<h2 class="sec">Who\'s off?</h2>'+order.slice(0,8).map(function(dt){var hs=by[dt],d=new Date(dt+"T12:00:00Z"),days=Math.round((Date.parse(dt)-Date.parse(today))/864e5);
+var cities=hs.map(function(h){return h.city}).join(", "),name=hs[0].name;
+var when=days===0?"today":days===1?"tomorrow":"in "+days+" days";
+return '<div class="hol'+(days===0?" today":"")+'"><div class="d">'+d.getUTCDate()+'<small>'+d.toLocaleDateString("en-GB",{month:"short",timeZone:"UTC"})+'</small></div><div><div class="n">'+esc(name)+'</div><span class="k" style="text-transform:none;letter-spacing:0">'+esc(cities)+' · '+when+(hs.length===4?" · everyone's off, nobody gets pinged":hs.length===1?" · the rest of us cover for them":"")+'</span></div></div>'}).join("")}
+function ramen(){var d=new Date(),wd=d.toLocaleDateString("en-GB",{weekday:"short",timeZone:"Europe/Madrid"}),hm=d.toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Madrid"});
+var weekend=wd==="Sat"||wd==="Sun",line=weekend?"It's the weekend. The ramen will still be there on Monday.":hm<"13:30"?"Lunch at 13:30? Book before the sales team does.":hm<"16:00"?"Late lunch is still lunch. Probably.":"Too late for lunch. Book tomorrow and feel organised.";
+return '<a class="ramen" href="https://www.google.com/maps/reserve/dine?c=IiBsFaL5FFk&hl=es" target="_blank" rel="noopener noreferrer"><span>🍜 Barcelona lunch desk</span><b>Table for two at Ramen BCN?</b><span>'+esc(line)+' Book on Google →</span></a>'}
 function route(){var h=location.hash.slice(1);return TABS.some(function(t){return t[0]===h})?h:"front"}
 function renderTabs(){var cur=route(),o=ORDER[st.role]||ORDER.all;document.getElementById("tabs").innerHTML=o.map(function(id){var t=TABS.filter(function(x){return x[0]===id})[0];
 return '<a href="#'+id+'"'+(id===cur?' aria-current="page"':'')+'>'+esc(t[1])+'</a>'}).join("")}
 function render(){renderTabs();var r=route(),h;
 if(r==="front")h=front();else if(r==="publishers")h=subs(REG,st.region,"reg")+block(st.region);else if(r==="tech")h=subs(TECHSUB,st.tsub,"tsub")+block("tech",st.tsub);
 else if(r==="radar")h=radar();else if(r==="podcasts")h=podcasts();else h=block(r);
-document.getElementById("main").innerHTML=h;}
+document.getElementById("main").innerHTML=h;if(r==="front")drawMap();}
 document.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
 if(b.dataset.w){st.who=b.dataset.w;put("sn.who",st.who);document.querySelectorAll("#who button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});render()}
 else if(b.dataset.reg){st.region=b.dataset.reg;render()}else if(b.dataset.tsub){st.tsub=b.dataset.tsub;render()}});
@@ -270,7 +321,7 @@ document.querySelectorAll("#who button").forEach(function(x){x.setAttribute("ari
 window.addEventListener("hashchange",function(){render();window.scrollTo(0,0)});
 function j(n){return fetch("data/"+n+".json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(){return null})}
 render();
-Promise.all(BLOCKS.map(j).concat([j("readings"),j("radar"),j("podcasts"),j("meta")])).then(function(a){
+Promise.all(BLOCKS.map(j).concat([j("readings"),j("radar"),j("podcasts"),j("meta"),j("world")])).then(function(a){WORLD=a[BLOCKS.length+4];
 BLOCKS.forEach(function(b,i){if(a[i])D[b]=a[i]});R=a[BLOCKS.length]||{models:{}};RAD=a[BLOCKS.length+1];POD=a[BLOCKS.length+2];META=a[BLOCKS.length+3];
 var g=(META&&META.generated)||(D.competition&&D.competition.generated);
 if(g){var d=new Date(g);document.getElementById("dateline").textContent=d.toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"Europe/Berlin"});
@@ -279,7 +330,15 @@ var fails=[];BLOCKS.forEach(function(b){if(D[b])fails=fails.concat(D[b].sources_
 var n=META&&META.sources?META.sources:"";
 document.getElementById("foot").innerHTML='<p><strong style="color:var(--ink);font-family:var(--display);font-size:18px">SDK News</strong> · refreshed every morning before 7:00 Berlin from '+(n?esc(n)+" public sources":"public sources")+'. Headlines link to the original publishers; nothing is copied. Readings are written by Claude and by Gemini separately and can be wrong: check the source.'+
 (fails.length?' · Sources that failed today: '+esc(Array.from(new Set(fails)).join(", "))+'.':'')+' · <a href="feed.xml" style="text-decoration:underline">RSS</a></p>';
-render();});
+render();liveWeather();});
+function liveWeather(){if(!WORLD)return;var cs=WORLD.cities;
+fetch("https://api.open-meteo.com/v1/forecast?latitude="+cs.map(function(c){return c.lat}).join(",")+"&longitude="+cs.map(function(c){return c.lon}).join(",")+"&current=temperature_2m,apparent_temperature,weather_code,is_day&timezone=auto")
+.then(function(r){return r.json()}).then(function(a){a=Array.isArray(a)?a:[a];a.forEach(function(x,i){var c=cs[i];if(!c||!x.current)return;
+LIVE[c.id]={temp:Math.round(x.current.temperature_2m),feels:Math.round(x.current.apparent_temperature),code:x.current.weather_code,is_day:x.current.is_day,days:(c.weather||{}).days}});if(route()==="front")render()}).catch(function(){})}
+function loadMap(){var s1=document.createElement("script");s1.src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js";
+s1.onload=function(){var s2=document.createElement("script");s2.src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js";
+s2.onload=function(){fetch("https://cdn.jsdelivr.net/npm/world-atlas@2/land-110m.json").then(function(r){return r.json()}).then(function(t){window.LAND=topojson.feature(t,t.objects.land);drawMap()}).catch(function(){})};document.head.appendChild(s2)};document.head.appendChild(s1)}
+loadMap();
 })();
 </script>
 </body>

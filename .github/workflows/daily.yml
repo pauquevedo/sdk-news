@@ -36,6 +36,9 @@ jobs:
       - name: Podcasts
         if: steps.check.outputs.skip != '1'
         run: python -m build.podcasts || echo "podcasts skipped"
+      - name: Weather and holidays
+        if: steps.check.outputs.skip != '1'
+        run: python -m build.world || echo "world skipped"
       - name: Claude and Gemini readings (a failure never stops the edition)
         if: steps.check.outputs.skip != '1'
         env:
