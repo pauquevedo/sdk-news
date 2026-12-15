@@ -64,7 +64,7 @@ def facts(block):
 def call_claude(prompt, key):
     r = requests.post("https://api.anthropic.com/v1/messages", timeout=120,
                       headers={"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
-                      json={"model": CLAUDE_MODEL, "max_tokens": 4000, "messages": [{"role": "user", "content": prompt}]})
+                      json={"model": CLAUDE_MODEL, "max_tokens": 12000, "messages": [{"role": "user", "content": prompt}]})
     r.raise_for_status()
     j = r.json()
     return "".join(b.get("text", "") for b in j.get("content", []) if b.get("type") == "text"), j.get("usage", {})
@@ -122,6 +122,14 @@ def run_model(name, fn, key, inputs):
             continue
         usage.append(u)
         raw, nums = parse(text), allowed(f)
+        missing = [b for b in f if not isinstance(raw.get(b), dict)]
+        for b in missing:  # cut or unparsable answer: ask again for that block alone
+            try:
+                t2, u2 = fn(PROMPT.format(angle=ANGLE[name]) + json.dumps({b: f[b]}, ensure_ascii=False), key)
+                usage.append(u2)
+                raw.update(parse(t2))
+            except Exception as e:
+                print(f"{name}: retry for {b} failed ({type(e).__name__})")
         for b in blocks:
             r = raw.get(b) or {}
             if not isinstance(r, dict):

@@ -63,7 +63,7 @@ select{font:500 13px var(--sans);background:var(--card);border:1px solid var(--i
 <div class="sub"><span class="k" id="dateline">Loading today's edition…</span><span class="k">Mobile ad SDK · mediation · publishers · tech · demand</span><span class="k" id="edition"></span></div>
 </div>
 <div class="ctl">
-<span style="display:flex;gap:8px;align-items:center"><span class="k">All readings by</span><span class="seg" id="who"><button type="button" data-w="claude" aria-pressed="true">Claude</button><button type="button" data-w="gemini" aria-pressed="false">Gemini</button><button type="button" data-w="both" aria-pressed="false">Both</button></span></span>
+<span style="display:flex;gap:8px;align-items:center"><span class="k">All readings by</span><span class="seg" id="who"><button type="button" data-w="gemini" aria-pressed="true">Gemini</button><button type="button" data-w="claude" aria-pressed="false">Claude</button><button type="button" data-w="both" aria-pressed="false">Both</button></span></span>
 
 </div>
 <nav class="tabs" id="tabs" aria-label="Sections"></nav>
@@ -202,7 +202,7 @@ var REG=[["pub-us","US"],["pub-emea","EMEA"],["pub-apac","APAC"],["pub-china","C
 var BLOCKS=["competition","mediation","dsps","android","ios","tech","pub-us","pub-emea","pub-apac","pub-china"];
 var LABEL={competition:"Competition",mediation:"Mediation",dsps:"DSPs & networks",android:"Android",ios:"iOS",tech:"Tech","pub-us":"Publishers · US","pub-emea":"Publishers · EMEA","pub-apac":"Publishers · APAC","pub-china":"Publishers · China",radar:"Radar"};
 var D={},R={models:{}},RAD=null,POD=null,META=null;
-var st={who:get("sn.who","claude"),region:"pub-us"};
+var st={who:get("sn.who2","gemini"),region:"pub-us"};
 function get(k,d){try{return localStorage.getItem(k)||d}catch(e){return d}}
 function put(k,v){try{localStorage.setItem(k,v)}catch(e){}}
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]})}
@@ -221,19 +221,19 @@ function fresh(m){return m&&(Date.now()-Date.parse(m.written))/36e5<40}
 function model(){return M(st.who)}
 function whoName(w){w=w||st.who;return w==="claude"?"Claude":w==="gemini"?"Gemini":"Both"}
 function mode(key){return OV[key]||st.who}
-function toggle(key){var m=mode(key);return '<span class="mt" role="group" aria-label="Choose model">'+["claude","gemini","both"].map(function(w){return '<button type="button" data-k="'+esc(key)+'" data-v="'+w+'" aria-pressed="'+(m===w)+'">'+whoName(w)+'</button>'}).join("")+'</span>'}
+function toggle(key){var m=mode(key);return '<span class="mt" role="group" aria-label="Choose model">'+["gemini","claude","both"].map(function(w){return '<button type="button" data-k="'+esc(key)+'" data-v="'+w+'" aria-pressed="'+(m===w)+'">'+whoName(w)+'</button>'}).join("")+'</span>'}
 function stamp(m){return esc(m.model)+' · written '+new Date(m.written).toLocaleString("en-GB",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"Europe/Berlin"})}
 function readOne(w,b){var m=M(w),r=m&&m.blocks[b];if(!r||!r.lead)return null;
 return {p:'<p>'+esc(r.lead)+'</p>'+(r.watch?'<div class="watch"><span class="k">Watch</span> '+esc(r.watch)+'</div>':''),foot:stamp(m)}}
 function readBlock(b,label){var key="r:"+b,m=mode(key),body,foot="";
 if(m==="both"){var c=readOne("claude",b),g=readOne("gemini",b);
-body='<div class="both"><div><span class="who">Claude</span>'+(c?c.p:'<p>No reading today.</p>')+'</div><div><span class="who">Gemini</span>'+(g?g.p:'<p>No reading today.</p>')+'</div></div>';foot="Written separately, without seeing each other";}
+body='<div class="both"><div><span class="who">Gemini</span>'+(g?g.p:'<p>No reading today.</p>')+'</div><div><span class="who">Claude</span>'+(c?c.p:'<p>No reading today.</p>')+'</div></div>';foot="Written separately, without seeing each other";}
 else{var x=readOne(m,b);if(x){body=x.p;foot=x.foot+" · without seeing the other model"}else body='<p style="color:var(--ink3);font-size:16px">No '+whoName(m)+' reading for this section today.</p>'}
 return '<div class="reading"><div class="rh"><span class="k"><b>'+(label||"Reading")+'</b></span>'+toggle(key)+'</div>'+body+(foot?'<div class="foot k" style="text-transform:none;letter-spacing:0">'+foot+'</div>':'')+'</div>'}
 function why(b,id){var key="w:"+b+":"+id,m=mode(key);
 var get=function(w){var x=M(w);return x&&x.blocks[b]&&x.blocks[b].why&&x.blocks[b].why[id]};
 var c=get("claude"),g=get("gemini");if(!c&&!g)return "";
-var body;if(m==="both")body='<div class="both"><div><span class="who">Claude</span> '+(c?esc(c):"–")+'</div><div><span class="who">Gemini</span> '+(g?esc(g):"–")+'</div></div>';
+var body;if(m==="both")body='<div class="both"><div><span class="who">Gemini</span> '+(g?esc(g):"–")+'</div><div><span class="who">Claude</span> '+(c?esc(c):"–")+'</div></div>';
 else{var t=m==="claude"?c:g;body=t?esc(t):'<span style="color:var(--ink3)">No '+whoName(m)+' note.</span>'}
 return '<div class="why"><span class="k"><b>Why it matters</b></span>'+toggle(key)+'<div style="margin-top:4px">'+body+'</div></div>'}
 function feed(items,b){if(!items.length)return '<p class="k">Nothing else in the last days.</p>';var g={},order=[];
@@ -256,7 +256,7 @@ if(picks.length){var b0=picks[0],a=D[b0].highlights[0];
 h+='<div class="lead"><div>'+photo(a)+'</div><div><span class="k"><b>'+esc(LABEL[b0])+'</b></span>'+title(a)+meta(a)+why(b0,a.id)+'</div></div>'}
 picks.slice(1).forEach(function(b){var it=D[b].highlights[0];h+='<div class="fstory">'+photo(it,LABEL[b])+'<div><span class="k"><b>'+esc(LABEL[b])+'</b></span>'+title(it)+meta(it)+why(b,it.id)+'</div></div>'});
 h+='</div><aside>'+ramen().replace('class="ramen"','class="ramen" style="margin:0 0 6px"')+holidays().replace('<h2 class="sec">','<h2 class="sec" style="margin-top:18px">');
-var m=st.who==="both"?M("claude"):model();if(m&&fresh(m)){var w=BLOCKS.concat(["radar"]).filter(function(b){return m.blocks[b]&&m.blocks[b].watch});
+var m=st.who==="both"?(M("gemini")||M("claude")):model();if(m&&fresh(m)){var w=BLOCKS.concat(["radar"]).filter(function(b){return m.blocks[b]&&m.blocks[b].watch});
 if(w.length)h+='<h2 class="sec" style="margin-top:0;border-top:0;padding-top:0">What to watch</h2><ul class="watchlist">'+w.map(function(b){return '<li><span class="k">'+esc(LABEL[b])+'</span><br>'+esc(m.blocks[b].watch)+'</li>'}).join("")+'</ul>'}
 if(RAD&&RAD.news.length)h+='<h2 class="sec">New SDK versions</h2>'+RAD.news.slice(0,8).map(verRow).join("")+'<p style="margin-top:8px"><a class="k" href="#radar"><b>Full radar →</b></a></p>';
 if(POD&&POD.episodes.length)h+='<h2 class="sec">On air</h2>'+POD.episodes.slice(0,3).map(epRow).join("")+'<p style="margin-top:8px"><a class="k" href="#podcasts"><b>All episodes →</b></a></p>';
@@ -266,9 +266,9 @@ return '<section class="day"><h3><a href="#'+(b.indexOf("pub-")===0?"publishers"
 return h}
 function readFront(){var key="r:front",m=mode(key);
 var lead=function(w){var x=M(w);if(!x)return null;return ["competition","mediation","pub-us","android"].map(function(b){return x.blocks[b]&&x.blocks[b].lead}).filter(Boolean).slice(0,2).join(" ")};
-var body;if(m==="both"){body='<div class="both"><div><span class="who">Claude</span><p>'+esc(lead("claude")||"No reading today.")+'</p></div><div><span class="who">Gemini</span><p>'+esc(lead("gemini")||"No reading today.")+'</p></div></div>'}
+var body;if(m==="both"){body='<div class="both"><div><span class="who">Gemini</span><p>'+esc(lead("gemini")||"No reading today.")+'</p></div><div><span class="who">Claude</span><p>'+esc(lead("claude")||"No reading today.")+'</p></div></div>'}
 else{var t=lead(m);body='<p>'+esc(t||("No "+whoName(m)+" reading today."))+'</p>'}
-return '<div class="reading"><div class="rh"><span class="k"><b>Today in a minute</b></span>'+toggle(key)+'</div>'+body+'<div class="foot k" style="text-transform:none;letter-spacing:0">Written separately by Claude and Gemini · more in each section</div></div>'}
+return '<div class="reading"><div class="rh"><span class="k"><b>Today in a minute</b></span>'+toggle(key)+'</div>'+body+'<div class="foot k" style="text-transform:none;letter-spacing:0">Written separately by Gemini and Claude · more in each section</div></div>'}
 function epRow(e){return '<div class="ep">'+(e.image?'<img src="'+esc(e.image)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility=\'hidden\'">':'<span class="ni"></span>')+
 '<div><span class="k">'+esc(e.show)+' · '+ago(e.published)+(e.duration?' · '+esc(fmtDur(e.duration)):'')+'</span><a class="hl" href="'+esc(safeUrl(e.link||e.audio))+'" target="_blank" rel="noopener noreferrer">'+esc(e.title)+'</a>'+
 '<audio controls preload="none" src="'+esc(safeUrl(e.audio))+'"></audio></div></div>'}
@@ -328,7 +328,7 @@ else if(r==="radar")h=radar();else if(r==="podcasts")h=podcasts();else h=block(r
 document.getElementById("main").innerHTML=h;if(r==="front")drawMap();}
 document.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
 if(b.dataset.k){OV[b.dataset.k]=b.dataset.v;var y=window.scrollY;render();window.scrollTo(0,y);return}
-if(b.dataset.w){st.who=b.dataset.w;OV={};put("sn.who",st.who);document.querySelectorAll("#who button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});render()}
+if(b.dataset.w){st.who=b.dataset.w;OV={};put("sn.who2",st.who);document.querySelectorAll("#who button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});render()}
 else if(b.dataset.reg){st.region=b.dataset.reg;render()}});
 document.querySelectorAll("#who button").forEach(function(x){x.setAttribute("aria-pressed",x.dataset.w===st.who)});
 window.addEventListener("hashchange",function(){render();window.scrollTo(0,0)});
