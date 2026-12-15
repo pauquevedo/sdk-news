@@ -1,0 +1,39 @@
+{
+ "edition": "2026-12-15",
+ "generated": "2026-12-15T22:35:19Z",
+ "sources": 150,
+ "blocks": {
+  "competition": {
+   "highlights": 5,
+   "feed": 9
+  },
+  "mediation": {
+   "highlights": 4,
+   "feed": 0
+  },
+  "pub-us": {
+   "highlights": 5,
+   "feed": 60
+  },
+  "pub-emea": {
+   "highlights": 5,
+   "feed": 29
+  },
+  "pub-apac": {
+   "highlights": 5,
+   "feed": 21
+  },
+  "pub-china": {
+   "highlights": 5,
+   "feed": 26
+  },
+  "tech": {
+   "highlights": 5,
+   "feed": 60
+  },
+  "dsps": {
+   "highlights": 5,
+   "feed": 41
+  }
+ }
+}

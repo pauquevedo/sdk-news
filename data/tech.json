@@ -1,0 +1,663 @@
+{
+ "id": "tech",
+ "title": "Tech",
+ "generated": "2026-12-15T22:31:09Z",
+ "highlights": [
+  {
+   "id": "58587c71e361",
+   "title": "Get ready with the latest beta releases",
+   "url": "https://developer.apple.com/news/get-ready-with-latest-beta-27-4",
+   "source": "Apple Developer",
+   "published": "2026-12-15T18:00:13Z",
+   "image": "https://developer.apple.com/news/images/og/apple-developer-og.png",
+   "also": [],
+   "sub": "iOS"
+  },
+  {
+   "id": "ad43009943d6",
+   "title": "How Kotlin developers are using AI today",
+   "url": "https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/",
+   "source": "Kotlin Blog",
+   "published": "2026-12-15T17:57:42Z",
+   "image": "https://blog.jetbrains.com/wp-content/uploads/2026/12/KT-social-BlogSocialShare-1280x720-1-6.png",
+   "also": [],
+   "sub": "Android"
+  },
+  {
+   "id": "f12751545a33",
+   "title": "Introducing the Refreshed AndroidX Biometric Libraries: Built for Jetpack Compose and Modern Android",
+   "url": "https://developer.android.com/blog/posts/androidx-biometric-libraries-jetpack-compose-android",
+   "source": "Android Developers",
+   "published": "2026-12-15T00:00:00Z",
+   "image": "https://developer.android.com/static/blog/assets/ABL_170_Refreshed_Android_X_Biometric_Libraries_Blog_DESIGN_Header_and_metadataai_17a76cfc68_ZGiPW9.webp",
+   "also": [],
+   "sub": "Android"
+  },
+  {
+   "id": "46facce21347",
+   "title": "Android Studio Stingray 1 RC 1 now available",
+   "url": "https://androidstudio.googleblog.com/2026/12/android-studio-stingray-1-rc-1-now.html",
+   "source": "Android Studio",
+   "published": "2026-12-15T15:08:19Z",
+   "image": "https://4.bp.blogspot.com/-mCmVQQTHNyY/WvXzt24fYAI/AAAAAAAAJIc/HPOvJli3pV4gemKxdMsHbzQ4x8x7TXriwCLcBGAs/s1600/studio-icon-canary-home_2x.png",
+   "also": [],
+   "sub": "Android"
+  },
+  {
+   "id": "bcf58f804234",
+   "title": "What Gradle 9.x Did for the Kotlin DSL",
+   "url": "https://blog.gradle.org/what-gradle-9x-did-for-the-kotlin-dsl",
+   "source": "Gradle",
+   "published": "2026-12-15T05:00:00Z",
+   "image": "https://blog.gradle.org/images/2026/kotlin-dsl-9x/performance-tests.png",
+   "also": [],
+   "sub": "Android"
+  }
+ ],
+ "feed": [
+  {
+   "id": "ef0347333c7b",
+   "title": "iOS 27.3 gives Apple Notes a powerful new advantage",
+   "url": "https://9to5mac.com/2026/12/15/apple-notes-adds-a-powerful-new-advantage-in-ios-27-3/",
+   "source": "9to5Mac",
+   "published": "2026-12-15T20:52:43Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/notes-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
+   "also": [],
+   "sub": "iOS"
+  },
+  {
+   "id": "8663c1c3f326",
+   "title": "A deep-dive into exactly-once ingestion in Kafka ClickPipes",
+   "url": "https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes",
+   "source": "ClickHouse",
+   "published": "2026-12-15T20:16:52Z",
+   "image": "https://clickhouse.com/_next/image?url=%2Fuploads%2Fkafka_exactly_once_dec2026_banner_34124b65c8.png&w=1200&h=630&q=75",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "07382acda488",
+   "title": "Everything new in iOS 27.4 beta 1 so far",
+   "url": "https://9to5mac.com/2026/12/15/everything-new-in-ios-27-4-beta-1-so-far/",
+   "source": "9to5Mac",
+   "published": "2026-12-15T20:16:31Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-hero-02.jpg?quality=82&strip=all&w=1600",
+   "also": [],
+   "sub": "iOS"
+  },
+  {
+   "id": "8ea303fd2d60",
+   "title": "Apple testing new AI search experience for Apple Music and App Store",
+   "url": "https://9to5mac.com/2026/12/15/apple-testing-new-ai-search-experience-for-apple-music-and-app-store/",
+   "source": "9to5Mac",
+   "published": "2026-12-15T20:14:07Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ios-27-4-ask-music-app-store-ai.jpg?quality=82&strip=all&w=1600",
+   "also": [],
+   "sub": "iOS"
+  },
+  {
+   "id": "9aa71203f4ab",
+   "title": "GitHub cooks up Noodles, a shared workspace for developers and their coding agents",
+   "url": "https://thenewstack.io/github-noodles-coding-agents/",
+   "source": "The New Stack",
+   "published": "2026-12-15T19:30:23Z",
+   "image": "https://cdn.thenewstack.io/media/2026/12/c1db49b1-oleg-ivanov-w58xev2ji5u-unsplash-1-1024x683.jpg",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "87e40fc47eca",
+   "title": "iOS 27.4 expands Siri AI voice customization to more users",
+   "url": "https://9to5mac.com/2026/12/15/ios-27-4-expands-siri-ai-voice-customization-to-more-users/",
+   "source": "9to5Mac",
+   "published": "2026-12-15T19:15:30Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/siri-27-dark.jpg?quality=82&strip=all&w=1600",
+   "also": [],
+   "sub": "iOS"
+  },
+  {
+   "id": "9e8fd799684b",
+   "title": "iOS 27.4 adds new Image Search feature to Safari",
+   "url": "https://9to5mac.com/2026/12/15/ios-27-4-adds-new-image-search-feature-to-safari/",
+   "source": "9to5Mac",
+   "published": "2026-12-15T19:00:46Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/image-search.webp?w=1600",
+   "also": [],
+   "sub": "iOS"
+  },
+  {
+   "id": "ec80b9f31509",
+   "title": "Horizontal autoscaling in ClickHouse Cloud: follow demand in fewer steps",
+   "url": "https://clickhouse.com/blog/horizontal-autoscaling-in-clickhouse-cloud",
+   "source": "ClickHouse",
+   "published": "2026-12-15T18:59:43Z",
+   "image": "https://clickhouse.com/_next/image?url=%2Fuploads%2Fhorizontal_autoscaling_banner_option_3_replica_field_efcb010183.png&w=1200&h=630&q=75",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "cfbeae0777e8",
+   "title": "Apple releases beta 1 for iPadOS 27.4, watchOS 27.4, more",
+   "url": "https://9to5mac.com/2026/12/15/apple-releases-beta-1-for-ipados-27-4-watchos-27-4-more/",
+   "source": "9to5Mac",
+   "published": "2026-12-15T18:10:42Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iPadOS-27.4-b1.jpg?quality=82&strip=all&w=1600",
+   "also": [],
+   "sub": "iOS"
+  },
+  {
+   "id": "92464842918b",
+   "title": "Apple releases macOS 27.4 beta 1 for developers, here’s what to expect",
+   "url": "https://9to5mac.com/2026/12/15/apple-releases-macos-27-4-beta-1-for-developers-heres-what-to-expect/",
+   "source": "9to5Mac",
+   "published": "2026-12-15T18:07:20Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/macOS-27.4-b1.jpg?quality=82&strip=all&w=1600",
+   "also": [],
+   "sub": "iOS"
+  },
+  {
+   "id": "9bb60f5aeb45",
+   "title": "Apple releases first iOS 27.4 developer beta for iPhone",
+   "url": "https://9to5mac.com/2026/12/15/apple-releases-ios-27-4-beta-1-for-iphone/",
+   "source": "9to5Mac",
+   "published": "2026-12-15T18:06:28Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-b1.jpg?quality=82&strip=all&w=1600",
+   "also": [],
+   "sub": "iOS"
+  },
+  {
+   "id": "c97cc05af389",
+   "title": "Isolating, observing and controlling AI agents",
+   "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+   "source": "Netflix Tech Blog",
+   "published": "2026-12-15T18:05:53Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*Ch6SRq7YTRXlLZ0Jt3sVuw.png",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "e268832381e2",
+   "title": "iOS 27.4 beta (24D5036h)",
+   "url": "https://developer.apple.com/news/releases/release-20261215f/",
+   "source": "Apple Developer",
+   "published": "2026-12-15T18:00:00Z",
+   "image": "https://developer.apple.com/news/images/og/apple-developer-og.png",
+   "also": [],
+   "sub": "iOS"
+  },
+  {
+   "id": "91ab97544927",
+   "title": "iPadOS 27.4 beta (24D5036h)",
+   "url": "https://developer.apple.com/news/releases/release-20261215e/",
+   "source": "Apple Developer",
+   "published": "2026-12-15T18:00:00Z",
+   "image": "https://developer.apple.com/news/images/og/apple-developer-og.png",
+   "also": [],
+   "sub": "iOS"
+  },
+  {
+   "id": "2ba1cef37ae9",
+   "title": "macOS 27.4 beta (26D5036g)",
+   "url": "https://developer.apple.com/news/releases/release-20261215d/",
+   "source": "Apple Developer",
+   "published": "2026-12-15T18:00:00Z",
+   "image": "https://developer.apple.com/news/images/og/apple-developer-og.png",
+   "also": [],
+   "sub": "iOS"
+  },
+  {
+   "id": "22ac1334f5c6",
+   "title": "tvOS 27.4 beta (24K5531f)",
+   "url": "https://developer.apple.com/news/releases/release-20261215c/",
+   "source": "Apple Developer",
+   "published": "2026-12-15T18:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": "iOS"
+  },
+  {
+   "id": "62d640cb61ce",
+   "title": "visionOS 27.4 beta (24N5531g)",
+   "url": "https://developer.apple.com/news/releases/release-20261215b/",
+   "source": "Apple Developer",
+   "published": "2026-12-15T18:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": "iOS"
+  },
+  {
+   "id": "2d69f0fcc1f5",
+   "title": "watchOS 27.4 beta (24S5531e)",
+   "url": "https://developer.apple.com/news/releases/release-20261215a/",
+   "source": "Apple Developer",
+   "published": "2026-12-15T18:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": "iOS"
+  },
+  {
+   "id": "606214877fb0",
+   "title": "Apple Home gets upgraded in two ways with iOS 27.3",
+   "url": "https://9to5mac.com/2026/12/15/apple-home-gets-upgraded-in-two-ways-with-ios-27-3/",
+   "source": "9to5Mac",
+   "published": "2026-12-15T17:59:48Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/home-ios-27-app-icon.jpg?quality=82&strip=all&w=1600",
+   "also": [],
+   "sub": "iOS"
+  },
+  {
+   "id": "253a779797d8",
+   "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
+   "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
+   "source": "Google Cloud",
+   "published": "2026-12-15T17:00:00Z",
+   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/hero_2436x1200.max-600x600.jpg",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "32bce600cc28",
+   "title": "Introducing source-based NAT rules: Deterministic egress on one managed gateway",
+   "url": "https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules/",
+   "source": "Google Cloud",
+   "published": "2026-12-15T17:00:00Z",
+   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/Cloud_NAT__Public__Private_Hybrid_Architecture.jpg",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "e3ad005bd3b1",
+   "title": "Apple Music’s latest feature in iOS 27.3 requires newer iPhone model",
+   "url": "https://9to5mac.com/2026/12/15/apple-musics-latest-feature-in-ios-27-3-requires-newer-iphone-model/",
+   "source": "9to5Mac",
+   "published": "2026-12-15T16:02:24Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/selfie-sing-apple-music-ios-27-3.jpg?quality=82&strip=all&w=1600",
+   "also": [],
+   "sub": "iOS"
+  },
+  {
+   "id": "252a60aad160",
+   "title": "Batman Arkham Shadow’s developer is back and better than ever, and Lumines Arise for Meta Quest is just the start",
+   "url": "https://9to5google.com/2026/12/15/lumines-arise-has-absolutely-entranced-me-on-quest-and-its-just-the-beginning-for-camouflaj/",
+   "source": "9to5Google",
+   "published": "2026-12-15T15:34:16Z",
+   "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Lumines-Arise-Quest3-screenshot-02.jpg?quality=82&strip=all&w=1600",
+   "also": [],
+   "sub": "Android"
+  },
+  {
+   "id": "189d7ab0ef29",
+   "title": "200X lower write delays: Why tiket.com replaced Postgres with ScyllaDB",
+   "url": "https://thenewstack.io/tiket-postgres-scylladb-migration/",
+   "source": "The New Stack",
+   "published": "2026-12-15T14:30:00Z",
+   "image": "https://cdn.thenewstack.io/media/2026/12/edbc2731-dmitrii-shirnin-eb0zhhenecq-unsplash-1024x683.jpg",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "992fa8de88d5",
+   "title": "“It’s never just SAP”: what SAP’s own executives really think about AI agent context",
+   "url": "https://thenewstack.io/sap-agents-business-context/",
+   "source": "The New Stack",
+   "published": "2026-12-15T13:00:00Z",
+   "image": "https://cdn.thenewstack.io/media/2026/12/9b1df2e6-img_5739-1024x768.jpg",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "6adcc472f4f9",
+   "title": "Self-service AWS PrivateLink for ClickHouse Managed Postgres",
+   "url": "https://clickhouse.com/blog/self-service-aws-privatelink-for-clickhouse-managed-postgres",
+   "source": "ClickHouse",
+   "published": "2026-12-15T12:46:21Z",
+   "image": "",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "f666bd668e87",
+   "title": "Google’s Gemini agent could win because it’s already everywhere",
+   "url": "https://9to5google.com/2026/12/15/googles-gemini-agent-will-win-because-its-already-everywhere/",
+   "source": "9to5Google",
+   "published": "2026-12-15T12:00:00Z",
+   "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/02/galaxy-s26-gemini-agent-3.jpg?quality=82&strip=all&w=1600",
+   "also": [],
+   "sub": "Android"
+  },
+  {
+   "id": "de4bce3d3d88",
+   "title": "AWS Previews Aurora PostgreSQL Integration with S3 Tables",
+   "url": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "published": "2026-12-15T10:00:00Z",
+   "image": "https://res.infoq.com/news/2026/12/postgresql-s3-tables-integration/en/headerimage/cloudflare-writeguard-1797283451857.jpeg",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "928eb162cb54",
+   "title": "Article: Building a Mobile Testing Automation Framework with Maestro and MCP",
+   "url": "https://www.infoq.com/articles/building-mobile-test-automation-maestro/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Mobile",
+   "source": "InfoQ",
+   "published": "2026-12-15T09:00:00Z",
+   "image": "https://res.infoq.com/articles/building-mobile-test-automation-maestro/en/headerimage/header-1796904593243.jpg",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "d4b113ce4c46",
+   "title": "Compose Previews, Crashlytics signals, profiling, and 40+ skills — what's new in Android CLI and skills",
+   "url": "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling",
+   "source": "Android Developers",
+   "published": "2026-12-15T00:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": "Android"
+  },
+  {
+   "id": "1b3f44df559a",
+   "title": "Catching Jetpack Compose performance gotchas with your AI coding agent",
+   "url": "https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent",
+   "source": "Android Developers",
+   "published": "2026-12-15T00:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": "Android"
+  },
+  {
+   "id": "a355cf02472f",
+   "title": "Inside the Unity Spark internal game jam: 5 winners, 5 very different games",
+   "url": "https://unity.com/blog/unity-spark-internal-game-jam-2026",
+   "source": "Unity",
+   "published": "2026-12-15T00:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": "Engines"
+  },
+  {
+   "id": "b27daa4114e9",
+   "title": "Ship AI features in your apps securely",
+   "url": "https://firebase.blog/posts/2026/12/secure-gemini-api-client-apps",
+   "source": "Firebase",
+   "published": "2026-12-15T00:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": "Engines"
+  },
+  {
+   "id": "0f57429d13c1",
+   "title": "App Store Connect Update",
+   "url": "https://developer.apple.com/news/releases/release-20261214i/",
+   "source": "Apple Developer",
+   "published": "2026-12-14T18:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": "iOS"
+  },
+  {
+   "id": "94a1b32e8c58",
+   "title": "Xcode 27.3 (27C47)",
+   "url": "https://developer.apple.com/news/releases/release-20261214h/",
+   "source": "Apple Developer",
+   "published": "2026-12-14T18:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": "iOS"
+  },
+  {
+   "id": "d81ab0d2c150",
+   "title": "iOS 27.3 (24C69)",
+   "url": "https://developer.apple.com/news/releases/release-20261214g/",
+   "source": "Apple Developer",
+   "published": "2026-12-14T18:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": "iOS"
+  },
+  {
+   "id": "57633c9a2cdf",
+   "title": "iPadOS 27.3 (24C69)",
+   "url": "https://developer.apple.com/news/releases/release-20261214f/",
+   "source": "Apple Developer",
+   "published": "2026-12-14T18:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": "iOS"
+  },
+  {
+   "id": "4cb0e451a3b5",
+   "title": "DeepSeek’s cheapest AI model just beat GPT-6.2 Sol and Claude Opus 5.5 on a coding benchmark",
+   "url": "https://thenewstack.io/deepseek-flash-parallel-calls/",
+   "source": "The New Stack",
+   "published": "2026-12-14T17:51:19Z",
+   "image": "https://cdn.thenewstack.io/media/2026/12/f18f1693-adrian-newell-yo_ezwlsofo-unsplash-1-1024x576.jpg",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "2d32d06c7d6f",
+   "title": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
+   "url": "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "published": "2026-12-14T17:20:00Z",
+   "image": "https://res.infoq.com/news/2026/12/aws-tokenomics-agent/en/headerimage/generatedHeaderImage-1797261966031.jpg",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "a168e4567312",
+   "title": "Gemini agent will soon get Google Messages access as Gemini Live goes agentic",
+   "url": "https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/",
+   "source": "9to5Google",
+   "published": "2026-12-14T17:01:00Z",
+   "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Live-agentic-redesign.jpg?quality=82&strip=all&w=1600",
+   "also": [],
+   "sub": "Android"
+  },
+  {
+   "id": "a5a959135c7c",
+   "title": "Scale your subscriptions with Group Purchases",
+   "url": "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
+   "source": "Apple Developer",
+   "published": "2026-12-14T17:00:52Z",
+   "image": "https://devimages-cdn.apple.com/wwdc-services/articles/images/00B50746-8502-47F4-941A-E10281C4C519/1024.png",
+   "also": [],
+   "sub": "iOS"
+  },
+  {
+   "id": "31cf78071e7b",
+   "title": "Migrate your current users to a new app with App Replacement",
+   "url": "https://developer.apple.com/news/migrate-users-with-app-replacement",
+   "source": "Apple Developer",
+   "published": "2026-12-14T17:00:24Z",
+   "image": "",
+   "also": [],
+   "sub": "iOS"
+  },
+  {
+   "id": "84cbc312d5a7",
+   "title": "GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets",
+   "url": "https://cloud.google.com/blog/products/networking/gke-granular-nat/",
+   "source": "Google Cloud",
+   "published": "2026-12-14T17:00:00Z",
+   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_j5WJWgR.max-1000x1000.png",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "062e9b0c176e",
+   "title": "Kotlin Toolchain 0.15: Kotlin 2.5 and KAR Format Support",
+   "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/",
+   "source": "Kotlin Blog",
+   "published": "2026-12-14T16:18:54Z",
+   "image": "",
+   "also": [],
+   "sub": "Android"
+  },
+  {
+   "id": "3efe82a58f9e",
+   "title": "“Mainstream harnesses have grown heavy”: Microsoft open-sourced a Bash-only agent that outscores Claude Code and Codex",
+   "url": "https://thenewstack.io/microsoft-freehand-agent-harness/",
+   "source": "The New Stack",
+   "published": "2026-12-14T16:02:30Z",
+   "image": "https://cdn.thenewstack.io/media/2026/12/d0a377ca-landscape-illustration-1024x576.jpg",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "44396aac7844",
+   "title": "Java News Roundup: Yupiik BundleBee, ADK for Kotlin, Spring Tools, Azul Payara, JBang, Hibernate",
+   "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "published": "2026-12-14T16:00:00Z",
+   "image": "https://res.infoq.com/news/2026/12/java-news-roundup-dec07-2026/en/headerimage/java-news-roundup-1797263819884.jpeg",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "2677dd61f413",
+   "title": "How Webflow built a multi-agent system in Source",
+   "url": "https://thenewstack.io/webflow-multi-agent-system/",
+   "source": "The New Stack",
+   "published": "2026-12-14T15:00:00Z",
+   "image": "https://cdn.thenewstack.io/media/2026/12/1dfe79c9-allison-saeng-jkwhdrel5yo-unsplash-1024x717.jpg",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "35773cfd5938",
+   "title": "Netflix Previews ja, a Terminal Development Environment for Java Modules, Maven, and Gradle",
+   "url": "https://www.infoq.com/news/2026/12/netflix-ja-java-module-toolchain/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "published": "2026-12-14T14:42:00Z",
+   "image": "https://res.infoq.com/news/2026/12/netflix-ja-java-module-toolchain/en/headerimage/generatedHeaderImage-1796593732877.jpg",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "701780acd3cb",
+   "title": "Lyft Extends Production Load Testing to Payment Services with Fake Provider",
+   "url": "https://www.infoq.com/news/2026/12/lyft-fake-payment-provider/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "published": "2026-12-14T14:41:00Z",
+   "image": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "84f28a80a284",
+   "title": "How Pyl.Tech automated its project delivery governance with the Gemini agent",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/",
+   "source": "Google Cloud",
+   "published": "2026-12-14T14:00:00Z",
+   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/image1_dZUHvIA.max-1000x1000.png",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "0aa213d8fbc6",
+   "title": "Compose Multiplatform Turns 5: Stories From the Team and the Community",
+   "url": "https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-turns-5-stories-from-the-team-and-the-community/",
+   "source": "Kotlin Blog",
+   "published": "2026-12-14T13:10:58Z",
+   "image": "https://blog.jetbrains.com/wp-content/uploads/2026/12/Konstantin.jpeg",
+   "also": [],
+   "sub": "Android"
+  },
+  {
+   "id": "099b7914457c",
+   "title": "Microsoft 365 Outage Exposes Weaknesses in Cloud Resilience and Incident Response",
+   "url": "https://www.infoq.com/news/2026/12/microsoft-outage-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "published": "2026-12-14T12:00:00Z",
+   "image": "https://res.infoq.com/news/2026/12/microsoft-outage-resilience/en/headerimage/generatedHeaderImage-1796884622758.jpg",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "9cf10c074258",
+   "title": "Generate App Store Screenshots with RocketSim and HTML",
+   "url": "https://www.avanderlee.com/workflow/generate-app-store-screenshots-rocketsim-html-template/",
+   "source": "SwiftLee",
+   "published": "2026-12-14T11:50:00Z",
+   "image": "",
+   "also": [],
+   "sub": "iOS"
+  },
+  {
+   "id": "82bc112152e4",
+   "title": "Agentic Testing: How Coding Agents Prove UI Changes Work",
+   "url": "https://maestro.dev/blog/agentic-testing-mobile-ui",
+   "source": "Maestro",
+   "published": "2026-12-14T10:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": "QA"
+  },
+  {
+   "id": "2e11e979f699",
+   "title": "Article: Engineering Trust into AI-Led Modernization: Evidence-Based Analysis, Explicit Standards and Bounded Agent Loops",
+   "url": "https://www.infoq.com/articles/engineering-trust-ai-modernization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "published": "2026-12-14T09:30:00Z",
+   "image": "https://res.infoq.com/articles/engineering-trust-ai-modernization/en/headerimage/engineering-trust-ai-modernization-header-1796806798330.jpg",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "a9abe513e04a",
+   "title": "Kinference Adds Policy-Driven Inference Control to Kubernetes",
+   "url": "https://www.infoq.com/news/2026/12/kinference-kubernetes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "published": "2026-12-14T09:00:00Z",
+   "image": "https://res.infoq.com/news/2026/12/kinference-kubernetes/en/headerimage/generatedHeaderImage-1797018285624.jpg",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "1fb6862d6253",
+   "title": "ClickHouse raises $500 million Series E led by Goldman Sachs to unify the enterprise data stack for the agentic AI era",
+   "url": "https://clickhouse.com/blog/clickhouse-raises-500-million-series-e",
+   "source": "ClickHouse",
+   "published": "2026-12-14T00:45:00Z",
+   "image": "",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "fefab2520849",
+   "title": "Stefanie put her Italian-American family in a video game with Unity Spark",
+   "url": "https://unity.com/blog/stefanie-family-game-unity-spark",
+   "source": "Unity",
+   "published": "2026-12-14T00:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": "Engines"
+  },
+  {
+   "id": "ee80c8b267d0",
+   "title": "Go Contributions in the LLM Era",
+   "url": "https://go.dev/blog/llm-era",
+   "source": "Go blog",
+   "published": "2026-12-14T00:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": "Backend"
+  },
+  {
+   "id": "d6c9b77b9e35",
+   "title": "Android 18 Beta 1: What Changed and What You Need to Do",
+   "url": "https://proandroiddev.com/android-18-beta-1-what-changed-and-what-you-need-to-do-c9e58d7f73fe?source=rss----c72404660798---4",
+   "source": "ProAndroidDev",
+   "published": "2026-12-13T21:21:49Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*ZazSxA0ktyqRY2O0o0J3Iw.png",
+   "also": [],
+   "sub": "Android"
+  }
+ ],
+ "sources": 36,
+ "sources_failed": [
+  "Unreal Engine"
+ ]
+}

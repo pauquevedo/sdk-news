@@ -1,0 +1,590 @@
+{
+ "generated": "2026-12-15T22:30:51Z",
+ "news": [
+  {
+   "name": "Prebid Mobile",
+   "platform": "Android",
+   "version": "3.5.0",
+   "date": "2026-12-15",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://repo1.maven.org/maven2/org/prebid/prebid-mobile-sdk/",
+   "seen": "2026-12-15",
+   "when": "2026-12-15"
+  },
+  {
+   "name": "Google Mobile Ads",
+   "platform": "Android",
+   "version": "25.6.0",
+   "date": "2026-12-14",
+   "source": "Maven",
+   "mediation": true,
+   "link": "https://dl.google.com/android/maven2/com/google/android/gms/play-services-ads/",
+   "seen": "2026-12-14",
+   "when": "2026-12-14"
+  },
+  {
+   "name": "DT Exchange",
+   "platform": "Android",
+   "version": "8.5.2",
+   "date": "2026-12-14",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://repo1.maven.org/maven2/com/fyber/marketplace-sdk/",
+   "seen": "2026-12-14",
+   "when": "2026-12-14"
+  },
+  {
+   "name": "Google Mobile Ads",
+   "platform": "React Native",
+   "version": "17.6.0",
+   "date": "2026-12-12",
+   "source": "npm",
+   "link": "https://www.npmjs.com/package/react-native-google-mobile-ads",
+   "seen": "2026-12-12",
+   "when": "2026-12-12"
+  },
+  {
+   "name": "Pangle",
+   "platform": "Android",
+   "version": "8.5.0.3",
+   "date": "2026-12-11",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://artifact.bytedance.com/repository/pangle/com/pangle/global/pag-sdk/",
+   "seen": "2026-12-11",
+   "when": "2026-12-11"
+  },
+  {
+   "name": "TopOn",
+   "platform": "Android",
+   "version": "6.6.72.1",
+   "date": "2026-12-10",
+   "source": "Maven",
+   "mediation": true,
+   "link": "https://jfrog.anythinktech.com/artifactory/overseas_sdk/com/anythink/sdk/core-tpn/",
+   "seen": "2026-12-10",
+   "when": "2026-12-10"
+  },
+  {
+   "name": "BIGO Ads",
+   "platform": "Android",
+   "version": "6.3.0",
+   "date": "2026-12-09",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://repo1.maven.org/maven2/com/bigossp/bigo-ads/",
+   "seen": "2026-12-09",
+   "when": "2026-12-09"
+  },
+  {
+   "name": "Google Mobile Ads",
+   "platform": "Flutter",
+   "version": "9.3.0",
+   "date": "2026-12-09",
+   "source": "pub",
+   "link": "https://pub.dev/packages/google_mobile_ads/changelog",
+   "seen": "2026-12-09",
+   "when": "2026-12-09"
+  }
+ ],
+ "rows": [
+  {
+   "name": "AppLovin MAX",
+   "platform": "Android",
+   "version": "13.7.1",
+   "date": "2026-11-27",
+   "source": "Maven",
+   "mediation": true,
+   "link": "https://repo1.maven.org/maven2/com/applovin/applovin-sdk/",
+   "seen": "2026-11-27",
+   "when": "2026-11-27"
+  },
+  {
+   "name": "Unity LevelPlay",
+   "platform": "Android",
+   "version": "9.8.0",
+   "date": "2026-11-11",
+   "source": "Maven",
+   "mediation": true,
+   "link": "https://repo1.maven.org/maven2/com/unity3d/ads-mediation/mediation-sdk/",
+   "seen": "2026-11-11",
+   "when": "2026-11-11"
+  },
+  {
+   "name": "Google Mobile Ads",
+   "platform": "Android",
+   "version": "25.6.0",
+   "date": "2026-12-14",
+   "source": "Maven",
+   "mediation": true,
+   "link": "https://dl.google.com/android/maven2/com/google/android/gms/play-services-ads/",
+   "seen": "2026-12-14",
+   "when": "2026-12-14"
+  },
+  {
+   "name": "TopOn",
+   "platform": "Android",
+   "version": "6.6.72.1",
+   "date": "2026-12-10",
+   "source": "Maven",
+   "mediation": true,
+   "link": "https://jfrog.anythinktech.com/artifactory/overseas_sdk/com/anythink/sdk/core-tpn/",
+   "seen": "2026-12-10",
+   "when": "2026-12-10"
+  },
+  {
+   "name": "DT FairBid",
+   "platform": "Android",
+   "version": "3.68.3",
+   "date": "2026-11-25",
+   "source": "Maven",
+   "mediation": true,
+   "link": "https://repo1.maven.org/maven2/com/fyber/fairbid-sdk/",
+   "seen": "2026-11-25",
+   "when": "2026-11-25"
+  },
+  {
+   "name": "Appodeal",
+   "platform": "Android",
+   "version": "3.12.0.1",
+   "date": "2026-02-02",
+   "source": "Maven",
+   "mediation": true,
+   "link": "https://artifactory.appodeal.com/appodeal/com/appodeal/ads/sdk/",
+   "seen": "2026-02-02",
+   "when": "2026-02-02"
+  },
+  {
+   "name": "Moloco",
+   "platform": "Android",
+   "version": "4.15.0",
+   "date": "2026-11-23",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://repo1.maven.org/maven2/com/moloco/sdk/moloco-sdk/",
+   "seen": "2026-11-23",
+   "when": "2026-11-23"
+  },
+  {
+   "name": "Unity Ads",
+   "platform": "Android",
+   "version": "4.22.0",
+   "date": "2026-11-13",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://repo1.maven.org/maven2/com/unity3d/ads/unity-ads/",
+   "seen": "2026-11-13",
+   "when": "2026-11-13"
+  },
+  {
+   "name": "Liftoff (Vungle)",
+   "platform": "Android",
+   "version": "7.8.1",
+   "date": "2026-11-30",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://repo1.maven.org/maven2/com/vungle/vungle-ads/",
+   "seen": "2026-11-30",
+   "when": "2026-11-30"
+  },
+  {
+   "name": "Mintegral",
+   "platform": "Android",
+   "version": "17.2.31",
+   "date": "2026-12-04",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://dl-maven-android.mintegral.com/repository/mbridge_android_sdk_oversea/com/mbridge/msdk/oversea/mbridge_android_sdk/",
+   "seen": "2026-12-04",
+   "when": "2026-12-04"
+  },
+  {
+   "name": "Pangle",
+   "platform": "Android",
+   "version": "8.5.0.3",
+   "date": "2026-12-11",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://artifact.bytedance.com/repository/pangle/com/pangle/global/pag-sdk/",
+   "seen": "2026-12-11",
+   "when": "2026-12-11"
+  },
+  {
+   "name": "InMobi",
+   "platform": "Android",
+   "version": "11.6.0",
+   "date": "2026-12-06",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://repo1.maven.org/maven2/com/inmobi/monetization/inmobi-ads-kotlin/",
+   "seen": "2026-12-06",
+   "when": "2026-12-06"
+  },
+  {
+   "name": "DT Exchange",
+   "platform": "Android",
+   "version": "8.5.2",
+   "date": "2026-12-14",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://repo1.maven.org/maven2/com/fyber/marketplace-sdk/",
+   "seen": "2026-12-14",
+   "when": "2026-12-14"
+  },
+  {
+   "name": "Meta Audience Network",
+   "platform": "Android",
+   "version": "6.22.1",
+   "date": "2026-11-18",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://repo1.maven.org/maven2/com/facebook/android/audience-network-sdk/",
+   "seen": "2026-11-18",
+   "when": "2026-11-18"
+  },
+  {
+   "name": "BIGO Ads",
+   "platform": "Android",
+   "version": "6.3.0",
+   "date": "2026-12-09",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://repo1.maven.org/maven2/com/bigossp/bigo-ads/",
+   "seen": "2026-12-09",
+   "when": "2026-12-09"
+  },
+  {
+   "name": "Yandex Ads",
+   "platform": "Android",
+   "version": "8.6.0",
+   "date": "2026-10-16",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://repo1.maven.org/maven2/com/yandex/android/mobileads/",
+   "seen": "2026-10-16",
+   "when": "2026-10-16"
+  },
+  {
+   "name": "Amazon APS",
+   "platform": "Android",
+   "version": "12.0.5",
+   "date": "2026-11-06",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://repo1.maven.org/maven2/com/amazon/android/aps-sdk/",
+   "seen": "2026-11-06",
+   "when": "2026-11-06"
+  },
+  {
+   "name": "BidMachine",
+   "platform": "Android",
+   "version": "4.0.0",
+   "date": "2026-11-20",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://repo1.maven.org/maven2/io/bidmachine/ads/",
+   "seen": "2026-11-20",
+   "when": "2026-11-20"
+  },
+  {
+   "name": "Smaato",
+   "platform": "Android",
+   "version": "23.3.0",
+   "date": "2026-11-23",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://s3.amazonaws.com/smaato-sdk-releases/com/smaato/android/sdk/smaato-sdk/",
+   "seen": "2026-11-23",
+   "when": "2026-11-23"
+  },
+  {
+   "name": "Ogury",
+   "platform": "Android",
+   "version": "6.4.0",
+   "date": "2026-11-19",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://maven.ogury.co/co/ogury/ogury-sdk/",
+   "seen": "2026-11-19",
+   "when": "2026-11-19"
+  },
+  {
+   "name": "Start.io",
+   "platform": "Android",
+   "version": "5.5.2",
+   "date": "2026-11-24",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://repo1.maven.org/maven2/com/startapp/inapp-sdk/",
+   "seen": "2026-11-24",
+   "when": "2026-11-24"
+  },
+  {
+   "name": "HyprMX",
+   "platform": "Android",
+   "version": "6.4.7",
+   "date": "2026-09-21",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://repo1.maven.org/maven2/com/hyprmx/android/HyprMX-SDK/",
+   "seen": "2026-09-21",
+   "when": "2026-09-21"
+  },
+  {
+   "name": "Prebid Mobile",
+   "platform": "Android",
+   "version": "3.5.0",
+   "date": "2026-12-15",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://repo1.maven.org/maven2/org/prebid/prebid-mobile-sdk/",
+   "seen": "2026-12-15",
+   "when": "2026-12-15"
+  },
+  {
+   "name": "Google IMA",
+   "platform": "Android",
+   "version": "3.40.0",
+   "date": "2026-08-20",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://dl.google.com/android/maven2/com/google/ads/interactivemedia/v3/interactivemedia/",
+   "seen": "2026-08-20",
+   "when": "2026-08-20"
+  },
+  {
+   "name": "AppsFlyer",
+   "platform": "Android",
+   "version": "7.0.4",
+   "date": "2026-10-28",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://repo1.maven.org/maven2/com/appsflyer/af-android-sdk/",
+   "seen": "2026-10-28",
+   "when": "2026-10-28"
+  },
+  {
+   "name": "Adjust",
+   "platform": "Android",
+   "version": "5.8.1",
+   "date": "2026-10-23",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://repo1.maven.org/maven2/com/adjust/sdk/adjust-android/",
+   "seen": "2026-10-23",
+   "when": "2026-10-23"
+  },
+  {
+   "name": "AppLovin MAX",
+   "platform": "iOS",
+   "version": "13.7.1",
+   "date": "",
+   "source": "Swift Package Manager",
+   "link": "https://github.com/AppLovin/AppLovin-MAX-Swift-Package/tags",
+   "seen": "",
+   "when": ""
+  },
+  {
+   "name": "Google Mobile Ads",
+   "platform": "iOS",
+   "version": "13.13.0",
+   "date": "",
+   "source": "Swift Package Manager",
+   "link": "https://github.com/googleads/swift-package-manager-google-mobile-ads/tags",
+   "seen": "",
+   "when": ""
+  },
+  {
+   "name": "Unity LevelPlay",
+   "platform": "iOS",
+   "version": "7.1.0",
+   "date": "",
+   "source": "Swift Package Manager",
+   "link": "https://github.com/ironsource-mobile/iOS-sdk/tags",
+   "seen": "",
+   "when": ""
+  },
+  {
+   "name": "Moloco",
+   "platform": "iOS",
+   "version": "4.13.1",
+   "date": "",
+   "source": "Swift Package Manager",
+   "link": "https://github.com/moloco/moloco-sdk-ios-spm/tags",
+   "seen": "",
+   "when": ""
+  },
+  {
+   "name": "Liftoff (Vungle)",
+   "platform": "iOS",
+   "version": "7.8.1",
+   "date": "",
+   "source": "Swift Package Manager",
+   "link": "https://github.com/Vungle/VungleAdsSDK-SwiftPackageManager/tags",
+   "seen": "",
+   "when": ""
+  },
+  {
+   "name": "Mintegral",
+   "platform": "iOS",
+   "version": "8.2.0",
+   "date": "",
+   "source": "Swift Package Manager",
+   "link": "https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package/tags",
+   "seen": "",
+   "when": ""
+  },
+  {
+   "name": "Unity Ads",
+   "platform": "iOS",
+   "version": "4.22.0",
+   "date": "",
+   "source": "Swift Package Manager",
+   "link": "https://github.com/Unity-Technologies/unity-ads-ios/tags",
+   "seen": "",
+   "when": ""
+  },
+  {
+   "name": "Chartboost Mediation",
+   "platform": "iOS",
+   "version": "5.4.0",
+   "date": "",
+   "source": "Swift Package Manager",
+   "link": "https://github.com/ChartBoost/chartboost-mediation-ios-sdk/tags",
+   "seen": "",
+   "when": ""
+  },
+  {
+   "name": "Prebid Mobile",
+   "platform": "iOS",
+   "version": "3.5.0",
+   "date": "",
+   "source": "Swift Package Manager",
+   "link": "https://github.com/prebid/prebid-mobile-ios/tags",
+   "seen": "",
+   "when": ""
+  },
+  {
+   "name": "Verve HyBid",
+   "platform": "iOS",
+   "version": "3.10.1",
+   "date": "",
+   "source": "Swift Package Manager",
+   "link": "https://github.com/pubnative/pubnative-hybid-ios-sdk/tags",
+   "seen": "",
+   "when": ""
+  },
+  {
+   "name": "Yandex Ads",
+   "platform": "iOS",
+   "version": "11.3.2.0",
+   "date": "",
+   "source": "Swift Package Manager",
+   "link": "https://github.com/yandexmobile/yandex-ads-sdk-ios/tags",
+   "seen": "",
+   "when": ""
+  },
+  {
+   "name": "AppLovin MAX",
+   "platform": "Unity",
+   "version": "9.7.1",
+   "date": "",
+   "source": "git",
+   "link": "https://github.com/AppLovin/AppLovin-MAX-Unity-Plugin/tags",
+   "seen": "",
+   "when": ""
+  },
+  {
+   "name": "AppLovin MAX",
+   "platform": "Flutter",
+   "version": "4.6.4",
+   "date": "2026-06-03",
+   "source": "pub",
+   "link": "https://pub.dev/packages/applovin_max/changelog",
+   "seen": "2026-06-03",
+   "when": "2026-06-03"
+  },
+  {
+   "name": "AppLovin MAX",
+   "platform": "React Native",
+   "version": "9.6.0",
+   "date": "2026-06-03",
+   "source": "npm",
+   "link": "https://www.npmjs.com/package/react-native-applovin-max",
+   "seen": "2026-06-03",
+   "when": "2026-06-03"
+  },
+  {
+   "name": "Google Mobile Ads",
+   "platform": "Unity",
+   "version": "11.7.0",
+   "date": "",
+   "source": "git",
+   "link": "https://github.com/googleads/googleads-mobile-unity/tags",
+   "seen": "",
+   "when": ""
+  },
+  {
+   "name": "Google Mobile Ads",
+   "platform": "Flutter",
+   "version": "9.3.0",
+   "date": "2026-12-09",
+   "source": "pub",
+   "link": "https://pub.dev/packages/google_mobile_ads/changelog",
+   "seen": "2026-12-09",
+   "when": "2026-12-09"
+  },
+  {
+   "name": "Google Mobile Ads",
+   "platform": "React Native",
+   "version": "17.6.0",
+   "date": "2026-12-12",
+   "source": "npm",
+   "link": "https://www.npmjs.com/package/react-native-google-mobile-ads",
+   "seen": "2026-12-12",
+   "when": "2026-12-12"
+  },
+  {
+   "name": "Unity LevelPlay",
+   "platform": "Unity",
+   "version": "9.3.0",
+   "date": "",
+   "source": "git",
+   "link": "https://github.com/ironsource-mobile/Unity-sdk/tags",
+   "seen": "",
+   "when": ""
+  },
+  {
+   "name": "Unity LevelPlay",
+   "platform": "Flutter",
+   "version": "9.5.0",
+   "date": "2026-11-11",
+   "source": "pub",
+   "link": "https://pub.dev/packages/unity_levelplay_mediation/changelog",
+   "seen": "2026-11-11",
+   "when": "2026-11-11"
+  },
+  {
+   "name": "Unity LevelPlay",
+   "platform": "React Native",
+   "version": "9.5.0",
+   "date": "2026-11-11",
+   "source": "npm",
+   "link": "https://www.npmjs.com/package/unity-levelplay-mediation",
+   "seen": "2026-11-11",
+   "when": "2026-11-11"
+  },
+  {
+   "name": "Chartboost Mediation",
+   "platform": "Unity",
+   "version": "5.4.3",
+   "date": "",
+   "source": "git",
+   "link": "https://github.com/ChartBoost/chartboost-mediation-unity-sdk/tags",
+   "seen": "",
+   "when": ""
+  }
+ ],
+ "note": "CocoaPods trunk is read-only since 2 Dec 2026, so iOS versions come from Swift Package Manager tags."
+}

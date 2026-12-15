@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SDK News</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="The SDK team's morning paper: competitors, mediation, publishers, tech, DSPs, SDK versions and podcasts.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=IBM+Plex+Sans+Condensed:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="alternate" type="application/rss+xml" title="SDK News" href="feed.xml">
+<style>
+:root{--paper:#f4efe4;--paper2:#ebe4d4;--card:#fbf8f1;--ink:#17140f;--ink2:#4a4438;--ink3:#7a7265;--rule:#cfc5b1;--red:#b3261e;--green:#1f7a4d;--gold:#9a6b0c;
+--serif:"Source Serif 4",Georgia,serif;--display:"Playfair Display",Georgia,serif;--sans:"IBM Plex Sans Condensed","Arial Narrow",sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.5 var(--serif)}
+a{color:inherit;text-decoration:none}a:hover .hl,a:hover.hl{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+button{font:inherit;color:inherit;cursor:pointer}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+.k{font:500 12px/1.3 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink3)}
+.k b{color:var(--red);font-weight:600}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.meme{background:var(--ink);color:var(--paper);font:400 14px/1.45 var(--sans)}
+.meme .wrap{display:flex;gap:14px;align-items:center;padding-top:9px;padding-bottom:9px}
+.meme .tag{flex:none;background:#3ddc84;color:#08311b;font-weight:600;letter-spacing:.05em;text-transform:uppercase;font-size:11.5px;padding:3px 8px;border-radius:3px}
+.meme .txt{flex:1;min-width:0}.meme .txt strong{color:#3ddc84;font-weight:600}
+.meme button{flex:none;background:none;border:1px solid #5b554a;color:var(--paper);border-radius:3px;padding:4px 10px;font-size:13px}
+.meme button:hover{border-color:#3ddc84;color:#3ddc84}
+@media(max-width:640px){.meme .wrap{flex-wrap:wrap;gap:8px}.meme .txt{flex-basis:100%;order:3}}
+</style>
+<div class="meme" role="note" aria-live="polite"><div class="wrap">
+<span class="tag">Android lobby</span>
+<span class="txt"><strong id="memeN">Reason #84,700</strong> why Android is better than iOS: <span id="memeT">…</span></span>
+<button type="button" id="memeB">Another reason</button>
+</div></div>
+
+<style>
+.mast{border-bottom:3px double var(--ink);padding:22px 0 12px;text-align:center}
+.mast h1{font:900 clamp(44px,9vw,92px)/.95 var(--display);margin:0;letter-spacing:-.01em}
+.mast .sub{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--ink);margin-top:12px;padding-top:7px}
+.ctl{display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--rule)}
+.seg{display:inline-flex;border:1px solid var(--ink);border-radius:3px;overflow:hidden}
+.seg button{background:none;border:0;padding:5px 12px;font:500 13px/1 var(--sans);letter-spacing:.03em}
+.seg button+button{border-left:1px solid var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+select{font:500 13px var(--sans);background:var(--card);border:1px solid var(--ink);border-radius:3px;padding:5px 8px;color:var(--ink)}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;border-bottom:2px solid var(--ink);margin-top:2px}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;padding:10px 13px 9px;font:600 14px/1 var(--sans);letter-spacing:.04em;text-transform:uppercase;color:var(--ink2);border-bottom:3px solid transparent;margin-bottom:-2px}
+.tabs a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--red)}
+.subs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 4px}
+.subs button{background:var(--card);border:1px solid var(--rule);border-radius:20px;padding:4px 12px;font:500 13px var(--sans)}
+.subs button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+</style>
+<header class="wrap">
+<div class="mast">
+<h1>SDK News</h1>
+<div class="sub"><span class="k" id="dateline">Loading today's edition…</span><span class="k">Mobile ad SDK · mediation · publishers · tech · demand</span><span class="k" id="edition"></span></div>
+</div>
+<div class="ctl">
+<span style="display:flex;gap:8px;align-items:center"><span class="k">Reading by</span><span class="seg" id="who"><button type="button" data-w="claude" aria-pressed="true">Claude</button><button type="button" data-w="gemini" aria-pressed="false">Gemini</button></span></span>
+<label style="display:flex;gap:8px;align-items:center"><span class="k">I work in</span><select id="role"><option value="all">Everything</option><option value="sales">Sales</option><option value="product">Product</option><option value="android">Android</option><option value="ios">iOS</option><option value="backend">Backend</option><option value="qa">QA</option></select></label>
+</div>
+<nav class="tabs" id="tabs" aria-label="Sections"></nav>
+</header>
+
+<style>
+main{padding:20px 0 40px}
+.reading{background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--red);padding:14px 18px 12px;margin:0 0 22px}
+.reading p{font:italic 400 19px/1.5 var(--serif);margin:6px 0 0}
+.reading .watch{font:400 15px/1.45 var(--serif);font-style:normal;color:var(--ink2);margin-top:8px}
+.reading .foot{margin-top:8px}
+.reading.empty p{color:var(--ink3);font-size:16px}
+.lead{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:26px;padding-bottom:22px;border-bottom:1px solid var(--ink)}
+.ph{position:relative;background:var(--paper2);overflow:hidden;aspect-ratio:16/9;display:block}
+.ph img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.92)}
+.ph .no{position:absolute;inset:0;display:flex;align-items:flex-end;padding:12px;font:700 22px/1.1 var(--display);color:var(--ink3);background:repeating-linear-gradient(135deg,var(--paper2) 0 10px,#e4dccb 10px 20px)}
+.lead .hl{font:700 clamp(26px,3.4vw,38px)/1.12 var(--serif);margin:8px 0 6px;display:block}
+.why{font:400 16px/1.5 var(--serif);color:var(--ink2);margin-top:8px;padding-top:8px;border-top:1px dotted var(--rule)}
+.why .k{margin-right:6px}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;padding:20px 0 22px;border-bottom:1px solid var(--ink)}
+.grid4>article{border-right:1px solid var(--rule);padding-right:22px}.grid4>article:last-child{border-right:0;padding-right:0}
+.grid4 .hl{font:700 19px/1.25 var(--serif);margin:8px 0 4px;display:block}
+.grid4 .why{font-size:14.5px}
+.feed{columns:2;column-gap:36px;column-rule:1px solid var(--rule);margin-top:18px}
+.day{break-inside:avoid;margin:0 0 18px}
+.day h3{font:600 13px var(--sans);letter-spacing:.08em;text-transform:uppercase;margin:0 0 4px;padding-bottom:4px;border-bottom:1px solid var(--ink)}
+.item{display:block;padding:8px 0;border-bottom:1px dotted var(--rule);break-inside:avoid}
+.item .hl{font:400 16.5px/1.35 var(--serif)}
+.item .k{display:block;margin-top:2px;text-transform:none;letter-spacing:0;font-size:12.5px}
+.zh{display:inline-block;font:600 10.5px var(--sans);background:var(--gold);color:#fff;border-radius:2px;padding:1px 4px;margin-right:6px;vertical-align:2px}
+.tr{font:500 12.5px var(--sans);color:var(--red);margin-left:6px}
+.sec{font:700 24px/1.2 var(--display);margin:30px 0 10px;padding-top:8px;border-top:3px double var(--ink)}
+@media(max-width:900px){.lead{grid-template-columns:1fr}.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.grid4>article:nth-child(2){border-right:0;padding-right:0}}
+@media(max-width:620px){body{font-size:16px}.grid4{grid-template-columns:1fr}.grid4>article{border-right:0;padding-right:0;border-bottom:1px solid var(--rule);padding-bottom:16px}.feed{columns:1}.reading p{font-size:17.5px}}
+</style>
+<main class="wrap" id="main" aria-live="polite"></main>
+
+<style>
+.front{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:30px}
+.front aside{border-left:1px solid var(--ink);padding-left:24px}
+.fstory{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.fstory .ph{aspect-ratio:4/3}
+.fstory .hl{font:700 19px/1.25 var(--serif);display:block;margin:4px 0}
+.watchlist li{margin:0 0 10px;font:400 15.5px/1.45 var(--serif)}.watchlist{padding-left:18px;margin:6px 0 0}
+.ver{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dotted var(--rule);font:400 14px var(--mono)}
+.ver b{font-weight:500}.ver a{white-space:nowrap;text-align:right}.front aside .ver{font-size:12.5px;flex-wrap:wrap}
+.ep{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.ep img,.ep .ni{width:56px;height:56px;object-fit:cover;background:var(--paper2);display:block}
+.ep .hl{font:600 16px/1.3 var(--serif);display:block;margin:2px 0}
+.ep audio{width:100%;height:32px;margin-top:6px}
+.ep p{font:400 14px/1.45 var(--serif);color:var(--ink2);margin:4px 0 0}
+table.radar{width:100%;border-collapse:collapse;font:400 14px var(--mono)}
+table.radar th{font:600 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;text-align:left;border-bottom:2px solid var(--ink);padding:6px 8px 6px 0}
+table.radar td{border-bottom:1px dotted var(--rule);padding:7px 8px 7px 0;vertical-align:top}
+.new{font:600 10.5px var(--sans);background:var(--green);color:#fff;border-radius:2px;padding:1px 5px;margin-left:6px;vertical-align:1px}
+@media(max-width:900px){.front{grid-template-columns:1fr}.front aside{border-left:0;padding-left:0;border-top:3px double var(--ink)}}
+@media(max-width:620px){.fstory{grid-template-columns:96px minmax(0,1fr)}.radar-wrap{overflow-x:auto}}
+footer{border-top:3px double var(--ink);padding:16px 0 40px;color:var(--ink3);font:400 13px/1.5 var(--sans)}
+</style>
+<footer class="wrap" id="foot"></footer>
+
+<script>
+(function(){
+"use strict";
+var REASONS=[
+"the back button has worked since 2008. It's not a gesture, it's a lifestyle.",
+"you can set any app as default and the phone doesn't take it personally.",
+"it has a real file manager. That's it. That's the reason.",
+"widgets since 2008. iPhone users applauded them in 2020.",
+"one cable charges your phone, your headphones, your speaker and the laptop of the iOS dev next to you.",
+"Logcat tells you what went wrong. Xcode tells you a story.",
+"you can change the whole launcher: new phone personality, no therapy needed.",
+"Material You colours your phone after your wallpaper. iPhone colours it after your bank balance.",
+"four billion devices: statistically, your mum is on our side.",
+"Developer options unlock by tapping the build number 7 times. An easter egg that is also a feature.",
+"split screen since Android 7. iPad users: \"first time?\"",
+"foldables, plural, in different shapes. Choose your fighter.",
+"the advertising ID doesn't need a pop-up asking for permission to ask for permission.",
+"you choose the browser. Wild, we know.",
+"clipboard history: copy two things, paste both. Revolutionary.",
+"Kotlin. We said what we said.",
+"you can install a beta without a paid developer account.",
+"Gradle builds take long enough to make a coffee, so Android developers are the best hydrated people in the office.",
+"a ringtone is a file you pick, not a GarageBand project you export.",
+"the emulator starts... eventually. Patience builds character.",
+"there are phones from 100 euros to 2,000 euros, and your SDK runs on all of them.",
+"third-party keyboards actually stay selected.",
+"apps talk to each other through intents. Interoperability is our love language.",
+"the notification shade has real settings, not a scavenger hunt.",
+"your Pixel told you about the rain before you got wet.",
+"you can sideload an app, because \"no\" is not a product strategy.",
+"expandable storage on many models: 128 GB is a choice, not a sentence.",
+"you can name your phone anything. Nobody's phone is called \"Pau's iPhone (2)\".",
+"always-on display arrived years earlier. iPhone users discovered it like fire.",
+"pick from hundreds of brands: one of them surely comes in your colour.",
+"you can bring back the three-button navigation. We don't do either/or.",
+"live wallpapers that are actually live.",
+"there is a Settings search that finds the setting on the first try.",
+"you can record calls in many countries without buying a second gadget.",
+"an Android phone survives a fall onto the Berlin U-Bahn platform for half the price of the repair."
+];
+var START=Date.UTC(2026,11,16);
+var dayN=Math.max(0,Math.floor((Date.now()-START)/864e5));
+var memeIdx=dayN%REASONS.length,memeNum=84700+dayN;
+function showMeme(){document.getElementById("memeN").textContent="Reason #"+memeNum.toLocaleString("en-US");document.getElementById("memeT").textContent=REASONS[memeIdx];}
+showMeme();
+document.getElementById("memeB").addEventListener("click",function(){memeIdx=(memeIdx+1)%REASONS.length;memeNum++;showMeme();});
+
+var TABS=[["front","Front page"],["competition","Competition"],["mediation","Mediation"],["publishers","Publishers"],["tech","Tech"],["radar","Radar"],["dsps","DSPs & networks"],["podcasts","Podcasts"]];
+var ORDER={all:["front","competition","mediation","publishers","tech","radar","dsps","podcasts"],
+sales:["front","competition","publishers","dsps","mediation","podcasts","radar","tech"],
+product:["front","competition","mediation","publishers","radar","dsps","tech","podcasts"],
+android:["front","tech","radar","mediation","competition","publishers","dsps","podcasts"],
+ios:["front","tech","radar","mediation","competition","publishers","dsps","podcasts"],
+backend:["front","tech","dsps","radar","mediation","competition","publishers","podcasts"],
+qa:["front","radar","tech","mediation","competition","publishers","dsps","podcasts"]};
+var REG=[["pub-us","US"],["pub-emea","EMEA"],["pub-apac","APAC"],["pub-china","China"]];
+var TECHSUB=["All","Android","iOS","Backend","QA","Standards","Engines"];
+var BLOCKS=["competition","mediation","dsps","tech","pub-us","pub-emea","pub-apac","pub-china"];
+var LABEL={competition:"Competition",mediation:"Mediation",dsps:"DSPs & networks",tech:"Tech","pub-us":"Publishers · US","pub-emea":"Publishers · EMEA","pub-apac":"Publishers · APAC","pub-china":"Publishers · China",radar:"Radar"};
+var D={},R={models:{}},RAD=null,POD=null,META=null;
+var st={who:get("sn.who","claude"),role:get("sn.role","all"),region:"pub-us",tsub:"All"};
+function get(k,d){try{return localStorage.getItem(k)||d}catch(e){return d}}
+function put(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]})}
+function safeUrl(u){return /^https?:\/\//i.test(u||"")?u:"#"}
+function cjk(s){return /[぀-ヿ㐀-鿿가-힯]/.test(s||"")}
+function ago(iso){var h=(Date.now()-Date.parse(iso))/36e5;if(h<1)return "just now";if(h<24)return Math.round(h)+" h ago";var d=Math.round(h/24);return d===1?"yesterday":d+" days ago"}
+function dayLabel(iso){var d=new Date(iso),t=new Date();var k=function(x){return x.toLocaleDateString("en-GB",{timeZone:"Europe/Berlin"})};if(k(d)===k(t))return "Today";var y=new Date(t-864e5);if(k(d)===k(y))return "Yesterday";return d.toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long",timeZone:"Europe/Berlin"})}
+function photo(it,label){var no='<span class="no">'+esc(it.source||label||"")+'</span>';
+return '<a class="ph" href="'+esc(safeUrl(it.url))+'" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">'+no+(it.image?'<img src="'+esc(it.image)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">':'')+'</a>'}
+function title(it,cls){var t=esc(it.title),tr="";if(cjk(it.title)){t='<span class="zh">ZH</span>'+t;tr='<a class="tr" href="https://translate.google.com/?sl=auto&tl=en&op=translate&text='+encodeURIComponent(it.title)+'" target="_blank" rel="noopener noreferrer">Translate</a>'}
+return '<a class="hl '+(cls||"")+'" href="'+esc(safeUrl(it.url))+'" target="_blank" rel="noopener noreferrer">'+t+'</a>'+tr}
+function meta(it){var also=it.also&&it.also.length?" · also "+esc(it.also.join(", ")):"";return '<span class="k">'+esc(it.source)+" · "+ago(it.published)+also+'</span>'}
+function model(){var m=R.models&&R.models[st.who];return m&&m.blocks?m:null}
+function fresh(m){return m&&(Date.now()-Date.parse(m.written))/36e5<40}
+function whoName(){return st.who==="claude"?"Claude":"Gemini"}
+function readBlock(b){var m=model(),r=m&&fresh(m)&&m.blocks[b];
+if(!r||!r.lead){var other=st.who==="claude"?"gemini":"claude",om=R.models[other];
+var msg=st.who==="gemini"&&!(R.models.gemini)?"Gemini's reading starts once its API key is added to the daily job. Until then, switch to Claude.":"No "+whoName()+" reading for this section today.";
+return '<div class="reading empty"><span class="k"><b>Reading</b> · '+whoName()+'</span><p>'+esc(msg)+'</p></div>'}
+return '<div class="reading"><span class="k"><b>Reading</b> · '+whoName()+'</span><p>'+esc(r.lead)+'</p>'+(r.watch?'<div class="watch"><span class="k">Watch</span> '+esc(r.watch)+'</div>':'')+
+'<div class="foot k" style="text-transform:none;letter-spacing:0">'+esc(m.model)+' · written '+new Date(m.written).toLocaleString("en-GB",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"Europe/Berlin"})+' · without seeing the other model</div></div>'}
+function why(b,id){var m=model(),w=m&&fresh(m)&&m.blocks[b]&&m.blocks[b].why&&m.blocks[b].why[id];return w?'<div class="why"><span class="k"><b>Why it matters</b> · '+whoName()+'</span>'+esc(w)+'</div>':""}
+function feed(items,b){if(!items.length)return '<p class="k">Nothing else in the last days.</p>';var g={},order=[];
+items.forEach(function(it){var l=dayLabel(it.published);if(!g[l]){g[l]=[];order.push(l)}g[l].push(it)});
+return '<div class="feed">'+order.map(function(l){return '<section class="day"><h3>'+esc(l)+'</h3>'+g[l].map(function(it){return '<div class="item">'+title(it)+meta(it)+(it.sub?'':'')+'</div>'}).join("")+'</section>'}).join("")+'</div>'}
+function block(b,filter){var d=D[b];if(!d)return '<p>Loading…</p>';
+var hs=d.highlights.slice(),fd=d.feed.slice();
+if(filter&&filter!=="All"){hs=hs.filter(function(i){return i.sub===filter});fd=fd.filter(function(i){return i.sub===filter})}
+var h="";if(!filter||filter==="All")h+=readBlock(b);
+if(!hs.length&&fd.length){hs=fd.slice(0,3);fd=fd.slice(3)}
+if(hs[0]){var a=hs[0];h+='<div class="lead"><div>'+photo(a,LABEL[b])+'</div><div><span class="k"><b>'+esc(LABEL[b])+'</b>'+(a.sub?" · "+esc(a.sub):"")+'</span>'+title(a)+meta(a)+why(b,a.id)+'</div></div>'}
+if(hs.length>1)h+='<div class="grid4">'+hs.slice(1).map(function(it){return '<article>'+photo(it,LABEL[b])+(it.sub?'<span class="k" style="display:block;margin-top:8px">'+esc(it.sub)+'</span>':'')+title(it)+meta(it)+why(b,it.id)+'</article>'}).join("")+'</div>';
+if(b==="mediation"&&RAD){var mv=RAD.rows.filter(function(r){return r.mediation&&r.version});h+='<h2 class="sec">Mediation SDK versions</h2>'+mv.map(verRow).join("")}
+h+='<h2 class="sec">More from the last days</h2>'+feed(fd,b);return h}
+function verRow(r){var isNew=RAD.news.indexOf(r)>=0||RAD.news.some(function(n){return n.name===r.name&&n.platform===r.platform&&n.version===r.version});
+return '<div class="ver"><span><b>'+esc(r.name)+'</b> · '+esc(r.platform)+(isNew?'<span class="new">NEW</span>':'')+'</span><a href="'+esc(safeUrl(r.link))+'" target="_blank" rel="noopener noreferrer">'+esc(r.version)+(r.when?" · "+esc(r.when):"")+'</a></div>'}
+function front(){var h=readFront();h+='<div class="front"><div>';
+var picks=BLOCKS.filter(function(b){return D[b]&&D[b].highlights[0]});
+if(picks.length){var b0=picks[0],a=D[b0].highlights[0];
+h+='<div class="lead"><div>'+photo(a)+'</div><div><span class="k"><b>'+esc(LABEL[b0])+'</b></span>'+title(a)+meta(a)+why(b0,a.id)+'</div></div>'}
+picks.slice(1).forEach(function(b){var it=D[b].highlights[0];h+='<div class="fstory">'+photo(it,LABEL[b])+'<div><span class="k"><b>'+esc(LABEL[b])+'</b></span>'+title(it)+meta(it)+why(b,it.id)+'</div></div>'});
+h+='</div><aside>';
+var m=model();if(m&&fresh(m)){var w=BLOCKS.concat(["radar"]).filter(function(b){return m.blocks[b]&&m.blocks[b].watch});
+if(w.length)h+='<h2 class="sec" style="margin-top:0;border-top:0;padding-top:0">What to watch</h2><ul class="watchlist">'+w.map(function(b){return '<li><span class="k">'+esc(LABEL[b])+'</span><br>'+esc(m.blocks[b].watch)+'</li>'}).join("")+'</ul>'}
+if(RAD&&RAD.news.length)h+='<h2 class="sec">New SDK versions</h2>'+RAD.news.slice(0,8).map(verRow).join("")+'<p style="margin-top:8px"><a class="k" href="#radar"><b>Full radar →</b></a></p>';
+if(POD&&POD.episodes.length)h+='<h2 class="sec">On air</h2>'+POD.episodes.slice(0,3).map(epRow).join("")+'<p style="margin-top:8px"><a class="k" href="#podcasts"><b>All episodes →</b></a></p>';
+h+='</aside></div>';
+h+='<h2 class="sec">Across the sections</h2><div class="feed">'+BLOCKS.filter(function(b){return D[b]}).map(function(b){var x=D[b].highlights.slice(1,3).concat(D[b].feed.slice(0,2));
+return '<section class="day"><h3><a href="#'+(b.indexOf("pub-")===0?"publishers":b)+'">'+esc(LABEL[b])+'</a></h3>'+x.map(function(it){return '<div class="item">'+title(it)+meta(it)+'</div>'}).join("")+'</section>'}).join("")+'</div>';
+return h}
+function readFront(){var m=model();if(!m||!fresh(m))return readBlock("front");
+var parts=["competition","mediation","pub-us","tech"].map(function(b){return m.blocks[b]&&m.blocks[b].lead}).filter(Boolean);
+return '<div class="reading"><span class="k"><b>Today in a minute</b> · '+whoName()+'</span><p>'+esc(parts.slice(0,2).join(" "))+'</p><div class="foot k" style="text-transform:none;letter-spacing:0">'+esc(m.model)+' · without seeing the other model · more in each section</div></div>'}
+function epRow(e){return '<div class="ep">'+(e.image?'<img src="'+esc(e.image)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility=\'hidden\'">':'<span class="ni"></span>')+
+'<div><span class="k">'+esc(e.show)+' · '+ago(e.published)+(e.duration?' · '+esc(fmtDur(e.duration)):'')+'</span><a class="hl" href="'+esc(safeUrl(e.link||e.audio))+'" target="_blank" rel="noopener noreferrer">'+esc(e.title)+'</a>'+
+'<audio controls preload="none" src="'+esc(safeUrl(e.audio))+'"></audio></div></div>'}
+function fmtDur(d){if(/^\d+$/.test(d)){var s=+d;return Math.floor(s/60)+" min"}var p=d.split(":").map(Number);if(p.length===3)return (p[0]*60+p[1])+" min";if(p.length===2)return p[0]+" min";return d}
+function radar(){if(!RAD)return '<p>Loading…</p>';var h=readBlock("radar");
+if(RAD.news.length)h+='<h2 class="sec" style="margin-top:0">New in the last 7 days</h2>'+RAD.news.map(verRow).join("");
+var names=[],by={};RAD.rows.forEach(function(r){if(!r.version)return;if(!by[r.name]){by[r.name]={};names.push(r.name)}by[r.name][r.platform]=r});
+var P=["Android","iOS","Unity","Flutter","React Native"];
+h+='<h2 class="sec">Latest version per platform</h2><div class="radar-wrap"><table class="radar"><thead><tr><th>SDK</th>'+P.map(function(p){return '<th>'+p+'</th>'}).join("")+'</tr></thead><tbody>'+
+names.map(function(n){return '<tr><td style="font-family:var(--sans);font-weight:600">'+esc(n)+'</td>'+P.map(function(p){var r=by[n][p];if(!r)return '<td style="color:var(--ink3)">·</td>';
+var isNew=RAD.news.some(function(x){return x.name===r.name&&x.platform===r.platform&&x.version===r.version});
+return '<td><a href="'+esc(safeUrl(r.link))+'" target="_blank" rel="noopener noreferrer">'+esc(r.version)+'</a>'+(isNew?'<span class="new">NEW</span>':'')+(r.when?'<br><span class="k" style="text-transform:none;letter-spacing:0">'+esc(r.when)+'</span>':'')+'</td>'}).join("")+'</tr>'}).join("")+'</tbody></table></div>';
+h+='<p class="k" style="text-transform:none;letter-spacing:0;margin-top:12px">Android from Maven, iOS from Swift Package Manager tags ('+esc(RAD.note)+'), wrappers from GitHub, pub.dev and npm.</p>';return h}
+function podcasts(){if(!POD)return '<p>Loading…</p>';return '<p class="k" style="text-transform:none;letter-spacing:0;margin:0 0 6px">Latest episodes of ad tech, mobile growth, games business and Android/iOS dev shows. Press play to listen here.</p>'+POD.episodes.map(epRow).join("")}
+function subs(list,cur,attr){return '<div class="subs">'+list.map(function(x){var v=x[0]||x,l=x[1]||x;return '<button type="button" data-'+attr+'="'+esc(v)+'" aria-pressed="'+(v===cur)+'">'+esc(l)+'</button>'}).join("")+'</div>'}
+function route(){var h=location.hash.slice(1);return TABS.some(function(t){return t[0]===h})?h:"front"}
+function renderTabs(){var cur=route(),o=ORDER[st.role]||ORDER.all;document.getElementById("tabs").innerHTML=o.map(function(id){var t=TABS.filter(function(x){return x[0]===id})[0];
+return '<a href="#'+id+'"'+(id===cur?' aria-current="page"':'')+'>'+esc(t[1])+'</a>'}).join("")}
+function render(){renderTabs();var r=route(),h;
+if(r==="front")h=front();else if(r==="publishers")h=subs(REG,st.region,"reg")+block(st.region);else if(r==="tech")h=subs(TECHSUB,st.tsub,"tsub")+block("tech",st.tsub);
+else if(r==="radar")h=radar();else if(r==="podcasts")h=podcasts();else h=block(r);
+document.getElementById("main").innerHTML=h;}
+document.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
+if(b.dataset.w){st.who=b.dataset.w;put("sn.who",st.who);document.querySelectorAll("#who button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});render()}
+else if(b.dataset.reg){st.region=b.dataset.reg;render()}else if(b.dataset.tsub){st.tsub=b.dataset.tsub;render()}});
+document.getElementById("role").value=st.role;
+document.getElementById("role").addEventListener("change",function(e){st.role=e.target.value;put("sn.role",st.role);renderTabs()});
+document.querySelectorAll("#who button").forEach(function(x){x.setAttribute("aria-pressed",x.dataset.w===st.who)});
+window.addEventListener("hashchange",function(){render();window.scrollTo(0,0)});
+function j(n){return fetch("data/"+n+".json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(){return null})}
+render();
+Promise.all(BLOCKS.map(j).concat([j("readings"),j("radar"),j("podcasts"),j("meta")])).then(function(a){
+BLOCKS.forEach(function(b,i){if(a[i])D[b]=a[i]});R=a[BLOCKS.length]||{models:{}};RAD=a[BLOCKS.length+1];POD=a[BLOCKS.length+2];META=a[BLOCKS.length+3];
+var g=(META&&META.generated)||(D.competition&&D.competition.generated);
+if(g){var d=new Date(g);document.getElementById("dateline").textContent=d.toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"Europe/Berlin"});
+document.getElementById("edition").textContent="Edition of "+d.toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Berlin"})+" Berlin";}
+var fails=[];BLOCKS.forEach(function(b){if(D[b])fails=fails.concat(D[b].sources_failed||[])});
+var n=META&&META.sources?META.sources:"";
+document.getElementById("foot").innerHTML='<p><strong style="color:var(--ink);font-family:var(--display);font-size:18px">SDK News</strong> · refreshed every morning before 7:00 Berlin from '+(n?esc(n)+" public sources":"public sources")+'. Headlines link to the original publishers; nothing is copied. Readings are written by Claude and by Gemini separately and can be wrong: check the source.'+
+(fails.length?' · Sources that failed today: '+esc(Array.from(new Set(fails)).join(", "))+'.':'')+' · <a href="feed.xml" style="text-decoration:underline">RSS</a></p>';
+render();});
+})();
+</script>
+</body>
+</html>
