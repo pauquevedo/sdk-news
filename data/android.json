@@ -1,19 +1,19 @@
 {
  "id": "android",
  "title": "Android",
- "generated": "2026-12-15T23:54:16Z",
+ "generated": "2026-12-16T07:37:45Z",
  "highlights": [
   {
-   "id": "f974565e9eee",
-   "title": "[Update] Unexplained: Google Pixel “Android 17 QPR3 Beta 5.1” Released",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YZE9ZNElCREJHX3dBSDlvZ3lVV1lCd1Z0eWh5dF9CR3RSal9lOFZ3YVM4ZnhPdFZIcnE4R2NiQjhtdWRqNW5IdzJBM0lxNEFFekU5M0tyZHF1ZlFDc1oxNkhXRFhzTlR1Uy1JX2g5NVZzR3JkcDNtM2x0MlI?oc=5",
-   "source": "jetstream.blog",
-   "published": "2026-12-13T02:32:10Z",
-   "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/06/Android-17-launch-logo-5.jpg?quality=82&strip=all&w=1600",
+   "id": "4ebeb7810d5a",
+   "title": "Android 18 Beta Rolls Out Numbered Notification Badges and Lock Screen App Shortcuts",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUGt1cUxUbERIbXpnajVPTi1iQVFfQXU4eUVtbjI2a09ORW92cUEySm1zZXU2TVIxN3VKb3BlenQ3OHVmd0RZYy1FanF6OEliZHJLYzNublFBclJmQkF0bnJDNkdXbk9yakwzNXUyckM4Y0hhaGQwLVBNZHNnbGNMRWl5RUdBQUx2MWF4MmhjRDgtcHVHZkR5NFRvdS1lVW1JcXRta0QtdVRJc3ladDlicUFwbkZZdw?oc=5",
+   "source": "PhoneWorld",
+   "published": "2026-12-16T06:18:05Z",
+   "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/android-figures-mwc-2026-1.jpg?quality=82&strip=all&w=1600",
    "also": [
-    "nokiapoweruser.com",
-    "Talk Android",
-    "Android Authority"
+    "KarloBag.eu",
+    "9to5Google",
+    "TechRepublic"
    ],
    "sub": ""
   },
@@ -60,6 +60,51 @@
  ],
  "feed": [
   {
+   "id": "26b1a2c3cd9c",
+   "title": "Android Canary 2612 Rolls out with More Display Colour Controls for Pixel Phones",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYS1LOTR2SzV2d3Zld2dyZ0tKbXZleVVtMVQ5ZUNqTnFiUk81ZC1mdFlybUtXU0dSX09oWnRhX1NGOWFLY0xqOEs3YVRRXzd3RmdqVW1Va0VkYTNQMnpoZWVjbzBmRHBGbUpJNnppSkU5MmtnQmk4aEJlU29kajJfY05qM2wyVlNaTkRQeW5xdWRhYXRNRm1LUDN0ZkF6RDY0U3VfMGxR?oc=5",
+   "source": "Beebom Gadgets",
+   "published": "2026-12-16T05:50:41Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [
+    "nokiapoweruser.com",
+    "Talk Android"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "2ae6bcccb93a",
+   "title": "Android 18 rival AI assistants: what Beta 1 reveals",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVk4TVJtWUFkY29BNVl1RXVrbm5HeEtlek9tVFNWT3hMMkxWamZrQjVnd1E4MW5ZNFg2UENpZ2FFZkktdmE2dU5TMGxJTjlMa05UcjV5WU9MRWNRLWdWemxMY2hKZEViQXVzU1RNMmh0dVBwYVAzc1dYUl9nU2VTMUl5YjFrTmRpbXlDSjdjdGRPZnRH?oc=5",
+   "source": "NeoTeo",
+   "published": "2026-12-16T03:48:33Z",
+   "image": "https://www.androidauthority.com/wp-content/uploads/2025/02/google-circle-to-search-pixel-9-pro.jpg",
+   "also": [
+    "Android Authority"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "0478c9638857",
+   "title": "New Technical Issue Emerges in Litecoin: Developer Implements Critical Code Change",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PckxJZFh4RE5OajI2UDBBbFc4VzRKNGtncjBSX2FGOXpTREpRWU9US2t6d3FNNzBDZEhvRWRmUWg4TUJwN0dRWUZqTHpWaEdNajFnREpUXzllRmRoRmRPdjM5VE1vb0ZPYkM0dFYtWHROMGlZckR4NnBYcG8?oc=5",
+   "source": "Kriptofoni",
+   "published": "2026-12-16T01:40:00Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "25074f8b2a3f",
+   "title": "build-2.5.20-dev-8470",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-8470",
+   "source": "Kotlin releases",
+   "published": "2026-12-16T01:05:39Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "82e7db0c61b4",
    "title": "build-2.5.20-dev-8461",
    "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-8461",
@@ -81,7 +126,7 @@
   },
   {
    "id": "b9f28645b43b",
-   "title": "Android Canary 2612 factory images start appearing on Google's servers",
+   "title": "Android Canary 2612 factory images start appearing on Google's servers (Updated)",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IbzdNRHd0OEdmWjdzY1dNRFJFVVBha2t3azlfcVpidlNYWkRabVJYNXVBNE16MHlDM25Yc1hHVTkxSElBRGlQdFBxbkVCRFVIUUhZU2dQaUhlaE5GM19oQy1MX0xubXZCSEFnd0Z3?oc=5",
    "source": "Android Authority",
    "published": "2026-12-15T22:19:00Z",
@@ -95,16 +140,6 @@
    "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-8453",
    "source": "Kotlin releases",
    "published": "2026-12-15T22:03:59Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "98fb104b0d55",
-   "title": "build-2.5.20-dev-8452",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-8452",
-   "source": "Kotlin releases",
-   "published": "2026-12-15T21:43:56Z",
    "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
    "also": [],
    "sub": ""
@@ -130,18 +165,6 @@
    "sub": ""
   },
   {
-   "id": "204de1252271",
-   "title": "Android Auto Redesign Rolls Out in Beta With Full-Screen Maps, No Widgets Yet",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMlBHeWt5ZHdZaWZnR2xaM3BoSHl3NVBSNkxsZFpaT2IzX0FKUkVXdVpET0pVWTFTTmxuX2lDTXlIY2Vjb3YwLUN2NTc1QVU1VkFEalhESHd3dHkzTVlZcGxLcFlNZ2dRbzgzLTEtWHJ6ZHZRNDBMc2wtRVViVXByczZDNDNUTXhIbGM3WlpZZXRkYVR4SU9RRXRR?oc=5",
-   "source": "TechRepublic",
-   "published": "2026-12-15T15:39:51Z",
-   "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/Android-Auto-interface-2.jpg?quality=82&strip=all&w=1600",
-   "also": [
-    "9to5Google"
-   ],
-   "sub": ""
-  },
-  {
    "id": "252a60aad160",
    "title": "Batman Arkham Shadow’s developer is back and better than ever, and Lumines Arise for Meta Quest is just the start",
    "url": "https://9to5google.com/2026/12/15/lumines-arise-has-absolutely-entranced-me-on-quest-and-its-just-the-beginning-for-camouflaj/",
@@ -149,18 +172,6 @@
    "published": "2026-12-15T15:34:16Z",
    "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Lumines-Arise-Quest3-screenshot-02.jpg?quality=82&strip=all&w=1600",
    "also": [],
-   "sub": ""
-  },
-  {
-   "id": "8e6359295125",
-   "title": "Android 18 Beta 1 lays the groundwork for rival AI assistants to get Gemini-like privileges",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOXzRaWDlEMEJHaFItTGpFV3FFcXFKZXNuQmJ3RkVhc3pVbEN5dEVGYTZsN3owLXVaeTR0VTllVDFUeWtDdzQwR0ZfblVpSXRkNUtIWTByeGhMc1ZObmFOWGRUc2RlSlI3b3pEV2RJTDhaYkJQX1VnQzVTQ0tfcmZCTkVwdUFHWVg5T01lSHVtb3BMRjY2QkE?oc=5",
-   "source": "Android Authority",
-   "published": "2026-12-15T15:00:00Z",
-   "image": "https://www.androidauthority.com/wp-content/uploads/2025/02/google-circle-to-search-pixel-9-pro.jpg",
-   "also": [
-    "Softonic"
-   ],
    "sub": ""
   },
   {
@@ -181,7 +192,7 @@
    "id": "89e62e4d6ef0",
    "title": "Android 18 Testing Phase Launched: 1000-Yuan Budget Phones Achieve Long-Term Smooth Lag-Free Performance",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VRklrSjVyaklmMDY5a3czMkpGNTk2OXkyS1VZak1kU3dyOXNUVFBQMXo1bFZUQ2ZvZDVyOVNwc2Y5VnE1cXdRNktwQzdFaW9yMjk0?oc=5",
-   "source": "eu.36kr.com",
+   "source": "36Kr",
    "published": "2026-12-15T12:54:54Z",
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
@@ -341,6 +352,28 @@
    "sub": ""
   },
   {
+   "id": "8ca4de210429",
+   "title": "LineageOS brings Android 17 to the Odin 3 Portal and Retroid Pocket Duo",
+   "url": "https://www.androidauthority.com/lineageos-24-android-17-odin-3-portal-retroid-pocket-duo-3746290/",
+   "source": "Android Authority",
+   "published": "2026-12-14T20:00:05Z",
+   "image": "https://www.androidauthority.com/wp-content/uploads/2026/10/AYN-Odin-3-Portal-cold-gray-model-official.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "34e14210d7f3",
+   "title": "Android 18 Beta 1 now lays AV2 groundwork, but playback must wait",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPXzlIaVZvd0N3dEp3Z3dROFV4YlNzTkVPUWppN3M5azB5cWl6TTFzbE12MnlnQW5TWmJyWDJhZ2I4NXBFRHdMM0wzclROX19aNTFCeW9rVmJjZnJMWHVHeEdEODYzT0Rmb0lBcWx1MWdTUFg0SmVGNVVFakc2RUxtN2lVUm44VFJ5RHZ4ZjZSVXh1ejBjWmlCQmdRbTV4UQ?oc=5",
+   "source": "Softonic",
+   "published": "2026-12-14T18:21:36Z",
+   "image": "",
+   "also": [
+    "Android Authority"
+   ],
+   "sub": ""
+  },
+  {
    "id": "4b66e3e32575",
    "title": "Android 18 will let users block groups of phone numbers by their prefixes",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nNkFUS2x5cmFtZDBtQTd0RmFrcUVTeXVab20wQzlaMUJVOGo5ZXJfdjhQZ3pqQVZrcU9SdGlWdU0wbUcxNDcwdm12WWc5c3VLd1hKSW1YTlNpVGEtOUJvREx2WlVOVmdVaHM0cWp3OHBYakXSAXhBVV95cUxPRXRGejMydHdxVXc3eVJmNDlxazJuQUpzaHo4YzBpMGtKRjNBZmpHbnljdkltbnpTMWUxTXhnREV5LUtjVFlmOGJ6SEdGaGV5YWdDRkxCb1hrZ21xNGdRMWdfR2c3Y1RVcUlVdFFzZTM3UW1fdl9TTmM?oc=5",
@@ -378,8 +411,7 @@
    "published": "2026-12-14T14:32:53Z",
    "image": "",
    "also": [
-    "TechTimes Vietnam",
-    "Android Authority"
+    "TechTimes Vietnam"
    ],
    "sub": ""
   },
@@ -504,6 +536,20 @@
    "sub": ""
   },
   {
+   "id": "f974565e9eee",
+   "title": "[Update] Unexplained: Google Pixel “Android 17 QPR3 Beta 5.1” Released",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YZE9ZNElCREJHX3dBSDlvZ3lVV1lCd1Z0eWh5dF9CR3RSal9lOFZ3YVM4ZnhPdFZIcnE4R2NiQjhtdWRqNW5IdzJBM0lxNEFFekU5M0tyZHF1ZlFDc1oxNkhXRFhzTlR1Uy1JX2g5NVZzR3JkcDNtM2x0MlI?oc=5",
+   "source": "jetstream.blog",
+   "published": "2026-12-13T02:32:10Z",
+   "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/06/Android-17-launch-logo-5.jpg?quality=82&strip=all&w=1600",
+   "also": [
+    "nokiapoweruser.com",
+    "Android Authority",
+    "Droid Life"
+   ],
+   "sub": ""
+  },
+  {
    "id": "057f2f27f878",
    "title": "Google unveils Android 18 beta with focus on memory management",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd3ZBMlNKd0F3QTd4dFl0UUtHd0lmUXA5ZDI3TTFaNGJoZXNWSmhFOU1DcVdHTmlaa3l6YmVxcjByTHd5eGRVTGR3c2dkVk1QNjRZdDEyMHZ6TGlVOTJkYXNWSnB2cVdvZGRjWldLMUVITG53N2hGSjFrUWhpRDVITDNHck56bUtYc2lTRDFodnNOWXdqSWhadUtpZWsxNlNPc3dCOGpuVE1pRlJz?oc=5",
@@ -530,6 +576,16 @@
    "source": "Samsung Magazine",
    "published": "2026-12-12T18:55:53Z",
    "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "438bafbb7880",
+   "title": "Google opens Android Auto beta to everyone as redesign rolls out",
+   "url": "https://9to5google.com/2026/12/12/google-opens-android-auto-beta-to-everyone-as-redesign-rolls-out/",
+   "source": "9to5Google",
+   "published": "2026-12-12T13:30:00Z",
+   "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/Android-Auto-interface-2.jpg?quality=82&strip=all&w=1600",
    "also": [],
    "sub": ""
   },
@@ -614,16 +670,6 @@
    "sub": ""
   },
   {
-   "id": "73a4465a3a97",
-   "title": "Android 17 QPR3 Beta 5.1 Rolls out for Pixels but There's a Catch",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWmZhLUxCZUxqUkNDUi1EejRHWFM1QzBLVDZiZzlzYlZ4d2pOSUpYeUFhdDZsUThWMTVSMkw5N0Fya2ctTGFWbHpvekxWRDRTLVVLMmxjNGtUNUo3WmlvQmZqRFRPNFZOTGdHV01hTEhReFZKeW8yMFlrT1A1d1U5ZDBwQXl2THpTdzlzQg?oc=5",
-   "source": "Beebom Gadgets",
-   "published": "2026-12-11T07:45:57Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "d1feeb8a3d8f",
    "title": "Thirteen Gradle Vulnerabilities in Nine Weeks",
    "url": "https://blog.gradle.org/thirteen-gradle-vulnerabilities",
@@ -640,48 +686,6 @@
    "source": "Google Play",
    "published": "2026-12-11T03:00:00Z",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/10_New_Games_social_share.max-600x600.format-webp.webp",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "1643fd613c9a",
-   "title": "Android 18 Beta 1 Is Here: What’s Actually New",
-   "url": "https://proandroiddev.com/android-18-beta-1-is-here-whats-actually-new-e51412b2d173?source=rss----c72404660798---4",
-   "source": "ProAndroidDev",
-   "published": "2026-12-10T15:41:34Z",
-   "image": "https://cdn-images-1.medium.com/max/1024/1*3NjFwiidBDyTVbp2HfNvCw.png",
-   "also": [
-    "Sammy Fans"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "c6975201e876",
-   "title": "Android XR audio glasses review: No display, no problem",
-   "url": "https://9to5google.com/2026/12/10/android-xr-audio-glasses-review/",
-   "source": "9to5Google",
-   "published": "2026-12-10T14:00:00Z",
-   "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Android-XR-audio-glasses-Gentle-Monster-3.jpg?quality=82&strip=all&w=1600",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "ead312572e26",
-   "title": "Messaging in Microservices: A Beginner’s Guide to Apache Kafka",
-   "url": "https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/",
-   "source": "Kotlin Blog",
-   "published": "2026-12-10T11:25:05Z",
-   "image": "https://blog.jetbrains.com/wp-content/uploads/2026/12/Ev-ZyXGEFl9U32WKj50569qMWYkSXF3Hcnnla5HwWiY.webp",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "149bf9d0e2f4",
-   "title": "The Software Model Is Being Removed in Gradle 10",
-   "url": "https://blog.gradle.org/software-model-removal-gradle-10",
-   "source": "Gradle",
-   "published": "2026-12-10T05:00:00Z",
-   "image": "",
    "also": [],
    "sub": ""
   }

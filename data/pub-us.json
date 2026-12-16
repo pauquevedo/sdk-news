@@ -1,7 +1,7 @@
 {
  "id": "pub-us",
  "title": "Publishers · US",
- "generated": "2026-12-15T23:54:16Z",
+ "generated": "2026-12-16T07:37:45Z",
  "highlights": [
   {
    "id": "5387bcb37e5e",
@@ -38,6 +38,16 @@
    "sub": ""
   },
   {
+   "id": "9bf30bbcf513",
+   "title": "Marketers seeking distinctive ads mull limits of creator-led production",
+   "url": "https://digiday.com/marketing/marketers-seeking-distinctive-ads-mull-limits-of-creator-led-production/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Digiday",
+   "published": "2026-12-16T05:01:00Z",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/09/data-lawsuit-digiday.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "017ccf207a2a",
    "title": "Power Rangers: Battle for the Grid and ChronoBlade studio nWay announces closure",
    "url": "https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure",
@@ -49,16 +59,6 @@
     "App2Top"
    ],
    "sub": ""
-  },
-  {
-   "id": "e19973e0c663",
-   "title": "Dow Jones tests ChatGPT ads to reach new audiences",
-   "url": "https://digiday.com/media/dow-jones-tests-chatgpt-ads-to-reach-new-audiences/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "source": "Digiday",
-   "published": "2026-12-15T05:01:00Z",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2025/10/ai-identity-digiday.jpg",
-   "also": [],
-   "sub": ""
   }
  ],
  "feed": [
@@ -67,7 +67,7 @@
    "title": "What winning App of the Year actually did for Tiimo’s growth",
    "url": "https://www.revenuecat.com/blog/growth/tiimo-app-of-the-year",
    "source": "RevenueCat",
-   "published": "2026-12-15T23:49:32Z",
+   "published": "2026-12-16T07:27:30Z",
    "image": "https://cdn.sanity.io/images/c3qnx9b0/production/a692da133b2c991d690363bfba1457619cefa34b-1600x800.png",
    "also": [],
    "sub": ""
@@ -77,8 +77,18 @@
    "title": "Add RevenueCat to your Amazon Vega app",
    "url": "https://www.revenuecat.com/blog/engineering/add-revenuecat-amazon-vega-app",
    "source": "RevenueCat",
-   "published": "2026-12-15T23:49:32Z",
+   "published": "2026-12-16T07:27:30Z",
    "image": "https://cdn.sanity.io/images/c3qnx9b0/production/5efccc913c47b9e3147cc756582272cd7b973b51-1600x850.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "957ff0c4c5e8",
+   "title": "Physics engine-based mobile board game 'Dice Story' officially launched",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FZVVjODFGaGZ4SXhxcjNPYnlKVFRJLTd5UC1nYmJmaWxlZFdvZnFPbVotbWxlaGJCWXQ2Q3k5Y3B3RmhpMmc1RlpsbUgwR0JJMW9yTU1temhSenQz?oc=5",
+   "source": "게임메카",
+   "published": "2026-12-16T03:34:37Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": ""
   },
@@ -253,16 +263,6 @@
    "sub": ""
   },
   {
-   "id": "1336fa632a89",
-   "title": "Maryland hires Ron Bellamy as wide receivers coach & pass game coordinator",
-   "url": "https://www.msn.com/en-us/sports/football/maryland-hires-ron-bellamy-as-wide-receivers-coach-pass-game-coordinator/ar-AA2jD5NJ",
-   "source": "Sports Illustrated on MSN",
-   "published": "2026-12-15T14:49:13Z",
-   "image": "https://www.bing.com/th?id=ONUT.8r2fADlop9ZGxL6ms4PAuA&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "5b1f76988ca6",
    "title": "Gamefam: Roblox attracts 138m DAUs in 2026, up 102% over three years",
    "url": "https://www.gamesindustry.biz/gamefam-roblox-attracts-138m-daus-in-2026-up-102-over-three-years",
@@ -277,6 +277,16 @@
    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
    "source": "TechCrunch",
+   "published": "2026-12-15T14:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "65f172a059f6",
+   "title": "RZR’s Radar Suite puts a dollar figure on app customers about to drift away",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOXdvOU9Gc01lMGpqem1rT1RGeDdRZkgyUHA1eUozbzVFSmRnU0I1VDdGdDA3cWhfNldCRjVDT2xpME1YTUNyb2F0QlROS0RILUZTYmZRS1V4TU9vcTQtem5UUTlrTEo0Z19OSXhtbXRDYzF1UUtmc0lEbUZ5UnNlQTh2WnhDb1NNbUdnQmZ3WDFBOFNWVTEwMlVhb1hSenU3M01rMWpzZlRHMlNXVFFOMg?oc=5",
+   "source": "SiliconANGLE",
    "published": "2026-12-15T14:00:00Z",
    "image": "",
    "also": [],
@@ -313,26 +323,6 @@
    "sub": ""
   },
   {
-   "id": "944714d92d8a",
-   "title": "New Star Trek TV Show Finally Announced for Surprising Streaming Service, Details Revealed",
-   "url": "https://www.yahoo.com/entertainment/tv/articles/star-trek-tv-show-finally-184603521.html",
-   "source": "Yahoo",
-   "published": "2026-12-15T10:46:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.8aW6D6IXe4lktc1oWn-_0A&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "5f932cfdcbff",
-   "title": "How fast casual brands can break into automated retail",
-   "url": "https://www.fastcasual.com/articles/how-fast-casual-brands-can-break-into-automated-retail/",
-   "source": "Fast Casual",
-   "published": "2026-12-15T10:45:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "4b98679b87c6",
    "title": "OpenAI’s New Ads Turn a Single Day Into a Movie Trailer to Humanize ChatGPT",
    "url": "https://www.adweek.com/creativity/openais-new-ads-turn-a-single-day-into-a-movie-trailer-to-humanize-chatgpt/",
@@ -353,22 +343,22 @@
    "sub": ""
   },
   {
+   "id": "6c337450de86",
+   "title": "The Mobile Premiere 2026 showcases 22 Games from 16 Studios in a first-of-its-kind mobile gaming showcase",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVjRSQld6bGwxMHl5NEhOalpXNUxnOEktMlg5R1hOR1g3aWIxMHdKX3gyaU84aVluQVJVMlRnSXk3Q3RvUFd0bVQzeXU5YjB3eFpPNExaVTFfZHE5OGx1RGRvWlJxR0F6UzRJNjBaNEYxXzVLSXpjclZTMHFzZTQ0T24zNFlFUnZRaDUtWUg3QlE3UkFBNGRqZl9seFk5YUNSdXRZWEFvSHJ3b09lYU9lTTN3?oc=5",
+   "source": "The National Law Review",
+   "published": "2026-12-15T08:59:10Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "fb308892a7ba",
    "title": "Media: Scopely Acquired a Stake in Fateless Studio for $14 Million",
    "url": "https://app2top.com/news/media-scopely-acquired-a-stake-in-fateless-studio-for-14-million-300105.html",
    "source": "App2Top",
    "published": "2026-12-15T08:46:54Z",
    "image": "https://app2top.com/wp-content/uploads/2026/12/Godforge-768x426.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "183d28ffc8cd",
-   "title": "One NPC tries to take a single step",
-   "url": "https://www.msn.com/en-us/news/other/one-npc-tries-to-take-a-single-step/vi-AA2cOq3M",
-   "source": "Viva La Dirt League on MSN",
-   "published": "2026-12-15T07:49:45Z",
-   "image": "https://www.bing.com/th?id=ONUT.ZYSz_y2WzURQVo4WxsC_Jg&pid=News",
    "also": [],
    "sub": ""
   },
@@ -408,6 +398,16 @@
    "url": "https://www.adexchanger.com/daily-news-roundup/tuesday-15122026/",
    "source": "AdExchanger",
    "published": "2026-12-15T05:03:08Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e19973e0c663",
+   "title": "Dow Jones tests ChatGPT ads to reach new audiences",
+   "url": "https://digiday.com/media/dow-jones-tests-chatgpt-ads-to-reach-new-audiences/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Digiday",
+   "published": "2026-12-15T05:01:00Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -528,16 +528,6 @@
    "sub": ""
   },
   {
-   "id": "a94e64dcf21f",
-   "title": "Gaming demand holds strong as revenue per hour falls",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWkVCczhyTVpGb1hDOV9CamFrX2d2LVBNVFIybS1vcHkwZ0taczFONWVqVFgtUUlzUWFtZVhMMVJEdU9XVmZKYUVFcXBwNkpjS0djN0drSGJkZ1VOS19iY3JUWXhsRFV1SFZydm9nT2wwSU1SNnpudGZPS2tjamZvb3RPZExjR3pjMEUxMGVjWkppUQ?oc=5",
-   "source": "Oyun Günlüğü",
-   "published": "2026-12-14T20:56:31Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "09dc738886cb",
    "title": "The case for independent buying as more ad platforms control media and measurement",
    "url": "https://digiday.com/sponsored/the-case-for-independent-buying-as-more-ad-platforms-control-media-and-measurement/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
@@ -578,16 +568,6 @@
    "source": "Variety",
    "published": "2026-12-14T17:01:56Z",
    "image": "https://variety.com/wp-content/uploads/2026/12/Lady-Gaga-Aurelia-The-Witcher-4.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "1b05cd2c3437",
-   "title": "Google Adds AI Agent to Gemini App",
-   "url": "https://www.theinformation.com/briefings/google-adds-ai-agent-gemini-app",
-   "source": "The Information",
-   "published": "2026-12-14T17:00:59Z",
-   "image": "",
    "also": [],
    "sub": ""
   },
@@ -668,6 +648,28 @@
    "source": "App2Top",
    "published": "2026-12-14T12:29:45Z",
    "image": "https://app2top.com/wp-content/uploads/2026/12/Burn-With-Me-768x403.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "7d4e6bec190b",
+   "title": "Unreal Engine 5.9 has been released, featuring support for AI agents",
+   "url": "https://gameworldobserver.com/2026/12/14/unreal-engine-5-9-has-been-released-featuring-support-for-ai-agents",
+   "source": "Game World Observer",
+   "published": "2026-12-14T12:21:50Z",
+   "image": "https://gameworldobserver.com/wp-content/uploads/2026/12/unreal-engine-768x412.jpg",
+   "also": [
+    "App2Top"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "70593f55193e",
+   "title": "Gaming Is Ignoring Its Biggest Audience",
+   "url": "https://www.deconstructoroffun.com/blog/gaming-biggest-audience",
+   "source": "Deconstructor of Fun",
+   "published": "2026-12-14T11:00:12Z",
+   "image": "https://images.squarespace-cdn.com/content/v1/6983d2b9cde8d50f1d1674c7/1797263251428-MK5JJ9QN3C1O3V31UU8U/thumb.jpg?format=1500w",
    "also": [],
    "sub": ""
   }
