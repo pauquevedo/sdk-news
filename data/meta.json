@@ -1,14 +1,14 @@
 {
  "edition": "2026-12-16",
- "generated": "2026-12-16T07:43:10Z",
+ "generated": "2026-12-16T17:48:18Z",
  "sources": 354,
  "blocks": {
   "competition": {
    "highlights": 5,
-   "feed": 23
+   "feed": 30
   },
   "mediation": {
-   "highlights": 5,
+   "highlights": 4,
    "feed": 0
   },
   "pub-us": {
@@ -21,11 +21,11 @@
   },
   "pub-apac": {
    "highlights": 5,
-   "feed": 53
+   "feed": 46
   },
   "pub-china": {
    "highlights": 5,
-   "feed": 55
+   "feed": 53
   },
   "android": {
    "highlights": 5,

@@ -1,6 +1,17 @@
 {
- "generated": "2026-12-16T07:38:48Z",
+ "generated": "2026-12-16T17:41:49Z",
  "news": [
+  {
+   "name": "Adjust",
+   "platform": "Android",
+   "version": "5.9.0",
+   "date": "2026-12-16",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://repo1.maven.org/maven2/com/adjust/sdk/adjust-android/",
+   "seen": "2026-12-16",
+   "when": "2026-12-16"
+  },
   {
    "name": "Prebid Mobile",
    "platform": "Android",
@@ -367,13 +378,13 @@
   {
    "name": "Adjust",
    "platform": "Android",
-   "version": "5.8.1",
-   "date": "2026-10-23",
+   "version": "5.9.0",
+   "date": "2026-12-16",
    "source": "Maven",
    "mediation": false,
    "link": "https://repo1.maven.org/maven2/com/adjust/sdk/adjust-android/",
-   "seen": "2026-10-23",
-   "when": "2026-10-23"
+   "seen": "2026-12-16",
+   "when": "2026-12-16"
   },
   {
    "name": "AppLovin MAX",

@@ -1,6 +1,26 @@
 {
- "generated": "2026-12-16T07:38:53Z",
+ "generated": "2026-12-16T17:41:59Z",
  "episodes": [
+  {
+   "show": "Mobile Dev Memo",
+   "title": "Weekly Darkpool Dispatch by MDM: December 16th, 2026",
+   "published": "2026-12-16T15:36:19Z",
+   "duration": "375",
+   "audio": "https://media.transistor.fm/a5507966/720a5449.mp3",
+   "link": "https://share.transistor.fm/s/a5507966",
+   "image": "https://img.transistorcdn.com/rysPudXKKGXLb-NUDhqu-RkpmDceoA-riLF9je7Qf4I/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9mYzNl/ZmUxZGM1MWFiY2Q4/ZmJjNTM5ZGEwOGMz/MDhjOC5qcGc.jpg",
+   "summary": "Nvidia's chip-rental plan, state AI safety lawsuits, Meta's teen usage limits, OpenAI's GPT-6.3 Astra, UK WhatsApp AI order, Google's Gemini Agent, and OpenAI's Skydive tool"
+  },
+  {
+   "show": "The Programmatic Digest",
+   "title": "221. Beyond the Click: How AI, Contextual Curation and Creativity Are Changing Programmatic Advertising",
+   "published": "2026-12-16T11:00:00Z",
+   "duration": "12:14",
+   "audio": "https://traffic.libsyn.com/secure/programmaticdigest/221_Sophia_Su.mp3?dest-id=1345089",
+   "link": "https://programmaticdigest.libsyn.com/221-beyond-the-click-how-ai-contextual-curation-and-creativity-are-changing-programmatic-advertising",
+   "image": "https://static.libsyn.com/p/assets/a/c/8/b/ac8b97d4a494a150e55e3c100dce7605/221_Sophia_Su_libsyn-artwork.jpg",
+   "summary": "What does contextual curation actually look like? And how can we use AI to make smarter media buying decisions? Recorded live at Programmatic I/O, our co-host Manuela Cortes sits down with Sophia Su from Yieldmo to explo"
+  },
   {
    "show": "AdTechGod Pod",
    "title": "Simplifying Advertising with Agentic AI featuring Erin Foxworthy of Snowflake",
@@ -10,6 +30,16 @@
    "link": "",
    "image": "https://megaphone-images.spotifycdn.com/podcasts/c074fed0-f8af-11f1-96e5-038f71eeb94a/image/96ea3bc34ab42adc3d96d0f231d77b1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "summary": "AdTechGod sits down with Erin Foxworthy, RVP of Advertising, Media, and Entertainment at Snowflake, to discuss how AI agents, data governance, and enterprise context are transforming advertising. They explore agentic med"
+  },
+  {
+   "show": "The Big Impression · The Current",
+   "title": "Carter’s Sarah Crockett on reinventing a 161-year-old brand for today’s parents",
+   "published": "2026-12-16T05:00:00Z",
+   "duration": "00:21:32",
+   "audio": "https://mgln.ai/e/1338/afp-918933-injected.calisto.simplecastaudio.com/2f50e877-b860-402d-85fa-0f8e353838a9/episodes/2d97c754-1cd5-40e7-a69a-455fdc1fa963/audio/128/default.mp3?aid=rss_feed&awCollectionId=2f50e877-b860-402d-85fa-0f8e353838a9&awEpisodeId=2d97c754-1cd5-40e7-a69a-455fdc1fa963&feed=xOYmIzy4",
+   "link": "https://thecurrentpodcast.simplecast.com/episodes/carters-sarah-crockett-on-reinventing-a-161-year-old-brand-for-todays-parents-IkciN0_z",
+   "image": "https://image.simplecastcdn.com/images/ae5584c5-e46f-4ae5-a058-a87a2a30dd4d/2ce87e21-a4d9-4a4e-96f6-e44958a96767/3000x3000/thecurrentedition302tbisarahcrockettcarters1200x1200pxv1.jpg?aid=rss_feed",
+   "summary": "Carter’s Global Chief Brand Officer Sarah Crockett explores how changing consumer behaviors, brand purpose and cultural relevance are shaping the retailer’s next chapter."
   },
   {
    "show": "Deconstructor of Fun",
@@ -612,16 +642,6 @@
    "summary": "Creators are actually welcoming brands’ no-AI demands, but brands and creators agree influencer marketing contracts have become a focal point in the creator economy. There’s heightened attention being paid by brands, cre"
   },
   {
-   "show": "The Big Impression · The Current",
-   "title": "New Balance CMO and VML CCO on 10 years of fearless brand-building",
-   "published": "2026-11-23T08:00:00Z",
-   "duration": "00:22:19",
-   "audio": "https://mgln.ai/e/1338/afp-918933-injected.calisto.simplecastaudio.com/2f50e877-b860-402d-85fa-0f8e353838a9/episodes/6ceffa64-d110-4d9a-b835-8492e6882ae2/audio/128/default.mp3?aid=rss_feed&awCollectionId=2f50e877-b860-402d-85fa-0f8e353838a9&awEpisodeId=6ceffa64-d110-4d9a-b835-8492e6882ae2&feed=xOYmIzy4",
-   "link": "https://thecurrentpodcast.simplecast.com/episodes/new-balance-cmo-vml-cco-on-ten-years-of-fearless-brand-building-ukKVyDw0",
-   "image": "https://image.simplecastcdn.com/images/ae5584c5-e46f-4ae5-a058-a87a2a30dd4d/b7d66c49-94bb-4e60-875d-303b7049e51e/3000x3000/dynamicduosnewbalancevmlfeaturedsquare1200x1200_1.jpg?aid=rss_feed",
-   "summary": "As New Balance celebrates 120 years, CMO Chris Davis and VML CCO Chris Furse discuss how a commitment to fearless independence, calculated risks and human connection has fueled the brand’s evolution and growth."
-  },
-  {
    "show": "PocketGamer.biz Podcast",
    "title": "GTA 6 goes gangbusters, Netflix Games layoffs and Pikmin Bloom's unlikely rise | Week in Mobile Games podcast",
    "published": "2026-11-22T13:20:07Z",
@@ -670,16 +690,6 @@
    "link": "https://next-in-media.simplecast.com/episodes/how-jcpenney-aeropostale-built-a-3m-loyalty-engine-WzReJnQc",
    "image": "https://image.simplecastcdn.com/images/a37bf201-fbfe-499d-b159-d8b7f1e483ba/deaab7c3-4508-4ad7-a00f-70352714da71/3000x3000/nim-artwork-new.jpg?aid=rss_feed",
    "summary": "Catalyst Brands VP of Customer Growth Strategy Marika Bigler joins Mike Shields to break down how JCPenney and Aéropostale scaled a shared loyalty program to nearly three million subscribers in five months while using cl"
-  },
-  {
-   "show": "The Programmatic Digest",
-   "title": "217. The Trader's Corner: From Reports to Real Insights with AI",
-   "published": "2026-11-17T07:00:00Z",
-   "duration": "18:26",
-   "audio": "https://traffic.libsyn.com/secure/programmaticdigest/katherine-217-final.mp3?dest-id=1345089",
-   "link": "https://programmaticdigest.libsyn.com/217-the-traders-corner-from-reports-to-real-insights-with-ai",
-   "image": "https://static.libsyn.com/p/assets/3/6/9/8/369887b1596ef1c7a04421dee9605cbd/social-square-draft-20261103-le2jbtj5gr.png",
-   "summary": "Pulling five reports to answer one client question? Programmatic traders know that feeling. Recorded live at Programmatic I/O, Hélène Parker's conversation with Katherine Healy, an independent performance marketing consu"
   },
   {
    "show": "Empower Apps",

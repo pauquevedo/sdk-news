@@ -1,7 +1,7 @@
 {
  "id": "tech",
  "title": "Tech",
- "generated": "2026-12-16T07:37:45Z",
+ "generated": "2026-12-16T17:40:25Z",
  "highlights": [
   {
    "id": "1fb6862d6253",
@@ -11,10 +11,30 @@
    "published": "2026-12-14T00:45:00Z",
    "image": "https://clickhouse.com/_next/image?url=%2Fuploads%2FClick_House_raises_c3866ad07c.png&w=1200&h=630&q=75",
    "also": [
+    "App Developer Magazine",
     "Wowtale",
-    "Howl.Link",
-    "Ventureburn"
+    "Howl.Link"
    ],
+   "sub": ""
+  },
+  {
+   "id": "536cad475041",
+   "title": "Building AI agents with Angie Jones",
+   "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+   "source": "The Pragmatic Engineer",
+   "published": "2026-12-16T17:06:32Z",
+   "image": "https://substackcdn.com/image/fetch/$s_!PDDS!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3e14da4-b493-4b54-b18d-0b618a4a59f4_1600x140.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "fee95599b2c5",
+   "title": "Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal",
+   "url": "https://www.infoq.com/news/2026/12/pixel-react-terminal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "published": "2026-12-16T15:38:00Z",
+   "image": "https://res.infoq.com/news/2026/12/pixel-react-terminal/en/headerimage/generatedHeaderImage-1797425168794.jpg",
+   "also": [],
    "sub": ""
   },
   {
@@ -28,57 +48,376 @@
    "sub": ""
   },
   {
-   "id": "928eb162cb54",
-   "title": "Article: Building a Mobile Testing Automation Framework with Maestro and MCP",
-   "url": "https://www.infoq.com/articles/building-mobile-test-automation-maestro/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Mobile",
-   "source": "InfoQ",
-   "published": "2026-12-15T09:00:00Z",
-   "image": "https://res.infoq.com/articles/building-mobile-test-automation-maestro/en/headerimage/header-1796904593243.jpg",
+   "id": "4336d1b2f899",
+   "title": "Junior engineers are shipping without learning",
+   "url": "https://leaddev.com/software-quality/junior-engineers-are-shipping-without-learning?utm_source=leaddev&utm_medium=RSS",
+   "source": "LeadDev",
+   "published": "2026-12-16T08:21:39Z",
+   "image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2025/06/tech-strategy.png",
    "also": [],
-   "sub": ""
-  },
-  {
-   "id": "2ec4fe86c1d0",
-   "title": "One dev, a new language, three months: the story of Exact",
-   "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
-   "source": "The Pragmatic Engineer",
-   "published": "2026-12-15T17:37:25Z",
-   "image": "https://substackcdn.com/image/fetch/$s_!UyNH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b58eb99-2787-4881-b293-e8859d03985a_885x852.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "ee80c8b267d0",
-   "title": "Go Contributions in the LLM Era",
-   "url": "https://go.dev/blog/llm-era",
-   "source": "Hacker News",
-   "published": "2026-12-15T14:53:47Z",
-   "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
-   "also": [
-    "Go blog",
-    "Lobsters"
-   ],
    "sub": ""
   }
  ],
  "feed": [
   {
-   "id": "c319bc7bc8bf",
-   "title": "ANZ: AI helped halve defects and rework in cloud migration",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT3RyN3U5WDIzazYtOUVSOF9lcjVpdlUzX1BRaFh4NDlBNTdwbmpOdmtLc2Z0d1ZfT1FrQXczYzVKWktWN1BaeHJFajllakQtczNNcjlFaGhZMzZzWjFMRkhYd1ZpdUdCd0dUSl9wMVpXZ2Vlb05hb04wUDlBSzJUM2JtSXpBdlF4YWtR?oc=5",
-   "source": "QA Financial",
-   "published": "2026-12-16T07:33:49Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "id": "64d05812493d",
+   "title": "Announcing Observability Apps in beta: build around the way your team works",
+   "url": "https://clickhouse.com/blog/announcing-observability-apps-in-beta",
+   "source": "ClickHouse",
+   "published": "2026-12-16T17:37:29Z",
+   "image": "https://clickhouse.com/_next/image?url=%2Fuploads%2Fobservability_apps_dec2026_banner_1aec47c1ca.png&w=1200&h=630&q=75",
    "also": [],
    "sub": ""
   },
   {
-   "id": "658303f296e4",
-   "title": "Scaling Git for Agents: Inside Cloudflare’s 40 Million Repository Architecture",
-   "url": "https://www.infoq.com/news/2026/12/cloudflare-git/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "id": "c8ba069ad208",
+   "title": "The Long Way Back to Industry",
+   "url": "https://eng.lyft.com/the-long-way-back-to-industry-ac6a1aa221b7?source=rss----25cd379abb8---4",
+   "source": "Lyft Engineering",
+   "published": "2026-12-16T17:17:24Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*nx6FDQz8HSfe_E_vuRRuGQ.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b7a8d1306249",
+   "title": "Frederic Lardinois is The New Stack’s new editor-in-chief",
+   "url": "https://thenewstack.io/frederic-lardinois-editor-in-chief/",
+   "source": "The New Stack",
+   "published": "2026-12-16T17:00:39Z",
+   "image": "https://cdn.thenewstack.io/media/2026/12/82f85afd-frederic-web-summit-2023-copy-1024x577.jpeg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "086246a1c717",
+   "title": "Kubernetes 1.38 conditional authorization, explained with Cedar",
+   "url": "https://thenewstack.io/kubernetes-conditional-authorization-cedar/",
+   "source": "The New Stack",
+   "published": "2026-12-16T17:00:32Z",
+   "image": "https://cdn.thenewstack.io/media/2026/12/8ef8b732-thumbnail-30-1024x576.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "d8d442751c0d",
+   "title": "11 tech leaders share their best advice for developers in the age of AI agents",
+   "url": "https://thenewstack.io/developer-advice-ai-agents/",
+   "source": "The New Stack",
+   "published": "2026-12-16T17:00:00Z",
+   "image": "https://cdn.thenewstack.io/media/2026/10/60d245a1-curated-lifestyle-tkuj9o0ieyi-unsplash-1024x762.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "db32ce5658d4",
+   "title": "Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming",
+   "url": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/",
+   "source": "Google Cloud",
+   "published": "2026-12-16T17:00:00Z",
+   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_Hsd66U7.max-1000x1000.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "328963dd41cf",
+   "title": "Which ADK runtime control to choose and when",
+   "url": "https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/",
+   "source": "Google Cloud",
+   "published": "2026-12-16T17:00:00Z",
+   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_-_Hero_Image_-_Which_ADK_runtime_control_t.max-600x600.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "d4fd9bc49ff0",
+   "title": "Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI",
+   "url": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/",
+   "source": "Google Cloud",
+   "published": "2026-12-16T17:00:00Z",
+   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Connect-Gemini-Hero-Image.max-600x600.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c5fc6c895b88",
+   "title": "Run Swarm and Orchestrator in Google Antigravity as a team",
+   "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/",
+   "source": "Google Cloud",
+   "published": "2026-12-16T17:00:00Z",
+   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_YOR4j3W.max-600x600.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "85ff85f33de8",
+   "title": "Google’s Gemini Decision 2 model glides to joint first on AI leaderboard. Nvidia’s open rival lands mid-table.",
+   "url": "https://thenewstack.io/gemini-decision-2-model-leaderboard/",
+   "source": "The New Stack",
+   "published": "2026-12-16T16:41:57Z",
+   "image": "https://cdn.thenewstack.io/media/2026/12/45cef1fd-ayush-kumar-bb1c6n6eeck-unsplash-1024x640.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "74f8784d8a69",
+   "title": "How Uber Evaluates A Million Agentic Skill Calls Every Month",
+   "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+   "source": "ByteByteGo",
+   "published": "2026-12-16T16:30:39Z",
+   "image": "https://substackcdn.com/image/fetch/$s_!K64W!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F699bd26f-37e3-498c-982e-b66fe5d0deeb_2804x1626.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "25e1a8d16200",
+   "title": "Some final thoughts for the students in my grad PL class",
+   "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
+   "source": "Lobsters",
+   "published": "2026-12-16T16:05:15Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "6d1aade10c4e",
+   "title": "Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "source": "Hacker News",
+   "published": "2026-12-16T16:03:28Z",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "76a8042bc337",
+   "title": "Automatic parallel replicas are GA: Faster heavy queries without per-query tuning",
+   "url": "https://clickhouse.com/blog/automatic-parallel-replicas-is-ga-faster-heavy-queries-without-per-query-tuning",
+   "source": "ClickHouse",
+   "published": "2026-12-16T15:55:48Z",
+   "image": "https://clickhouse.com/_next/image?url=%2Fuploads%2Fbanner_creative_v2_no_version_b599909940.png&w=1200&h=630&q=75",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "9416cef38355",
+   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+   "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "source": "Hacker News",
+   "published": "2026-12-16T15:54:59Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "715fceaa2621",
+   "title": "Post-quantum JWT and HTTP headers",
+   "url": "https://00f.net/2026/12/09/post-quantum-jwt/",
+   "source": "Lobsters",
+   "published": "2026-12-16T15:54:06Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c2f7e3d0044b",
+   "title": "Fund for Project Maintainers to Make Security Patches",
+   "url": "https://www.herodevs.com/sustainability-fund",
+   "source": "Lobsters",
+   "published": "2026-12-16T15:15:11Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "6e2da97c3f7a",
+   "title": "Decoupling the Unix Dynamic Linker from the C Library",
+   "url": "https://arxiv.org/abs/2612.23815",
+   "source": "Lobsters",
+   "published": "2026-12-16T15:13:49Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "66c15da6602a",
+   "title": "100% or it isn’t governance: Inside the first McKnight Agent Trust Index Benchmark",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM0FBTkZrV21CZEZSeHZPVEpxTy15bDFQUDgtVGFlVHREeVM4eXZBUUNSR1pqZEhDX3BJWGFMc1NWVUtESkdSZ19xd19lZTZ3eFJZS2g4eC1EelFMNTMyUS14R3FqQUJQemlxOVpmU1JySV9ERDVFSDM4eldKeEZreDQwcExvRzVwTWlJMTVrWks0Ui1TZDkwSWdDSG9GT1plODgwdTdCNUFhTFlkYjVBX0Z3?oc=5",
+   "source": "VentureBeat",
+   "published": "2026-12-16T15:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "4b75fe4604ac",
+   "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
+   "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
    "source": "InfoQ",
-   "published": "2026-12-16T07:00:00Z",
-   "image": "https://res.infoq.com/news/2026/12/cloudflare-git/en/headerimage/generatedHeaderImage-1797308113874.jpg",
+   "published": "2026-12-16T14:56:00Z",
+   "image": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "5f45f2148f9a",
+   "title": "Top 10 Best Kubernetes Consulting Companies In India In 2027",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbURheF9hbWpzYXJpUnA5YTBtTTMySjBQNU4tTjBSRnZOekpYR3dBY2lYenFZSmVTcnZoX2ZzcEttR3diYUhKdmFOUlV6N3hZSnVLaHlFN1hic19qTFRNTDMwOVZPQUpXOVZFb0ZpRHNuLVUxQ3hIWkNNZnJxbnBtZjM4eG95M1pzSUZLdlBIdlNoeU9uNlNHVE9rRWU?oc=5",
+   "source": "Inventiva",
+   "published": "2026-12-16T14:45:51Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "31191b433d78",
+   "title": "Micron and Apple expand partnership with American-made memory",
+   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+   "source": "Hacker News",
+   "published": "2026-12-16T14:29:14Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b051117816f0",
+   "title": "A year in milliseconds: 2026 Radar Year in Review",
+   "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+   "source": "Cloudflare",
+   "published": "2026-12-16T14:01:07Z",
+   "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9XX5C0TG4M506VGWSYYBA3F.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "727ba521d56f",
+   "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+   "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+   "source": "Cloudflare",
+   "published": "2026-12-16T14:00:00Z",
+   "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9Y4A19P58G7A74QPKAJRWP2.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "ac34910a5470",
+   "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+   "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+   "source": "Cloudflare",
+   "published": "2026-12-16T14:00:00Z",
+   "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9XTXT700C6Y8ZSFKMQMM16J.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "33a3e9b34c6e",
+   "title": "8 Best Kubernetes Solutions & Service Providers for Production Workloads (2026)",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR01NWXhERUJrVk1oQXFoUklRU1JZNkd4TXZ0UUdDb2hFRkh5RHhVRWo0LS1mYUpUYV9oNl9KVlRZRFVkNG96Z2ZuQ181U0tEd283Q0pyYVBtMF92bWlWRmt6SjZUZTBCU0haWC1KSktrSHc4SHh6Y3c3QkEtYmRweUdKeERWOFJNNkVVTzVYVWZTQW5VVHlmY2JCZVZ4QXU4XzVkbDljYXpFUm5MclFpMg?oc=5",
+   "source": "BBN Times",
+   "published": "2026-12-16T13:30:51Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "2f1df809cb60",
+   "title": "Vibe Coding Jobs in Chennai: Companies Hiring AI-Assisted Developers Using ChatGPT, Claude, Gemini and Cursor",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jOWU3bXZXNjBWVGNnQXRPY2l2R1ZqcFh2XzRFN3VtaDF1bnYtQnplUzJmSjdDMzZTMTl6aVBkb2VONW1wbEdhcVpnRWMtOGJZbER1VlMtNGNrSFFmOW9DOFRBblpwRGUxNUczU1hxdFVhMFZEcVM2dkFmNA?oc=5",
+   "source": "LiveChennai",
+   "published": "2026-12-16T13:01:48Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e449383429fd",
+   "title": "Lessons in Love from the Classics: Before You Accept Another Breadcrumb, Read Kafka's Letters to Milena",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOdkhkQ2haQUZlekdRU0JKSjItVVM4V0lzbmRZM3pfalZydE5wNXNUR3ZxOW5MYlFKemZhektOYms0cG5TMUxqZkpTbkphakxGcXoxSTVKQlJjM1Nnd19hUHhSSlRpZDN0SFJqRzNheDlySHBITmdSZzNHRGJLaTlCai1QT2xHUklzNjFkUnZtTXF3LWVRalhpSEVxODB4UU4yQ3oxZzF5OFczZEctc0lkSFVDdUhJUkJycl9ENzBmc2JMSHZoYTgwU3JSeC14VGxqX1BTckQzTzkxQnlNb1VLMHd3eDhyQ2xVeHB3QW1sT1k1bUFzel9Qd3c2UjRKSWxV0gGGAkFVX3lxTE1wSDNPamxpZFB0aEJSV293ZkFvNFF4QjU1LXJFSTNQVmFURVF3TmF2TVU1Vk1oeVlmZV85RjhscF9UWDAwdFZ5amdGZV91VXZldEhMQ0FSaXJPbFJsbDRCY1lfQTFaYjNoNWpCOHQwc29yQ28wbllaTFcwcTV0MjI4elVyYTR0Q1NaMUlUZHlYWHRTckpKMWhSR2ItMTZMRlF0a2pBSlhrMW5nVWVobWk5VVFaUkw5OVdZV21Zd1VPcEpQbHlSSjJKdFNwb0dLQnZxODF5V3BfQ2JMNTlmUmZXUWN1V0c4aUN4a0Y5N1BxaV9td2hIVHNMeUpmcldxTEItd01QZ2c?oc=5",
+   "source": "Times Now",
+   "published": "2026-12-16T12:27:45Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "cd7ed8df0280",
+   "title": "Rakhilaa Rajasheker joins ClickHouse as Regional Marketing Manager",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcUY1N1NJRVJ2dDRYMzR6Z0VNOGFiTHpfUEVjWUQtWk9BZVljMm5FMmthdlNQTFFEaDN0TUlzUk9kVE9zeE4xRVg0Q2oxWW45d2tEM2lBZjl6T2RsWmFkRmYwSk5pTTVrYUFycUlsUnNxcHJDZGxIR1hMQjBzTjc2WUVjdldyWWotVElEZExqOU9jdkpQeEx2bU9aMlc?oc=5",
+   "source": "CIO&Leader",
+   "published": "2026-12-16T11:50:44Z",
+   "image": "",
+   "also": [
+    "Exchange4Media"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "65f6b2b06192",
+   "title": "Presentation: Reliable Retrieval for Production AI Systems",
+   "url": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "published": "2026-12-16T11:00:00Z",
+   "image": "https://res.infoq.com/presentations/production-rag-retrieval-architecture-evals/en/mediumimage/LanChu-medium-1794403378935.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "66bb0af6dd15",
+   "title": "CTO of EDB AI to insurers: Put agent controls at data layer",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNXzNqOGp6WXRsZnhNX1RxSXg1Q2ZQcmVCRFkzQ0ZKVUhFeWtkQ1ZaRG00elpHclByR3BlS3JUNDJ6aFVHTnNkLWY3bnBUQjJlc0pyMU94bFIwM1JYemNoVm90Z3dPNlE2V1dpNWlpTE9pRm0xajVoajlzMEFBOUZIMnFaT3paRmU1VjZwUGd6dw?oc=5",
+   "source": "Digital Insurance",
+   "published": "2026-12-16T11:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "33621452a813",
+   "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+   "url": "https://cloud-lab-lovis.vercel.app",
+   "source": "Hacker News",
+   "published": "2026-12-16T10:14:21Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "92b8178a42de",
+   "title": "Article: Building Privacy-Aware MCP Servers: An Engineering Runbook",
+   "url": "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "published": "2026-12-16T09:00:00Z",
+   "image": "https://res.infoq.com/articles/privacy-aware-mcp-servers-runbook/en/headerimage/privacy-aware-mcp-servers-runbook-header-1796984788822.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "645b0e8a9ec5",
+   "title": "Jaeger Previews AI-Assisted Troubleshooting for OpenTelemetry Traces",
+   "url": "https://www.infoq.com/news/2026/12/jaeger-ai-troubleshooting-otel/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "published": "2026-12-16T09:00:00Z",
+   "image": "https://res.infoq.com/news/2026/12/jaeger-ai-troubleshooting-otel/en/headerimage/generatedHeaderImage-1797020152724.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "d2592193afd3",
+   "title": "Sopra Steria brings OVHcloud’s sovereign cloud to the Netherlands",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYkRNTmRESWFyRnpaMWE4bjlMSDdEREtxb2FRd05NTURaLVpiYWliQ0pwNGMwLWtZVF96UkRoNmNhakt6WWpPeDRZUHU4aC1DaDVyWVB5eGI0YWJXdGFYbUttbzZ1UHEydVYwRlh6RWlXeWJFUm9CQXhraHhlR1IwRlg1WFNFRmxQQmRld1ViSEhVZGZlUFF2VFY1anhGTEZkbFJla2ZNbTVtZzdtRW14SmNJaFctcmM?oc=5",
+   "source": "Techzine Global",
+   "published": "2026-12-16T08:07:28Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c319bc7bc8bf",
+   "title": "ANZ: AI helped halve defects and rework in cloud migration",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT3RyN3U5WDIzazYtOUVSOF9lcjVpdlUzX1BRaFh4NDlBNTdwbmpOdmtLc2Z0d1ZfT1FrQXczYzVKWktWN1BaeHJFajllakQtczNNcjlFaGhZMzZzWjFMRkhYd1ZpdUdCd0dUSl9wMVpXZ2Vlb05hb04wUDlBSzJUM2JtSXpBdlF4YWtR?oc=5",
+   "source": "QA Financial",
+   "published": "2026-12-16T07:33:34Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -98,7 +437,7 @@
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcEg4bks5Rm0tdDJla2pneXhoYk9BdUp4anZlUGc2Y1pyTVNaWGN4WmdRWmFKTnBETUdSYVdXNEFEcmFudUdKV3NJUVRnSFY0SmpxRTVnZzB4OVdZc21ORHlUV2NNbzVZTnBtNjlURU1ScGRYc25KbmNQR0dJUjYtZkFFVzNxeF93VDc2c2JLSnJ6cUJqVzBnX0FialBFQlA3bDBDa3VXX3RnU2U2dVQ2amxwMWxtdGpwS1ZqOEt5a2RCRVXSAcgBQVVfeXFMTzRxVFBNOEFJRUw3RUVBYjBURTBvS1U3bTRNLVZhS1BxdHdXXzlOS1R6R3lOeWloLTVkTjB3VHh2UGNDMU5VWGxITWVZTWJ4Y00tQ0RucEJxWF9nZ2tudDZYVU1YVDFtb0pNWVFKQWhSaGJtR3d6eE9fQ0VBUUJFZ2p0Vml3MWw2bENjVTYzQ0hzSlFSUjFoZElDRU9tVkZpWTlTc2dLMm5sMXZVd2xqaG9ZU25kUTF3dTNReG15cW5oM1NxbFBfVng?oc=5",
    "source": "TechGig",
    "published": "2026-12-16T05:22:42Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -113,64 +452,32 @@
    "sub": ""
   },
   {
-   "id": "22e431c8d4a5",
-   "title": "I built an alternative DB ranking",
-   "url": "https://brandur.org/fragments/db-rankings",
-   "source": "Lobsters",
-   "published": "2026-12-16T01:51:07Z",
-   "image": "https://brandur.org/assets/images/favicon/favicon-256.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "0553ce029423",
-   "title": "TunnelVX - A VM-Based Backdoor That Streams Bytecode From The C2 In Realtime",
-   "url": "https://malwaretech.com/2026/12/tunnelvx-when-malware-brings-its-own-programming-language.html",
-   "source": "Lobsters",
-   "published": "2026-12-16T01:24:12Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "99279744a8b4",
-   "title": "We call upon Congress to protect open source and open-weight A.I.",
-   "url": "https://openintelligence.foundation/protect-open-models/",
-   "source": "Hacker News",
-   "published": "2026-12-16T00:36:57Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "aa43a266bd52",
-   "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-   "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-   "source": "Hacker News",
-   "published": "2026-12-16T00:26:59Z",
-   "image": "",
-   "also": [
-    "Lobsters"
-   ],
-   "sub": ""
-  },
-  {
    "id": "b919c1d6c7f5",
    "title": "Kafka Has Become the Postgres of Streaming — And That Changes Everything",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUkY0Um1RZ3ZOLXFQbUtwVWZUR3RNbXc2dkVwUnQ0NUV4ZzFXdGxhc29xWjJlVnJLSmU1djZhUjFDME1DY2l3SEM1bFJZRmk2SGxHTDhjaV9JUGI3Y3NrZ3Frb1o2cU5qUXVzQUNvOE1JZl9mNml4Z0Q1WnFGZEJRMDh3Vk5QLTlmbFRJOFVkMHNCaGxjcW14eHJRWUpjdHRMaXRIYzZTcjRfZlQ5LVZZeG5R?oc=5",
    "source": "HackerNoon",
    "published": "2026-12-16T00:13:54Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "also": [],
    "sub": ""
   },
   {
-   "id": "251850070329",
-   "title": "Why AWS and Hex are betting on DuckDB as AI agents drive up query costs",
-   "url": "https://thenewstack.io/hex-duckdb-agentic-analytics/",
-   "source": "The New Stack",
-   "published": "2026-12-16T00:00:40Z",
-   "image": "https://cdn.thenewstack.io/media/2026/12/a0fac019-thumbnail-36-1024x576.jpg",
+   "id": "a57d9106c29c",
+   "title": "Kubernetes v1.38: The Lotus of the Heart",
+   "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+   "source": "Kubernetes",
+   "published": "2026-12-16T00:00:00Z",
+   "image": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/k8s-v1.38.svg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "5d046e71d5b7",
+   "title": "Postgres 19's bumpy year, and the best of 2026",
+   "url": "https://postgresweekly.com/issues/678",
+   "source": "Postgres Weekly",
+   "published": "2026-12-16T00:00:00Z",
+   "image": "https://res.cloudinary.com/cpress/image/upload/c_limit,w_480,h_480,q_auto/copm/403de2dc.png",
    "also": [],
    "sub": ""
   },
@@ -180,26 +487,6 @@
    "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
    "source": "Simon Willison",
    "published": "2026-12-15T23:54:07Z",
-   "image": "https://img.youtube.com/vi/qYDOK5alwy8/maxresdefault.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "6edfc33aa536",
-   "title": "Computing an inverse modulo a power of two",
-   "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
-   "source": "Lobsters",
-   "published": "2026-12-15T23:36:43Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "4c08781318b2",
-   "title": "The one ring",
-   "url": "https://joeyh.name/blog/entry/the_one_ring/",
-   "source": "Lobsters",
-   "published": "2026-12-15T23:31:22Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -225,26 +512,6 @@
    "sub": ""
   },
   {
-   "id": "961541ced545",
-   "title": "AI rewrote legacy code and passed 4,339 tests — but the job wasn’t done",
-   "url": "https://thenewstack.io/ai-agents-rust-migration/",
-   "source": "The New Stack",
-   "published": "2026-12-15T22:21:04Z",
-   "image": "https://cdn.thenewstack.io/media/2026/12/2c4a98c4-getty-images-fmx5m3lg8oi-unsplash-1024x576.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "e04ac360ed23",
-   "title": "Gemini Decision 2",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-   "source": "Hacker News",
-   "published": "2026-12-15T22:07:20Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "54640eda3720",
    "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
    "url": "https://latent.space/p/harbor/",
@@ -258,32 +525,12 @@
    "id": "c185a20ab9a5",
    "title": "Agentic observability with Amazon OpenSearch Service optimized engine",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ0dsemdxTXg1YWdqOFQ4N1ZNOHNhdFBoM1Q0V1Zhd0t2djNKX1dzZkE4TENEWVFWMVZ6Y1hoVmgtQUpUT0RQUXo4alFkbjVJVFFvUkVIZ1o4aXh6cVlwbFRmaVp0UVJsc2s1alZCbnlTVEtaYmJVTHRGSmNieTZkUGNGOXd2NGs3ZmpscHEtR1hNSTZIOG5OV3ZjSmtJYUotcUZOOFRrRDdQNUtT?oc=5",
-   "source": "Amazon Web Services (AWS)",
+   "source": "Amazon Web Services",
    "published": "2026-12-15T21:39:42Z",
    "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/11/ARCHBLOG-1730-1.jpg",
    "also": [
     "AWS Architecture"
    ],
-   "sub": ""
-  },
-  {
-   "id": "f7260244aaea",
-   "title": "Nebius says model selection should be treated as a measurement problem",
-   "url": "https://thenewstack.io/open-model-inference-economics/",
-   "source": "The New Stack",
-   "published": "2026-12-15T21:26:23Z",
-   "image": "https://cdn.thenewstack.io/media/2026/12/8b66bce9-thumbnail-37-1024x576.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "05971fa5c778",
-   "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-   "url": "https://www.health100.com/phr_privacy_policy",
-   "source": "Hacker News",
-   "published": "2026-12-15T20:48:44Z",
-   "image": "",
-   "also": [],
    "sub": ""
   },
   {
@@ -297,12 +544,12 @@
    "sub": ""
   },
   {
-   "id": "9aa71203f4ab",
-   "title": "GitHub cooks up Noodles, a shared workspace for developers and their coding agents",
-   "url": "https://thenewstack.io/github-noodles-coding-agents/",
-   "source": "The New Stack",
-   "published": "2026-12-15T19:30:23Z",
-   "image": "https://cdn.thenewstack.io/media/2026/12/c1db49b1-oleg-ivanov-w58xev2ji5u-unsplash-1-1024x683.jpg",
+   "id": "66f66dbe3a2b",
+   "title": "Google Cloud says Gemini 4 gains traction in enterprise",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN2N2T3RWWGZLcmNrSGpRV2Jyc0RCanBvUjJVZXRPQzFIWDhXVzRnaUR1bkR3M2ltVUM3RTZlbEZocF9YX2YwbnZUNzRqTzFDQjd1bFdZWkRfMDEwTjE2WnFaZEZydmVuMXY2V1dQZ0I3SEtwX0F5ZFprbjlZUE9MazBsaU8yZGR2VEF0US1qN0s1dw?oc=5",
+   "source": "SecurityBrief Asia",
+   "published": "2026-12-15T19:24:00Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -317,11 +564,11 @@
    "sub": ""
   },
   {
-   "id": "665b3d609ee9",
-   "title": "Vibe Coding Jobs in Chennai: Companies Hiring AI-Assisted Developers Using ChatGPT, Claude, Gemini and Cursor",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjRmFVelpYaXYzb0xtMU11cHVuZUprZG9HLVNCQ1laN3hCNTRnMHQyR045N0QxS2lBcUhPclpZX1c4Nm1XVzFqTEI0THktZlJDWExzQTctYWdHcGVlLVh5MEtaUFM0R2dRSlZHSzlLLU1EZw?oc=5",
-   "source": "LiveChennai",
-   "published": "2026-12-15T18:42:17Z",
+   "id": "6fb2eec6a634",
+   "title": "Runtime: Oracle's big quarter, ClickHouse's big round, HashiCorp's big mess",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOemptR2pZNkdad2xsMXowbTBRUk10TjZqa0JaMWFTTW5aQ21HWTdoTjR4TWkwNEpLcmtCQUU1VnBoR01WVWRUY29INXhjcnNWTzljMWZKOXktdGw3cV9Sa2NJYlo1blVKZVRwNVZvcUpXOGRScnF4YlBMR3RjcUNIQXJ4QXJNVkVXOUNRYUg2VWNOdXJuRmhLUkNabVlLS2cyNy1fMQ?oc=5",
+   "source": "www.thestack.technology",
+   "published": "2026-12-15T18:47:58Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -347,22 +594,12 @@
    "sub": ""
   },
   {
-   "id": "32bce600cc28",
-   "title": "Introducing source-based NAT rules: Deterministic egress on one managed gateway",
-   "url": "https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules/",
-   "source": "Google Cloud",
-   "published": "2026-12-15T17:00:00Z",
-   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/Cloud_NAT__Public__Private_Hybrid_Architecture.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "253a779797d8",
-   "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
-   "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
-   "source": "Google Cloud",
-   "published": "2026-12-15T17:00:00Z",
-   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/hero_2436x1200.max-600x600.jpg",
+   "id": "2ec4fe86c1d0",
+   "title": "One dev, a new language, three months: the story of Exact",
+   "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+   "source": "The Pragmatic Engineer",
+   "published": "2026-12-15T17:37:25Z",
+   "image": "https://substackcdn.com/image/fetch/$s_!UyNH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b58eb99-2787-4881-b293-e8859d03985a_885x852.png",
    "also": [],
    "sub": ""
   },
@@ -407,36 +644,6 @@
    "sub": ""
   },
   {
-   "id": "c99789058054",
-   "title": "Precisely Unlocks Critical IBM Systems Data for Modern AI and Observability Environments",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWGVWVEtQZHY0d25xbG5UcnJRTG5WeE05S0hFdzRRWmw3bnFXZzF6c0tSY05uRzdtYlBIckRVOVVsSi1MaDdYanp4Z1B4VkNKRUtvd28zSUZUMkZvc0o4enB3YnVxLXdtZEdxaWpQMm9XVjl1WmFxN0JWQlRpNjNINWdzMlNJa0NKUVF1d1o5bEJjM0N2Q1Vsdk9fX1IzMVhFOVNzWUhQVVNsckZIU3Y2blZ0eTRsdm5MSTNqSkN2Nld1SjA0eUtQRHRET0ZKR1pDNlJzTEdtblI1Z0tv?oc=5",
-   "source": "PR Newswire",
-   "published": "2026-12-15T14:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "600beb78d5a9",
-   "title": "Siemens bridges the AI governance gap, letting enterprises safely deploy agent-built apps",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fZVNKR2pVUUFHWlpFRnNKSWpjZmh2TzRYNEk3bVhrYlY1MkgyOWFfRzlCN1lnLTQ0cEdOeEZoYll0NUdzTEstTmRmR1Q5dUMwdXRpYTZpcnVEY2RsNjZwUUJhMlBfZw?oc=5",
-   "source": "Siemens Newsroom",
-   "published": "2026-12-15T13:45:13Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "6adcc472f4f9",
-   "title": "Self-service AWS PrivateLink for ClickHouse Managed Postgres",
-   "url": "https://clickhouse.com/blog/self-service-aws-privatelink-for-clickhouse-managed-postgres",
-   "source": "ClickHouse",
-   "published": "2026-12-15T12:46:21Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "5fd4bd49e8d2",
    "title": "Terminal Coding Agent Crush 1.0 Ships",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YeS10cnRuMzBNdWVxc0tOUDFOb2ZGcWQ1YkQzNVd1OHV0V1I1bGZWYnBuYVNYdkxTNGZ4Ri1fYkRpbjVLamJhNE1rb1lONVFwU1cxdmJKSUZ3aUxDQjdqb280OVEtWGJ2VHY5bXFJSVlQMWYzOXR4YzNTZw?oc=5",
@@ -447,231 +654,12 @@
    "sub": ""
   },
   {
-   "id": "096e1b3349e7",
-   "title": "dbForge 2026.3 Adds Built-in MCP Servers, Expands AI Capabilities and Introduces PostgreSQL Database Design",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNS2o5cUFnTXg0ZzNJeWRJWG1RaVlwd2dVQWVXRUJaNkxaN3hkOG51dmlfenBxa2tNSTY1dmliYnJKS29UZHVlaGVFUnc5LWd4QnI1Z0ZLOEl3UFEtanpkaV9HSGVOTDVXZUc4WTdNV3FXbW40R3pkTHBGcUFMckN0TUd4X1pDM2UtN01iTTBaY3V1MjlIYm5jN0l0ZTdMelV3dlZ1UlUwZFdWVjlvdmNud1NEa3gtdFB1a1JiLTRabmRFekdKbW1NdWtHb254YnhReDVpTHh3Y0x4VDVMUG51YlFIS3UzM0VwbUt0Tk5INF9OYXoz?oc=5",
-   "source": "The Detroit News",
-   "published": "2026-12-15T11:22:08Z",
+   "id": "5a895ef62b70",
+   "title": "Siemens bridges the AI governance gap, letting enterprises safely deploy agent-built apps",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Cd0ZuM0k0blBuYlJ4dTBzaTU1QTM4N0JnU2NTalNPcmVjNW5IYzFLcUtjRHp0ckE1M2E3LUotVmc1V0VULThZeWlqWkhtQWt3ZTYxc1psby1DOS10cFBvaTJGOEM5QQ?oc=5",
+   "source": "Siemens Newsroom",
+   "published": "2026-12-15T11:49:06Z",
    "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "80f923e950ad",
-   "title": "T. Rowe Price-Backed ClickHouse Raises $500M Series E at $25B Valuation",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMUNIVTktVnJ1U3Y0MWJaanFLaGd4cHdfMU1fRUdKX1AyTHFlU1ZndXJZb0FYQnFCYlhhMHlFRFg5X2NzSXlhMFh6eERfbWJWRGhob3FYanZ5M1gybGVhd0stYVhEQnc3VUZSckRmNmFlWEphVVN5YXdVUzRhSm9ETG13YXNkRVdrYjA4eldaZ0Jsa3hRNDVLSkc3ZHRlTmN4bGZ3ajN6UThORUU?oc=5",
-   "source": "citybiz",
-   "published": "2026-12-15T10:57:04Z",
-   "image": "",
-   "also": [
-    "Verdict",
-    "Law360",
-    "iTMunch"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "63a3fedbda7f",
-   "title": "ClickHouse Targets AI Agent Spending",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBObjVHeFRUTHhPUXF5ejVUWmJrM2FuNDFqWW9GZHBwOWo3cEw4bWplckpFVXl6SEVvMDRaNG9qTk1IVjJuLThuQ3hWNUtMYVhKbThiNTBEdUFUbkpGYmNYaUVmdFcxcUQxcE5HVEVzZ004T3cwUjV4eXZ3?oc=5",
-   "source": "Brief IA",
-   "published": "2026-12-15T10:37:13Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "de4bce3d3d88",
-   "title": "AWS Previews Aurora PostgreSQL Integration with S3 Tables",
-   "url": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "published": "2026-12-15T10:00:00Z",
-   "image": "https://res.infoq.com/news/2026/12/postgresql-s3-tables-integration/en/headerimage/cloudflare-writeguard-1797283451857.jpeg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "d537c26dfeb1",
-   "title": "Azure DevOps Integration Arrives in the GitHub Copilot App",
-   "url": "https://www.infoq.com/news/2026/12/azure-devops-copilot/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "published": "2026-12-15T09:00:00Z",
-   "image": "https://res.infoq.com/news/2026/12/azure-devops-copilot/en/headerimage/generatedHeaderImage-1797019035209.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "83068860adc2",
-   "title": "AI makes bad code look good",
-   "url": "https://leaddev.com/ai/ai-makes-bad-code-look-good?utm_source=leaddev&utm_medium=RSS",
-   "source": "LeadDev",
-   "published": "2026-12-15T08:23:50Z",
-   "image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2025/04/mandate-brink-02.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "27223cb455dd",
-   "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
-   "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
-   "source": "Latent Space",
-   "published": "2026-12-15T07:03:53Z",
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/c3fe4b01-2abc-4ca7-91b0-68f126ff6050/meet-skydive-filmstrip-desktop-light.png?t=1797316391",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "4c93486f0af7",
-   "title": "EDB and Altinity at KubeCon 2026: Two Operators, Two Databases, One Home for Postgres and ClickHouse",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb284T3lISk84R3Y1bDVySWxaWUtBc0RkQjg0S2gyN3AtR0hiYWZEZWZvU2FoQUxvX19BRkdKTmpzU0dqRHk5NFVleXJKcnBuMUM0ckx4anR6TzRJbzJKelBfcndidFAwWWNzbkZEMmRRSTZhQTZoOWE4SE9Ta3lfTnQzZDN0UURFRV81N2hWNXJxNWFPNW5neTllZWZVTUR0V3lJLWNtU0taRXlUTS1nTW82bnhncjIwazFYZw?oc=5",
-   "source": "HackerNoon",
-   "published": "2026-12-15T06:37:26Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "77d215b206c8",
-   "title": "Sakana AI releases an open coding agent paired with automatic model routing",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS0ZCWE5HRV9TOVV2UDNxbVpKWVd6SWlTejRJbk01RzdrQlRpQVg2QUxjdmRjUTBOelJ1bGU0THFSejFNMkJfS2lSYUZJdHJVSUhrNHZrQnc5Y0J2dUxZSGpkNEF4aXJvdjhPeGN0NzdkcGtjMUNGRmMyUmplUTdDamZXZC1yQmFMUkNtM2VkUjltM0VMQVgxVmp1VjF0MlgzTHl5anV1MEFRdUMtR1E?oc=5",
-   "source": "Superpower Daily",
-   "published": "2026-12-15T06:25:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "15d1832d1e72",
-   "title": "Rakhilaa Rajasheker joins ClickHouse as Regional Marketing Manager",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLVM2UE9TalpzV19mWUdDSTFFWkg4MlVibWlkeUk4LVlDUURlN0tMT2J2SVdrNm9ITHpQb3RnT2VoanF3YUpuWnNnYlBhRnRIanI3Wks5R05sWjREVGx0VGhyejlpaGFsYlFralEyT3NDaTF5RVpLYjNlZjBBQ3dkTU9UQ1ZtbGhVcUFCZlBfSWhndTdobUlSZmdNeDl5TU9zMV9ZVE5NLTd3NTZscy1KMGYtYlBlNUpzeEh6dEpGYkREY0V6Y1ZpcHBR?oc=5",
-   "source": "Exchange4Media",
-   "published": "2026-12-15T03:51:07Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "e39a571f85a1",
-   "title": "How To Install PostgreSQL On Ubuntu And Set Up Your Database",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ITms2azN0c2hGTXIzZTBfNkYzY0c5LWxwNDJIUTBHaHlCTnhlQ2JFajVxU2lKOF9nSGZrVG5YeUtidmpSaTY3d0psWWtJZWJlSW5PRFo0ZUJEX3ZkaEQ1bE5BdkRtbkNhXzNQZHoyRDg?oc=5",
-   "source": "Dataconomy",
-   "published": "2026-12-15T03:19:24Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "78d0ca17e48b",
-   "title": "Honkai: Star Rail 5.X Banner Leaks: Firefly SP, Kafka SP, Dan Heng SP3, and More",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpTERtZXVWZFkxSEhKSmVHeGkyNkhaUTZpclc2Z0ViRV9YZlY4OVRpX3BEN2ZLOHNLbkNFVVVNUzEtWUR1VllCTG0yS2kyTmhtQWI4bm1XdWNEVGdBY0lqaEkxVHpYUQ?oc=5",
-   "source": "topuplist.com",
-   "published": "2026-12-15T03:15:18Z",
-   "image": "",
-   "also": [
-    "Dexerto",
-    "iXBT.games"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "64af8c44c392",
-   "title": "Cloud Database Star ClickHouse Boosts Its Valuation To $25B With Latest Funding Round",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS0NXZ01lcDMyWEJLaTdZZ0xBOXdJRzBEOURacklweExpc3NIMmxrN1BycWZyLS1BdFRTMmVXN01uRnUzTVdqSWktckxLZ2RNZHNZbVc1NTZid1RadmFWcDl2ODhLOTlFb1R0cmpYTzNqNlF4eXNJVjdsUVpkTGRRVDNVTXFzMTN1TVJlVnh6WENjNkRudE1zalNKc2xUU20yVGZ0SGEzMDdRamVhVkNhYUlfTTlaclIy?oc=5",
-   "source": "CRN",
-   "published": "2026-12-15T02:54:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "9b8c9c506667",
-   "title": "Goldman Sachs leads $500m round for database firm ClickHouse",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWF9wbDY0LW04UnlKZkcyejFTdzFBZzA1dzlwdXBRQlFhNFZFdjdkTGZVM2syRmU4M2pmR2FjTGJ2MXdiV2lUb25LU3pKUGhyV0dLb1V5ZDE5dkZYNnNFNHFKcFhVZGpxdTBPdEE5RWctZHYwWW82Vmd5cUdqV2RPbjJJVDc5SUFG?oc=5",
-   "source": "Tech in Asia",
-   "published": "2026-12-15T02:07:00Z",
-   "image": "",
-   "also": [
-    "Alternatives Watch"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "19809ba03fac",
-   "title": "VC funding deals: ClickHouse, NetBox Labs, Constl",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNHFwT2lMVHZHZWI1b1B3enF5d09idmZkNmNmZ1VZc1Y1aERkdmFkbmYtTWJLYkxwNFlvWWt0RzVCUWMyeVk5X19sV0piaERHWFpDcURfTmZsOEI4R1A0ek5aUXR2R3pCc1JTZGgxVWtHeHo5QUNIUFZveFZOcWUtaE9HYktCQXJpS0RF0gGTAUFVX3lxTFBMazFueDJCcXZVVUZXaGpJUDVZMjZZXzd1R0w4SjlvM2hUemVNUFZuX0VyajdxZnk0dnRkRUQ2QXNJQkFOYUxTdGE4WDB0Yk1HZWlpNjRzdDFyREw2OFVjSmRkNXhEMXNWaVJGMHUxc2NHeG1kajkwRkhXeDJwblZMSUh0R0lXaWU3R1dLVVFBVnZEdw?oc=5",
-   "source": "InfotechLead",
-   "published": "2026-12-15T01:06:24Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "529117505679",
-   "title": "Giving Tuesday 2026 on Stripe, and four new ways nonprofits can build for 2027",
-   "url": "https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027",
-   "source": "Stripe",
-   "published": "2026-12-15T00:00:00Z",
-   "image": "https://images.ctfassets.net/fzn2n1nzq965/20A03FG62zAT5wEmLXpkNw/007200006e6ed2531af5d1da0d993684/GivingTuesday_index.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "b6d1a35b7173",
-   "title": "Grok Bot Publishes Web Apps: Hosting, Postgres, Sign-In",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX29Gd0cyakJkcTBBNUdEcmJpQ250dVdZWVlCZWs5eEJaM2pZY00yR0xIY1A5QW1ZeXZ3aGdyS3o0UHNWdDNhMUlJX1pmUGRTYVJVaFBQVVJQa3cwNGd5STZ0UEFSSC1GY1JpWGVUWVg5UjBwWkllSFMtLW1odmwwam9yUTFrWW11dkhodTgtVE5BSjJXbkdpZVluS3FTWmJZWFkwN3NEb2tQUnlNbHpfd2p0THJPRFU?oc=5",
-   "source": "explainx.ai",
-   "published": "2026-12-15T00:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "5176fac21555",
-   "title": "Joint Statement on sorona.xyz and Vulnerability Disclosures",
-   "url": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
-   "source": "Kubernetes",
-   "published": "2026-12-15T00:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "dd6fc85c3d89",
-   "title": "Xcode 27.3 adds GitHub Copilot support, expands agentic coding tools and skills, more",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUlpndDhueUI4V1MyX1h2Wm5KY05ZMmpka3R1VUlrRWxvTDhCZkJLMjQ5dnRJWUViV09yVDNId29NQjRqTEs3WGVfQzFoc2QyVDJCdEZ4MXRxNmlzSGtaUkZETHVYNWJvRG8wTXhoUENEQk91akNQVzByYmJiTDN0Sjg0NHhxRGlsM0dCR3BLQUJ2dXBjV1FMckVTdw?oc=5",
-   "source": "9to5Mac",
-   "published": "2026-12-14T21:02:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "e38b22f718b0",
-   "title": "Cloudflare Cuts DNS Build Delay and Memory Use with Targeted Zone Builds",
-   "url": "https://www.infoq.com/news/2026/12/cloudflare-targeted-dns-builds/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "published": "2026-12-14T20:53:00Z",
-   "image": "https://res.infoq.com/news/2026/12/cloudflare-targeted-dns-builds/en/headerimage/header-1797195636161.jpeg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "1b0233ffd759",
-   "title": "The 10 Coolest Cloud Computing Startup Companies Of 2026",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc3BkWTFfUEhadFFXM2dQUFU5Q1UtcVdqdWx0RXgxWTFoSDdEZkZoU2ozTXZLVWhQcU14ekpiZW5jQjBETjJMU3pBMi1CcE9yUkFJc2NPbEw4akV5N1AyY2tJNjhuWTFQdGI1VENrZWNiSW8yak9qNVh0cUVVSFpGOUpBM1JWa1l5OG0xWTByMXpFRXV1WXd3?oc=5",
-   "source": "CRN",
-   "published": "2026-12-14T18:30:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "8392378e243b",
-   "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
-   "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
-   "source": "Cloudflare",
-   "published": "2026-12-14T17:16:25Z",
-   "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9KZBZND6Z7KGMQ6ZZ4FAYXF.png",
    "also": [],
    "sub": ""
   }

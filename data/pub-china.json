@@ -1,8 +1,21 @@
 {
  "id": "pub-china",
  "title": "Publishers · China",
- "generated": "2026-12-16T07:37:45Z",
+ "generated": "2026-12-16T17:40:25Z",
  "highlights": [
+  {
+   "id": "c08b60782caa",
+   "title": "Cognosphere Pte. Ltd. Explains Its Role as the Singapore Company Behind HoYoverse",
+   "url": "https://www.azcentral.com/press-release/story/163062/cognosphere-pte-ltd-explains-its-role-as-the-singapore-company-behind-hoyoverse/",
+   "source": "azcentral.com",
+   "published": "2026-12-16T02:47:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.2yfcc2gJTMYJaZdpeJ9hoQ&w=640&h=360&c=14",
+   "also": [
+    "Milwaukee Journal Sentinel",
+    "Detroit Free Press"
+   ],
+   "sub": ""
+  },
   {
    "id": "abc1b8aaa54b",
    "title": "腾讯又多一个AI神器，《吐司》想让普通玩家”一句话造游戏”！",
@@ -10,16 +23,6 @@
    "source": "GameLook",
    "published": "2026-12-16T03:21:38Z",
    "image": "https://img.gamelook.com.cn/2026/12/tst001.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "9cc77a71d597",
-   "title": "miHoYo’s first AI game Whispers from the Star closes after 16 months as AI gaming faces challenges",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbjFjbG9JMUp4SHZWVEJicDJsYjllYXF4RkVTUXRjbzBFY0N3eGdjMl9RVUJMcGxhdTBSSEV0aU83OU1LWmo4TzZFc05pSTBVRlNObU9jREZlVFlZYzFsQzdISWtwc1NFTE5pTUY2WUN2dHN1VlJiNlR6eFNRb0tPRVJlZ3NTOUhtMXNWMnhMWEMzd29JcThVcFg3QzFsNnRvamRIM0ZZX1N0TGlYVzlUWmx6RnRnbGpNV2g5b2d2eDc4WVRXbHFXNWVR?oc=5",
-   "source": "TechNode",
-   "published": "2026-12-16T06:07:19Z",
-   "image": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/Whispers-2.png?fit=1024%2C576&ssl=1",
    "also": [],
    "sub": ""
   },
@@ -36,6 +39,16 @@
    "sub": ""
   },
   {
+   "id": "2bb09c340d9c",
+   "title": "miHoYo’s first AI game Whispers from the Star closes after 16 months as AI gaming faces challenges",
+   "url": "https://technode.com/2026/12/16/mihoyos-first-ai-game-whispers-from-the-star-closes-after-16-months-as-ai-gaming-faces-challenges/",
+   "source": "TechNode",
+   "published": "2026-12-15T22:07:00Z",
+   "image": "https://technode.com/wp-content/uploads/2026/12/Whispers-2.png",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "9a68fea50d0a",
    "title": "NetEase's Ananta reaches 30 million pre-registrations ahead of global release",
    "url": "https://ixbt.games/en/news/2026/12/14/neteases-ananta-reaches-30-million-pre-registrations-ahead-of-global-release.html",
@@ -47,21 +60,29 @@
     "TwistedVoxel"
    ],
    "sub": ""
-  },
-  {
-   "id": "9e28217d7602",
-   "title": "Marvel Rivals has a throwing epidemic, but NetEase has acted quickly, banning 'several accounts' found guilty of intentional deranking",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQcEFqeXFvZWo0N21sVFlYMDRneU84NzBtOFNPT1A0M3N6cWUtTnFFMHpWbmt3WXVPNzhTZE1TT0JDNmFFNnFBdDR1UTRXU0daSjU0dlRwUl9LVDBBaW1lRzdmTUpEaU50SFNGVVJQczc2Y2xZZHRzWGxHM0MxSnVzQVhKT0dUcHUwUm4tVlRkejNsUWx5aERva3JuSWI2eXpZd01qMFp5WHJXaDlocVZYNndrdXVkZDYxSF9EWkN5T1A4MmVoTEZFM05ScDdvOU0wei1ZV25STHNqXzhVVHhwaV8tVTEwNEtPQnlUQlprNlZKMVljZXVreVp1QVNfejdkM2dKTUpQNnV1OTVzSTUw?oc=5",
-   "source": "PC Gamer",
-   "published": "2026-12-15T17:39:14Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [
-    "Yahoo Tech"
-   ],
-   "sub": ""
   }
  ],
  "feed": [
+  {
+   "id": "9464c56d60d2",
+   "title": "Report: TENCENT Reshuffles Gaming Unit; Yang Ming Concurrently Acts as GM of K3 Partnership Dept to Lead DNF IP Strategic Co-op",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOUxNNUM1aEstYS1keWFIMWxlbXNzZzJsOTJ4RnluSjhwN1Izb2NTRWs1NUR2YXZnUGtNR01hRmZJeENwYmZYQzdNSW01bXNOMEVKZTJVZVlMdldrdHpfN2tlcWtJWEVNS2NvTGJVbnZDQVBoNlE4ZGN5ZmlqQmVkQ3VkMFZpUV9paGUyTVhHTWlLc1o2QUE?oc=5",
+   "source": "AAstocks",
+   "published": "2026-12-16T06:57:00Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b83bb8a491e5",
+   "title": "與Miku一起展開行星之旅！益智手遊《初音未來GRAPHY COLLECTION 謎之音樂彗星Re:Merge》現已推出！",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5N2NmU0I3MGJ5N2FLcW9uSEF5aGwzRWFuQkZsT2pnQXZ0MzBWaGJEdjBSTzhMSTl0dklCcks0QldsYXZwN2ZxRkRGMFBpWC15OUhhZy10eUJRVk1Vdk9FS0hwVHVfS0RzY0FDaG5wd0hiZUZVRk9z?oc=5",
+   "source": "QooApp",
+   "published": "2026-12-16T04:30:00Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "cc8499621e83",
    "title": "二游《白银之城》开门红！日韩台畅销榜TOP10，PS主机日韩23国TOP10",
@@ -103,6 +124,16 @@
    "sub": ""
   },
   {
+   "id": "5cc7bb8b44b2",
+   "title": "GAME FREAK《雨後晴天女孩》搶先試玩！繼承《寶可夢》系列DNA的全新作品",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oYTJaZ1pDbXpmMkxZXzBxc0RCWnhtVUhYTVVXLU5oNElKRnpaLUxDeHNqZnhYSHVEOWxkX3JHdnp2aU1yN2tpRE9MNDRDenR6NUpRY1pCLTJWQlE4cU5VSXlRbnlIN0J3M3doQtIBckFVX3lxTE94MUQyMDk0U2QyS19hUi1QRGhRTEpPbnBSc2ZJRzFjYXNQMlZHaUNrTFg3Wk8tRGQxZ2w1Y0FESWlJa21CRm9zbElORlVVUTlCQXNpU1NfZ19seXlVcU5LZ3RlYy1YY2pnTTRfeDRfQVk1Zw?oc=5",
+   "source": "Saiga NAK",
+   "published": "2026-12-16T02:57:00Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "6e6872833819",
    "title": "Apple Arcade 訂閱服務全攻略：同一般 App Store 遊戲分別＋精選推介",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1mZXc1cHBzajNDOTZCc2lmZGxTS2RwMktRR21OYUNOaC0yTlE1WUhGVmtBdEpUamJmbEtkd3kyYjJrYVZvTmg2dHc2eFpDVnppczdWWjdkRU1NbXE3cjJ1TkladTVZeE5fZnUxMHhTdkZWX2JHVVA1b3p2Yw?oc=5",
@@ -123,13 +154,25 @@
    "sub": ""
   },
   {
-   "id": "8abe811a37c5",
-   "title": "台灣 App Store 暢銷榜週報（12/6～12/12）《神魔之塔》聯動上線後從第26 名升至第1 名 《星城Online》其餘 6 天都排第1 名",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MS2N4QnNHaXU2OTlHRXB6ZWdlbzBNdjFRZ1huMTVhT3pLQ1ViTkZxeFJkcDBCODFPOVFSRVUtVVRRZ2hkMmZuaE44NzNGdnctbTRhcndQaHl3YnB5X0pMUVRodkU4Y2hYMVItVDQzQ2J6MkhCVU1ONGJ3?oc=5",
-   "source": "Ludens Media",
-   "published": "2026-12-15T23:44:08Z",
+   "id": "27d354467ff3",
+   "title": "Tencent Ends Official Mainland China Nintendo Switch Repairs",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS0dZaG5IYTQ0VlFhWTVQMWNPN3VZRW9tRndKZi1OVjRpRmNsSW1WbVFmWmFoTjJxUnNZZVhiTU10V1U2X0IwSHFZSDJSZS1YTDZoNnpCWVpGUU1VRkFvaW14a3RwNTFHS1dLYVlBZ1N4amloX213cEhqam5zQkV0YnhmS2Y?oc=5",
+   "source": "Technetbook",
+   "published": "2026-12-16T01:19:00Z",
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
+   "sub": ""
+  },
+  {
+   "id": "9e28217d7602",
+   "title": "Marvel Rivals has a throwing epidemic, but NetEase has acted quickly, banning 'several accounts' found guilty of intentional deranking",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQcEFqeXFvZWo0N21sVFlYMDRneU84NzBtOFNPT1A0M3N6cWUtTnFFMHpWbmt3WXVPNzhTZE1TT0JDNmFFNnFBdDR1UTRXU0daSjU0dlRwUl9LVDBBaW1lRzdmTUpEaU50SFNGVVJQczc2Y2xZZHRzWGxHM0MxSnVzQVhKT0dUcHUwUm4tVlRkejNsUWx5aERva3JuSWI2eXpZd01qMFp5WHJXaDlocVZYNndrdXVkZDYxSF9EWkN5T1A4MmVoTEZFM05ScDdvOU0wei1ZV25STHNqXzhVVHhwaV8tVTEwNEtPQnlUQlprNlZKMVljZXVreVp1QVNfejdkM2dKTUpQNnV1OTVzSTUw?oc=5",
+   "source": "PC Gamer",
+   "published": "2026-12-15T17:39:14Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [
+    "Yahoo Tech"
+   ],
    "sub": ""
   },
   {
@@ -163,16 +206,6 @@
    "sub": ""
   },
   {
-   "id": "f07e253ce08a",
-   "title": "腾讯互娱发行线调整：多位游戏负责人换岗",
-   "url": "https://www.youxituoluo.com/535151.html",
-   "source": "Youxituoluo",
-   "published": "2026-12-15T14:19:38Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "2430c33fa24f",
    "title": "Chinese studios target global market with game depicting China’s resistance to Japanese aggression",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fT09WUzRnenI4OXJtRFBkc3FEQjRGTmN1ZlJCZFNfUmVFMGdaNGlNT1FvMXVHa091U1IwbElYWkVzcXlXNExaR09CS041SU1jdU8ybTJ6c1ZWWnFzdi1vdWpR?oc=5",
@@ -183,12 +216,12 @@
    "sub": ""
   },
   {
-   "id": "896082920c55",
+   "id": "1b57cd5b8e92",
    "title": "Mashu Kyrielight vs Lilith (Fate)",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOHJkR3JHckNOb2EwMmQyaE5ObmxBQW9mR1FIWFV5c3N6ZWtIOG9kN05zZEt0a1ZyWFNQQXFOcXJrTzZYODhGNjNlMGtZTnhsbm5hMlFaSER5N3JTcmg5emJ5MjByanZvZlJoUjE2UHRDMF9CdGMzS1pmaDIwYXBad0Y5VWVRdU9ZSFRjOEw0cjJ4N045elZuNkpRNA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd2RXc3V3cDJwYkpONVpZdDg0NkEwN1dja0F4ZXBkMGxZalJPX1E3Wk9aNDBKdzBxM3hFNEcwUGEyUXBscGpNbUQ4dHhjVU0xaklvbjdXNXNNdXhtUDRrWjcyNnZtTzYyczlOZXlyRFFZcE8tMEFVUDQzejh5SVJRQUlfeG9GWEJ0QlBkdGV3Nzdkdw?oc=5",
    "source": "Comic Vine",
    "published": "2026-12-15T12:11:35Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -196,9 +229,9 @@
    "id": "56ece3ede3f3",
    "title": "Tencent IEG Domestic Distribution Division Restructured: AI Transformation Powers Game-Driven Growth",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wSy1YWjVVV2t3Q1NrbnZEdkpuZzMtQThTREJhTXctMmgtbi1LeHJoRU5yaXBScFhvaGVSV3ZtTG1QVHE4ZUczaDFHa0FIeU1DZS1N?oc=5",
-   "source": "36氪",
+   "source": "36Kr",
    "published": "2026-12-15T11:44:52Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -208,27 +241,7 @@
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Uc3NUemJ2dDVxTllacUhzYXpRX3lNcU1PX1ViV25JUENsV3F4OFRhUWtiZ0k1WklWVnVzeDktbEZGcnN3VV9zaFBpVUZEQ2lhb3NN?oc=5",
    "source": "36氪",
    "published": "2026-12-15T10:44:47Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "7e86bc9369ab",
-   "title": "愿望单超200万，Steam准爆款未发售，近同名游戏抢先上线",
-   "url": "https://www.youxituoluo.com/535149.html",
-   "source": "Youxituoluo",
-   "published": "2026-12-15T10:23:54Z",
-   "image": "https://res.youxituoluo.com/production/admin/uploads/20261215/17973005800181.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "78f506a6f803",
-   "title": "第十一届金陀螺奖专家评审团重磅亮相，权威阵容护航行业评选",
-   "url": "https://www.youxituoluo.com/535148.html",
-   "source": "Youxituoluo",
-   "published": "2026-12-15T10:00:24Z",
-   "image": "https://res.youxituoluo.com/production/admin/uploads/20261215/1797299600409640.png",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -263,32 +276,12 @@
    "sub": ""
   },
   {
-   "id": "2ec32d7fa346",
-   "title": "Cognosphere Pte. Ltd. Clarifies Its Relationship with the HoYoverse Brand",
-   "url": "https://www.jsonline.com/press-release/story/279812/cognosphere-pte-ltd-clarifies-its-relationship-with-the-hoyoverse-brand/",
-   "source": "Milwaukee Journal Sentinel",
-   "published": "2026-12-14T18:00:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.2yfcc2gJTMYJaZdpeJ9hoQ&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "aa4d7231c4a2",
    "title": "Meet Lira and Lilith, Liliana, Duke, Tommy and Kiko: East Bay pets of the week",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYkdPeWw2N3g2MlZmQmJJcW5xWXdZZGNGYnMwRFgwdzdWanhibkVVSzhhekFHdVVYS2loaktXVmNNMHhzbGpnTnFXb3E5aXA5NzNCUWdHemcyWUxYZ2ZHaHAzamVyeUlxRlNxTnlQaVF3cWNibEtfeG5Uc0JRaUhXRVRvOHdPaHpGcnpPWlM2a2NLQWlGcVNuQVhrakpVU2ZuSWNvNFV0cjFoZHMxMG1sVml1cHlPZw?oc=5",
    "source": "East Bay Times",
    "published": "2026-12-14T13:00:00Z",
    "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "322b929dc983",
-   "title": "米哈游广州新项目招人，《燕云十六声》《影之刃零》获TGA大奖 | 陀螺周报",
-   "url": "https://www.youxituoluo.com/535146.html",
-   "source": "Youxituoluo",
-   "published": "2026-12-14T10:48:39Z",
-   "image": "https://res.youxituoluo.com/production/admin/uploads/20261214/17972158727861.png",
    "also": [],
    "sub": ""
   },
@@ -343,16 +336,6 @@
    "sub": ""
   },
   {
-   "id": "01945a83c2e4",
-   "title": "Ubisoft board backs new Tencent deal for $487M funding",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaFR6MVpzTFNZbzNHbXJjaDAxd0tBeUdtdkVmSndyNTBQUVhTWEJRcWxiQVJZc084U2o1ZU9pWURsQThUUlpQTmhvZEpfU3lxM2x3QW1lNGp6Z29jRmY0TFBNOVUwTTlBWWliUXl6Zllfay1UUzdyRWE1bkxfYTVkemVyNlM?oc=5",
-   "source": "A 90s Kid",
-   "published": "2026-12-12T13:50:21Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "85a42b2458d2",
    "title": "《辛普森家庭：瘋狂大亂鬥》復刻版正式發表，動視於 The Game Awards 頒獎典禮公開最新消息",
    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQUHFfb3Jzc1lBWFQyVHdxcC1zckFTeDV6R25tOWdleEIxbHJvcWN4R3Z0WHRCa0NMN0VYSU82TlVaWWhpbnNQNlZlaUx2MHRyVVRKaUxCYzE5Ny0tMkdVbUhLajJuWEl3ZUVacVBBYnZka285MkpYWk0zanBuSHVfRVFsQWdaQmgtQkx6QldNd3FqUE1OSU9KNlVGbTZJNUZpSTRwYVlxWmpYTDdBVG9yUmd3ZHlrd2ViWGN4UjVDU2FRbEJxa1RFT1EyWnJ3SWZ0a2VwQ1RLNC1YbzA4ODNac3JqandNTTdVUkNSUG90LUNKWXdBSmhxWjJxLWU4T2hqUy0yR1ZhdmNtWERJcDZfZEJWejkyMXdoMEFYVzZIREJsT3dNMzZSTVZmSUFuZi13NEh2Ng?oc=5",
@@ -373,6 +356,16 @@
    "sub": ""
   },
   {
+   "id": "813736948673",
+   "title": "'China's Military Shouldn’t Be Able to Remotely Access...': Tom Cotton Warns of Potential Loophole Allowing Alibaba, Tencent to Access US AI Chips",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZkZ5aGN3M3NDRXdRX3h4Rzg4ekl2NGJwa252c2FvdnpPSlhGc2xSd0VwNy1ncTQyaTVmTnBXTFlIclh0N2hjQlVSYWJVVkxjX1VnVE0weGd3LXh1eDRNd2dtOFFQS2EzSEtYa05qcTVNTUQ2R0U2cUFwY1hIMEd0YzNKZzQ0UEdtcG9WRHU0ZEJubHJw?oc=5",
+   "source": "Yahoo",
+   "published": "2026-12-11T13:00:09Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "2718b0e7e47b",
    "title": "Tencent invests another €448 million into Assassin's Creed maker Ubisoft",
    "url": "https://www.pocketgamer.biz/tencent-invests-another-448-million-into-assassins-creed-maker-ubisoft/",
@@ -380,9 +373,9 @@
    "published": "2026-12-11T07:43:00Z",
    "image": "https://www.bing.com/th?id=ONUT.p63gfYH8jEJKCJpsLtll0A&pid=News",
    "also": [
-    "Notebookcheck",
-    "SavePoint Gaming",
-    "FandomWire"
+    "Rock Paper Shotgun on MSN",
+    "FandomWire",
+    "Rock Paper Shotgun"
    ],
    "sub": ""
   },
@@ -457,6 +450,16 @@
    "sub": ""
   },
   {
+   "id": "34dafa4ad1e6",
+   "title": "China's NetEase Praises An Se-young's Comeback Victory",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOGVvYWVhLXRHWkluc3lPR0hvWjBsZVVQWXFrRGZqVjR5V2VUTlVaaXBpS2lFQmN2OEVINkU5Z0QzS1I1UG5uNWNDdnE2T20zdkxzSkJleFVST05ReG9VLXdWWkotYXVndUtJV3ltcm1QTzdFaXlXb2xRNFd3ODFxNEZvb044QQ?oc=5",
+   "source": "조선일보",
+   "published": "2026-12-10T22:45:23Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "a11690f3fedb",
    "title": "Lilith and the Truth You Need to Know - YouTube",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5CQjcyUHFpMXNXTm9xQjl6NXA3dWdqWTFjb0l3VFNOMHRJS25teXBMTGFrQ0hHWUYwd1p3?oc=5",
@@ -473,34 +476,27 @@
    "source": "eu.36kr",
    "published": "2026-12-10T17:31:00Z",
    "image": "https://www.bing.com/th?id=ONUT.bT6iD9IobwBuw9ehe8dOdQ&pid=News",
-   "also": [
-    "36Kr"
-   ],
+   "also": [],
    "sub": ""
   },
   {
-   "id": "544130e376c5",
-   "title": "Tencent will invest nearly half a billion euros more in Ubisoft",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTllHY3JyU1RSa19GdzdrQXU5UUQ0UkJLWG11VDZuRXVib1ptMUhsRm9Mcm9OV3lMN2tFNUVGSVdOLVV0d2ZmalJ1azVWWGNDUktNYmxHUnFvWUItWmRGclpnakE0VjRUVzdBWE9CX2lBX29IZ0t4dHBPSXNzT0JLel91STJRU0h1eXZtMy1oQ19ncUI4N0c2TFdlakRlTENKaHR3bWcyOA?oc=5",
-   "source": "Game World Observer",
-   "published": "2026-12-10T14:05:10Z",
+   "id": "216543b6cef1",
+   "title": "Ubisoft Takes Another Half-Billion-Dollar Bailout From Tencent, Despite Mass Layoffs",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNzR4X1hhUVU2UWNKazk1eDlpQWlldUNRdUlSWkI0MHhCUmlzNDZaYklfbEg4SGJwZkVtbXc3bThWdW5zdGhOTEpadFUxQ1hIRXJSdGt6dEFvSkNpblAzcmFaUDB1ODZMbjdMOWJKcmZYRmM3Q3NLUzI0UC0tRHJ0SC00Nk9kUUw1eXZhVFA4dUxMOGhkdTVNMlZqcldvQQ?oc=5",
+   "source": "Kotaku",
+   "published": "2026-12-10T10:52:36Z",
    "image": "",
-   "also": [
-    "Kotaku"
-   ],
+   "also": [],
    "sub": ""
   },
   {
-   "id": "5a0236c99c7a",
-   "title": "Ubisoft jumps as Tencent commits to refinance videogame maker's debt",
-   "url": "https://www.channelnewsasia.com/business/ubisoft-jumps-tencent-commits-refinance-videogame-makers-debt-6686816",
-   "source": "CNA",
-   "published": "2026-12-10T08:38:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.l1wdZ5GrTdRAgmXnzCtu3w&pid=News",
-   "also": [
-    "Reuters",
-    "Dealroom"
-   ],
+   "id": "5faff6e21106",
+   "title": "Tencent will make an additional investment of nearly 450 million euros in Ubisoft",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVFQzS2VOUUlVeDZ5RXZpS2I0Wnhnbzg1RVI1UFYxS0t6dmhDQ0FuSGZ2UUhtbmp0b3VQQnZXSTFNcWZhZ1ZrTlJZVWFwTFlrS211eUJwUU9SR3FUU3FKTHRtdlhpZnNyUGdVeGh2M3pfbUpPMkpVYnZKc2RmdWlJVkJUZmVXa21zbVFuZVI4WVRrMlR2VFotZnVGLXZLUXh5QUU4SS03UVUwc3Q2ZUtDLTRzcGpEdU5uX3JDYy1ieWpibWZxUzMzTGtEZw?oc=5",
+   "source": "Instant Gaming News",
+   "published": "2026-12-10T09:09:39Z",
+   "image": "",
+   "also": [],
    "sub": ""
   },
   {
@@ -516,12 +512,12 @@
    "sub": ""
   },
   {
-   "id": "0e1353342216",
-   "title": "China’s Tencent invests RM2.01b in struggling video games giant Ubisoft",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOelhUUXJNRXZUUHV0WlNzUEFWeGNSeFhXVnVuYTVYSTB3bjliSERZYmVfbWZJWnVCZEN2X0dZb1FFOG5STjhwV1FzbnhEcXFjWHZEQ0pNaUd2UjBqOGJvZVpCanFGZE1sTGlsSlFnaTBnRVo4b2dGSzJIN0tLOVRyX2ZHd29pd0FhVEJuNVp1WlBSUk4tWGtwZlJuVDZ1S2tQQjJOQlZvZHVEUVNZYlQ1eHZR?oc=5",
-   "source": "Newswav",
-   "published": "2026-12-10T05:30:00Z",
-   "image": "",
+   "id": "64bbec1c4b8e",
+   "title": "Tencent launches PolyGen 3.0 to turn images and detailed models into game assets",
+   "url": "https://technode.com/2026/12/10/tencent-launches-polygen-3-0-to-turn-images-and-detailed-models-into-game-assets/",
+   "source": "TechNode",
+   "published": "2026-12-10T07:09:28Z",
+   "image": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1024%2C683&ssl=1",
    "also": [],
    "sub": ""
   },
@@ -532,16 +528,14 @@
    "source": "techbuzz",
    "published": "2026-12-10T05:00:00Z",
    "image": "https://www.bing.com/th?id=ONUT.lb2KUvXckpvrZH3-VU-0Tw&pid=News",
-   "also": [
-    "The Tech Buzz"
-   ],
+   "also": [],
    "sub": ""
   },
   {
    "id": "155c5e65a453",
    "title": "Breaking: Tencent Injects Additional 3.25 Billion Yuan to Give Ubisoft Critical Much-Needed Financial Boost",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjRkpaNE9nSFk5bkdBbUhlZlE5T2ttblhTWE9XcnU4V0hlV3h0ZGd0X0gtRDZCXzBWRmZVNmdRdUxuOW9iRVBPaVlUVzk2V3VUUUU0?oc=5",
-   "source": "36Kr",
+   "source": "eu.36kr.com",
    "published": "2026-12-10T03:12:17Z",
    "image": "",
    "also": [],
@@ -556,9 +550,19 @@
    "image": "https://www.bing.com/th?id=ONUT.cUUvCI9p19FQcuVzBGOM_w&pid=News",
    "also": [
     "shanethegamer",
-    "GamingBolt",
-    "GameDev.net"
+    "Variety on MSN",
+    "Insider Gaming"
    ],
+   "sub": ""
+  },
+  {
+   "id": "0b6adf54f879",
+   "title": "Ubisoft jumps as Tencent commits to refinance videogame maker's debt",
+   "url": "https://www.msn.com/en-gb/news/other/ubisoft-jumps-as-tencent-commits-to-refinance-videogame-makers-debt/ar-AA2jfzuA",
+   "source": "Reuters on MSN",
+   "published": "2026-12-10T00:52:24Z",
+   "image": "https://www.bing.com/th?id=ONUT.sCQp-DbpcXjGwnBk-gHuiQ&pid=News",
+   "also": [],
    "sub": ""
   },
   {
@@ -568,16 +572,6 @@
    "source": "게임메카",
    "published": "2026-12-09T23:23:51Z",
    "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "64bbec1c4b8e",
-   "title": "Tencent launches PolyGen 3.0 to turn images and detailed models into game assets",
-   "url": "https://technode.com/2026/12/10/tencent-launches-polygen-3-0-to-turn-images-and-detailed-models-into-game-assets/",
-   "source": "TechNode",
-   "published": "2026-12-09T23:10:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.sT9vQ6uQ7uD7CJF5aBUVng&pid=News",
    "also": [],
    "sub": ""
   },
@@ -592,6 +586,16 @@
    "sub": ""
   },
   {
+   "id": "b490d1ad6b43",
+   "title": "French video-game giant announces €448 million investment from Chinese firm",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeVZoT1F4SVEzRHZKM0M3UGdjUlFzeFp2aWNYYlRRMEl2blJ3YXp5YkNoWF9aVURWRUVYaXByeVVzakNqdTNhVE5yQUZ3SVZFVjdJRkdRY1MtT1hjcWlnSHluQ1BId3U3YkFjdHhmNWVDcTBJSXpYRW5vR1l0VUdUbEp6cjVhd0g2QkdmeUZXZ0RoQWxxRC13WGlQUVZZQjhFNUFpUS1BRW11bVRCc3lLbk5Rbw?oc=5",
+   "source": "The Brussels Times",
+   "published": "2026-12-09T19:39:53Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "bc15439b591a",
    "title": "《怪獸軍閥：傳奇重生》開放事前預約！156種怪物全面換新，Com2uS 經典手遊重製回歸！",
    "url": "https://www.juksy.com/article/157326",
@@ -600,40 +604,10 @@
    "image": "https://www.bing.com/th?id=ONUT.rRXi9X23YOcdtv_2cXwRAQ&pid=News",
    "also": [],
    "sub": ""
-  },
-  {
-   "id": "a2193e7bad61",
-   "title": "NetEase Games Reveals Dracula Character for the Marvel Rivals Game",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbUNPV0NLVGZXSXhOOFR4RGgxanpnMnJvWDhZU0J2bkhWZjNBUWlDT0NiNlBaWjdtTVppZUNFZVJLSm9xMGJfX19tZU00TEZTV0tuWkVLSDBFZ3RoTFhxOThLVHptVVBIa3NsNzV6ZlB1ZkJWZnF2T3l1N1FkNzNpUm5fdWZjNE5xSWtmMHc2SGlVNW93TFpYOWg1dWlTMm0zZ0tFMllkUzJyclU?oc=5",
-   "source": "KeenGamer",
-   "published": "2026-12-09T16:04:19Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "f9e2adfa7699",
-   "title": "Ubisoft raises $487M from Tencent to support roadmap",
-   "url": "https://gamesbeat.com/ubisoft-raises-487m-from-tencent-to-support-roadmap/",
-   "source": "gamesbeat",
-   "published": "2026-12-09T11:40:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.gFWr5RNjSNbBisZcVOm_Dw&pid=News",
-   "also": [
-    "GamesBeat"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "a7232ec28032",
-   "title": "Data digest: Drake’s Fortnite gig, Hoyoverse and hybridcasual stats, Meta’s ad window, more",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdGJ5YXYxdkJ5XzFWN1BoX0NzU1dyZGFoYnJ2LXczRzk3NE1QTjlDQlhvOVhnWFdiUlJBS2xUdjduVDRSX18zLXFGOUpXckJlUjQ0R0NRMkxpM1NZX3VOR0lnV0Vxd0loUEpnQVQyVkU1MEFJb1NBbTdpVzlIZ0lkcE1YZnppd2tPb0NfTW05a0xkSE9uZTVHcmY3a0N1RFo1SFo3Tk5TN1pnTFhXNC1n?oc=5",
-   "source": "Mobilegamer.biz",
-   "published": "2026-12-09T10:56:10Z",
-   "image": "",
-   "also": [],
-   "sub": ""
   }
  ],
  "sources": 28,
- "sources_failed": []
+ "sources_failed": [
+  "Youxituoluo"
+ ]
 }
