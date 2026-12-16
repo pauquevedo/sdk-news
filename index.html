@@ -250,7 +250,7 @@ if(b==="mediation"&&RAD){var mv=RAD.rows.filter(function(r){return r.mediation&&
 h+='<h2 class="sec">More from the last days</h2>'+feed(fd,b);return h}
 function verRow(r){var isNew=RAD.news.indexOf(r)>=0||RAD.news.some(function(n){return n.name===r.name&&n.platform===r.platform&&n.version===r.version});
 return '<div class="ver"><span><b>'+esc(r.name)+'</b> · '+esc(r.platform)+(isNew?'<span class="new">NEW</span>':'')+'</span><a href="'+esc(safeUrl(r.link))+'" target="_blank" rel="noopener noreferrer">'+esc(r.version)+(r.when?" · "+esc(r.when):"")+'</a></div>'}
-function front(){var h=readFront()+offices();h+='<div class="front"><div>';
+function front(){var h=offices()+readFront();h+='<div class="front"><div>';
 var picks=BLOCKS.filter(function(b){return D[b]&&D[b].highlights[0]});
 if(picks.length){var b0=picks[0],a=D[b0].highlights[0];
 h+='<div class="lead"><div>'+photo(a)+'</div><div><span class="k"><b>'+esc(LABEL[b0])+'</b></span>'+title(a)+meta(a)+why(b0,a.id)+'</div></div>'}
