@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SDK News</title>
+<title>The Daily Fill Rate</title>
 <meta name="robots" content="noindex,nofollow">
 <meta name="description" content="The SDK team's morning paper: competitors, mediation, publishers, tech, DSPs, SDK versions and podcasts.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=IBM+Plex+Sans+Condensed:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Anton&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="alternate" type="application/rss+xml" title="SDK News" href="feed.xml">
+<link rel="alternate" type="application/rss+xml" title="The Daily Fill Rate" href="feed.xml">
 <style>
 :root{--paper:#f4efe4;--paper2:#ebe4d4;--card:#fbf8f1;--ink:#17140f;--ink2:#4a4438;--ink3:#7a7265;--rule:#cfc5b1;--red:#b3261e;--green:#1f7a4d;--gold:#9a6b0c;
 --serif:"Source Serif 4",Georgia,serif;--display:"Playfair Display",Georgia,serif;--sans:"IBM Plex Sans Condensed","Arial Narrow",sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
@@ -26,7 +26,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 body.tabloid{--paper:#fff;--paper2:#f1f1f1;--card:#fff;--ink:#111;--ink2:#222;--ink3:#555;--rule:#111;--red:#e10600;background:#fff}
 body.tabloid .k{font:600 12px/1.3 "Oswald",sans-serif;letter-spacing:.04em}
 body.tabloid .mast{border-bottom:0;padding:16px 0 0}
-body.tabloid .mast h1{font:400 clamp(58px,13vw,150px)/.9 "Anton",Impact,sans-serif;text-transform:uppercase;background:#e10600;color:#fff;padding:10px 14px 4px;letter-spacing:.01em;position:relative;display:inline-block;transform:rotate(-1deg)}
+body.tabloid .mast h1{font:400 clamp(40px,8.6vw,108px)/.92 "Anton",Impact,sans-serif;text-transform:uppercase;background:#e10600;color:#fff;padding:10px 14px 4px;letter-spacing:.01em;position:relative;display:inline-block;transform:rotate(-1deg)}
 body.tabloid .mast h1::after{content:"¡EXCLUSIVA!";position:absolute;right:-26px;top:-18px;font:400 18px/1 "Anton",sans-serif;background:#ffe14d;color:#111;padding:6px 9px;transform:rotate(9deg);border:3px solid #111}
 body.tabloid .mast .sub{border-top:4px solid #111;margin-top:18px;padding-top:6px}
 body.tabloid .tabs{background:#111;border-bottom:0;padding:0 4px}
@@ -74,6 +74,83 @@ html,body{overflow-x:hidden}
 body.tabloid .lead>div:last-child::before{margin-right:8px}
 @media(max-width:620px){body.tabloid .mast h1::after{right:-6px;top:-14px;font-size:14px}body.tabloid .reading{transform:none;box-shadow:4px 4px 0 #111}body.tabloid .offices{box-shadow:4px 4px 0 #e10600}body.tabloid .lead .ph{transform:none}}
 </style>
+
+<style>
+body.logcat{--paper:#0d1117;--paper2:#161b22;--card:#0d1117;--ink:#c9d1d9;--ink2:#8b949e;--ink3:#6e7681;--rule:#30363d;--red:#3ddc84;background:#0d1117;color:#c9d1d9}
+body.logcat,body.logcat .hl,body.logcat .k,body.logcat p,body.logcat .why,body.logcat .item .hl,body.logcat .reading p,body.logcat .sec,body.logcat .tabs a,body.logcat .seg button,body.logcat .mt button,body.logcat select{font-family:"IBM Plex Mono",ui-monospace,monospace!important;font-style:normal!important}
+body.logcat .k{color:#6e7681;letter-spacing:0;text-transform:none;font-size:12px}
+body.logcat .k b{color:#3ddc84}
+body.logcat .mast{border-bottom:1px solid #30363d;text-align:left;padding:18px 0 10px}
+body.logcat .mast h1{font:500 clamp(22px,4.2vw,40px)/1.2 "IBM Plex Mono",monospace;color:#3ddc84}
+body.logcat .mast h1::before{content:"$ ./";color:#8b949e}
+body.logcat .mast h1 .nm{font:inherit}
+body.logcat .mast h1::after{content:" --today ▌";color:#8b949e;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+body.logcat .mast .sub{border-top:1px dashed #30363d}
+body.logcat .meme{background:#161b22;border-bottom:1px solid #30363d;color:#c9d1d9}body.logcat .meme button{color:#c9d1d9;border-color:#30363d}
+body.logcat .meme .txt{font-family:"IBM Plex Mono",monospace;font-size:13px}
+body.logcat .tabs{border-bottom:1px solid #30363d}
+body.logcat .tabs a{color:#8b949e;text-transform:none;font-size:14px;letter-spacing:0;border-bottom:2px solid transparent}
+body.logcat .tabs a::before{content:"./"}
+body.logcat .tabs a[aria-current="page"]{color:#3ddc84;border-bottom-color:#3ddc84}
+body.logcat .seg{border:1px solid #30363d;border-radius:4px}
+body.logcat .seg button{color:#8b949e;font-size:12.5px;text-transform:none}
+body.logcat .seg button+button{border-left:1px solid #30363d}
+body.logcat .seg button[aria-pressed="true"]{background:#238636;color:#fff}
+body.logcat .mt{border-color:#30363d}body.logcat .mt button{color:#8b949e;font-size:11px}
+body.logcat .mt button[aria-pressed="true"]{background:#238636;color:#fff}
+body.logcat .mt button+button{border-left-color:#30363d}
+body.logcat .reading{background:#161b22;border:1px solid #30363d;border-left:3px solid #3ddc84}
+body.logcat .reading p{font-size:15px;line-height:1.6;color:#c9d1d9}
+body.logcat .reading p::before{content:"// ";color:#6e7681}
+body.logcat .reading .watch{color:#e3b341;font-size:13.5px}
+body.logcat .both .who{color:#58a6ff;text-transform:none;letter-spacing:0}
+body.logcat .both .who::after{content:">"}
+body.logcat .lead,body.logcat .grid4{border-bottom:1px solid #30363d}
+body.logcat .lead .hl{font-size:clamp(20px,2.6vw,28px);line-height:1.3;color:#e6edf3}
+body.logcat .grid4 .hl,body.logcat .fstory .hl{font-size:15px;line-height:1.4;color:#e6edf3}
+body.logcat .grid4>article{border-right:1px solid #30363d}
+body.logcat .ph{background:#161b22}
+body.logcat .ph img{filter:grayscale(.6) contrast(1.05);opacity:.85}
+body.logcat .ph .no{background:#161b22;color:#30363d}
+body.logcat .why{color:#8b949e;font-size:13.5px;border-top:1px dashed #30363d}
+body.logcat .sec{font-size:16px;font-weight:500;color:#3ddc84;border-top:1px solid #30363d}
+body.logcat .sec::before{content:"## "}
+body.logcat .feed{column-rule:1px solid #30363d}
+body.logcat .day h3{font-size:12.5px;color:#58a6ff;border-bottom:1px solid #30363d;text-transform:none;letter-spacing:0}
+body.logcat .item{border-bottom:1px solid #161b22;padding:6px 0}
+body.logcat .item .hl{font-size:13.5px;line-height:1.5;color:#c9d1d9}
+body.logcat .item .hl::before{content:"I/ ";color:#3ddc84}
+body.logcat .item .k{font-size:11.5px}
+body.logcat a:hover .hl,body.logcat a:hover.hl{color:#3ddc84}
+body.logcat .offices{background:#161b22;border:1px solid #30363d}
+body.logcat .offices .map{background:#0d1117}
+body.logcat #mapsvg path{fill:#21262d;stroke:#30363d}
+body.logcat #mapsvg text{fill:#c9d1d9}
+body.logcat #mapsvg circle{fill:#3ddc84;stroke:#0d1117}
+body.logcat .offices .cards{border-top:1px solid #30363d}body.logcat .offices .c{border-right:1px solid #30363d}
+body.logcat .offices .t{font-family:"IBM Plex Mono",monospace;font-size:28px;color:#e6edf3}
+body.logcat .offices .lt{color:#8b949e;font-family:"IBM Plex Mono",monospace;font-size:12px}
+body.logcat .offices .quip{color:#e3b341;border-top:1px dashed #30363d;font-family:"IBM Plex Mono",monospace;font-size:13px}
+body.logcat .offices .quip::before{content:"W/ "}
+body.logcat .ramen{background:#161b22;border:1px solid #30363d;border-left:3px solid #e3b341}
+body.logcat .ramen b{font-family:"IBM Plex Mono",monospace;font-size:16px;color:#e3b341}
+body.logcat .ramen span{color:#8b949e;font-family:"IBM Plex Mono",monospace}
+body.logcat .hol{border-bottom:1px solid #21262d}body.logcat .hol.today{background:#161b22}
+body.logcat .hol .d{font-family:"IBM Plex Mono",monospace;font-size:18px;color:#3ddc84}
+body.logcat .hol .n{font-family:"IBM Plex Mono",monospace;font-size:13.5px;color:#c9d1d9}
+body.logcat .front aside{border-left:1px solid #30363d}
+body.logcat .ver{border-bottom:1px solid #21262d}
+body.logcat .new{background:#238636}
+body.logcat table.radar th{border-bottom:1px solid #30363d;color:#8b949e}
+body.logcat table.radar td{border-bottom:1px solid #21262d}
+body.logcat .subs button{background:#161b22;border:1px solid #30363d;color:#8b949e;font-family:"IBM Plex Mono",monospace}
+body.logcat .subs button[aria-pressed="true"]{background:#238636;color:#fff;border-color:#238636}
+body.logcat .ep{border-bottom:1px solid #30363d}
+body.logcat audio{filter:invert(.9) hue-rotate(180deg)}
+body.logcat footer{border-top:1px solid #30363d;color:#6e7681}
+body.logcat .zh{background:#9e6a03}
+</style>
 </head>
 <body>
 
@@ -94,7 +171,7 @@ body.tabloid .lead>div:last-child::before{margin-right:8px}
 
 <style>
 .mast{border-bottom:3px double var(--ink);padding:22px 0 12px;text-align:center}
-.mast h1{font:900 clamp(44px,9vw,92px)/.95 var(--display);margin:0;letter-spacing:-.01em}
+.mast h1{font:900 clamp(38px,7.4vw,84px)/.95 var(--display);margin:0;letter-spacing:-.01em}
 .mast .sub{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--ink);margin-top:12px;padding-top:7px}
 .ctl{display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--rule)}
 .seg{display:inline-flex;border:1px solid var(--ink);border-radius:3px;overflow:hidden}
@@ -112,11 +189,11 @@ select{font:500 13px var(--sans);background:var(--card);border:1px solid var(--i
 </style>
 <header class="wrap">
 <div class="mast">
-<h1>SDK News</h1>
+<h1><span class="nm">The Daily Fill Rate</span></h1>
 <div class="sub"><span class="k" id="dateline">Loading today's edition…</span><span class="k">Mobile ad SDK · mediation · publishers · tech · demand</span><span class="k" id="edition"></span></div>
 </div>
 <div class="ctl">
-<span style="display:flex;gap:8px;align-items:center"><span class="k">Layout</span><span class="seg" id="lay"><button type="button" data-lay="paper" aria-pressed="false">Paper</button><button type="button" data-lay="tabloid" aria-pressed="true">Tabloid</button></span></span>
+<span style="display:flex;gap:8px;align-items:center"><span class="k">Layout</span><span class="seg" id="lay"><button type="button" data-lay="paper" aria-pressed="false">Paper</button><button type="button" data-lay="tabloid" aria-pressed="true">Tabloid</button><button type="button" data-lay="logcat" aria-pressed="false">Logcat</button></span></span>
 <span style="display:flex;gap:8px;align-items:center"><span class="k">All readings by</span><span class="seg" id="who"><button type="button" data-w="gemini" aria-pressed="true">Gemini</button><button type="button" data-w="claude" aria-pressed="false">Claude</button><button type="button" data-w="both" aria-pressed="false">Both</button></span></span>
 
 </div>
@@ -256,7 +333,8 @@ var REG=[["pub-us","US"],["pub-emea","EMEA"],["pub-apac","APAC"],["pub-china","C
 var BLOCKS=["competition","mediation","dsps","android","ios","tech","pub-us","pub-emea","pub-apac","pub-china"];
 var LABEL={competition:"Competition",mediation:"Mediation",dsps:"DSPs & networks",android:"Android",ios:"iOS",tech:"Tech","pub-us":"Publishers · US","pub-emea":"Publishers · EMEA","pub-apac":"Publishers · APAC","pub-china":"Publishers · China",radar:"Radar"};
 var D={},R={models:{}},RAD=null,POD=null,META=null;
-var LAY=get("sn.lay","tabloid");document.body.classList.toggle("tabloid",LAY==="tabloid");
+function applyLay(){["tabloid","logcat"].forEach(function(c){document.body.classList.toggle(c,LAY===c)})}
+var LAY=get("sn.lay","tabloid");applyLay();
 document.querySelectorAll("#lay button").forEach(function(x){x.setAttribute("aria-pressed",x.dataset.lay===LAY)});
 var st={who:get("sn.who2","gemini"),region:"pub-us"};
 function get(k,d){try{return localStorage.getItem(k)||d}catch(e){return d}}
@@ -383,7 +461,7 @@ if(r==="front")h=front();else if(r==="publishers")h=subs(REG,st.region,"reg")+bl
 else if(r==="radar")h=radar();else if(r==="podcasts")h=podcasts();else h=block(r);
 document.getElementById("main").innerHTML=h;if(r==="front")drawMap();}
 document.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
-if(b.dataset.lay){LAY=b.dataset.lay;put("sn.lay",LAY);document.body.classList.toggle("tabloid",LAY==="tabloid");document.querySelectorAll("#lay button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});return}
+if(b.dataset.lay){LAY=b.dataset.lay;put("sn.lay",LAY);applyLay();document.querySelectorAll("#lay button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});return}
 if(b.dataset.k){OV[b.dataset.k]=b.dataset.v;var y=window.scrollY;render();window.scrollTo(0,y);return}
 if(b.dataset.w){st.who=b.dataset.w;OV={};put("sn.who2",st.who);document.querySelectorAll("#who button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});render()}
 else if(b.dataset.reg){st.region=b.dataset.reg;render()}});
@@ -398,7 +476,7 @@ if(g){var d=new Date(g);document.getElementById("dateline").textContent=d.toLoca
 document.getElementById("edition").textContent="Edition of "+d.toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Berlin"})+" Berlin";}
 var fails=[];BLOCKS.forEach(function(b){if(D[b])fails=fails.concat(D[b].sources_failed||[])});
 var n=META&&META.sources?META.sources:"";
-document.getElementById("foot").innerHTML='<p><strong style="color:var(--ink);font-family:var(--display);font-size:18px">SDK News</strong> · refreshed every morning before 7:00 Berlin from '+(n?esc(n)+" public sources":"public sources")+'. Headlines link to the original publishers; nothing is copied. Readings are written by Claude and by Gemini separately and can be wrong: check the source.'+
+document.getElementById("foot").innerHTML='<p><strong style="color:var(--ink);font-family:var(--display);font-size:18px">The Daily Fill Rate</strong> · refreshed every morning before 7:00 Berlin from '+(n?esc(n)+" public sources":"public sources")+'. Headlines link to the original publishers; nothing is copied. Readings are written by Claude and by Gemini separately and can be wrong: check the source.'+
 (fails.length?' · Sources that failed today: '+esc(Array.from(new Set(fails)).join(", "))+'.':'')+' · <a href="feed.xml" style="text-decoration:underline">RSS</a></p>';
 render();liveWeather();});
 function liveWeather(){if(!WORLD)return;var cs=WORLD.cities;

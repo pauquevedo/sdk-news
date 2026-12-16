@@ -26,7 +26,7 @@ def main():
             items.append(f"<item><title>{escape('[' + d['title'] + '] ' + it['title'])}</title><link>{escape(it['url'])}</link>"
                          f"<guid isPermaLink=\"false\">{it['id']}</guid><source url=\"{SITE}\">{escape(it['source'])}</source>"
                          f"<pubDate>{format_datetime(datetime.fromisoformat(it['published'].replace('Z', '+00:00')))}</pubDate></item>")
-    rss = ('<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>SDK News</title>'
+    rss = ('<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>The Daily Fill Rate</title>'
            f"<link>{SITE}</link><description>Daily highlights for the SDK team</description>"
            f"<lastBuildDate>{format_datetime(NOW)}</lastBuildDate>" + "".join(items) + "</channel></rss>")
     Path("feed.xml").write_text(rss)

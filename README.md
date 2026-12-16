@@ -1,4 +1,4 @@
-# SDK News
+# The Daily Fill Rate
 
 The SDK team's morning paper: competitors, mediation, publishers (US, EMEA, APAC, China), tech for Android, iOS,
 backend and QA, DSPs and networks, a version radar of ad SDKs and the latest ad tech podcasts.
