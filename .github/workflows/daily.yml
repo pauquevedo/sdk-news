@@ -37,6 +37,9 @@ jobs:
       - name: Podcasts
         if: steps.check.outputs.skip != '1'
         run: python -m build.podcasts || echo "podcasts skipped"
+      - name: Tech ticker (RAM, GPU memory, chip stocks)
+        if: steps.check.outputs.skip != '1'
+        run: python -m build.ticker || echo "ticker skipped"
       - name: Weather and holidays
         if: steps.check.outputs.skip != '1'
         run: python -m build.world || echo "world skipped"

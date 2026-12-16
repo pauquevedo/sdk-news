@@ -161,13 +161,33 @@ body.logcat .zh{background:#9e6a03}
 .meme .txt{flex:1;min-width:0}.meme .txt strong{color:#3ddc84;font-weight:600}
 .meme button{flex:none;background:none;border:1px solid #5b554a;color:var(--paper);border-radius:3px;padding:4px 10px;font-size:13px}
 .meme button:hover{border-color:#3ddc84;color:#3ddc84}
+.meme .lob{flex:none;display:inline-flex;border-radius:3px;overflow:hidden}
+.meme .lob button{border:0;border-radius:0;padding:3px 9px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-size:11px;background:#3b372f;color:#a9a294}
+.meme .lob button[aria-pressed="true"][data-lob="android"]{background:#3ddc84;color:#08311b}
+.meme .lob button[aria-pressed="true"][data-lob="ios"]{background:#f5f5f7;color:#1d1d1f}
+.meme.ios .txt strong{color:#9fc3ff}
+.tape{background:#0b0b0c;color:#e6e6e6;overflow:hidden;white-space:nowrap;border-bottom:1px solid #222;font:500 13px/1 "IBM Plex Mono",ui-monospace,monospace;position:relative}
+.tape-in{display:inline-block;padding:8px 0;animation:tape 90s linear infinite;will-change:transform}
+.tape:hover .tape-in{animation-play-state:paused}
+.tape .tk{display:inline-block;margin:0 22px}
+.tape .tk b{color:#fff;font-weight:600}.tape .tk i{font-style:normal;color:#8a8a8a;margin-left:6px}
+.tape .up{color:#22c55e}.tape .dn{color:#ef4444}.tape .fl{color:#a3a3a3}
+.tape .tk small{color:#6b6b6b;font-size:10.5px;margin-left:4px}
+.tape .sep{color:#444}
+@keyframes tape{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.tape{overflow-x:auto}.tape-in{animation:none}}
+body.tabloid .tape{background:#111;border-bottom:3px solid #e10600}
+body.logcat .tape{background:#010409;border-bottom:1px solid #30363d}
+body.logcat .meme .lob button{background:#21262d;color:#8b949e}
+@media(max-width:640px){.meme .lob{order:1}#memeB{order:2}}
 @media(max-width:640px){.meme .wrap{flex-wrap:wrap;gap:8px}.meme .txt{flex-basis:100%;order:3}}
 </style>
-<div class="meme" role="note" aria-live="polite"><div class="wrap">
-<span class="tag">Android lobby</span>
-<span class="txt"><strong id="memeN">Reason #…</strong> why Android is better than iOS: <span id="memeT">…</span></span>
+<div class="meme" role="note"><div class="wrap">
+<span class="lob" role="group" aria-label="Lobby"><button type="button" data-lob="android" aria-pressed="true">🤖 Android lobby</button><button type="button" data-lob="ios" aria-pressed="false">🍎 iOS lobby</button></span>
+<span class="txt" aria-live="polite"><strong id="memeN">Reason #…</strong> <span id="memeW">why Android is better than iOS:</span> <span id="memeT">…</span></span>
 <button type="button" id="memeB">Another reason</button>
 </div></div>
+<div class="tape" id="tape" hidden><div class="tape-in" id="tapeIn"></div></div>
 
 <style>
 .mast{border-bottom:3px double var(--ink);padding:22px 0 12px;text-align:center}
@@ -312,7 +332,7 @@ var REASONS=[
 "your Pixel told you about the rain before you got wet.",
 "you can sideload an app, because \"no\" is not a product strategy.",
 "expandable storage on many models: 128 GB is a choice, not a sentence.",
-"you can name your phone anything. Nobody's phone is called \"Pau's iPhone (2)\".",
+"you can name your phone anything. Nobody's phone is called \"iPhone (2)\".",
 "always-on display arrived years earlier. iPhone users discovered it like fire.",
 "pick from hundreds of brands: one of them surely comes in your colour.",
 "you can bring back the three-button navigation. We don't do either/or.",
@@ -321,12 +341,72 @@ var REASONS=[
 "you can record calls in many countries without buying a second gadget.",
 "an Android phone survives a fall onto the Berlin U-Bahn platform for half the price of the repair."
 ];
+var IREASONS=[
+"it just works. Then it updates, and it just works differently.",
+"one phone a year, in one shape. Zero decision fatigue. You're welcome.",
+"every iPhone gets the update on day one. Android users get them... in a future life, depending on the brand.",
+"Xcode previews: change a line, see it live. When it works, it is magic. When it doesn't, it is also magic.",
+"Swift. We said what we said, too.",
+"ATT asked users if they want to be tracked. Bold move. Respect.",
+"seven years of updates on the same phone. Your iPhone outlives your car lease.",
+"AirDrop: send 40 photos across the office before Bluetooth finishes pairing.",
+"the haptics feel like a premium watch. Android haptics feel like a phone in a drawer.",
+"Apple Pay works in Berlin. Even at the Späti (some of them).",
+"one screen size per year to test. QA sends their thanks.",
+"the App Store review is strict, so the ads SDK has to be strict too. Character building.",
+"iMessage blue bubbles: the most effective social pressure ever shipped.",
+"Face ID unlocks your phone in the dark, with a scarf, at the BER gate.",
+"SwiftUI makes a list in 3 lines. The fourth line is a 40-minute Stack Overflow session.",
+"TestFlight: send a beta to 10,000 testers and feel like a studio.",
+"the camera app opens before you finish deciding to take a photo.",
+"the resale value of a 3-year-old iPhone could pay for a Pixel. We checked. Twice.",
+"no bloatware. The only pre-installed games are the ones you choose to download.",
+"Instruments shows you exactly where the frame dropped. Then judges you silently.",
+"iOS users actually pay for apps, which is why publishers love us (sorry, monetisation team).",
+"Dynamic Island turned a hole in the screen into a feature. That is marketing at a PhD level.",
+"the iPhone you dropped in 2019 still runs the latest SDK.",
+"you get the same settings on every iPhone. No hunting through a skin called \"OneMagicUltraX\".",
+"Apple Silicon Macs build the app before your Gradle daemon even wakes up.",
+"Continuity: copy on the Mac, paste on the iPhone. Witchcraft, legally.",
+"accessibility features that win awards, not just compliance checklists.",
+"StoreKit 2 makes subscriptions almost pleasant. Almost.",
+"the simulator boots in seconds. The Android emulator is still booting from Reason #1.",
+"Find My found your keys, your AirPods and your colleague's lost laptop in Beijing.",
+"Swift Package Manager: no CocoaPods, no Podfile.lock merge conflicts at 18:59.",
+"Privacy labels: every app confesses what it collects. Therapy for SDKs.",
+"Apple Watch tells you to stand up during the sprint review. Health is a feature.",
+"one cable now: USB-C. We were late, but we arrived with style.",
+"the notch was a feature, then the island, next year probably a peninsula. Innovation."
+];
 function rnd(n){return Math.floor(Math.random()*n)}
-var memeIdx=rnd(REASONS.length),memeNum=0;
-function newNum(){memeNum=10000+rnd(990000)}newNum();
-function showMeme(){document.getElementById("memeN").textContent="Reason #"+memeNum.toLocaleString("en-US");document.getElementById("memeT").textContent=REASONS[memeIdx];}
-showMeme();
-document.getElementById("memeB").addEventListener("click",function(){var n;do{n=rnd(REASONS.length)}while(n===memeIdx&&REASONS.length>1);memeIdx=n;newNum();showMeme();});
+var LOB=Math.random()<0.5?"android":"ios";
+var memeIdx=0,memeNum=0;
+function list(){return LOB==="ios"?IREASONS:REASONS}
+function newNum(){memeNum=10000+rnd(990000)}
+function pick(){var L=list(),n;do{n=rnd(L.length)}while(n===memeIdx&&L.length>1);memeIdx=n;newNum();}
+function showMeme(){
+  document.querySelector(".meme").classList.toggle("ios",LOB==="ios");
+  [].forEach.call(document.querySelectorAll(".meme .lob button"),function(b){b.setAttribute("aria-pressed",String(b.dataset.lob===LOB))});
+  document.getElementById("memeW").textContent=LOB==="ios"?"why iOS is better than Android:":"why Android is better than iOS:";
+  document.getElementById("memeN").textContent="Reason #"+memeNum.toLocaleString("en-US");
+  document.getElementById("memeT").textContent=list()[memeIdx];}
+memeIdx=rnd(list().length);newNum();showMeme();
+document.getElementById("memeB").addEventListener("click",function(){pick();showMeme();});
+[].forEach.call(document.querySelectorAll(".meme .lob button"),function(b){b.addEventListener("click",function(){if(LOB!==b.dataset.lob){LOB=b.dataset.lob;memeIdx=-1;pick();showMeme();}})});
+
+function fmtP(x){if(x==null)return"";var d=x>=1000?0:x>=100?1:2;return "$"+x.toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d})}
+function chg(c,per){var cl=c>0.005?"up":c<-0.005?"dn":"fl",a=c>0.005?"▲":c<-0.005?"▼":"■";return '<span class="'+cl+'">'+a+" "+Math.abs(c).toFixed(2)+"%</span><small>"+per+"</small>"}
+function tk(label,price,c,per,title){return '<span class="tk" title="'+esc(title||"")+'"><b>'+esc(label)+"</b> "+(price!=null?fmtP(price)+" ":"")+chg(c,per)+"</span>"}
+fetch("data/ticker.json?v="+Date.now()).then(function(r){return r.json()}).then(function(d){
+  var h=[];
+  if(d.ai)h.push(tk("🤖 AI HYPE INDEX",null,d.ai.chg,"1D","Our toy index: average daily change of "+d.ai.note.replace("average of ","")+". Source: Yahoo Finance closes."));
+  (d.memory||[]).forEach(function(m){h.push(tk(m.label,m.price,m.chg,m.period,"DRAMeXchange spot, average price per unit in USD, update of "+m.asof+(m.period==="1W"?" (weekly)":"")))});
+  (d.stocks||[]).forEach(function(s){h.push(tk(s.label+" · "+s.note,s.price,s.chg,"1D","Close of "+s.asof+(s.chg_w!=null?" · 1W "+(s.chg_w>0?"+":"")+s.chg_w+"%":"")+" · Yahoo Finance"))});
+  if(!h.length)return;
+  var one=h.join('<span class="sep">◆</span>')+'<span class="sep">◆</span><span class="tk"><i>prices: DRAMeXchange spot & Yahoo Finance · not investment advice</i></span><span class="sep">◆</span>';
+  document.getElementById("tapeIn").innerHTML=one+one;
+  document.getElementById("tape").hidden=false;
+}).catch(function(){});
 
 var TABS=[["front","Front page"],["competition","Competition"],["mediation","Mediation"],["publishers","Publishers"],["android","Android"],["ios","iOS"],["tech","Tech"],["radar","Radar"],["dsps","DSPs & networks"],["podcasts","Podcasts"]];
 var REG=[["pub-us","US"],["pub-emea","EMEA"],["pub-apac","APAC"],["pub-china","China"]];
