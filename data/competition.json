@@ -1,7 +1,7 @@
 {
  "id": "competition",
  "title": "Competition",
- "generated": "2026-12-16T17:40:25Z",
+ "generated": "2026-12-17T05:21:12Z",
  "highlights": [
   {
    "id": "782dca75dece",
@@ -11,9 +11,9 @@
    "published": "2026-12-16T14:28:59Z",
    "image": "https://digiday.com/wp-content/uploads/sites/3/2025/12/Michael-Komasinski.jpg?w=230&h=130&crop=1",
    "also": [
+    "Investor's Business Daily on MSN",
     "Adweek",
-    "ADWEEK",
-    "Mobile Marketing Reads"
+    "MarkHub24"
    ],
    "sub": ""
   },
@@ -43,6 +43,16 @@
    "sub": ""
   },
   {
+   "id": "dbf154395754",
+   "title": "Moloco scales data pipelines with borderless Lakehouse",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdGhFN2N5U0VWVXNCOW1Udzk1QnNobHpLVVd5cjNNT1RXVDE3enRVdlAxbmF0X242TWN0cTVvSkJDbHRaSVdYY3JFUUVLUHkyVUpoRjZ2dVc0TExYWlpibzZTallBNy1UYVA4Q1lxN3ZPMV9taTMzaUhGTDBhV29rb05LWUlHcHNjbThJRms5TjhaclpjOTFWVWhYNkZtMl9xTGFocklPQmZEZ0s5?oc=5",
+   "source": "Google Cloud",
+   "published": "2026-12-16T18:11:15Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "7269df6fe7aa",
    "title": "AppLovin vs. Microsoft: Ray Dalio Cut Big Tech by 69% to Chase a 4.7x Ad-Tech Surge",
    "url": "https://247wallst.com/investing/2026/12/16/applovin-vs-microsoft-ray-dalio-cut-big-tech-by-69-to-chase-a-4-7x-ad-tech-surge/",
@@ -51,6 +61,79 @@
    "image": "https://247wallst.com/wp-content/uploads/2026/12/applovin-vs-microsoft-ray-dalio-cut-big-tech-by-69-featured-1797390714172-scaled.webp",
    "also": [],
    "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "89d7ebd3a624",
+   "title": "AppLovin to Buy Criteo for $1.5B",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCZy1FQk8zanBiNXFKOGt6bXVveWc4aWdFRUJEOHlwUUNEaGZFVGxhbmkzOEdYRTdLR1AtUFpkTXZJZ1JGZE9WMUJJRnFUeDJmVXJTSHVNbFhMOGdfdE1NQUNjZFRiMzZQSGJwZWd4NnA2eTR2?oc=5",
+   "source": "Briefs Finance",
+   "published": "2026-12-17T01:12:00Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [
+    "The Information"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "97b70e35de41",
+   "title": "AppLovin's $1.5B Criteo bid highlights its dominance in adtech industry",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR2E4SDlyMFlZSlV3T2lTbnNiQXBGOWFFOENZU2VVMm1RRFR0aER6Zl9MNjVrM3paZGx1ZElUcTB4Ym9Od242U0JmVnNFd1I2alFFTW05Skh0VG5FMTA4ZGlSMzUybUNyQzVTUk5XeXQ5bDVVZ1dwZm9WVm9vZnotNzBNZnZLbFFsOU44RVdQajlxSmdNWUxQRW0zYw?oc=5",
+   "source": "FlipItMoney",
+   "published": "2026-12-16T23:54:08Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [
+    "ADWEEK",
+    "Adweek"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "20b45ad58e8c",
+   "title": "AppLovin offers $27.50 a share for Criteo in $1.5 billion cash bid",
+   "url": "https://bestmediainfo.com/mediainfo/mediainfo-marketing/applovin-offers-2750-a-share-for-criteo-in-15-billion-cash-bid-12917064",
+   "source": "Best Media Info",
+   "published": "2026-12-16T20:48:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.V4vRw_UDveAtCJ2_ntvxWg&w=640&h=360&c=14",
+   "also": [
+    "Business Insider on MSN",
+    "Business Insider",
+    "Quartz"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "44b06ed6ad0b",
+   "title": "AppLovin's $1.5B Criteo deal could boost growth, Wedbush says",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSG9lSW9OdjVNcWJQV05rRzFpWWFFcURRbWJVc2xOWENTVmNMeUp6WDFLX0JYbTBGbnU5clVvekdwakIwc3ROVUhYY25GNzRwZFAtV3dsWkwxazR4NHhPMkJkNy1PYUVFeVpVXzk3NlR2UFhPeHBadk1WLVYtZWRqUjVkUExpRDlHMDA5LU5oUjUyeXBGYjhoYVZGWnp5Wm9TWVE5SVlzVUhEeWlyVV9mbk9fOHZsWkJHU0pGRVpQOWFHNlphcVcyd3NR?oc=5",
+   "source": "Proactive financial news",
+   "published": "2026-12-16T19:29:00Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "8228de6694e3",
+   "title": "AppLovin Just Made A $1.5 Billion Move",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMkxEbnVzY2luVEkweFFXVXlMUm90UmppenR1cmlJVUhWWEV6ZXk3MFRiVkRkTHhDUVRLTnh6NDZQcGpxNTFFQlQ2VXcxeFQzcHRYVDV2bWFzTkE2R0pRMDJ4dW5GcW9sdnhlZklBVGlFT1NBQV9XYWRMRFNQeHk1NWUyYzFXUkhobXhZQ0J3SWtyNmt0Ykp5YVpaVUJhTTdpcnNv?oc=5",
+   "source": "Investor's Business Daily",
+   "published": "2026-12-16T18:48:00Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "d4c754b3e8e2",
+   "title": "Sales tech firm AppLovin to buy rival Criteo for $1.5 billion",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ29nQ00xSUIzMjhsOGFTY0FKSW81cEYwRWN3cGhBSy0zdWk3cWNGc0JjWERNaTZxSlhnQWxaV0lGZElEVC1tMXlFbUdMOEJsSU1nM3Jtb2puNDRpd0QtN01wYzFBbHZPVzZsdXFCMlZGMEZiVnhBaDY3QUhWbEdWM0wyMWllOThsQ0c2akxuN1NLLUZwRkNMaUNDMHlBUlFQQjIyRENFZUxNa0hieEtzUlhB0gFaQVVfeXFMTXBaTWJud0czRG9yVVhfNjJlSHl3NGpTNWMtQ0V3QnlLNlB3VlJJZFI3NlYyTndsZUE0eHVnbHVNU20xU3dpQkhubGdLTUIyQmRSRWlBdzY5eHFn?oc=5",
+   "source": "MLex",
+   "published": "2026-12-16T18:35:41Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [
+    "Bloomberg.com"
+   ],
+   "sub": ""
   },
   {
    "id": "c5e0bf77592a",
@@ -58,18 +141,6 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORVc4RDhQVjZ1U1NWVHowN0tEMktMcWl5eHphODFLclUteWlvZVZNXzZfNjBvY21ldE9lbFVUb1V5VUItWnZseWl2ZkRjcUl2MTJlRXBLdTQyVzBZVEFVSmp0N0pkbElPQ1VHdUhNVVhvU083bGRiWFdGNTlzb0pDbnAtRG5BQ0F3aG15a0NhZXozb0g5eTNPU3JZVTF0M2Z4YktUanRodXZ1a0NpSHpfR3Jn?oc=5",
    "source": "goldendalesentinel.com",
    "published": "2026-12-16T16:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  }
- ],
- "feed": [
-  {
-   "id": "e6e29a8d372b",
-   "title": "AppLovin to Buy Criteo",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DNUlMOU1hZG5INmxsc25IeTVqYmpLZy1Ed1ZQTGVhRXVoSkJmUmxfcDAzbmxCaTZyMmVpVTVzN2t1ZU12SENlS1RFbGtzQ2RfU3JvU3FGdEwxNW13WDJaX0hCUUxmSXlxaEFNaQ?oc=5",
-   "source": "The Information",
-   "published": "2026-12-16T17:10:00Z",
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": ""
@@ -82,20 +153,10 @@
    "published": "2026-12-16T15:52:02Z",
    "image": "https://www.adexchanger.com/wp-content/uploads/2026/08/2016skiing-1.jpeg",
    "also": [
-    "www.trendingtopics.eu",
-    "citybiz",
-    "Dawan Africa"
+    "B&T",
+    "TheDesk.net",
+    "www.trendingtopics.eu"
    ],
-   "sub": ""
-  },
-  {
-   "id": "8e5a2df2e992",
-   "title": "AppLovin Offers $27.50 a Share for Criteo in European Push",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWlA5U19LbUlWLVYxekMtZm1fMVpJdXdrZVlNQllPbzdZWmkxT3hjRTJFVnVQUExNM2FwNm9iRmh3N0xEX0RheTl0ODJKN3MyZ2kxTlJ3U1hQcXRjLUVzQjFCNXlMaGQ5SGxESmxwRTh3akpQU2M0YTFDVUFjc19rRC1hU1hOSmloZjJ4Vw?oc=5",
-   "source": "Securities.io",
-   "published": "2026-12-16T15:10:03Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [],
    "sub": ""
   },
   {
@@ -114,16 +175,6 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUlpYWFYtS0NaOGphQjEyNUZ1ZzdmS3ZKUGVCbXRXdS1RX2dQbVpHc0l0d3R6Z2EzaVpTTXZPMGtjdnpzMm5ZWnIwbGV4QkhCdVRBZEVCNW1kelpKekJfR2dLLUNBelJWbEphS0czYUJ6bjF0THVjUXVKOGNXcjRWQVN4Ny1WMkNVRkczNjdn?oc=5",
    "source": "PPC Land",
    "published": "2026-12-16T14:40:04Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "8a06391c645f",
-   "title": "AppLovin Agrees to Buy French Ad Firm Criteo for $1.5 Billion",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbm1EOFlVdnZzTDZiRnpMbVNzdFZ0SWk1M01NLU1qdUg3bEZlX0F6N0dLblhUYnBxRGF3Z3J3anl3aEFyNHB3b2dxQ1dNaUphZVR2UG9rOFZBZ0FwS21USnBtZk1qclJybU1iRUdmYVZmMzBNWHpVUHRGUXljLVpyYkI1OEdGWFJwbXdpcVQxTUNydWluXzFTZjE0YjBIRG5BNmFhWW9oMjYtUFpiZC05Nw?oc=5",
-   "source": "Bloomberg.com",
-   "published": "2026-12-16T14:20:32Z",
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": ""
@@ -159,9 +210,7 @@
    "source": "Crypto Briefing",
    "published": "2026-12-16T13:15:49Z",
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [
-    "Business Wire"
-   ],
+   "also": [],
    "sub": ""
   },
   {
@@ -171,16 +220,6 @@
    "source": "VideoWeek",
    "published": "2026-12-16T10:35:05Z",
    "image": "https://videoweek.com/wp-content/uploads/2026/12/62-Podcast-Rajeev-Goel-1200x600-1-1024x512.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "4e610964d8ff",
-   "title": "AppLovin Jumped 11% Despite Culper’s Short Report. Is It Time to Sell, or Load Up?",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOERMb3NPMHNCTV9QUUNJQi1WVzE0UjlQWFhOZ18xU09SUkdkVy1WbFlmdW56YXNHekFlcDI0bDZJajhuTmw1eTR1bVgyaHFGcWlVTU5PeHdlZ092ZXpjZEhKWTRnTmZhNU1JeDVMbmdRVWlHaGNYU25mWXlVWW9pOEg2ZnNMWTJkMWt2QTdwemhUY1VEelJLdDIyX0NfRW9WMkJfMmdR?oc=5",
-   "source": "TIKR.com",
-   "published": "2026-12-16T09:04:30Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": ""
   },
@@ -200,7 +239,7 @@
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX0VjemsyUkExQjUwWlpQSm9vSXhDUGFBUDVxcXIzaDZJdXFNUWdrLWdXeHFlWF85TEZQeVdyYkE1emh5OWJQRDNxVlB5TVhMdTFYdUlSV3N3LWl3QjlLaTNHS0dyMVR2aXByM2RaVi1idE10UkkwOWdHU3ZUSVhiZE5YaHA0UnlOYW13LWFUV056N29XbVJ6cW53?oc=5",
    "source": "MediaPost",
    "published": "2026-12-15T21:44:58Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -210,7 +249,17 @@
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ2pHSEQtc0NHUTkwT0NmU1RuT29HQzdWbTUxYjNiVHYyWkN0N2Q3cXRNUVJWMHNJWUo3QURwS214eHhHOU9wQ0lPdVpHc1RDLU85djl1b2xFNWtmWFo4NW5KV3dwSnlwMkVjaWhsanBYQ0RSRGhvb3lGVVVwckkxSktja3lETFZnWjFacTJEN29sUQ?oc=5",
    "source": "PEI Private Equity",
    "published": "2026-12-15T18:09:33Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e1644f046125",
+   "title": "Verve Group Media SE (VERS.XD) Latest Press Releases & Corporate News - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxazZ5dUJ1TWNBMWo1eC14YXU0Ql96c1dDaVpOUkc2U1hmdFA1dEJVeTlVLWdObGdGWTluaW1EUW9OZ21oM0QtX2FHUl9RS0N0cFBld0hKMFVkZ0w4bVpWVnVtWTBROGpNYlE?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-15T16:05:10Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -220,7 +269,7 @@
    "url": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse",
    "source": "cloud",
    "published": "2026-12-15T16:00:00Z",
-   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Data_Analytics_JooYPJr.max-2500x2500.jpg",
+   "image": "https://www.bing.com/th?id=ONUT.2cBiK1-HV2MtlMzV9URdHA&pid=News",
    "also": [],
    "sub": ""
   },
@@ -287,16 +336,6 @@
    "sub": ""
   },
   {
-   "id": "2db3998b9855",
-   "title": "After Nvidia, short-seller sets sights on AppLovin",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVTdBOGRiRnQ1SnhwWG5zd1hlaGxvcW96Y1RiaFZ3czRvSnMyUE5ESmZjOXJmR0xFRHJSMlJmU3JPZ2hYNk9NbUI0SjZIeUFpODFMWl8zelFJaWxKLVYybGxxbS1IcjFvZ0ZxZm1meC1QT2hHVzVkaC1NY1pIeHlGT0lFNDlkZ3dL?oc=5",
-   "source": "Ink.com",
-   "published": "2026-12-13T08:31:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "849434ee0e7d",
    "title": "ULA starts stacking Starliner-1’s ride, with liftoff still TBA",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBOay1qSTNkcWRad0FZcms5ZkliRWRtNDVIRFpxOGxVVHBHREhZaTYyVEtvWUlyTlhWcGVsekJRa3ZYenNvaXNQTQ?oc=5",
@@ -322,16 +361,6 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT0RWOVlCaFViX280aTZ1VGhDRGFqMGhJaWlqeXVCR0Q4Wi1BdlZtanVwaHdkcTVRTzlHN2V5QXA1cTVLMU1tY0UwektWZEZ0M19teFE4VUl0eng0R2JoWHVEeUdQcEd6a3RGa0RzVUVROHRvZ3VaTjlyUFI2emx6Tk45RVhIUQ?oc=5",
    "source": "Business Model Analyst",
    "published": "2026-12-12T13:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "cb44e8af898d",
-   "title": "PUBM vs STRC - PubMatic Inc. vs Palladyne AI Corp.",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iSmRfVzJKS0laVjRVdnN6UkhpQXJVTnVjYXZrZU5ad1NzSWVGLXdickNPNVA4WXpKdTBIRm14VEh6RzN1OGhlWEc5cnczS0RrOTB5RFVBV0dDNFU?oc=5",
-   "source": "Quantisnow",
-   "published": "2026-12-11T12:45:27Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -364,20 +393,6 @@
    "published": "2026-12-10T15:18:43Z",
    "image": "",
    "also": [],
-   "sub": ""
-  },
-  {
-   "id": "4a8dd848b0a6",
-   "title": "Rohit Dosi Leads InMobi Accelerate as Vice President and General Manager",
-   "url": "https://hrtoday.in/rohit-dosi-leads-inmobi-accelerate-as-vice-president-and-general-manager/",
-   "source": "hrtoday.in",
-   "published": "2026-12-09T23:38:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.altGVI9FKOy1aqeaR86SmQ&pid=News",
-   "also": [
-    "Mediabrief",
-    "https://hrtoday.in/",
-    "MediaBrief"
-   ],
    "sub": ""
   }
  ],

@@ -1,6 +1,16 @@
 {
- "generated": "2026-12-16T17:41:59Z",
+ "generated": "2026-12-17T05:22:03Z",
  "episodes": [
+  {
+   "show": "The Big Story · AdExchanger",
+   "title": "What 2026 Taught Us About AI and CTV",
+   "published": "2026-12-17T01:22:00Z",
+   "duration": "41:22",
+   "audio": "https://traffic.libsyn.com/secure/thebigstory/TBS_416_Audio.mp3?dest-id=723055",
+   "link": "https://thebigstory.libsyn.com/what-2026-taught-us-about-ai-and-ctv",
+   "image": "https://static.libsyn.com/p/assets/a/8/f/c/a8fcf3a5865b7a4b27a2322813b393ee/Big_Story_podcast_-_square.jpg",
+   "summary": "In 2026, everyone built an MCP, and AI creatives spread far and wide. But agentic buying of ads is still at the starting line. Plus: From Nielsen-DV to Skydance to Walmart-Vibe, why so much CTV M&A happened this year."
+  },
   {
    "show": "Mobile Dev Memo",
    "title": "Weekly Darkpool Dispatch by MDM: December 16th, 2026",
@@ -10,6 +20,16 @@
    "link": "https://share.transistor.fm/s/a5507966",
    "image": "https://img.transistorcdn.com/rysPudXKKGXLb-NUDhqu-RkpmDceoA-riLF9je7Qf4I/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9mYzNl/ZmUxZGM1MWFiY2Q4/ZmJjNTM5ZGEwOGMz/MDhjOC5qcGc.jpg",
    "summary": "Nvidia's chip-rental plan, state AI safety lawsuits, Meta's teen usage limits, OpenAI's GPT-6.3 Astra, UK WhatsApp AI order, Google's Gemini Agent, and OpenAI's Skydive tool"
+  },
+  {
+   "show": "two & a half gamers",
+   "title": "💰 Felix's 7 Ad Monetization Best Practices: Q1 eCPM Drop, the 12th-Impression Trap & Blended ROAS",
+   "published": "2026-12-16T13:00:00Z",
+   "duration": "00:16:26",
+   "audio": "https://anchor.fm/s/7df81a74/podcast/play/131482788/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439522823-44100-2-9fc9c78fe28b18.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/two-half-gamers/episodes/Felixs-7-Ad-Monetization-Best-Practices-Q1-eCPM-Drop--the-12th-Impression-Trap--Blended-ROAS-e3ub1n4",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/21034117/21034117-1797406270188-0f79b833c7eb18.jpg",
+   "summary": "Felix flies solo for this one: an ad monetization episode with the seven best practices he recommends to anyone running ads in mobile games or apps right now, in the order he'd tackle them. It builds on his earlier video"
   },
   {
    "show": "The Programmatic Digest",
@@ -95,7 +115,7 @@
    "show": "AdTechGod Pod",
    "title": "Episode 159: Setting the Standards for What's Next in AdTech with Jill Wittkopp of IAB Tech Lab",
    "published": "2026-12-15T05:00:00Z",
-   "duration": "1746",
+   "duration": "1745",
    "audio": "https://traffic.megaphone.fm/EAATE4622033593.mp3",
    "link": "",
    "image": "https://megaphone-images.spotifycdn.com/podcasts/a31a5aa4-f7f3-11f1-b561-8f9d9b7b58ef/image/3de393e10adc21156925401341152a3e.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
@@ -185,7 +205,7 @@
    "show": "Marketecture",
    "title": "Episode 203: Daniel Pantelo on the How Product Feeds Became A Building Block for AI Marketing",
    "published": "2026-12-11T11:00:00Z",
-   "duration": "3335",
+   "duration": "3334",
    "audio": "https://traffic.megaphone.fm/EAATE4252458375.mp3",
    "link": "",
    "image": "https://megaphone-images.spotifycdn.com/podcasts/3f805e4a-f536-11f1-b103-9b5fa1669010/image/1d0ceb72373ff13d4d43755447286d09.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
@@ -250,16 +270,6 @@
    "link": "https://adbackstage.libsyn.com/android-dev-summit-returns-compose-upgrades-agents-and-performance",
    "image": "https://static.libsyn.com/p/assets/c/9/e/0/c9e07a90cf263f3b40be95ea3302a6a1/Android_Devs_Backstage_Thumb_v2.png",
    "summary": "In this episode of Android Developers Backstage, Tor Norbye, Romain Guy, and Chet Haase reunite to recap key highlights and technical announcements following the return of the Android Developer Summit. They discuss advan"
-  },
-  {
-   "show": "two & a half gamers",
-   "title": "🧙 Solo Dev Journey #4: 16 Years of Indie Mobile. War stories from the trenches!",
-   "published": "2026-12-09T13:00:01Z",
-   "duration": "01:09:40",
-   "audio": "https://anchor.fm/s/7df81a74/podcast/play/130991577/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F438843901-44100-2-de867a73a7c1e.mp3",
-   "link": "https://podcasters.spotify.com/pod/show/two-half-gamers/episodes/Solo-Dev-Journey-4-16-Years-of-Indie-Mobile--War-stories-from-the-trenches-e3ts20p",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/21034117/21034117-1796794995869-637404b2f2ea5.jpg",
-   "summary": "Ivan Yosifov has been making mobile games for 15+ years. He published his first game with EA's Chillingo, built AppElevate (a Google Play take on AppGratis) that pushed three of his games to #1 worldwide until Google ban"
   },
   {
    "show": "Naavik Gaming Podcast",
@@ -690,16 +700,6 @@
    "link": "https://next-in-media.simplecast.com/episodes/how-jcpenney-aeropostale-built-a-3m-loyalty-engine-WzReJnQc",
    "image": "https://image.simplecastcdn.com/images/a37bf201-fbfe-499d-b159-d8b7f1e483ba/deaab7c3-4508-4ad7-a00f-70352714da71/3000x3000/nim-artwork-new.jpg?aid=rss_feed",
    "summary": "Catalyst Brands VP of Customer Growth Strategy Marika Bigler joins Mike Shields to break down how JCPenney and Aéropostale scaled a shared loyalty program to nearly three million subscribers in five months while using cl"
-  },
-  {
-   "show": "Empower Apps",
-   "title": "Not Accessible by Default with Rob Whitaker",
-   "published": "2026-11-16T05:00:00Z",
-   "duration": "4178",
-   "audio": "https://media.transistor.fm/80d65181/ce38bd96.mp3",
-   "link": "https://share.transistor.fm/s/80d65181",
-   "image": "https://img.transistorcdn.com/nxfuwqj4JJAPtLciv3T1UWWAh4CurqaPfc20T1As_SY/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9jY2I2/YTAxNmUyY2UwNjBi/M2Q3ODMyOTYyOTk5/MmY2Ni5wbmc.jpg",
-   "summary": "Rob Whitaker joins Leo to talk about why accessibility doesn't come for free, not even with SwiftUI. Rob, an iOS engineer specializing in accessibility, author of Developing Inclusive Mobile Apps , and a member of the W3"
   }
  ]
 }

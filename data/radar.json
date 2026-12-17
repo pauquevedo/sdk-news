@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T17:41:49Z",
+ "generated": "2026-12-17T05:21:56Z",
  "news": [
   {
    "name": "Adjust",
@@ -76,27 +76,6 @@
    "link": "https://jfrog.anythinktech.com/artifactory/overseas_sdk/com/anythink/sdk/core-tpn/",
    "seen": "2026-12-10",
    "when": "2026-12-10"
-  },
-  {
-   "name": "BIGO Ads",
-   "platform": "Android",
-   "version": "6.3.0",
-   "date": "2026-12-09",
-   "source": "Maven",
-   "mediation": false,
-   "link": "https://repo1.maven.org/maven2/com/bigossp/bigo-ads/",
-   "seen": "2026-12-09",
-   "when": "2026-12-09"
-  },
-  {
-   "name": "Google Mobile Ads",
-   "platform": "Flutter",
-   "version": "9.3.0",
-   "date": "2026-12-09",
-   "source": "pub",
-   "link": "https://pub.dev/packages/google_mobile_ads/changelog",
-   "seen": "2026-12-09",
-   "when": "2026-12-09"
   }
  ],
  "rows": [
