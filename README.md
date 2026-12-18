@@ -20,3 +20,14 @@ GitHub Actions, every morning before 7:00 Berlin (.github/workflows/daily.yml)
 - Only headline, medium, time, link and the publisher's own photo are shown. Nothing is copied.
 - The readings need two repository secrets: `ANTHROPIC_API_KEY` and `GEMINI_API_KEY`. Without them the page still works.
 - Sources and filters live in `build/sources.py`.
+
+## Two papers, one engine
+
+- **SDK · The Daily Fill Rate** — `index.html`, data in `data/`, sources in `build/sources.py`.
+- **Creative · The Daily Hook Rate** — `creative/index.html`, data in `data/creative/`, sources in `build/sources_creative.py`.
+  For the AI creative designers and creative strategists: ad creative, gen AI (with sub-tabs), strategy, AI video,
+  playables, ad tech, inspiration (with a Japan tab), a radar of new generative models (`build/models.py`, from the public
+  fal.ai and OpenRouter catalogues) and podcasts. Layouts: Paper, Tabloid and Shinbun 新聞.
+
+The switch at the top of each page jumps to the other paper. The same workflow builds both: every build step runs
+again with `EDITION=creative` (see `build/edition.py`). To try it locally: `EDITION=creative python -m build.news`.

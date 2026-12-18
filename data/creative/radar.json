@@ -1,0 +1,2820 @@
+{
+ "generated": "2026-12-18T07:47:39Z",
+ "new_days": 14,
+ "news": [
+  {
+   "name": "Meshy T3 Preview",
+   "lab": "Meshy",
+   "kind": "3D",
+   "tasks": [
+    "text to 3D",
+    "image to 3D"
+   ],
+   "when": "2026-12-17",
+   "link": "https://fal.ai/models/meshy/t3-preview/text-to-3d",
+   "image": "https://v3b.fal.media/files/b/0ab6cf46/0jyJjmcBvyz4gXeIskn1k.jpg",
+   "note": "Meshy T3 Preview generates a 3D mesh from a text prompt of up to 800 characters. It defaults to mostly four-sided faces and also supports triangle meshes, optional textures and hum",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Pixelcut Expand",
+   "lab": "Pixelcut",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-12-17",
+   "link": "https://fal.ai/models/pixelcut/expand",
+   "image": "https://v3b.fal.media/files/b/0ab6d07a/JcYzB-crSF8uBBlcZkSEP.jpg",
+   "note": "Pixelcut Expand extends images beyond their original borders, generating surrounding content that continues the scene’s lighting, surfaces, and perspective. It supports independent",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Seed3D 3.0",
+   "lab": "Bytedance",
+   "kind": "3D",
+   "tasks": [
+    "image to 3D",
+    "3D to 3D"
+   ],
+   "when": "2026-12-16",
+   "link": "https://fal.ai/models/bytedance/seed3d/v3",
+   "image": "https://v3b.fal.media/files/b/0ab69b72/oFLHrCqUKWyjrmwIZFATN.jpg",
+   "note": "ByteDance Seed3D 3.0 turns one front view, or up to six views, into a textured 3D model with PBR maps, up to 2.5M faces and 8K textures.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "H3 Max Director",
+   "lab": "fal",
+   "kind": "3D",
+   "tasks": [
+    "worlds"
+   ],
+   "when": "2026-12-16",
+   "link": "https://fal.ai/models/minimax/h3-max/director/start-session",
+   "image": "https://v3b.fal.media/files/b/0ab6ad26/9SI2aRDvrxsFCyGe72rou.jpg",
+   "note": "Start Session endpoint for H3 Max Director",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Muse Video 2",
+   "lab": "Meta",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "video to video",
+    "image to video"
+   ],
+   "when": "2026-12-15",
+   "link": "https://fal.ai/models/meta/muse-video-2/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab69650/zIpDQfyeH3E_u4yv1zcal.jpg",
+   "note": "Muse Video 2 generates videos with audio from text descriptions of scenes, actions, camera movements, and dialogue, with configurable durations from 4 to 30 seconds.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Muse Image 2",
+   "lab": "Meta",
+   "kind": "Image",
+   "tasks": [
+    "text to image",
+    "image editing"
+   ],
+   "when": "2026-12-15",
+   "link": "https://fal.ai/models/meta/muse-image-2",
+   "image": "https://v3b.fal.media/files/b/0ab692e9/9zii8nrW0X58SZA-L5cfh.jpg",
+   "note": "Muse Image 2 generates photographs, illustrations, posters, diagrams, and graphics with text from written prompts, with customizable output dimensions, aspect ratios, and up to ten",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Lyria 4",
+   "lab": "Google",
+   "kind": "Audio",
+   "tasks": [],
+   "when": "2026-12-15",
+   "link": "https://openrouter.ai/google/lyria-4",
+   "image": "",
+   "note": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) i",
+   "source": "OpenRouter"
+  },
+  {
+   "name": "Kling 4.5 Preview",
+   "lab": "Kling",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "video to video",
+    "image to video"
+   ],
+   "when": "2026-12-14",
+   "link": "https://fal.ai/models/kling/v4.5-preview/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab65f11/l9iU2QQNO8KCGyZ2pDRb_.jpg",
+   "note": "Kling 4.5 Preview generates 1080p videos from text prompts, 3 to 45 seconds long, with a 480p Draft Mode that converts to 1080p.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "PixVerse V7",
+   "lab": "Pixverse",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "image to video"
+   ],
+   "when": "2026-12-14",
+   "link": "https://fal.ai/models/pixverse/v7/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab667f0/C7fudTaL4uEx32xrkMmyz.jpg",
+   "note": "PixVerse V7 generates videos from text prompts describing scenes, subject actions, and camera movements, with durations of 3–60 seconds, resolutions up to 2K, and optional audio ge",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Flux 3.1 Video",
+   "lab": "Black Forest Labs",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "image to video"
+   ],
+   "when": "2026-12-09",
+   "link": "https://fal.ai/models/blackforestlabs/flux-3.1/fast/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab5b97a/gaSWe0C1_VDvLdP_z2skt.jpg",
+   "note": "FLUX 3.1 Video Fast is the fast mode of Black Forest Labs' newest video model, at a lower price for high-volume work. Generate video with sound from a text prompt, in 720p up to 4K",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Recraft Remove Background",
+   "lab": "Recraft",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-12-09",
+   "link": "https://fal.ai/models/recraft/remove-background",
+   "image": "https://v3b.fal.media/files/b/0ab5c8d2/W7ZT-fnHH3XAtjOgWUTno.jpg",
+   "note": "Remove the background from photos, illustrations and SVG vectors with Recraft, returning a transparent image or a clean SVG.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Nano Banana 3",
+   "lab": "Google",
+   "kind": "Image",
+   "tasks": [
+    "text to image",
+    "image editing"
+   ],
+   "when": "2026-12-08",
+   "link": "https://fal.ai/models/google/nano-banana-3",
+   "image": "https://v3b.fal.media/files/b/0ab5c250/0daqyOp_nuw3Zh1IVFQeU_fal-brown-drift-2000x1125.png",
+   "note": "Nano Banana 3 by Google generates images from text prompts, with editable SVG layers, transparent backgrounds, color and font control, and output up to 8K.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "HappyWan Prime US",
+   "lab": "Alibaba",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "video to video",
+    "image to video"
+   ],
+   "when": "2026-12-08",
+   "link": "https://fal.ai/models/alibaba/happy-wan/us/prime/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab56139/mjGxziCCfZ7qzslZayFgD.jpg",
+   "note": "HappyWan Prime US generates video from text prompts with optional audio, configurable resolution, duration, and aspect ratio. Inference runs in the US region.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Descript Lip Sync v2.5",
+   "lab": "Descript",
+   "kind": "Video",
+   "tasks": [
+    "video to video"
+   ],
+   "when": "2026-12-08",
+   "link": "https://fal.ai/models/descript/lipsync/v2.5",
+   "image": "https://v3b.fal.media/files/b/0ab5a62a/3F6KZDAMrLnXQGlIHrcSh.jpg",
+   "note": "Synchronizes the mouth movements of a single visible speaker in a video to replacement speech audio, with configurable handling for mismatched audio and video lengths.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Qwen Audio 3.1 TTS",
+   "lab": "Alibaba",
+   "kind": "Audio",
+   "tasks": [
+    "text to speech"
+   ],
+   "when": "2026-12-08",
+   "link": "https://fal.ai/models/alibaba/qwen-audio-3.1-tts/flash",
+   "image": "https://v3b.fal.media/files/b/0ab587f1/kfYvKluZvw3Xy8W05sycD.jpg",
+   "note": "Generate natural multilingual speech from text with fast voice and language control using Qwen Audio 3.1 TTS Flash.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "HappyWan Prime",
+   "lab": "Alibaba",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "video to video",
+    "image to video"
+   ],
+   "when": "2026-12-07",
+   "link": "https://fal.ai/models/alibaba/happy-wan/prime/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab56139/mjGxziCCfZ7qzslZayFgD.jpg",
+   "note": "HappyWan Prime generates video from a text prompt with optional audio and adjustable duration and aspect ratio. Output resolutions include 4K and 4K HDR.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Meshy 7.5",
+   "lab": "Meshy",
+   "kind": "3D",
+   "tasks": [
+    "text to 3D",
+    "image to 3D"
+   ],
+   "when": "2026-12-07",
+   "link": "https://fal.ai/models/meshy/v7.5/text-to-3d",
+   "image": "https://v3b.fal.media/files/b/0ab57ab3/hZynYW7Z7IWkbYKfQNwMs.jpg",
+   "note": "Meshy 7.5 generates detailed 3D models from text descriptions, translating object shapes, structural details, and surface ornamentation into geometry.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Recast Pro",
+   "lab": "fal",
+   "kind": "Video",
+   "tasks": [
+    "video to video"
+   ],
+   "when": "2026-12-07",
+   "link": "https://fal.ai/models/fal-ai/recast-pro",
+   "image": "https://v3b.fal.media/files/b/0ab5817b/ieV3CPBWKMK2fQff9NoWU.jpg",
+   "note": "Replace one or two people in a video with the people in your reference photos. Motion, camera, cuts and the original sound stay the same. Source video 5 to 45 seconds, output at 48",
+   "source": "fal.ai"
+  },
+  {
+   "name": "HappyWan",
+   "lab": "Alibaba",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "video to video",
+    "image to video"
+   ],
+   "when": "2026-12-06",
+   "link": "https://fal.ai/models/alibaba/happy-wan/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab5c2cc/h_CAaEjzFBdFgUTWrTOoG_fal-complement-coral-ice-2000x1126.png",
+   "note": "Happy Wan generates video from text prompts with optional audio, configurable resolution, duration, and aspect ratio.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Tripo H3.5",
+   "lab": "Tripo3D",
+   "kind": "3D",
+   "tasks": [
+    "text to 3D",
+    "image to 3D"
+   ],
+   "when": "2026-12-04",
+   "link": "https://fal.ai/models/tripo3d/h3.5/text-to-3d",
+   "image": "https://v3b.fal.media/files/b/0ab50f39/aVl3i_rM7a3DhwtKKJp1M.jpg",
+   "note": "Tripo H3.5 generates detailed 3D models from text descriptions, with geometric surface detail, crisp edges, clean surfaces, and distinct structural features.",
+   "source": "fal.ai"
+  }
+ ],
+ "rows": [
+  {
+   "name": "Muse Video 2",
+   "lab": "Meta",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "video to video",
+    "image to video"
+   ],
+   "when": "2026-12-15",
+   "link": "https://fal.ai/models/meta/muse-video-2/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab69650/zIpDQfyeH3E_u4yv1zcal.jpg",
+   "note": "Muse Video 2 generates videos with audio from text descriptions of scenes, actions, camera movements, and dialogue, with configurable durations from 4 to 30 seconds.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Kling 4.5 Preview",
+   "lab": "Kling",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "video to video",
+    "image to video"
+   ],
+   "when": "2026-12-14",
+   "link": "https://fal.ai/models/kling/v4.5-preview/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab65f11/l9iU2QQNO8KCGyZ2pDRb_.jpg",
+   "note": "Kling 4.5 Preview generates 1080p videos from text prompts, 3 to 45 seconds long, with a 480p Draft Mode that converts to 1080p.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "PixVerse V7",
+   "lab": "Pixverse",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "image to video"
+   ],
+   "when": "2026-12-14",
+   "link": "https://fal.ai/models/pixverse/v7/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab667f0/C7fudTaL4uEx32xrkMmyz.jpg",
+   "note": "PixVerse V7 generates videos from text prompts describing scenes, subject actions, and camera movements, with durations of 3–60 seconds, resolutions up to 2K, and optional audio ge",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Flux 3.1 Video",
+   "lab": "Black Forest Labs",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "image to video"
+   ],
+   "when": "2026-12-09",
+   "link": "https://fal.ai/models/blackforestlabs/flux-3.1/fast/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab5b97a/gaSWe0C1_VDvLdP_z2skt.jpg",
+   "note": "FLUX 3.1 Video Fast is the fast mode of Black Forest Labs' newest video model, at a lower price for high-volume work. Generate video with sound from a text prompt, in 720p up to 4K",
+   "source": "fal.ai"
+  },
+  {
+   "name": "HappyWan Prime US",
+   "lab": "Alibaba",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "video to video",
+    "image to video"
+   ],
+   "when": "2026-12-08",
+   "link": "https://fal.ai/models/alibaba/happy-wan/us/prime/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab56139/mjGxziCCfZ7qzslZayFgD.jpg",
+   "note": "HappyWan Prime US generates video from text prompts with optional audio, configurable resolution, duration, and aspect ratio. Inference runs in the US region.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Descript Lip Sync v2.5",
+   "lab": "Descript",
+   "kind": "Video",
+   "tasks": [
+    "video to video"
+   ],
+   "when": "2026-12-08",
+   "link": "https://fal.ai/models/descript/lipsync/v2.5",
+   "image": "https://v3b.fal.media/files/b/0ab5a62a/3F6KZDAMrLnXQGlIHrcSh.jpg",
+   "note": "Synchronizes the mouth movements of a single visible speaker in a video to replacement speech audio, with configurable handling for mismatched audio and video lengths.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "HappyWan Prime",
+   "lab": "Alibaba",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "video to video",
+    "image to video"
+   ],
+   "when": "2026-12-07",
+   "link": "https://fal.ai/models/alibaba/happy-wan/prime/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab56139/mjGxziCCfZ7qzslZayFgD.jpg",
+   "note": "HappyWan Prime generates video from a text prompt with optional audio and adjustable duration and aspect ratio. Output resolutions include 4K and 4K HDR.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Recast Pro",
+   "lab": "fal",
+   "kind": "Video",
+   "tasks": [
+    "video to video"
+   ],
+   "when": "2026-12-07",
+   "link": "https://fal.ai/models/fal-ai/recast-pro",
+   "image": "https://v3b.fal.media/files/b/0ab5817b/ieV3CPBWKMK2fQff9NoWU.jpg",
+   "note": "Replace one or two people in a video with the people in your reference photos. Motion, camera, cuts and the original sound stay the same. Source video 5 to 45 seconds, output at 48",
+   "source": "fal.ai"
+  },
+  {
+   "name": "HappyWan",
+   "lab": "Alibaba",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "video to video",
+    "image to video"
+   ],
+   "when": "2026-12-06",
+   "link": "https://fal.ai/models/alibaba/happy-wan/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab5c2cc/h_CAaEjzFBdFgUTWrTOoG_fal-complement-coral-ice-2000x1126.png",
+   "note": "Happy Wan generates video from text prompts with optional audio, configurable resolution, duration, and aspect ratio.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Kandinsky Video SR 2.0",
+   "lab": "Kandinsky",
+   "kind": "Video",
+   "tasks": [
+    "video to video"
+   ],
+   "when": "2026-12-03",
+   "link": "https://fal.ai/models/kandinsky/video-sr/v2",
+   "image": "https://v3b.fal.media/files/b/0ab4f131/4lmTQAxAuFN-F99cAMgIY.jpg",
+   "note": "Kandinsky Video SR 2.0 upscales existing videos, reconstructing spatial detail through a video super-resolution pipeline based on Kandinsky 6.0.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Veed Reframe",
+   "lab": "Veed",
+   "kind": "Video",
+   "tasks": [
+    "video to video"
+   ],
+   "when": "2026-12-02",
+   "link": "https://fal.ai/models/veed/reframe",
+   "image": "https://v3b.fal.media/files/b/0ab4ce48/jI2hZe01W_EVAcWGZeKjx.jpg",
+   "note": "Turn a landscape video into a vertical 9:16 video that follows the action shot by shot, with optional captions.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Magi 2",
+   "lab": "Sand AI",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "image to video"
+   ],
+   "when": "2026-11-30",
+   "link": "https://fal.ai/models/sand-ai/magi-2/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab4a0bd/2GkkNddG8Olk-x-aPY8Yh.jpg",
+   "note": "Generates 1080p video from a text prompt with optional synchronized audio, durations of 4–30 seconds, and six aspect ratios.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Avatar 6 Turbo",
+   "lab": "HeyGen",
+   "kind": "Video",
+   "tasks": [],
+   "when": "2026-11-17",
+   "link": "https://openrouter.ai/heygen/heygen-avatar-6-turbo",
+   "image": "",
+   "note": "HeyGen: Avatar 6 Turbo is the faster, lower-cost variant of HeyGen's Avatar 6 avatar video model. It turns a single photo, a short reference video, or both into a lip-synced...",
+   "source": "OpenRouter"
+  },
+  {
+   "name": "HeyGen Avatar 6",
+   "lab": "Heygen",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "image to video",
+    "video to video"
+   ],
+   "when": "2026-11-16",
+   "link": "https://fal.ai/models/heygen/avatar-6/identity-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab2bdab/zb7gk9DX4zdItYH-VPSWF_avatar6-identity-thumb.jpg",
+   "note": "HeyGen Avatar 6 generates a talking video of a stock HeyGen avatar speaking a text script in a selected HeyGen voice, or lip-synced to an uploaded audio file. Output is 1080p or 2K",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Seedance 2.5 Flash",
+   "lab": "Bytedance",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "image to video"
+   ],
+   "when": "2026-11-15",
+   "link": "https://fal.ai/models/bytedance/seedance-2.5/flash/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab285cf/e6awRuthfFlNdoFdftBz0.jpg",
+   "note": "Dreamina Seedance 2.5 Flash is the fast tier of Seedance 2.5. It generates 4 to 30 second video with native audio from a text prompt at 480p or 720p.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Gemini Omni Flash 1.2",
+   "lab": "Google",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "video to video",
+    "image to video"
+   ],
+   "when": "2026-11-05",
+   "link": "https://fal.ai/models/google/gemini-omni-flash/v1.2/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab14781/UISxw0DDUlcr-cybhArB1.jpg",
+   "note": "Gemini Omni Flash 1.2 is Google's multimodal video model. This endpoint generates video with synchronized native audio from a text prompt, at 360p, 720p, 1080p, or 4K, in 16:9 or 9",
+   "source": "fal.ai"
+  },
+  {
+   "name": "FlashVSR+",
+   "lab": "OpenImagingLab",
+   "kind": "Video",
+   "tasks": [
+    "video to video"
+   ],
+   "when": "2026-11-05",
+   "link": "https://fal.ai/models/openimaginglab/flashvsr-plus",
+   "image": "https://v3b.fal.media/files/b/0ab13a7e/Xtaet5vjuOL41xyspNr0i.jpg",
+   "note": "FlashVSR+ upscales video by up to 4x with a one-step diffusion model, offering a fast Turbo mode and a higher-quality Base mode. Output reaches about 4K, and the input audio track ",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Gemini Omni 1.2 Flash",
+   "lab": "Google",
+   "kind": "Video",
+   "tasks": [],
+   "when": "2026-11-05",
+   "link": "https://openrouter.ai/google/gemini-omni-1.2-flash",
+   "image": "",
+   "note": "Gemini Omni 1.2 Flash is Google's native multimodal video generation and editing model, the successor to Gemini Omni 1.1 Flash. It generates clips up to 15 seconds long with native",
+   "source": "OpenRouter"
+  },
+  {
+   "name": "Gemini Omni 1.1 Flash",
+   "lab": "Google",
+   "kind": "Video",
+   "tasks": [],
+   "when": "2026-11-04",
+   "link": "https://openrouter.ai/google/gemini-omni-1.1-flash",
+   "image": "",
+   "note": "Gemini Omni 1.1 Flash is Google's native multimodal video generation and editing model, the generally available successor to Gemini Omni Flash Preview. It is suited for text-to-vid",
+   "source": "OpenRouter"
+  },
+  {
+   "name": "Mischief 1",
+   "lab": "TBC",
+   "kind": "Video",
+   "tasks": [
+    "image to video"
+   ],
+   "when": "2026-10-28",
+   "link": "https://fal.ai/models/tbc/mischief-1/image-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab02f0b/jGztSDlBc8z00gEEY1COZ.jpg",
+   "note": "TBC mischief 1 is the world's first neuron-derived video model. Generate videos 5x faster at a fraction of the cost, so you can explore more ideas, experiment freely, and make more",
+   "source": "fal.ai"
+  },
+  {
+   "name": "VEED Dubbing",
+   "lab": "Veed",
+   "kind": "Video",
+   "tasks": [
+    "video to video"
+   ],
+   "when": "2026-10-28",
+   "link": "https://fal.ai/models/veed/dubbing",
+   "image": "https://v3b.fal.media/files/b/0ab0296e/SMPMeg2vHG2PReixsWjec.jpg",
+   "note": "Dubs videos up to 10 minutes into 86 languages with cloned voices and lip-sync, preserving each speaker’s tone and emotion.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Motion To Code",
+   "lab": "fal",
+   "kind": "Video",
+   "tasks": [
+    "video to video"
+   ],
+   "when": "2026-10-27",
+   "link": "https://fal.ai/models/fal-ai/motion-to-code/glsl",
+   "image": "https://v3b.fal.media/files/b/0ab01c04/-wDxOaNu4wFkcIbseaQTv.jpg",
+   "note": "Turn a prompt, an image or a reference video into a seamlessly looping GLSL shader, with a page that plays it live.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "HeyGen Video",
+   "lab": "Heygen",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "image to video"
+   ],
+   "when": "2026-10-20",
+   "link": "https://fal.ai/models/heygen/heygen-video/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0aaf310e/ILb3IF4i4sFXwWa_JvJca.jpg",
+   "note": "HeyGen Video, built on MiniMax H3 and post-trained by HeyGen, turns a prompt into a 5 to 15 second clip with its own sound.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "PixVerse V6 Max",
+   "lab": "Pixverse",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "image to video"
+   ],
+   "when": "2026-10-20",
+   "link": "https://fal.ai/models/pixverse/v6/max/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0a940489/sEtg0Kth_fWhHMR5MS664_222abe748d96461ba565ba860c3061d8.jpg",
+   "note": "Generate videos from text with PixVerse V6 Max, with optional audio and multi-clip generation.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Kling 4.0",
+   "lab": "Kling",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "image to video",
+    "video to video"
+   ],
+   "when": "2026-10-16",
+   "link": "https://fal.ai/models/kling/v4/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0aae9ff4/BBn7FmeY6HUb0EJgkXkWJ.jpg",
+   "note": "Kling 4.0 generates videos from text prompts at 720p, 1080p or native 4K, with optional 10-bit HDR at 1080p and 4K, durations from 3 to 30 seconds and support for per-shot prompts.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "FLUX 3 Max",
+   "lab": "fal",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "image to video"
+   ],
+   "when": "2026-10-16",
+   "link": "https://fal.ai/models/blackforestlabs/flux-3-max/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0aae8ccd/cfm_KIh1OltujxYuHIzzV.jpg",
+   "note": "fal’s FLUX 3 Max is a post-trained variant of FLUX 3 Video, tuned for stronger prompt adherence and better visual quality while optimized for lower latency.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Bytedance Omnihuman V2",
+   "lab": "Bytedance",
+   "kind": "Video",
+   "tasks": [
+    "image to video"
+   ],
+   "when": "2026-10-15",
+   "link": "https://fal.ai/models/bytedance/omnihuman/v2",
+   "image": "https://v3b.fal.media/files/b/0aae7dce/7Dya2scYo84ixOeq8iqRt.jpg",
+   "note": "Omnihuman v2 generates video using an image of a human figure paired with an audio file. It produces vivid, high-quality videos where the character’s emotions and movements maintai",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Vidu Q4",
+   "lab": "Vidu",
+   "kind": "Video",
+   "tasks": [
+    "image to video"
+   ],
+   "when": "2026-10-05",
+   "link": "https://fal.ai/models/fal-ai/vidu/q4/image-to-video",
+   "image": "https://v3b.fal.media/files/b/0aad2f3f/cmmJZ_YhOejfcxze6tBG6.jpg",
+   "note": "Vidu Q4 turns a first-frame image into 3 to 16 second videos with native audio at up to 4K. Best for animating stills, product shots and character scenes with dialogue.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Kandinsky 6.0 Pro",
+   "lab": "Kandinsky",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "image to video"
+   ],
+   "when": "2026-10-05",
+   "link": "https://fal.ai/models/fal-ai/kandinsky6-pro/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0aad2929/Z9eM0SNw8Gulk3vXDU5K8.jpg",
+   "note": "Kandinsky 6.0 Pro is Kandinsky Lab's flagship text-to-video model, generating high-resolution clips with cinematic motion and precise prompt adherence.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Grok Imagine Video 1.5 Lite",
+   "lab": "xAI",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "image to video"
+   ],
+   "when": "2026-09-30",
+   "link": "https://fal.ai/models/xai/grok-imagine-video/v1.5/lite/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0aac8c97/q0dnsNb5Wra4NzkWywH-S.jpg",
+   "note": "Generate videos from text prompts using xAI's Grok Imagine Video 1.5 Lite model.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Pixelcut Looping Video",
+   "lab": "Pixelcut",
+   "kind": "Video",
+   "tasks": [
+    "image to video"
+   ],
+   "when": "2026-09-29",
+   "link": "https://fal.ai/models/pixelcut/looping-video",
+   "image": "https://v3b.fal.media/files/b/0aac5f92/G8yz80a0dhfYgF2taF6YC.jpg",
+   "note": "Turn one product photo into a seamless 5 to 15 second video loop with a locked camera, subtle ambient motion or a full 360° spin.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Kling 4.0 Flash",
+   "lab": "Kling",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "image to video",
+    "video to video"
+   ],
+   "when": "2026-09-28",
+   "link": "https://fal.ai/models/kling/v4/flash/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0aac43e9/RDST_nZ6cCgMOlimfd3LJ.jpg",
+   "note": "Kling 4.0 Flash generates videos from text prompts at 720p, with durations from 3 to 20 seconds and configurable aspect ratios.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Seedance 2.5 US",
+   "lab": "Bytedance",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "video to video",
+    "image to video"
+   ],
+   "when": "2026-09-19",
+   "link": "https://fal.ai/models/bytedance/seedance-2.5/us/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0aaafd52/5TgJyrglFwBoFB-lx_IZg.jpg",
+   "note": "US-hosted ByteDance Seedance 2.5 generates cinematic video from text with synchronized audio, up to 30-second duration, and 480p, 720p, 1080p or 4K output.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "PixVerse VibeMV",
+   "lab": "Pixverse",
+   "kind": "Video",
+   "tasks": [
+    "audio to video"
+   ],
+   "when": "2026-09-17",
+   "link": "https://fal.ai/models/pixverse/music-video/vibemv",
+   "image": "https://v3b.fal.media/files/b/0aaac960/8mih2vKZ0s5GqPG_pA0cH.jpg",
+   "note": "PixVerse VibeMV generates music videos from audio, with optional character references and lyric subtitles. It supports visual style presets, custom style references, five aspect ra",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Seedance 2.0 US",
+   "lab": "Bytedance",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "image to video"
+   ],
+   "when": "2026-09-15",
+   "link": "https://fal.ai/models/bytedance/seedance-2.0/us/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0aaa8c18/G-pLPV2kcuJH5WkGAe6od.jpg",
+   "note": "US hosted version of ByteDance's most advanced text-to-video model. Cinematic output with native audio, multi-shot editing, real-world physics, and director-level camera control.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "H3 Max Turbo",
+   "lab": "fal",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "video to video",
+    "image to video"
+   ],
+   "when": "2026-09-02",
+   "link": "https://fal.ai/models/minimax/h3-max-turbo/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0aa8d50b/vj4BiCoQwOlmK7ku4KBZq.jpg",
+   "note": "fal's H3 Max Turbo is a post-trained variant of MiniMax H3, tuned for stronger prompt adherence and better aesthetics while co-optimized with our custom inference stack for higher ",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Gemini Omni Flash 1.1",
+   "lab": "Google",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "video to video",
+    "image to video"
+   ],
+   "when": "2026-08-25",
+   "link": "https://fal.ai/models/google/gemini-omni-flash/v1.1/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0aa7d019/qS1ezqi3w1fIQVwJCCw-r.jpg",
+   "note": "Gemini Omni Flash 1.1 is Google's multimodal video model. This endpoint generates video with synchronized native audio from a text prompt, grounded in Gemini's real-world knowledge",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Wan 3.0 Prime",
+   "lab": "Alibaba",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "image to video",
+    "video to video"
+   ],
+   "when": "2026-08-24",
+   "link": "https://fal.ai/models/alibaba/wan-3.0-prime/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0aa793dd/pgwWiHzdAkUN08U5j8_6f.jpg",
+   "note": "Wan 3.0 Prime Text-to-Video transforms written prompts into polished videos with accelerated generation, fluid motion, strong scene fidelity, and coherent visual storytelling. Buil",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Avatar IV",
+   "lab": "HeyGen",
+   "kind": "Video",
+   "tasks": [],
+   "when": "2026-08-24",
+   "link": "https://openrouter.ai/heygen/avatar-iv",
+   "image": "",
+   "note": "HeyGen: Avatar IV is an image-to-video model that animates a single photo into an expressive, lip-synced talking-head video. Rather than only matching mouth shapes to words, it int",
+   "source": "OpenRouter"
+  },
+  {
+   "name": "H3 Max",
+   "lab": "fal",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "video to video",
+    "image to video",
+    "worlds"
+   ],
+   "when": "2026-08-23",
+   "link": "https://fal.ai/models/minimax/h3-max/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0aa7657e/LlavC7cCdZ_GGyvyglA82.jpg",
+   "note": "fal's H3 Max is a post-trained variant of MiniMax H3, tuned for stronger prompt adherence and better aesthetics while co-optimized with our custom inference stack for higher throug",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Pixelcut Expand",
+   "lab": "Pixelcut",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-12-17",
+   "link": "https://fal.ai/models/pixelcut/expand",
+   "image": "https://v3b.fal.media/files/b/0ab6d07a/JcYzB-crSF8uBBlcZkSEP.jpg",
+   "note": "Pixelcut Expand extends images beyond their original borders, generating surrounding content that continues the scene’s lighting, surfaces, and perspective. It supports independent",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Muse Image 2",
+   "lab": "Meta",
+   "kind": "Image",
+   "tasks": [
+    "text to image",
+    "image editing"
+   ],
+   "when": "2026-12-15",
+   "link": "https://fal.ai/models/meta/muse-image-2",
+   "image": "https://v3b.fal.media/files/b/0ab692e9/9zii8nrW0X58SZA-L5cfh.jpg",
+   "note": "Muse Image 2 generates photographs, illustrations, posters, diagrams, and graphics with text from written prompts, with customizable output dimensions, aspect ratios, and up to ten",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Recraft Remove Background",
+   "lab": "Recraft",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-12-09",
+   "link": "https://fal.ai/models/recraft/remove-background",
+   "image": "https://v3b.fal.media/files/b/0ab5c8d2/W7ZT-fnHH3XAtjOgWUTno.jpg",
+   "note": "Remove the background from photos, illustrations and SVG vectors with Recraft, returning a transparent image or a clean SVG.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Nano Banana 3",
+   "lab": "Google",
+   "kind": "Image",
+   "tasks": [
+    "text to image",
+    "image editing"
+   ],
+   "when": "2026-12-08",
+   "link": "https://fal.ai/models/google/nano-banana-3",
+   "image": "https://v3b.fal.media/files/b/0ab5c250/0daqyOp_nuw3Zh1IVFQeU_fal-brown-drift-2000x1125.png",
+   "note": "Nano Banana 3 by Google generates images from text prompts, with editable SVG layers, transparent backgrounds, color and font control, and output up to 8K.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Kandinsky Image SR 2.0",
+   "lab": "Kandinsky",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-12-03",
+   "link": "https://fal.ai/models/kandinsky/image-sr/v2",
+   "image": "https://v3b.fal.media/files/b/0ab4f138/pzb3_Hf5cxln08UF_m-xk.jpg",
+   "note": "Kandinsky ImageSR 2.0 enhances and upscales images, reconstructing fine details and textures while maintaining the overall structure and composition of the source image.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Unlimited SVG",
+   "lab": "Baidu",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-12-02",
+   "link": "https://fal.ai/models/baidu/unlimited-svg",
+   "image": "https://v3b.fal.media/files/b/0ab574f8/BrCqnZbRC0jEGUDWJ36nU.jpg",
+   "note": "Unlimited SVG converts a raster image into editable SVG, reconstructing shapes, colors, and overlapping elements as vector graphics.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Flux 3.1 Image",
+   "lab": "Black Forest Labs",
+   "kind": "Image",
+   "tasks": [
+    "text to image",
+    "image editing"
+   ],
+   "when": "2026-12-01",
+   "link": "https://fal.ai/models/blackforestlabs/flux-3.1/fast/text-to-image",
+   "image": "https://v3b.fal.media/files/b/0ab4f9c9/Hgcx6hFHJactiNbRLKr-H.jpg",
+   "note": "FLUX 3.1 Image Fast is the fast mode of Black Forest Labs' newest image model, at a lower price for high-volume work. Generate images in 1K, 2K and 4K with precise layout control a",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Bria Upscale Exact",
+   "lab": "Bria AI",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-11-30",
+   "link": "https://fal.ai/models/bria/upscale/image/exact",
+   "image": "https://v3b.fal.media/files/b/0ab489ad/b1Eb8Cb5aQsRPYLxOm1BC.jpg",
+   "note": "Bria Upscale Exact increases image resolution while preserving original content, facial features, text, and colors. It recovers structure and detail from low-resolution and compres",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Ideogram 4.6",
+   "lab": "Ideogram",
+   "kind": "Image",
+   "tasks": [
+    "text to image",
+    "image editing"
+   ],
+   "when": "2026-11-18",
+   "link": "https://fal.ai/models/ideogram/v4.6",
+   "image": "https://v3b.fal.media/files/b/0ab302b1/RpNrUOda-Tz9tUXjbc2Kk.jpg",
+   "note": "Ideogram 4.6 generates images from text prompts with configurable quality, image dimensions, and optional transparent backgrounds.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "RMBG-3.0",
+   "lab": "Bria AI",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-11-16",
+   "link": "https://fal.ai/models/bria/rmbg-3",
+   "image": "https://v3b.fal.media/files/b/0ab2b3d0/hm4eNwfEoHl9J9HbQUhAF.jpg",
+   "note": "RMBG-3.0 removes backgrounds and returns a transparent PNG. It holds up on hard cases: group shots, motion blur, mesh and openwork, shadows and reflections. It keeps product text a",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Iris-Z",
+   "lab": "Sperid Labs",
+   "kind": "Image",
+   "tasks": [
+    "text to image",
+    "image editing"
+   ],
+   "when": "2026-11-16",
+   "link": "https://fal.ai/models/speridlabs/iris-z/small/text-to-image",
+   "image": "https://v3b.fal.media/files/b/0ab2b983/rxk0VdbOIcJyoE3uSEWrJ.jpg",
+   "note": "Generates an image from a text prompt with Iris-Z Small, the lighter variant of the FLUX.2-based joint RGB and depth model, at roughly a third of the generation time of Iris-Z. Sup",
+   "source": "fal.ai"
+  },
+  {
+   "name": "MAI-Image-2.7",
+   "lab": "Microsoft",
+   "kind": "Image",
+   "tasks": [
+    "text to image",
+    "image editing"
+   ],
+   "when": "2026-11-14",
+   "link": "https://fal.ai/models/microsoft/mai-image-2.7/flash/text-to-image",
+   "image": "https://v3b.fal.media/files/b/0ab2755a/7zqAwmkh67eFaVLhzdm5X.jpg",
+   "note": "MAI-Image-2.7 Flash is Microsoft’s lower-cost image generation variant, producing images from text prompts with preset or custom dimensions and PNG, JPEG, or WebP output.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Recraft Vectorize Pro",
+   "lab": "Recraft",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-11-14",
+   "link": "https://fal.ai/models/recraft/vectorize/pro",
+   "image": "https://v3b.fal.media/files/b/0ab270bd/oTuamnuG02YxLqVKYlEtK.jpg",
+   "note": "Recraft Vectorize Pro converts raster images into editable SVG vectors, preserving sharp corners, straight lines, and smooth curves.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Recraft V4.1 Flash V2",
+   "lab": "Recraft",
+   "kind": "Image",
+   "tasks": [
+    "text to image"
+   ],
+   "when": "2026-11-14",
+   "link": "https://fal.ai/models/recraft/v4.1/flash/v2/text-to-image",
+   "image": "https://v3b.fal.media/files/b/0ab270b6/hlBeC3_fh5Ue5LqqkAye7.jpg",
+   "note": "Recraft V4.1 Flash V2 generates raster images from text prompts, including photography, illustrations, and mixed-media compositions, with controls for image size, color palette, an",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Seedream 5.0 Pro US",
+   "lab": "Bytedance",
+   "kind": "Image",
+   "tasks": [
+    "text to image",
+    "image editing"
+   ],
+   "when": "2026-11-14",
+   "link": "https://fal.ai/models/bytedance/seedream/v5/pro/us/text-to-image",
+   "image": "https://v3b.fal.media/files/b/0ab27a89/tJ8nKYhMXBflAnFhUl7Py.jpg",
+   "note": "US Inference endpoint for Seedream 5.0 Pro Text-to-Image.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Seedream 5.5",
+   "lab": "Bytedance",
+   "kind": "Image",
+   "tasks": [
+    "text to image",
+    "image editing"
+   ],
+   "when": "2026-11-11",
+   "link": "https://fal.ai/models/bytedance/seedream/v5.5/text-to-image",
+   "image": "https://v3b.fal.media/files/b/0ab20606/Qo42-iL_Eu9QCiX31ZTh-.jpg",
+   "note": "Seedream 5.5 generates images from text prompts with configurable dimensions, batch generation, and support for transparent PNG backgrounds.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Kling Image V4",
+   "lab": "Kling",
+   "kind": "Image",
+   "tasks": [
+    "text to image",
+    "image editing"
+   ],
+   "when": "2026-11-11",
+   "link": "https://fal.ai/models/kling/v4/long-image",
+   "image": "https://v3b.fal.media/files/b/0ab2067c/GUX67LJgaLS09BM4J6UqA.jpg",
+   "note": "Generates long-form visual designs for webpages and ecommerce from a text prompt, with optional reference images and controls for length and resolution.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "MiniMax H3 Image",
+   "lab": "Minimax",
+   "kind": "Image",
+   "tasks": [
+    "text to image",
+    "image editing"
+   ],
+   "when": "2026-11-10",
+   "link": "https://fal.ai/models/minimax/h3-image/highspeed/text-to-image",
+   "image": "https://v3b.fal.media/files/b/0ab1ec68/hli5UyIAw77t0-wrPSvzg.jpg",
+   "note": "MiniMax H3 Image Highspeed generates detailed images from text prompts using the Highspeed variant of MiniMax H3 Image. It supports custom output sizes up to 20 megapixels and opti",
+   "source": "fal.ai"
+  },
+  {
+   "name": "GPT Image 2.6",
+   "lab": "OpenAI",
+   "kind": "Image",
+   "tasks": [
+    "text to image",
+    "image editing"
+   ],
+   "when": "2026-11-04",
+   "link": "https://fal.ai/models/openai/gpt-image-2.6/flare/text-to-image",
+   "image": "https://v3b.fal.media/files/b/0ab12535/2l8URtrpYsFXNVNdKhSOG.jpg",
+   "note": "OpenAI's default image model for most applications. Fast, high-quality generation with natural lighting, rich textures, and support for complex layouts including transparent backgr",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Ideogram Vector",
+   "lab": "Ideogram",
+   "kind": "Image",
+   "tasks": [
+    "text to image",
+    "image editing"
+   ],
+   "when": "2026-10-22",
+   "link": "https://fal.ai/models/ideogram/vector/text-to-vector",
+   "image": "https://v3b.fal.media/files/b/0aaf6b95/3R80BKx20coG5pZ1RPHPO.jpg",
+   "note": "Generates editable SVG vector graphics from text prompts, with optional reference images, three quality levels, and aspect ratio controls.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Fibo 2.0",
+   "lab": "Bria AI",
+   "kind": "Image",
+   "tasks": [
+    "text to image",
+    "image editing"
+   ],
+   "when": "2026-10-19",
+   "link": "https://fal.ai/models/bria/fibo-2/generate",
+   "image": "https://v3b.fal.media/files/b/0aaf018b/OBERerkifKAq4LsOG1Eed.jpg",
+   "note": "Fibo 2.0 Generate is Bria's text-to-image model, strongest on reasoning and knowledge-heavy prompts the ones that need real understanding, not just a style match. Trained only on l",
+   "source": "fal.ai"
+  },
+  {
+   "name": "MOSS Image",
+   "lab": "fal",
+   "kind": "Image",
+   "tasks": [
+    "text to image"
+   ],
+   "when": "2026-10-18",
+   "link": "https://fal.ai/models/fal-ai/moss-image",
+   "image": "https://v3b.fal.media/files/b/0aaee64a/UHOuCdOU1lfOov57OOYN-.jpg",
+   "note": "MOSS-Image-SFT is a text-to-image model specializing in Chinese and English text rendering and structured layout control for precise text placement and object arrangement.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "FLUX 3 Klein Base",
+   "lab": "Black Forest Labs",
+   "kind": "Image",
+   "tasks": [
+    "text to image",
+    "image editing"
+   ],
+   "when": "2026-10-14",
+   "link": "https://fal.ai/models/blackforestlabs/flux-3/klein/base/text-to-image/lora",
+   "image": "https://v3b.fal.media/files/b/0aaff6da/8YEUun7ENziHr_ZRPlZw2.jpg",
+   "note": "Generate images with FLUX 3 Image Klein base and up to 3 custom LoRAs.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Krea 3",
+   "lab": "Krea",
+   "kind": "Image",
+   "tasks": [
+    "text to image",
+    "image editing"
+   ],
+   "when": "2026-10-14",
+   "link": "https://fal.ai/models/krea/v3/text-to-image",
+   "image": "https://v3b.fal.media/files/b/0aae5877/x3ZWk-bA0lnIAGHb5ligG.jpg",
+   "note": "Generates images from text prompts with optional prompt expansion, configurable output dimensions, and seed control.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Bria Guided Remove Background",
+   "lab": "Bria AI",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-10-10",
+   "link": "https://fal.ai/models/bria/guided-remove-background",
+   "image": "https://v3b.fal.media/files/b/0aadc4dc/D9ulN3wgO07-NaBAQb9zk.jpg",
+   "note": "Background removal you steer with a prompt. Starts from the same clean cut as Bria RMBG, then adds, drops or isolates objects from plain words like \"the person with the mat and the",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Nano Banana 2.1",
+   "lab": "Google",
+   "kind": "Image",
+   "tasks": [
+    "text to image",
+    "image editing"
+   ],
+   "when": "2026-10-06",
+   "link": "https://fal.ai/models/google/nano-banana-2.1",
+   "image": "https://v3b.fal.media/files/b/0aaad149/0HLWjH4WLjtFUmi3bYfF4.jpg",
+   "note": "Nano Banana 2.1 by Google generates images from text prompts, with output resolutions up to 4K, adjustable aspect ratios, and optional web search grounding.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Marigold V2 Depth",
+   "lab": "fal",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-10-02",
+   "link": "https://fal.ai/models/fal-ai/marigold-v2",
+   "image": "https://v3b.fal.media/files/b/0aaccf1f/kT4jHOzU-1GoNpXUKQ1EP.jpg",
+   "note": "Estimate depth from a single image with Marigold V2, a diffusion-based depth model built on Qwen-Image-Edit, returning a colorized depth map.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Flux 3 Image",
+   "lab": "Black Forest Labs",
+   "kind": "Image",
+   "tasks": [
+    "text to image",
+    "image editing"
+   ],
+   "when": "2026-10-01",
+   "link": "https://fal.ai/models/blackforestlabs/flux-3/text-to-image",
+   "image": "https://v3b.fal.media/files/b/0aacace0/ZQ6bVh40FVDtOdqeEYIt7.jpg",
+   "note": "FLUX 3 Image is Black Forest Labs' newest image model. Generate detailed, well-composed images in native 2K and 4K with precise layout control and improved text rendering.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Ideogram V4.5",
+   "lab": "Ideogram",
+   "kind": "Image",
+   "tasks": [
+    "text to image",
+    "image editing"
+   ],
+   "when": "2026-09-30",
+   "link": "https://fal.ai/models/ideogram/v4.5",
+   "image": "https://v3b.fal.media/files/b/0aac784f/3P_r8hkD58hiUUQ4u1aEj.jpg",
+   "note": "Generate high-quality images, posters, and logos with Ideogram 4.5, with accurate text rendering and low, medium, or high quality tiers.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Seedream",
+   "lab": "Bytedance",
+   "kind": "Image",
+   "tasks": [
+    "text to image",
+    "image editing"
+   ],
+   "when": "2026-09-23",
+   "link": "https://fal.ai/models/bytedance/seedream/v5/flash/text-to-image",
+   "image": "https://v3b.fal.media/files/b/0aab900d/Lz81LN_nitIpEINpPmzcT.jpg",
+   "note": "Seedream 5.0 Flash is a fast image generation and editing model, built for workflows where speed and budget matter.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "GPT Image 2.5",
+   "lab": "OpenAI",
+   "kind": "Image",
+   "tasks": [
+    "text to image",
+    "image editing"
+   ],
+   "when": "2026-09-08",
+   "link": "https://fal.ai/models/openai/gpt-image-2.5/flare/text-to-image",
+   "image": "https://v3b.fal.media/files/b/0aa9a39a/1RpGwGDfDZbwC_QBhudJo.jpg",
+   "note": "OpenAI's default image model for most applications. Fast, high-quality generation with natural lighting, rich textures, and support for complex layouts including transparent backgr",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Recraft V4 Styles",
+   "lab": "Recraft",
+   "kind": "Image",
+   "tasks": [
+    "text to image"
+   ],
+   "when": "2026-08-26",
+   "link": "https://fal.ai/models/recraft/v4/style/pro/text-to-image",
+   "image": "https://v3b.fal.media/files/b/0aa7e12f/PrdWy_iJ2-BpzfPYF0g5Z.jpg",
+   "note": "Generates raster images that hold a consistent style, from either a saved style ID or reference images attached directly.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Google Virtual Try On",
+   "lab": "Google",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-08-24",
+   "link": "https://fal.ai/models/google/virtual-try-on",
+   "image": "https://v3b.fal.media/files/b/0aa7ad3c/U6EU6wzTNjAqqI69BYiIc.jpg",
+   "note": "Generate realistic virtual try-on images from a person image and a clothing product image.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Meta Muse Image",
+   "lab": "Meta",
+   "kind": "Image",
+   "tasks": [
+    "text to image",
+    "image editing"
+   ],
+   "when": "2026-08-21",
+   "link": "https://fal.ai/models/meta/muse-image/text-to-image",
+   "image": "https://v3b.fal.media/files/b/0aa743db/nScihj1tWzLbmaEA3mKE2.jpg",
+   "note": "Meta's Muse Image model has faithful instruction-following and exceptional visual fidelity, with fine details like text, plots, and QR codes rendered accurately.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Fibo",
+   "lab": "Bria AI",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-08-18",
+   "link": "https://fal.ai/models/bria/fibo-edit-1.5/edit",
+   "image": "https://v3b.fal.media/files/b/0aa6d5e8/yOi-9W3zC_BCDdcIiU-ga.jpg",
+   "note": "Commercially safe, multi-reference image editing model. Follows natural language instructions alone or with up to 4 reference images, purpose-built for complex object and character",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Fibo Gen 1.5",
+   "lab": "Bria AI",
+   "kind": "Image",
+   "tasks": [
+    "text to image"
+   ],
+   "when": "2026-08-18",
+   "link": "https://fal.ai/models/bria/fibo-gen-1.5/text-to-image",
+   "image": "https://v3b.fal.media/files/b/0aa6d4c9/_rpYrcZ6wOWy82Q_F5OuM.jpg",
+   "note": "Text-to-image model with high-fidelity outputs, accurate typography, and style preset, strong in photorealism, textures, and beyond. JSON-structured prompts give enterprise and age",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Topaz Upscale Image",
+   "lab": "Topaz Labs",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-08-11",
+   "link": "https://fal.ai/models/topaz/upscale/image/creative",
+   "image": "https://v3b.fal.media/files/b/0aa5f513/Og4D-4MnoSPwUpoHem_jr.jpg",
+   "note": "Professional creative image upscaling powered by Topaz Labs. Bloom 2 reinvents detail with adjustable creativity and color preservation. Best for AI-generated images that need stri",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Topaz Restore Image",
+   "lab": "Topaz Labs",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-08-11",
+   "link": "https://fal.ai/models/topaz/restore/image",
+   "image": "https://v3b.fal.media/files/b/0aa5f56d/AO00SFyUGgOvI-_5fqYj6.jpg",
+   "note": "Professional image restoration powered by Topaz Labs. Recover 3 generatively rebuilds natural detail; Dust-Scratch V2 cleans film dust and scratches. Best for old, damaged or degra",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Topaz Adjust Image",
+   "lab": "Topaz Labs",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-08-11",
+   "link": "https://fal.ai/models/topaz/adjust/image",
+   "image": "https://v3b.fal.media/files/b/0aa5f1aa/0TsaU1OuI1eS9y5XcGV5G.jpg",
+   "note": "Professional color and lighting correction powered by Topaz Labs. Adjust V2 fixes exposure, White Balance corrects color casts, Colorize adds color to black-and-white photos. Best ",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Topaz Denoise Image",
+   "lab": "Topaz Labs",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-08-11",
+   "link": "https://fal.ai/models/topaz/denoise/image",
+   "image": "https://v3b.fal.media/files/b/0aa5f57d/o7bBPRADnl9iXyGs6pukA.jpg",
+   "note": "Professional photo denoising powered by Topaz Labs. Normal, Strong and Extreme presets clean noise at source resolution; Denoise Max adds generative detail recovery. Best for high-",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Lyria 4",
+   "lab": "Google",
+   "kind": "Audio",
+   "tasks": [],
+   "when": "2026-12-15",
+   "link": "https://openrouter.ai/google/lyria-4",
+   "image": "",
+   "note": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) i",
+   "source": "OpenRouter"
+  },
+  {
+   "name": "Qwen Audio 3.1 TTS",
+   "lab": "Alibaba",
+   "kind": "Audio",
+   "tasks": [
+    "text to speech"
+   ],
+   "when": "2026-12-08",
+   "link": "https://fal.ai/models/alibaba/qwen-audio-3.1-tts/flash",
+   "image": "https://v3b.fal.media/files/b/0ab587f1/kfYvKluZvw3Xy8W05sycD.jpg",
+   "note": "Generate natural multilingual speech from text with fast voice and language control using Qwen Audio 3.1 TTS Flash.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Seed TTS 3.0",
+   "lab": "Bytedance",
+   "kind": "Audio",
+   "tasks": [
+    "text to audio"
+   ],
+   "when": "2026-11-24",
+   "link": "https://fal.ai/models/bytedance/seed-tts/v3",
+   "image": "https://v3b.fal.media/files/b/0ab3c7d2/q1_E1OZMk5YNpn37dlKAt.jpg",
+   "note": "Seed TTS 3.0 generates multilingual speech from text with selectable voices and natural-language delivery instructions, plus controls for speaking speed, pitch, and volume.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "ElevenLabs Sound Effects V3",
+   "lab": "ElevenLabs",
+   "kind": "Audio",
+   "tasks": [
+    "text to audio"
+   ],
+   "when": "2026-11-02",
+   "link": "https://fal.ai/models/elevenlabs/sound-effects/v3",
+   "image": "https://v3b.fal.media/files/b/0ab0e911/QbBs8ZoKkSHsA6_Xg62F-.jpg",
+   "note": "Generate sound effects up to 30 seconds from a text prompt with ElevenLabs SFX v3, with optional seamless looping.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Mureka 9",
+   "lab": "Mureka",
+   "kind": "Audio",
+   "tasks": [
+    "text to audio",
+    "audio to audio"
+   ],
+   "when": "2026-10-26",
+   "link": "https://fal.ai/models/mureka/v9/generate/instrumental",
+   "image": "https://v3b.fal.media/files/b/0aaff1b0/QdgRyEDZMctEvdrsBhiPQ.jpg",
+   "note": "Generates instrumental music from a text description or uploaded instrumental reference, with support for multiple variations.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Mureka 8",
+   "lab": "Mureka",
+   "kind": "Audio",
+   "tasks": [
+    "text to audio",
+    "audio to audio"
+   ],
+   "when": "2026-10-22",
+   "link": "https://fal.ai/models/mureka/v8/generate/instrumental",
+   "image": "https://v3b.fal.media/files/b/0aaf6b91/Od9WiNXGMRlQgps9WYwQz.jpg",
+   "note": "Generates instrumental music from a text description or uploaded instrumental reference, with support for multiple variations.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "HeyGen Voice",
+   "lab": "Heygen",
+   "kind": "Audio",
+   "tasks": [
+    "text to speech"
+   ],
+   "when": "2026-10-20",
+   "link": "https://fal.ai/models/heygen/heygen-voice",
+   "image": "https://v3b.fal.media/files/b/0aaf3121/SYQYxjbCy5qaMJKYlhY8y.jpg",
+   "note": "HeyGen Voice turns text into natural speech with a library voice or an instant clone from a reference clip.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Mirelo SFX2.0",
+   "lab": "Mirelo AI",
+   "kind": "Audio",
+   "tasks": [
+    "text to audio",
+    "video to audio",
+    "video to video"
+   ],
+   "when": "2026-10-14",
+   "link": "https://fal.ai/models/mirelo-ai/sfx2.0/text-to-audio",
+   "image": "https://v3b.fal.media/files/b/0aae5475/0QvHHPHbJyAhC7JkgQDHq.jpg",
+   "note": "Generates sound effects and ambience from a text description, up to 600 seconds long, with up to 4 variations per request.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Kotoba Text-to-Speech",
+   "lab": "Kotoba Technologies",
+   "kind": "Audio",
+   "tasks": [
+    "text to speech"
+   ],
+   "when": "2026-10-14",
+   "link": "https://fal.ai/models/kotoba-technologies/kotoba-tts/v2/tts/ws",
+   "image": "https://v3b.fal.media/files/b/0aadb23d/pIOoy7DcpoEZ8Qfm7d0Nh.jpg",
+   "note": "Natural Japanese speech, streamed back as it is generated so playback starts almost immediately.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Kotoba Realtime Speech Translation",
+   "lab": "Kotoba Technologies",
+   "kind": "Audio",
+   "tasks": [
+    "voice to voice"
+   ],
+   "when": "2026-10-14",
+   "link": "https://fal.ai/models/kotoba-technologies/kotoba-sts/v1/realtime_voice",
+   "image": "https://v3b.fal.media/files/b/0aadb23c/A2DOUOGoU_A4Vk_Av-9rZ.jpg",
+   "note": "Speak in one language, hear it in another. Streaming speech-to-speech translation with the translated text alongside the audio.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Eleven v4",
+   "lab": "ElevenLabs",
+   "kind": "Audio",
+   "tasks": [
+    "text to speech"
+   ],
+   "when": "2026-09-28",
+   "link": "https://fal.ai/models/elevenlabs/tts/eleven-v4",
+   "image": "https://v3b.fal.media/files/b/0aac4241/SUZvoStueCW3Z6uEtzMiA.jpg",
+   "note": "Generate expressive speech with Eleven v4 from ElevenLabs. Control delivery with audio tags, voice stability, similarity settings, and IPA pronunciation.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Gemini 3.8 Flash",
+   "lab": "Google",
+   "kind": "Audio",
+   "tasks": [
+    "text to speech"
+   ],
+   "when": "2026-09-25",
+   "link": "https://fal.ai/models/google/gemini-3.8-flash-lite-tts",
+   "image": "https://v3b.fal.media/files/b/0aabd888/nA5lFvHKT-YnZx9tkjubZ.jpg",
+   "note": "Generate expressive speech with Gemini 3.8 Flash Lite TTS. Choose from 30 voices, guide delivery with style instructions, and create single-speaker narration or two-speaker dialogu",
+   "source": "fal.ai"
+  },
+  {
+   "name": "VEED Clean Audio",
+   "lab": "Veed",
+   "kind": "Audio",
+   "tasks": [
+    "audio to audio"
+   ],
+   "when": "2026-09-21",
+   "link": "https://fal.ai/models/veed/clean-audio",
+   "image": "https://v3b.fal.media/files/b/0aab6e5b/ZKvDjaHYYnJDJrJz4WyOu.jpg",
+   "note": "Studio-quality speech from noisy recordings",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Lyria 3.5",
+   "lab": "Google",
+   "kind": "Audio",
+   "tasks": [
+    "text to audio"
+   ],
+   "when": "2026-09-19",
+   "link": "https://fal.ai/models/google/lyria-3.5",
+   "image": "https://v3b.fal.media/files/b/0aaa8afe/VbJWL93MNQf7eBuxjBEJO.jpg",
+   "note": "Lyria 3.5 is Google DeepMind's latest music generation model, and you can generate almost any type of music with it",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Mureka",
+   "lab": "Mureka",
+   "kind": "Audio",
+   "tasks": [
+    "text to audio",
+    "audio to video",
+    "audio to audio"
+   ],
+   "when": "2026-09-15",
+   "link": "https://fal.ai/models/mureka/api/generate/podcast",
+   "image": "https://v3b.fal.media/files/b/0aaa61ce/rxfwDlsIueQFyAUppFLNV.jpg",
+   "note": "Generates podcast audio from an ordered sequence of conversation turns, with text and a voice selection for each turn.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Elevenlabs Music v2.5",
+   "lab": "ElevenLabs",
+   "kind": "Audio",
+   "tasks": [
+    "text to audio"
+   ],
+   "when": "2026-09-14",
+   "link": "https://fal.ai/models/elevenlabs/music/v2.5",
+   "image": "https://v3b.fal.media/files/b/0aaa6adb/-Z3Ays503mRIC-atq70g8.jpg",
+   "note": "Generate high quality, realistic music with fine controls using Elevenlabs Music v2.5!",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Mureka 9.5",
+   "lab": "Mureka",
+   "kind": "Audio",
+   "tasks": [
+    "text to audio",
+    "video to audio",
+    "audio to audio"
+   ],
+   "when": "2026-09-14",
+   "link": "https://fal.ai/models/mureka/v9.5/generate/instrumental",
+   "image": "https://v3b.fal.media/files/b/0aaa6193/e-XLyqpAgL2AXHiNGr1Fz.jpg",
+   "note": "Generates instrumental music from a text description or uploaded instrumental reference, with support for multiple variations.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Elevenlabs Music v2",
+   "lab": "ElevenLabs",
+   "kind": "Audio",
+   "tasks": [
+    "text to audio"
+   ],
+   "when": "2026-09-14",
+   "link": "https://fal.ai/models/elevenlabs/music/v2",
+   "image": "https://v3b.fal.media/files/b/0aaa6ac9/dGujDO5lw_IneNzkkfJBe.jpg",
+   "note": "Generate high quality, realistic music with fine controls using Elevenlabs Music v2!",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Grok Voice",
+   "lab": "xAI",
+   "kind": "Audio",
+   "tasks": [
+    "voice to voice"
+   ],
+   "when": "2026-08-27",
+   "link": "https://fal.ai/models/xai/grok-voice",
+   "image": "https://v3b.fal.media/files/b/0aa814b3/-kKZPCaj-2JqalM7rp0tQ.jpg",
+   "note": "Build real-time voice applications powered by Grok. Send recorded audio and get a voice and text response.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "MiniMax Music 3",
+   "lab": "Minimax",
+   "kind": "Audio",
+   "tasks": [
+    "text to audio"
+   ],
+   "when": "2026-08-13",
+   "link": "https://fal.ai/models/minimax/music-3",
+   "image": "https://v3b.fal.media/files/b/0aa6363a/E6MV5Yy0mhJ2pOzNHcHAU.jpg",
+   "note": "MiniMax Music 3 is a high-performance music generation model for creating complete songs up to five minutes long",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Qwen Audio 3.0 TTS (Flash)",
+   "lab": "Alibaba",
+   "kind": "Audio",
+   "tasks": [
+    "text to speech"
+   ],
+   "when": "2026-07-22",
+   "link": "https://fal.ai/models/alibaba/qwen-audio-3-tts",
+   "image": "https://v3b.fal.media/files/b/0aa349bc/YEHFJNX5VLA0_mQTdsH8F.jpg",
+   "note": "Generate natural multilingual speech from text with fast voice and language control using Qwen Audio 3.0 TTS Flash.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Seed Audio",
+   "lab": "Bytedance",
+   "kind": "Audio",
+   "tasks": [
+    "text to audio",
+    "audio to audio",
+    "video to audio",
+    "video to video"
+   ],
+   "when": "2026-06-25",
+   "link": "https://fal.ai/models/bytedance/seed-audio-1.0",
+   "image": "https://v3b.fal.media/files/b/0a9fb613/LcZVbUHHvdKBUIFSlv9Yx.jpg",
+   "note": "Seed Audio 1.0 is a new audio model from Bytedance that can generate high-quality, natural sounding audio using text, reference audios or an image.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Async",
+   "lab": "Async",
+   "kind": "Audio",
+   "tasks": [
+    "text to speech"
+   ],
+   "when": "2026-06-18",
+   "link": "https://fal.ai/models/async/tts-pro/v1.0",
+   "image": "https://v3b.fal.media/files/b/0a9eca5b/cH54hF2DKMzegWqU-YP8X_c6ea3f36c9234aa9a137acf1b53cac01.jpg",
+   "note": "Generate professional-quality voiceovers in seconds with Async TTS Pro model text-based control over pauses, emphasis, and timing. Voice ids can be found at https://async.com/devel",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Zonos2",
+   "lab": "Zyphra",
+   "kind": "Audio",
+   "tasks": [
+    "text to speech"
+   ],
+   "when": "2026-06-16",
+   "link": "https://fal.ai/models/fal-ai/zonos2",
+   "image": "https://v3b.fal.media/files/b/0a9e7f9a/QwGx_S5uNbkzNRXsMZpDw_c64a2dc8166b4688a78bc80bfdb53ed0.jpg",
+   "note": "Zonos2 is a text-to-speech model that clones a voice from a short sample and speaks naturally across many languages.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Bytedance Seed Speech",
+   "lab": "Bytedance",
+   "kind": "Audio",
+   "tasks": [
+    "text to speech"
+   ],
+   "when": "2026-06-05",
+   "link": "https://fal.ai/models/fal-ai/bytedance/seed-speech/tts/v2",
+   "image": "https://v3b.fal.media/files/b/0a9d0262/si1_Zv34axRlg3Uy9vzy__91af02a234d44b6485784f7e6c6c5f93.jpg",
+   "note": "Seed Speech developed by ByteDance, is a family of large-scale text-to-speech models capable of synthesizing speech that is virtually indistinguishable from human speech.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Sonilo V1.1 Text to Music",
+   "lab": "Sonilo",
+   "kind": "Audio",
+   "tasks": [
+    "text to audio",
+    "video to audio",
+    "video to video"
+   ],
+   "when": "2026-06-03",
+   "link": "https://fal.ai/models/sonilo/v1.1/text-to-music",
+   "image": "https://v3b.fal.media/files/b/0a9cce58/2fkn-QJvDeqArMhlb66vr_9e400a7a1fd841f38bed933eeb6aa3fe.jpg",
+   "note": "Generates licensed, commercial-use-safe music from a single text prompt, with full control over style, mood, instrumentation, and exact duration.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Stable Audio 3",
+   "lab": "Stability AI",
+   "kind": "Audio",
+   "tasks": [
+    "text to audio",
+    "audio to audio"
+   ],
+   "when": "2026-05-22",
+   "link": "https://fal.ai/models/fal-ai/stable-audio-3/medium/base/text-to-audio",
+   "image": "https://v3b.fal.media/files/b/0a9afef7/T9QQlYMsBV4QUMzKXNl1T_fc97eeec050f46548ae2276c4599aaea.jpg",
+   "note": "Stable Audio 3 Medium Base is the foundational 1.4 billion parameter text-to-audio checkpoint generating stereo music up to 6 minutes, intended as the unmodified base for custom fi",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Lyria 3 Pro",
+   "lab": "Google",
+   "kind": "Audio",
+   "tasks": [
+    "text to audio"
+   ],
+   "when": "2026-05-20",
+   "link": "https://fal.ai/models/fal-ai/lyria3/pro",
+   "image": "https://v3b.fal.media/files/b/0a9af59e/gZo8cVQPq90KMeAU-tQ7H_5144bb99c04b47038d174c4068bfcada.jpg",
+   "note": "Lyria 3 Pro is the latest music model from Google",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Minimax Music 2.6",
+   "lab": "Minimax",
+   "kind": "Audio",
+   "tasks": [
+    "text to audio"
+   ],
+   "when": "2026-04-11",
+   "link": "https://fal.ai/models/fal-ai/minimax-music/v2.6",
+   "image": "https://v3b.fal.media/files/b/0a959abf/bBuGvGbMCy6eYzC8n05Ql_7f5c08f2be3f495cb9847f89217309a8.jpg",
+   "note": "MiniMax Music 2.6 creates complete tracks with singing, backing music, and detailed arrangements from lyrics and a style description.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Minimax Music 2.5",
+   "lab": "Minimax",
+   "kind": "Audio",
+   "tasks": [
+    "text to audio"
+   ],
+   "when": "2026-04-11",
+   "link": "https://fal.ai/models/fal-ai/minimax-music/v2.5",
+   "image": "https://refinery.fal.media/url/https%3A%2F%2Fv3b.fal.media%2Ffiles%2Fb%2F0a959abf%2F6tnoknThTQqVLnqwuX7Xv_97eaac1b47904e9cb8f02fedba07132e.jpg/tr:w-1920,q-80/6tnoknThTQqVLnqwuX7Xv_97eaac1b47904e9cb8f02fedba07132e.webp",
+   "note": "MiniMax Music 2.5 creates complete tracks with singing, backing music, and detailed arrangements from lyrics and a style description.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Lyria3",
+   "lab": "Google",
+   "kind": "Audio",
+   "tasks": [
+    "text to audio"
+   ],
+   "when": "2026-03-30",
+   "link": "https://fal.ai/models/fal-ai/lyria3",
+   "image": "https://refinery.fal.media/url/https%3A%2F%2Fv3b.fal.media%2Ffiles%2Fb%2F0a94048f%2FbSx2MSBmQSPqHu3eKueYS_25a4c220ab8c4f67851f04f8e62b8445.jpg/tr:w-1920,q-80/bSx2MSBmQSPqHu3eKueYS_25a4c220ab8c4f67851f04f8e62b8445.webp",
+   "note": "Lyria 3 is most recent music model from Google",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Gemini TTS",
+   "lab": "Google",
+   "kind": "Audio",
+   "tasks": [
+    "text to audio"
+   ],
+   "when": "2026-03-20",
+   "link": "https://fal.ai/models/fal-ai/gemini-tts",
+   "image": "https://v3b.fal.media/files/b/0a92f535/ZqM4YG4tJYjTMInUjWqEg_ce8628b8677f4b4dba1fd041fc169dac.png",
+   "note": "Use Gemini TTS Models to convert your prompts to real audio.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "xAI",
+   "lab": "xAI",
+   "kind": "Audio",
+   "tasks": [
+    "text to speech"
+   ],
+   "when": "2026-03-17",
+   "link": "https://fal.ai/models/xai/tts/v1",
+   "image": "https://v3b.fal.media/files/b/0a92763c/4toOv_gM9xUL_Zwmt4Gc8_67e9f077fc4c48e78dfa428f7d50b190.jpg",
+   "note": "Generate speech with expressive and realistic voices from xAI",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Inworld TTS-1.5 Max",
+   "lab": "Inworld",
+   "kind": "Audio",
+   "tasks": [
+    "text to speech"
+   ],
+   "when": "2026-03-13",
+   "link": "https://fal.ai/models/fal-ai/inworld-tts",
+   "image": "https://v3b.fal.media/files/b/0a9207aa/h8_GEg6YVVRdB1ne848S5_0f9db25aa60c48e692aa3193466d0c7c.jpg",
+   "note": "Text to Speech Endpoint for Inworld's TTS-1.5 Max.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Workflow Utilities Audio Compressor",
+   "lab": "fal",
+   "kind": "Audio",
+   "tasks": [
+    "audio to audio"
+   ],
+   "when": "2026-02-05",
+   "link": "https://fal.ai/models/fal-ai/workflow-utilities/audio-compressor",
+   "image": "https://v3b.fal.media/files/b/0a8d4636/KrltA9CgCSERiJeQDn5YE_eaced6c54cd140deb36a1c2804e1f935.png",
+   "note": "FFMPEG Utility for Audio Compression",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Workflow Utilities Impulse Response",
+   "lab": "fal",
+   "kind": "Audio",
+   "tasks": [
+    "audio to audio"
+   ],
+   "when": "2026-02-05",
+   "link": "https://fal.ai/models/fal-ai/workflow-utilities/impulse-response",
+   "image": "https://v3b.fal.media/files/b/0a8d46b5/2lU5oAEfVNGmUFdiop4zR_5b9e09282e294a7d8f2cbdb96ca81b5a.png",
+   "note": "FFMPEG Utility for Impulse Response",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Qwen 3 TTS",
+   "lab": "Alibaba",
+   "kind": "Audio",
+   "tasks": [
+    "text to speech",
+    "audio to audio"
+   ],
+   "when": "2026-01-26",
+   "link": "https://fal.ai/models/fal-ai/qwen-3-tts/text-to-speech/0.6b",
+   "image": "https://v3b.fal.media/files/b/0a8bf550/lVS8zCathHyxFPybUe2dc_4afab9bbcdfe49379b8e6d3c05970958.jpg",
+   "note": "Bring speech to your texts using Qwen3-TTS Custom-Voice model with pre-trained voices or use your custom voice with Qwen3-TTS Clone Voice model",
+   "source": "fal.ai"
+  },
+  {
+   "name": "GPT Audio",
+   "lab": "OpenAI",
+   "kind": "Audio",
+   "tasks": [],
+   "when": "2026-01-19",
+   "link": "https://openrouter.ai/openai/gpt-audio",
+   "image": "",
+   "note": "The gpt-audio model is OpenAI's first generally available audio model. The new snapshot features an upgraded decoder for more natural sounding voices and maintains better voice con",
+   "source": "OpenRouter"
+  },
+  {
+   "name": "ElevenLabs Voice Changer",
+   "lab": "ElevenLabs",
+   "kind": "Audio",
+   "tasks": [
+    "audio to audio"
+   ],
+   "when": "2026-01-14",
+   "link": "https://fal.ai/models/fal-ai/elevenlabs/voice-changer",
+   "image": "https://v3b.fal.media/files/b/0a8a5e18/wKI4AAR-ugj6qdI9HH2P5_7696a622ff46451bb8fa7f0a4e54be13.jpg",
+   "note": "Change the voices in your audios with voices in ElevenLabs!",
+   "source": "fal.ai"
+  },
+  {
+   "name": "DeepFilterNet 3",
+   "lab": "fal",
+   "kind": "Audio",
+   "tasks": [
+    "audio to audio"
+   ],
+   "when": "2026-01-07",
+   "link": "https://fal.ai/models/fal-ai/deepfilternet3",
+   "image": "https://v3b.fal.media/files/b/0a897e1b/SwkqYGPNn2Yyk6Cc-BBvO_a988f255be3a41c0a47b5cdc3568453c.jpg",
+   "note": "Enhance speech audio by removing background noise and upsampling to 48KHz",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Meshy T3 Preview",
+   "lab": "Meshy",
+   "kind": "3D",
+   "tasks": [
+    "text to 3D",
+    "image to 3D"
+   ],
+   "when": "2026-12-17",
+   "link": "https://fal.ai/models/meshy/t3-preview/text-to-3d",
+   "image": "https://v3b.fal.media/files/b/0ab6cf46/0jyJjmcBvyz4gXeIskn1k.jpg",
+   "note": "Meshy T3 Preview generates a 3D mesh from a text prompt of up to 800 characters. It defaults to mostly four-sided faces and also supports triangle meshes, optional textures and hum",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Seed3D 3.0",
+   "lab": "Bytedance",
+   "kind": "3D",
+   "tasks": [
+    "image to 3D",
+    "3D to 3D"
+   ],
+   "when": "2026-12-16",
+   "link": "https://fal.ai/models/bytedance/seed3d/v3",
+   "image": "https://v3b.fal.media/files/b/0ab69b72/oFLHrCqUKWyjrmwIZFATN.jpg",
+   "note": "ByteDance Seed3D 3.0 turns one front view, or up to six views, into a textured 3D model with PBR maps, up to 2.5M faces and 8K textures.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "H3 Max Director",
+   "lab": "fal",
+   "kind": "3D",
+   "tasks": [
+    "worlds"
+   ],
+   "when": "2026-12-16",
+   "link": "https://fal.ai/models/minimax/h3-max/director/start-session",
+   "image": "https://v3b.fal.media/files/b/0ab6ad26/9SI2aRDvrxsFCyGe72rou.jpg",
+   "note": "Start Session endpoint for H3 Max Director",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Meshy 7.5",
+   "lab": "Meshy",
+   "kind": "3D",
+   "tasks": [
+    "text to 3D",
+    "image to 3D"
+   ],
+   "when": "2026-12-07",
+   "link": "https://fal.ai/models/meshy/v7.5/text-to-3d",
+   "image": "https://v3b.fal.media/files/b/0ab57ab3/hZynYW7Z7IWkbYKfQNwMs.jpg",
+   "note": "Meshy 7.5 generates detailed 3D models from text descriptions, translating object shapes, structural details, and surface ornamentation into geometry.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Tripo H3.5",
+   "lab": "Tripo3D",
+   "kind": "3D",
+   "tasks": [
+    "text to 3D",
+    "image to 3D"
+   ],
+   "when": "2026-12-04",
+   "link": "https://fal.ai/models/tripo3d/h3.5/text-to-3d",
+   "image": "https://v3b.fal.media/files/b/0ab50f39/aVl3i_rM7a3DhwtKKJp1M.jpg",
+   "note": "Tripo H3.5 generates detailed 3D models from text descriptions, with geometric surface detail, crisp edges, clean surfaces, and distinct structural features.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Hy 3D v3.6",
+   "lab": "Tencent",
+   "kind": "3D",
+   "tasks": [
+    "text to 3D",
+    "image to 3D"
+   ],
+   "when": "2026-11-25",
+   "link": "https://fal.ai/models/hunyuan-3d/v3.6/text-to-3d",
+   "image": "https://v3b.fal.media/files/b/0ab3ebdd/8qW2cOSJqoUiSdMj5mEN6.jpg",
+   "note": "Hy 3D v3.6 generates 3D models from text descriptions, supporting geometry-only output or textured meshes with optional PBR materials.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Hyper3D Low Poly",
+   "lab": "Hyper3D",
+   "kind": "3D",
+   "tasks": [
+    "text to 3D",
+    "image to 3D",
+    "3D to 3D"
+   ],
+   "when": "2026-11-18",
+   "link": "https://fal.ai/models/hyper3d/lowpoly/text-to-3d",
+   "image": "https://v3b.fal.media/files/b/0ab2fd69/StPz3g2-_cdMlyReY3pqD.jpg",
+   "note": "Hyper3D Low Poly generates low-poly 3D models from text prompts, with optional texture generation and support for triangle or quad topology.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Hyper3D Rigging",
+   "lab": "Hyper3D",
+   "kind": "3D",
+   "tasks": [
+    "3D to 3D"
+   ],
+   "when": "2026-11-11",
+   "link": "https://fal.ai/models/hyper3d/rigging",
+   "image": "https://v3b.fal.media/files/b/0ab205f0/H8Pe63yrL6taaL1aakPRd.jpg",
+   "note": "Hyper3D Rigging automatically rigs existing 3D models with a skeleton for animation.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Meshy T2.5",
+   "lab": "Meshy",
+   "kind": "3D",
+   "tasks": [
+    "text to 3D",
+    "image to 3D"
+   ],
+   "when": "2026-11-06",
+   "link": "https://fal.ai/models/meshy/t2.5/text-to-3d",
+   "image": "https://v3b.fal.media/files/b/0ab16c19/jQs2tHoLUvyaL598htsIH.jpg",
+   "note": "Meshy T2.5 is Meshy's latest Smart Topology model. It generates a clean, triangle-only 3D mesh with natively separated parts from a text prompt, with a target polycount of up to 30",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Meshy T2",
+   "lab": "Meshy",
+   "kind": "3D",
+   "tasks": [
+    "text to 3D",
+    "image to 3D"
+   ],
+   "when": "2026-11-06",
+   "link": "https://fal.ai/models/meshy/t2/text-to-3d",
+   "image": "https://v3b.fal.media/files/b/0ab16c69/VKU-mA8WVdW6FxDC7Eheq.jpg",
+   "note": "Meshy T2 is Meshy's faster Smart Topology model. It generates a clean, triangle-only 3D mesh with natively separated parts from a text prompt, with a target polycount of up to 15,0",
+   "source": "fal.ai"
+  },
+  {
+   "name": "MoGe-3",
+   "lab": "Microsoft",
+   "kind": "3D",
+   "tasks": [
+    "image to 3D"
+   ],
+   "when": "2026-11-05",
+   "link": "https://fal.ai/models/microsoft/moge-3",
+   "image": "https://v3b.fal.media/files/b/0ab141ee/YUzWPTOTUIOGTc_qU-n0m.jpg",
+   "note": "Estimates metric 3D geometry from a single image, returning a point map, depth, surface normals, a validity mask and the camera field of view. A sparse 3D refiner sharpens the pred",
+   "source": "fal.ai"
+  },
+  {
+   "name": "MoGe-2",
+   "lab": "Microsoft",
+   "kind": "3D",
+   "tasks": [
+    "image to 3D"
+   ],
+   "when": "2026-11-05",
+   "link": "https://fal.ai/models/microsoft/moge-2",
+   "image": "https://v3b.fal.media/files/b/0ab14209/abGVDqNNAJSfTGkPDY7Yj.jpg",
+   "note": "Estimates metric 3D geometry from a single image, returning a point map, depth, a validity mask and the camera field of view, with surface normals on the normal-capable checkpoints",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Meshy N1 Retexture",
+   "lab": "Meshy",
+   "kind": "3D",
+   "tasks": [
+    "3D to 3D"
+   ],
+   "when": "2026-11-05",
+   "link": "https://fal.ai/models/meshy/n1/retexture",
+   "image": "https://v3b.fal.media/files/b/0ab14653/m8qE7RpfDmdrH4-dcuhu6.jpg",
+   "note": "Meshy N1 retexture applies new textures to an existing 3D model using native 3D texturing, producing 2K base color textures from reference images.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Meshy Relief",
+   "lab": "Meshy",
+   "kind": "3D",
+   "tasks": [
+    "image to 3D"
+   ],
+   "when": "2026-11-05",
+   "link": "https://fal.ai/models/meshy/relief",
+   "image": "https://v3b.fal.media/files/b/0ab14712/O_pzDwImb_keY9qMKpo7O.jpg",
+   "note": "Meshy Relief converts an image into a 3D relief model with a raised surface and a flat back.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Sperid Labs Idol",
+   "lab": "Sperid Labs",
+   "kind": "3D",
+   "tasks": [
+    "image to 3D"
+   ],
+   "when": "2026-10-30",
+   "link": "https://fal.ai/models/speridlabs/idol",
+   "image": "https://v3b.fal.media/files/b/0ab07f87/Z7OKjkqz5tdOAEH34KUOn.jpg",
+   "note": "Idol by Sperid Labs turns a single image of an object into a 3D Gaussian splat, with a GLB point-cloud preview.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Eden Live",
+   "lab": "VAST",
+   "kind": "3D",
+   "tasks": [
+    "worlds",
+    "video to video"
+   ],
+   "when": "2026-10-22",
+   "link": "https://fal.ai/models/vast/eden-live-14b-game",
+   "image": "https://v3b.fal.media/files/b/0aaf73b1/W-z_qlgzGt9s64ktxWeJG.jpg",
+   "note": "Real-time games rendered using VAST's Eden Live 14B",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Lingbot World 2",
+   "lab": "Robbyant",
+   "kind": "3D",
+   "tasks": [
+    "worlds"
+   ],
+   "when": "2026-10-16",
+   "link": "https://fal.ai/models/robbyant/lingbot-world-2",
+   "image": "https://v3b.fal.media/files/b/0aae847a/LTkPBlluv8lxjIeVMN4jP.jpg",
+   "note": "Explore interactive worlds in real time with movement and camera controls.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Abot World 0",
+   "lab": "Alibaba",
+   "kind": "3D",
+   "tasks": [
+    "worlds"
+   ],
+   "when": "2026-10-15",
+   "link": "https://fal.ai/models/alibaba/abot-world-0",
+   "image": "https://v3b.fal.media/files/b/0aae847b/upNdNjKbwCCAGc2DccBsE.jpg",
+   "note": "Explore interactive worlds in real time with movement and camera controls.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Meshy 7 Retexture",
+   "lab": "Meshy",
+   "kind": "3D",
+   "tasks": [
+    "3D to 3D"
+   ],
+   "when": "2026-10-14",
+   "link": "https://fal.ai/models/meshy/v7/retexture",
+   "image": "https://v3b.fal.media/files/b/0aae5f49/fX6rQr3MLd0HuSBFcnFRk.jpg",
+   "note": "Meshy 7 retexture applies new textures to an existing 3D model from a text prompt or a reference image, with optional PBR maps.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Meshy 6 Retexture",
+   "lab": "Meshy",
+   "kind": "3D",
+   "tasks": [
+    "3D to 3D"
+   ],
+   "when": "2026-10-14",
+   "link": "https://fal.ai/models/meshy/v6/retexture",
+   "image": "https://v3b.fal.media/files/b/0aae5f3f/gyMDaOtx8BoFAqk7Qe7Ar.jpg",
+   "note": "Meshy 6 retexture applies new textures to an existing 3D model from a text prompt or a reference image, with optional PBR maps.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Meshy 6 Lite Retexture",
+   "lab": "Meshy",
+   "kind": "3D",
+   "tasks": [
+    "3D to 3D"
+   ],
+   "when": "2026-10-06",
+   "link": "https://fal.ai/models/meshy/v6-lite/retexture",
+   "image": "https://v3b.fal.media/files/b/0aad4f08/IkcOYGHtExoDut7Z39h8m.jpg",
+   "note": "Meshy 6 Lite retexture applies new textures to an existing 3D model from a text prompt or a reference image, with optional PBR maps.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Tripo P2",
+   "lab": "Tripo3D",
+   "kind": "3D",
+   "tasks": [
+    "text to 3D",
+    "image to 3D"
+   ],
+   "when": "2026-09-20",
+   "link": "https://fal.ai/models/tripo3d/p2/text-to-3d",
+   "image": "https://v3b.fal.media/files/b/0aab5c1f/wuw9kbrjl9AjbJDy54l0R.jpg",
+   "note": "Tripo P2 generates 3D models from a text prompt, with optional PBR textures, adjustable face counts, and triangle or quad mesh topology.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Meshy 7.1",
+   "lab": "Meshy",
+   "kind": "3D",
+   "tasks": [
+    "text to 3D",
+    "image to 3D"
+   ],
+   "when": "2026-09-19",
+   "link": "https://fal.ai/models/meshy/v7.1/text-to-3d",
+   "image": "https://v3b.fal.media/files/b/0aab15a0/--xBfX2nTr0EhQxGNw2Bw.jpg",
+   "note": "Meshy 7.1 is the latest standard model from Meshy. It generates 3D models from text prompts, with untextured preview and textured full modes.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Hi3D",
+   "lab": "Hitem3D",
+   "kind": "3D",
+   "tasks": [
+    "image to 3D"
+   ],
+   "when": "2026-08-19",
+   "link": "https://fal.ai/models/hitem3d/hi3d/v3.0/image-to-3d",
+   "image": "https://v3b.fal.media/files/b/0aa6fa71/Q-m26AkvFVMwHX7M3Mi4D.jpg",
+   "note": "Generate 3D models from a single image with Hi3D V3.0.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Hi3D",
+   "lab": "Hitem3D",
+   "kind": "3D",
+   "tasks": [
+    "image to 3D",
+    "image editing",
+    "3D to 3D"
+   ],
+   "when": "2026-07-31",
+   "link": "https://fal.ai/models/hitem3d/hi3d/image-to-3d",
+   "image": "https://v3b.fal.media/files/b/0aa4770a/bTDPfMLZ2k4kj3D02kEkS.jpg",
+   "note": "Generate 3D models from a single image with Hi3D.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Hyper3D - Rodin V2.5",
+   "lab": "Hyper3D",
+   "kind": "3D",
+   "tasks": [
+    "text to 3D",
+    "image to 3D"
+   ],
+   "when": "2026-05-28",
+   "link": "https://fal.ai/models/fal-ai/hyper3d/rodin/v2.5/text-to-3d",
+   "image": "https://v3b.fal.media/files/b/0a9c09f7/S7oXUUqZ5T_1m_3sQIQTZ_a9493c9cafed4ba1a43db14d36c9d243.jpg",
+   "note": "Rodin V2.5 by Hyper3D generates realistic and production ready 3D models from text or images.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Meshy Rigging",
+   "lab": "Meshy",
+   "kind": "3D",
+   "tasks": [
+    "3D to 3D"
+   ],
+   "when": "2026-05-19",
+   "link": "https://fal.ai/models/fal-ai/meshy/rigging",
+   "image": "https://v3b.fal.media/files/b/0a9ae24d/XIUgczEpCoC7-xcZRvqbu_c31adb5b44304f35a23d70458c77aa31.jpg",
+   "note": "Rig humanoid 3D models from GLB URLs with Meshy, returning rigged GLB/FBX files plus basic animations.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Tripo H3.1",
+   "lab": "Tripo3D",
+   "kind": "3D",
+   "tasks": [
+    "text to 3D",
+    "image to 3D"
+   ],
+   "when": "2026-04-07",
+   "link": "https://fal.ai/models/tripo3d/h3.1/text-to-3d",
+   "image": "https://v3b.fal.media/files/b/0a95559a/M9VA3cYkl8K_pUsuQYiQz_992bf220fed24835892f1abe3027c871.jpg",
+   "note": "Generate 3D models from text descriptions using Tripo H3.1.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Tripo P1",
+   "lab": "Tripo3D",
+   "kind": "3D",
+   "tasks": [
+    "text to 3D",
+    "image to 3D"
+   ],
+   "when": "2026-04-07",
+   "link": "https://fal.ai/models/tripo3d/p1/text-to-3d",
+   "image": "https://v3b.fal.media/files/b/0a9555d9/Iy0IDz5o0s5iyWHXMdnPQ_90e6f4ac24554af68acf654d79f36db3.jpg",
+   "note": "Generate 3D models from text descriptions using Tripo P1.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Trellis 2",
+   "lab": "Trellis",
+   "kind": "3D",
+   "tasks": [
+    "3D to 3D"
+   ],
+   "when": "2026-03-02",
+   "link": "https://fal.ai/models/fal-ai/trellis-2/retexture",
+   "image": "https://v3b.fal.media/files/b/0a9083b7/m8pfqMD4bOySvPhWU2QgL_71dcad27868f4b3bbb5c78b86d9d10d4.jpg",
+   "note": "Retexture existing 3D models using images with Trellis 2",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Meshy 6",
+   "lab": "Meshy",
+   "kind": "3D",
+   "tasks": [
+    "text to 3D",
+    "image to 3D"
+   ],
+   "when": "2026-02-09",
+   "link": "https://fal.ai/models/fal-ai/meshy/v6/text-to-3d",
+   "image": "https://v3b.fal.media/files/b/0a8e1285/ItPdnJIwgzjDt76F_HWXf_6ac5e192c97e46cda9c929a829b786e4.jpg",
+   "note": "Meshy 6 generates 3D models from text prompts. It is an earlier standard model from Meshy; Meshy 7.1 is the latest standard model.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Hunyuan 3D",
+   "lab": "Tencent",
+   "kind": "3D",
+   "tasks": [
+    "text to 3D",
+    "image to 3D"
+   ],
+   "when": "2026-01-27",
+   "link": "https://fal.ai/models/fal-ai/hunyuan-3d/v3.1/pro/text-to-3d",
+   "image": "https://v3b.fal.media/files/b/0a8c431d/UtISBa1ztdyamEsK0S2n7_49e72a0f05544a01b70bf20cebc2b795.jpg",
+   "note": "Generate 3D models from text prompts with Hunyuan 3D Pro",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Hunyuan Motion",
+   "lab": "Tencent",
+   "kind": "3D",
+   "tasks": [
+    "text to 3D"
+   ],
+   "when": "2025-12-30",
+   "link": "https://fal.ai/models/fal-ai/hunyuan-motion",
+   "image": "https://v3b.fal.media/files/b/0a886121/DkVwzQN-tnXsEY9yW6wzM_473ed8506f41423181f1736357bde8f8.jpg",
+   "note": "Generate 3D human motions via text-to-generation interface of Hunyuan Motion!",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Trellis 2",
+   "lab": "Trellis",
+   "kind": "3D",
+   "tasks": [
+    "image to 3D"
+   ],
+   "when": "2025-12-17",
+   "link": "https://fal.ai/models/fal-ai/trellis-2",
+   "image": "https://v3b.fal.media/files/b/0a87573c/DwQCx7YBl36dnFSHaU8OT_bfc26b64d210462489530b5d5d5d98e1.jpg",
+   "note": "Generate 3D models from your images using Trellis 2. A native 3D generative model enabling versatile and high-quality 3D asset creation.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Hunyuan3d V3",
+   "lab": "Tencent",
+   "kind": "3D",
+   "tasks": [
+    "text to 3D",
+    "image to 3D"
+   ],
+   "when": "2025-12-16",
+   "link": "https://fal.ai/models/fal-ai/hunyuan3d-v3/text-to-3d",
+   "image": "https://v3b.fal.media/files/b/0a8696b5/YaGZtFEBFL6CEXjiVxdB__dbec569fa5d4418bbbc9d77354f7c86f.jpg",
+   "note": "Turn simple sketches into detailed, fully-textured 3D models. Instantly convert your concept designs into formats ready for Unity, Unreal, and Blender.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Sam 3",
+   "lab": "fal",
+   "kind": "3D",
+   "tasks": [
+    "3D to 3D",
+    "image to 3D",
+    "image editing",
+    "video to video"
+   ],
+   "when": "2025-11-20",
+   "link": "https://fal.ai/models/fal-ai/sam-3/3d-align",
+   "image": "https://v3b.fal.media/files/b/0a84bb71/k2b6czMQphI5lV6zjLj8z_ea2a892775d745b08a01ba6ecfa6ca43.jpg",
+   "note": "SAM 3D enables full scene reconstructions, placing objects and humans in a shared context together.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Hyper3d",
+   "lab": "Hyper3D",
+   "kind": "3D",
+   "tasks": [
+    "image to 3D"
+   ],
+   "when": "2025-09-26",
+   "link": "https://fal.ai/models/fal-ai/hyper3d/rodin/v2",
+   "image": "https://v3.fal.media/files/lion/liLB7F5DWmR3CgbqjvZo3_2a3d75c59b5f4951810452fa8c27d0ba.jpg",
+   "note": "Rodin by Hyper3D generates realistic and production ready 3D models from text or images.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Tripo3D",
+   "lab": "Tripo3D",
+   "kind": "3D",
+   "tasks": [
+    "3D to 3D",
+    "image to 3D"
+   ],
+   "when": "2025-04-25",
+   "link": "https://fal.ai/models/tripo3d/tripo/remesh",
+   "image": "https://v3b.fal.media/files/b/0aa54846/p3ydtPbP_CPp-9oWvXwzk.jpg",
+   "note": "Converts triangle meshes into clean quad topology at a target polygon count, animation-ready with no manual retopology.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Hunyuan3D",
+   "lab": "Tencent",
+   "kind": "3D",
+   "tasks": [
+    "image to 3D"
+   ],
+   "when": "2025-03-20",
+   "link": "https://fal.ai/models/fal-ai/hunyuan3d/v2",
+   "image": "https://storage.googleapis.com/falserverless/model_tests/video_models/Hunyuan3D.webp",
+   "note": "Generate 3D models from your images using Hunyuan 3D. A native 3D generative model enabling versatile and high-quality 3D asset creation.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Hyper3D Rodin",
+   "lab": "Hyper3D",
+   "kind": "3D",
+   "tasks": [
+    "image to 3D"
+   ],
+   "when": "2024-12-16",
+   "link": "https://fal.ai/models/fal-ai/hyper3d/rodin",
+   "image": "https://storage.googleapis.com/falserverless/gallery/hyper3d-rodin.webp",
+   "note": "Rodin by Hyper3D generates realistic and production ready 3D models from text or images.",
+   "source": "fal.ai"
+  }
+ ],
+ "labs": [
+  {
+   "lab": "Meshy",
+   "3D": {
+    "name": "Meshy T3 Preview",
+    "when": "2026-12-17",
+    "link": "https://fal.ai/models/meshy/t3-preview/text-to-3d"
+   }
+  },
+  {
+   "lab": "Pixelcut",
+   "Image": {
+    "name": "Pixelcut Expand",
+    "when": "2026-12-17",
+    "link": "https://fal.ai/models/pixelcut/expand"
+   },
+   "Video": {
+    "name": "Pixelcut Looping Video",
+    "when": "2026-09-29",
+    "link": "https://fal.ai/models/pixelcut/looping-video"
+   }
+  },
+  {
+   "lab": "Bytedance",
+   "3D": {
+    "name": "Seed3D 3.0",
+    "when": "2026-12-16",
+    "link": "https://fal.ai/models/bytedance/seed3d/v3"
+   },
+   "Audio": {
+    "name": "Seed TTS 3.0",
+    "when": "2026-11-24",
+    "link": "https://fal.ai/models/bytedance/seed-tts/v3"
+   },
+   "Video": {
+    "name": "Seedance 2.5 Flash",
+    "when": "2026-11-15",
+    "link": "https://fal.ai/models/bytedance/seedance-2.5/flash/text-to-video"
+   },
+   "Image": {
+    "name": "Seedream 5.0 Pro US",
+    "when": "2026-11-14",
+    "link": "https://fal.ai/models/bytedance/seedream/v5/pro/us/text-to-image"
+   }
+  },
+  {
+   "lab": "Meta",
+   "Video": {
+    "name": "Muse Video 2",
+    "when": "2026-12-15",
+    "link": "https://fal.ai/models/meta/muse-video-2/text-to-video"
+   },
+   "Image": {
+    "name": "Muse Image 2",
+    "when": "2026-12-15",
+    "link": "https://fal.ai/models/meta/muse-image-2"
+   }
+  },
+  {
+   "lab": "Google",
+   "Audio": {
+    "name": "Lyria 4",
+    "when": "2026-12-15",
+    "link": "https://openrouter.ai/google/lyria-4"
+   },
+   "Image": {
+    "name": "Nano Banana 3",
+    "when": "2026-12-08",
+    "link": "https://fal.ai/models/google/nano-banana-3"
+   },
+   "Video": {
+    "name": "Gemini Omni Flash 1.2",
+    "when": "2026-11-05",
+    "link": "https://fal.ai/models/google/gemini-omni-flash/v1.2/text-to-video"
+   }
+  },
+  {
+   "lab": "Kling",
+   "Video": {
+    "name": "Kling 4.5 Preview",
+    "when": "2026-12-14",
+    "link": "https://fal.ai/models/kling/v4.5-preview/text-to-video"
+   },
+   "Image": {
+    "name": "Kling Image V4",
+    "when": "2026-11-11",
+    "link": "https://fal.ai/models/kling/v4/long-image"
+   },
+   "Audio": {
+    "name": "Kling Video Create Voice",
+    "when": "2025-12-16",
+    "link": "https://fal.ai/models/fal-ai/kling-video/create-voice"
+   }
+  },
+  {
+   "lab": "Pixverse",
+   "Video": {
+    "name": "PixVerse V7",
+    "when": "2026-12-14",
+    "link": "https://fal.ai/models/pixverse/v7/text-to-video"
+   }
+  },
+  {
+   "lab": "Black Forest Labs",
+   "Video": {
+    "name": "Flux 3.1 Video",
+    "when": "2026-12-09",
+    "link": "https://fal.ai/models/blackforestlabs/flux-3.1/fast/text-to-video"
+   },
+   "Image": {
+    "name": "Flux 3.1 Image",
+    "when": "2026-12-01",
+    "link": "https://fal.ai/models/blackforestlabs/flux-3.1/fast/text-to-image"
+   }
+  },
+  {
+   "lab": "Recraft",
+   "Image": {
+    "name": "Recraft Remove Background",
+    "when": "2026-12-09",
+    "link": "https://fal.ai/models/recraft/remove-background"
+   }
+  },
+  {
+   "lab": "Alibaba",
+   "Video": {
+    "name": "HappyWan Prime US",
+    "when": "2026-12-08",
+    "link": "https://fal.ai/models/alibaba/happy-wan/us/prime/text-to-video"
+   },
+   "Audio": {
+    "name": "Qwen Audio 3.1 TTS",
+    "when": "2026-12-08",
+    "link": "https://fal.ai/models/alibaba/qwen-audio-3.1-tts/flash"
+   },
+   "3D": {
+    "name": "Abot World 0",
+    "when": "2026-10-15",
+    "link": "https://fal.ai/models/alibaba/abot-world-0"
+   },
+   "Image": {
+    "name": "Qwen Image 3",
+    "when": "2026-07-21",
+    "link": "https://fal.ai/models/alibaba/qwen-image-3/text-to-image"
+   }
+  },
+  {
+   "lab": "Descript",
+   "Video": {
+    "name": "Descript Lip Sync v2.5",
+    "when": "2026-12-08",
+    "link": "https://fal.ai/models/descript/lipsync/v2.5"
+   }
+  },
+  {
+   "lab": "Tripo3D",
+   "3D": {
+    "name": "Tripo H3.5",
+    "when": "2026-12-04",
+    "link": "https://fal.ai/models/tripo3d/h3.5/text-to-3d"
+   }
+  },
+  {
+   "lab": "Kandinsky",
+   "Image": {
+    "name": "Kandinsky Image SR 2.0",
+    "when": "2026-12-03",
+    "link": "https://fal.ai/models/kandinsky/image-sr/v2"
+   },
+   "Video": {
+    "name": "Kandinsky Video SR 2.0",
+    "when": "2026-12-03",
+    "link": "https://fal.ai/models/kandinsky/video-sr/v2"
+   }
+  },
+  {
+   "lab": "Baidu",
+   "Image": {
+    "name": "Unlimited SVG",
+    "when": "2026-12-02",
+    "link": "https://fal.ai/models/baidu/unlimited-svg"
+   }
+  },
+  {
+   "lab": "Veed",
+   "Video": {
+    "name": "Veed Reframe",
+    "when": "2026-12-02",
+    "link": "https://fal.ai/models/veed/reframe"
+   },
+   "Audio": {
+    "name": "VEED Clean Audio",
+    "when": "2026-09-21",
+    "link": "https://fal.ai/models/veed/clean-audio"
+   }
+  },
+  {
+   "lab": "Sand AI",
+   "Video": {
+    "name": "Magi 2",
+    "when": "2026-11-30",
+    "link": "https://fal.ai/models/sand-ai/magi-2/text-to-video"
+   }
+  },
+  {
+   "lab": "Bria AI",
+   "Image": {
+    "name": "Bria Upscale Exact",
+    "when": "2026-11-30",
+    "link": "https://fal.ai/models/bria/upscale/image/exact"
+   },
+   "Video": {
+    "name": "Video",
+    "when": "2026-06-08",
+    "link": "https://fal.ai/models/bria/video/background-removal/green-screen-despill"
+   }
+  },
+  {
+   "lab": "Tencent",
+   "3D": {
+    "name": "Hy 3D v3.6",
+    "when": "2026-11-25",
+    "link": "https://fal.ai/models/hunyuan-3d/v3.6/text-to-3d"
+   },
+   "Image": {
+    "name": "Hunyuan Image",
+    "when": "2026-01-28",
+    "link": "https://fal.ai/models/fal-ai/hunyuan-image/v3/instruct/text-to-image"
+   }
+  },
+  {
+   "lab": "Ideogram",
+   "Image": {
+    "name": "Ideogram 4.6",
+    "when": "2026-11-18",
+    "link": "https://fal.ai/models/ideogram/v4.6"
+   }
+  },
+  {
+   "lab": "Hyper3D",
+   "3D": {
+    "name": "Hyper3D Low Poly",
+    "when": "2026-11-18",
+    "link": "https://fal.ai/models/hyper3d/lowpoly/text-to-3d"
+   }
+  },
+  {
+   "lab": "HeyGen",
+   "Video": {
+    "name": "Avatar 6 Turbo",
+    "when": "2026-11-17",
+    "link": "https://openrouter.ai/heygen/heygen-avatar-6-turbo"
+   }
+  },
+  {
+   "lab": "Heygen",
+   "Video": {
+    "name": "HeyGen Avatar 6",
+    "when": "2026-11-16",
+    "link": "https://fal.ai/models/heygen/avatar-6/identity-to-video"
+   },
+   "Audio": {
+    "name": "HeyGen Voice",
+    "when": "2026-10-20",
+    "link": "https://fal.ai/models/heygen/heygen-voice"
+   }
+  },
+  {
+   "lab": "Sperid Labs",
+   "Image": {
+    "name": "Iris-Z",
+    "when": "2026-11-16",
+    "link": "https://fal.ai/models/speridlabs/iris-z/small/text-to-image"
+   },
+   "3D": {
+    "name": "Sperid Labs Idol",
+    "when": "2026-10-30",
+    "link": "https://fal.ai/models/speridlabs/idol"
+   }
+  },
+  {
+   "lab": "Microsoft",
+   "Image": {
+    "name": "MAI-Image-2.7",
+    "when": "2026-11-14",
+    "link": "https://fal.ai/models/microsoft/mai-image-2.7/flash/text-to-image"
+   },
+   "3D": {
+    "name": "MoGe-3",
+    "when": "2026-11-05",
+    "link": "https://fal.ai/models/microsoft/moge-3"
+   }
+  },
+  {
+   "lab": "Minimax",
+   "Image": {
+    "name": "MiniMax H3 Image",
+    "when": "2026-11-10",
+    "link": "https://fal.ai/models/minimax/h3-image/highspeed/text-to-image"
+   },
+   "Audio": {
+    "name": "MiniMax Music 3",
+    "when": "2026-08-13",
+    "link": "https://fal.ai/models/minimax/music-3"
+   },
+   "Video": {
+    "name": "MiniMax H3",
+    "when": "2026-08-02",
+    "link": "https://fal.ai/models/minimax/h3/text-to-video/lora"
+   }
+  },
+  {
+   "lab": "OpenImagingLab",
+   "Video": {
+    "name": "FlashVSR+",
+    "when": "2026-11-05",
+    "link": "https://fal.ai/models/openimaginglab/flashvsr-plus"
+   }
+  },
+  {
+   "lab": "OpenAI",
+   "Image": {
+    "name": "GPT Image 2.6",
+    "when": "2026-11-04",
+    "link": "https://fal.ai/models/openai/gpt-image-2.6/flare/text-to-image"
+   },
+   "Audio": {
+    "name": "GPT Audio",
+    "when": "2026-01-19",
+    "link": "https://openrouter.ai/openai/gpt-audio"
+   }
+  },
+  {
+   "lab": "ElevenLabs",
+   "Audio": {
+    "name": "ElevenLabs Sound Effects V3",
+    "when": "2026-11-02",
+    "link": "https://fal.ai/models/elevenlabs/sound-effects/v3"
+   },
+   "Video": {
+    "name": "ElevenLabs Dubbing",
+    "when": "2026-01-14",
+    "link": "https://fal.ai/models/fal-ai/elevenlabs/dubbing"
+   }
+  },
+  {
+   "lab": "TBC",
+   "Video": {
+    "name": "Mischief 1",
+    "when": "2026-10-28",
+    "link": "https://fal.ai/models/tbc/mischief-1/image-to-video"
+   }
+  },
+  {
+   "lab": "Mureka",
+   "Audio": {
+    "name": "Mureka 9",
+    "when": "2026-10-26",
+    "link": "https://fal.ai/models/mureka/v9/generate/instrumental"
+   }
+  }
+ ],
+ "counts": {
+  "3D": 41,
+  "Image": 200,
+  "Video": 160,
+  "Audio": 70
+ },
+ "note": "Dates are the day each model was listed in fal.ai's or OpenRouter's public catalogue."
+}

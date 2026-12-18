@@ -20,12 +20,13 @@ from urllib.parse import parse_qs, quote, urljoin, urlsplit, urlunsplit
 import feedparser
 import requests
 
-from .sources import BLOCKS, CLAIM_ORDER, NOISE_SOURCES, STOCK_NOISE
+from . import edition
 
-from .sources import COMPANIES, MEDIATORS, DSPS
-NAMED = set(COMPANIES + MEDIATORS + DSPS)
+BLOCKS, CLAIM_ORDER, NOISE_SOURCES, STOCK_NOISE = (edition.src.BLOCKS, edition.src.CLAIM_ORDER, edition.src.NOISE_SOURCES,
+                                                   edition.src.STOCK_NOISE)
+NAMED = set(edition.src.COMPANIES + edition.src.MEDIATORS + edition.src.DSPS)
 UA = "Mozilla/5.0 (compatible; sdk-news/1.0; daily feed reader; +https://github.com/pauquevedo/sdk-news)"
-OUT = Path("data")
+OUT = edition.DATA
 NOW = datetime.now(timezone.utc)
 HIGHLIGHTS = 5
 FEED_MAX = 60
@@ -152,7 +153,7 @@ def block_items(bid: str, cfg: dict, pool: dict) -> list[dict]:
     items = []
     for src in cfg["sources"]:
         for it in pool.get(src[2], []):
-            it = dict(it, source_id=src[0], weight=src[3], filtered=src[4], sub=src[5] if len(src) > 5 else it["sub"])
+            it = dict(it, source_id=src[0], weight=src[3], filtered=src[4], sub=src[5] if len(src) > 5 else "")
             if src[0].startswith("bing-") and src[1] == "Bing News" and src[0][5:] in NAMED:
                 if not hits(it["title"].lower(), [src[0][5:].lower()]):  # a company search must name it in the title
                     continue
@@ -171,6 +172,8 @@ def block_items(bid: str, cfg: dict, pool: dict) -> list[dict]:
                 continue
             if not cfg.get("allow_cjk") and not latin(it["title"]):
                 continue
+            if not it["sub"] and cfg.get("subs"):  # sub-tab by the words in the title, first match wins
+                it["sub"] = next((name for name, kws in cfg["subs"].items() if hits(it["title"].lower(), kws)), "")
             items.append(it)
     return items
 

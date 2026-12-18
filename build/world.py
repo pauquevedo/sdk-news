@@ -6,7 +6,9 @@ from pathlib import Path
 
 import requests
 
-CITIES = [
+from . import edition
+
+CITIES = getattr(edition.src, "CITIES", None) or [
     {"id": "madrid", "name": "Madrid", "country": "ES", "county": "ES-MD", "lat": 40.4168, "lon": -3.7038, "tz": "Europe/Madrid"},
     {"id": "barcelona", "name": "Barcelona", "country": "ES", "county": "ES-CT", "lat": 41.3874, "lon": 2.1686, "tz": "Europe/Madrid"},
     {"id": "berlin", "name": "Berlin", "country": "DE", "county": "DE-BE", "lat": 52.52, "lon": 13.405, "tz": "Europe/Berlin"},
@@ -53,7 +55,7 @@ def main():
     years = sorted({today.year, horizon.year})
     cache, cities, events = {}, [], []
     old = {}
-    p = Path("data/world.json")
+    p = edition.DATA / "world.json"
     if p.exists():
         old = {c["id"]: c.get("weather") for c in json.loads(p.read_text()).get("cities", [])}
     try:
@@ -79,7 +81,7 @@ def main():
                            "local": h.get("localName"), "national": not counties})
     events.sort(key=lambda e: (e["date"], e["city"]))
     doc = {"generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "cities": cities, "holidays": events}
-    Path("data/world.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1))
+    p.write_text(json.dumps(doc, ensure_ascii=False, indent=1))
     print(f"world: {len(cities)} cities, {len(events)} holidays in the next 60 days")
 
 

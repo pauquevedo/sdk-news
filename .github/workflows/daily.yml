@@ -1,4 +1,4 @@
-# SDK News: one edition a day, ready before 7:00 Berlin. Three tries in case GitHub skips or delays a run;
+# The Daily Fill Rate (SDK) and The Daily Hook Rate (creative): one edition a day, ready before 7:00 Berlin. Three tries in case GitHub skips or delays a run;
 # the first one that runs builds the edition, the next ones see it is already today's and stop.
 # Times in UTC: 03:05, 03:45, 04:25 and 04:55 (04:05, 04:45, 05:25, 05:55 Berlin in winter; one hour later in summer).
 name: daily
@@ -14,7 +14,7 @@ permissions: { contents: write }
 jobs:
   edition:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - name: Already built today?
@@ -52,12 +52,36 @@ jobs:
       - name: Meta and RSS
         if: steps.check.outputs.skip != '1'
         run: python -m build.site
+      # The creative team's paper (creative/, data/creative/). Same engine with EDITION=creative.
+      # It runs after the SDK paper is complete and a failure here never stops the edition.
+      - name: Creative paper · news
+        if: steps.check.outputs.skip != '1'
+        env: { EDITION: creative }
+        run: python -m build.news || echo "creative news skipped"
+      - name: Creative paper · model radar, podcasts, weather and holidays
+        if: steps.check.outputs.skip != '1'
+        env: { EDITION: creative }
+        run: |
+          python -m build.models || echo "creative radar skipped"
+          python -m build.podcasts || echo "creative podcasts skipped"
+          python -m build.world || echo "creative world skipped"
+      - name: Creative paper · Claude and Gemini readings
+        if: steps.check.outputs.skip != '1'
+        env:
+          EDITION: creative
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m build.reading || echo "creative readings skipped"
+      - name: Creative paper · meta and RSS
+        if: steps.check.outputs.skip != '1'
+        env: { EDITION: creative }
+        run: python -m build.site || echo "creative meta skipped"
       - name: Publish
         if: steps.check.outputs.skip != '1'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data feed.xml
+          git add data feed.xml creative/feed.xml
           git diff --cached --quiet && { echo "No changes"; exit 0; }
           git commit -m "edition $(TZ=Europe/Berlin date +%F)"
           for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done
