@@ -1,8 +1,22 @@
 {
  "id": "ios",
  "title": "iOS",
- "generated": "2026-12-17T05:21:12Z",
+ "generated": "2026-12-18T05:21:06Z",
  "highlights": [
+  {
+   "id": "d36f5e66598c",
+   "title": "iOS 27.4 Public Beta Adds Safari Search Options",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhUTI1ZzVkNEZkV0VRY291aXY3ejRiS1M2czNoQnJYMnpDOG1XQUxvbjE3ZUtfVlpuQXJDQ09IS29ISFJna0RSekJIVkJ6UG9JQlpmbW51bjBiNlhYM3Y3bDlHVDFDQXRWVkVTMWhRNF8wNnNs?oc=5",
+   "source": "CNET",
+   "published": "2026-12-17T21:21:10Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/image-search.webp?w=1600",
+   "also": [
+    "9to5Mac",
+    "KarloBag.eu",
+    "AppleInsider"
+   ],
+   "sub": ""
+  },
   {
    "id": "437a5b6faf66",
    "title": "The App Store Enters the Enterprise Software Market: Apple Launches Group Subscriptions",
@@ -12,22 +26,8 @@
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [
     "Business Model Analyst",
-    "Mezha.ua",
-    "Gazeta Express"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "fb419a3063b0",
-   "title": "Apple's iOS 27.4 beta is already upon us. Here are all the new features.",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNMFQ4NF9NTlBfcm5ya3AyaEVYMzVtUzE2ZElSUmVtUTJTTFNuX2kwaE0tVHBwd21ra2pyU3N2UmlEVHlnQmpsVzlFQmJnOEtCamdtN0lDcm5ETXl2dGNVWTFjU3Y?oc=5",
-   "source": "Mashable",
-   "published": "2026-12-16T19:07:49Z",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/health-app-ios-27-2-watchos-27-2.jpg?quality=82&strip=all&w=1600",
-   "also": [
-    "Cult of Mac",
-    "9to5Mac",
-    "Forbes"
+    "Gazeta Express",
+    "Techeconomy"
    ],
    "sub": ""
   },
@@ -39,9 +39,19 @@
    "published": "2026-12-17T01:24:00Z",
    "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/xcode.webp?w=1600",
    "also": [
-    "OpenTools",
+    "TechRitual",
     "9to5Mac"
    ],
+   "sub": ""
+  },
+  {
+   "id": "be057d66401a",
+   "title": "The Official Swift SDK for MCP Reaches 1.0",
+   "url": "https://www.swift.org/blog/swift-sdk-for-mcp-reaches-1.0/",
+   "source": "Swift.org",
+   "published": "2026-12-17T13:00:00Z",
+   "image": "https://www.swift.org/apple-touch-icon-180x180.png",
+   "also": [],
    "sub": ""
   },
   {
@@ -53,30 +63,191 @@
    "image": "",
    "also": [],
    "sub": ""
-  },
-  {
-   "id": "641f99b2acaf",
-   "title": "iOS 27.4 beta: new Safari search and Siri voice features",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSHVOOFIwSUNOV3VRQnF2SnJFOG5NMEtsVk8tMEQ4ang5WGhHb2RRZmU2OE1RU3VEWnlpSGV3Wl9FNkxYSHctRGJ6VTlCbUFqOVNsNzJEM19yVXluMTBQcUNNLUFBLW9LYnlJY0ZpRjlyNExCS19wWjFxdEJOSV9WVWxmanhDRlBmb1JoLVpNdnpfQUhzbVVrbzlvQndxWUdoa1JFUHo3LVdadGRia0lnVDRmaHN6THFiRVZVSHRR?oc=5",
-   "source": "KarloBag.eu",
-   "published": "2026-12-16T03:21:49Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [
-    "AppleInsider",
-    "9to5Mac",
-    "MacRumors"
-   ],
-   "sub": ""
   }
  ],
  "feed": [
+  {
+   "id": "4281338f593c",
+   "title": "iOS 27 Cheat Sheet: Your Expert Guide to the iPhone Update",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzcWd0bFEtbW1ZUFNVWm5fVFpZOEJzOHBfR2g1S2JneGJMMHNJbkxFOURWc1BTd3pjMUE2WGREVXlvQ2hoN3hFMUVkR3lUX0h3T0RtVDU1VktkSVdkX3o4VmE3NmlPQ0FWVEZIRWZsMFpKZ3NXV0E?oc=5",
+   "source": "CNET",
+   "published": "2026-12-18T02:01:45Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "342588553ffa",
    "title": "iceGear Mochizuki multi-engine synth (iOS/macOS): update 2.0 adds wavetables and rompler",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSWhOeHVRb2FjMGNCTEFJdmVYanZlalNJcWpVM25kTXd2QTlkQjdSNWduLVlRdzMtVEVneGJJNzVnOXdjNFVfbVBHeFB0NDBCLTJ0QVRZYklJZ3Mwd2wyclBvdFVVMXJfaTdJYk5DRnpCUmU3WUNvUjZEZWNzNmMtdjBxQjhHNDV3WWtYSzdPeVlfa19xQmFMOFRuVFFsdWU3aHFKX0dxVkhuaWFnbmFDVVY0aGkzU00?oc=5",
    "source": "synth anatomy",
-   "published": "2026-12-17T03:06:54Z",
+   "published": "2026-12-18T00:58:22Z",
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "cf7e8dfbc59a",
+   "title": "osatool and Script Decompiler",
+   "url": "https://mjtsai.com/blog/2026/12/17/osatool-and-script-decompiler/",
+   "source": "Michael Tsai",
+   "published": "2026-12-17T21:28:05Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "7df0038caf3f",
+   "title": "Apple Wallet Driver’s Licenses",
+   "url": "https://mjtsai.com/blog/2026/12/17/apple-wallet-drivers-licenses/",
+   "source": "Michael Tsai",
+   "published": "2026-12-17T21:27:58Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a6483a88a41c",
+   "title": "iOS 27.3 gives iCloud+ subscribers two new benefits",
+   "url": "https://9to5mac.com/2026/12/17/ios-27-3-gives-icloud-subscribers-two-new-benefits/",
+   "source": "9to5Mac",
+   "published": "2026-12-17T19:38:52Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/icloud-ios-27-blue.jpg?quality=82&strip=all&w=1600",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a6fd28cc5ad8",
+   "title": "iOS 27.4: New features and expected release date",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14YmF0dW5sSWlldU1uM1VOWDBrei1fbWsyTDg1WTBkQ1NmMzlIRFFnTXJMc1V2dVJCUEVYU3loZkJPNmNqWVJ0S2h4MXZqZHdnT0Z2VzlwRk9Qd25RTGd5YWdWQlZ5MnZkWGJOOTB3VUFYYnh1NXJtTg?oc=5",
+   "source": "9to5Mac",
+   "published": "2026-12-17T19:11:00Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ios-27.4.webp?w=1600",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "2629f5faecb6",
+   "title": "First iOS 27.4 and macOS Golden Gate 27.4 Public Betas Now Available",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVGZwR29XLVFUbjVETEdBQ0J0ZHUweU1KVEY2Y0RIWkMtdEZwSTYyeUhIdDNGNnNPcnpmT2c0VzZVSTBKWXhYaHpNaXdDdXNNZ2tlRnNNUlFGQkIzTVZhM2hZU0RaR0NwdFRpUzZwTURndHVfWThLVXVqOVEwOUtIaC1n?oc=5",
+   "source": "MacRumors",
+   "published": "2026-12-17T18:38:04Z",
+   "image": "https://images.macrumors.com/article-new/2026/12/iOS-27.4-General-Feature.jpg",
+   "also": [
+    "Tbreak UAE",
+    "AppleInsider"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "e612386b523d",
+   "title": "First macOS Sequoia 15.8.5 and macOS Tahoe 26.7.5 RCs rolling out [U: Public]",
+   "url": "https://9to5mac.com/2026/12/17/first-macos-sequoia-15-8-5-and-macos-tahoe-26-7-5-rcs-rolling-out/",
+   "source": "9to5Mac",
+   "published": "2026-12-17T18:35:20Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/macOS-26-Tahoe-blue.jpg?quality=82&strip=all&w=1600",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "438836710976",
+   "title": "macOS 27.4 public beta 1 now available, here’s what to expect",
+   "url": "https://9to5mac.com/2026/12/17/macos-27-4-public-beta-1-now-available-heres-what-to-expect/",
+   "source": "9to5Mac",
+   "published": "2026-12-17T18:34:17Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/macOS-27.4-public.jpg?quality=82&strip=all&w=1600",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a898aec14e3b",
+   "title": "Epic Alleges Apple Withheld App Store Financial Records",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRlctbTFER2VRZ0NJWEFnSWR5cmNGaUJERk9UdmRrTTFybE9jT0N0dFVvZElrd1VSQ2lvbmJsODZwSk4teFp6QzVqTnpzemh4eXlqcW1qYVRGeVF4U2FnTUZQbXJKd1A1OFRWSVZlaU03VWpkd0lwZGZ3TXBlMnRMTFFUc0VISHlWNGk4Tw?oc=5",
+   "source": "Gadget Review",
+   "published": "2026-12-17T18:24:02Z",
+   "image": "https://images.macrumors.com/article-new/2021/05/app-store-blue-banner-epic-1.jpg",
+   "also": [
+    "MacRumors"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "1efd74144cd1",
+   "title": "App Store group purchases let you pay for up to 100 people",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PTHJ6SXYzSFRoSDE4azhCSXZfLXJkd1NYSTFDazR0NmdiYlpPN19HbUNmUUhNRWNNTWJmTDVnTjlyalFaR3ZySE5hTXo3OEd3dEhlNVRMZWZ0ZDhBam4ydmREYkdwYnBncXc?oc=5",
+   "source": "Techish Kenya",
+   "published": "2026-12-17T13:30:00Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [
+    "Brand Spur"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "abb1acd8de0e",
+   "title": "AI tool updates, December 17: Sign in with Claude for plugins, GitHub CLI expiring tokens and Copilot GA in Xcode",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONS00RFNRNE9yVWRqay1hOTVkb0szc3pXc0FpVEtfYVRVWDY0WEZCaUlyQjJRNjFJQVFMdHVyUFJMVnN1Wms5amNnOVFFMENwNEtwRHZCbHQ5MDZIX0sxVHkwRFJfdXlCdkZIb0daa2JzUzd4VXc4ZG9mdWtaR2tpcV9IcUlya2pFVHlNOA?oc=5",
+   "source": "OpenTools",
+   "published": "2026-12-17T12:47:09Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [
+    "iThinkDifferent"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "3bf692badcfd",
+   "title": "App Store Statistics 2026: Apps, Ratings & Updates",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KN0dBYlhLaXpBUV9aRVFzaHVmdmRTMFVkSnlDZ2o4YnhiNVdhZDZyRW1yNldGQzFqd0NfdVdOY1JET2p1U0FGc0pvbjdza0xnSjc1VFJzYndiZFlYTWc?oc=5",
+   "source": "Priori Data",
+   "published": "2026-12-17T12:00:00Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [
+    "The Times of India",
+    "آي-فون إسلام"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "364617a0cef1",
+   "title": "Apple asks developers if the App Store is still their preferred marketplace",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQjN1TDQ4ak5NUGJDYk9nZmJsWkhDMHR4VlZEbUc5RXRLQ08xY0xtRWZIVWlvNXE0OW1uX3hMWmp6V0NQZmlkWFJKOUtJQnBQSFd0elhFbTQyclRvaGM3SFdCOUNyNWxtaGp2TGxlUXNSckpMeEo2SlIxN1k5end4eVF2UnFaaGg3c0pyMlJXYkRpMDNRSE1HOFlYVy1vd1Y1ZkkwLUZFb2FWNk4xNGlNc2c3b1ExZTNwX2EyemFlSdIBxAFBVV95cUxQb3pLZi1MWmN6RndkbUtUVkdYRFl1UzJzSFJQRVhhd0F6MGx3cGp1Q3VkSTBUdjdJYnExR0lxMWllbHJtUkYxYTdpMmI0NkNHRUFhd0Y2R0pqUzNPd2NBeGMxQUxsczZHcGFYZjhfTmw5Z004a3lGLWtOR1hrQ3owOW1NNFZNSWZDeFU4bElraXBYRVFUOUZMcWFEM3hobDBUbG1ld3BiSTJ2aXNNOTd3eXV6U0xfaHVrVFJpYTk4bC0wMlVR?oc=5",
+   "source": "The Apple Post",
+   "published": "2026-12-17T11:37:44Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [
+    "آي-فون إسلام",
+    "Mezha.ua"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "902b2a55144e",
+   "title": "GitHub Copilot Goes GA in Xcode 27.3, 42 Days After Preview",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcXFPWnJEaTE4cE53SEQ0M0ZweXVuNVdRU1hJYmlualFERWFsZkJPX05FRmRGR1k1UzRGVGJGRUVmUDg3UVhzR3ZvazNZUEVmSFVhYjVaeldQN3VnLVpIbERxSHgzZUZSa2N2RkpBclA0elRtVVktSU1kRTFwMkJOdUJWeHNSdzUtMUI5SjNHZw?oc=5",
+   "source": "FourWeekMBA",
+   "published": "2026-12-17T10:44:01Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "980472982040",
+   "title": "One pays, up to 99 join: App Store subscriptions now sell by the seat",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMXNBcDNoMXE1M1R6SmhabXFPMEFUTTJjOGx3cjRHQmREYllraWhQcGRYSzVUdlNLak1mTkFHc2hnbGpOemlLUHprbUtJWkpreG1ZOTNodWxVVXNHZXlSLVk0MGNOb2tVbFZ3alhSQU5tSWZJNmhwTy1XZXpUXzU5eFFVWUhDLUwteWNuTkdR?oc=5",
+   "source": "PPC Land",
+   "published": "2026-12-17T06:55:36Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "8c5d1a3baed2",
+   "title": "iOS 27 New Features and Availability, Complete Guide",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZm91Qi1BUFg1WlV5N0pEUzQ1NDg1eXRJcTBQQy1BU3VrbXdxLUJmcm9kMTVudWlFWGhtT0Q0dTJYUTRjcGxyQUZBRmUtbkpDY1NiMm93bXkyZi02bnl3WEYzcUJfUDkxTmtKUFFRUF9jT1FWa29zM1VjUlhzeFFWWE94azJJMnUwamVPVVNpZHEwQy1vTDFMd3Q3Q2NRU0tYeGFvamxGX3FaS2xO?oc=5",
+   "source": "Meteora Web",
+   "published": "2026-12-17T05:13:38Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -86,37 +257,7 @@
    "url": "https://forums.swift.org/t/se-0574-synchronous-withtaskcancellationhandler-and-withtaskpriorityescalationhandler/91774",
    "source": "Swift Evolution",
    "published": "2026-12-17T00:59:46Z",
-   "image": "https://global.discourse-cdn.com/swift/original/1X/0a90dde98a223f5841eeca49d89dc9f57592e8d6.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "211f6263352f",
-   "title": "Apple's new iOS 27.2.1 fixes critical bugs, and you should install it now",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KWjJMal9aaGJxT1lJdGNpUTJpcExJSTJiZjRRU2lucFp4MDgtbzJ0aXJ0T2d4eXdaazUzMTZkcWw2RFd4VGxTU0d3QlpMWEhvYWh0SjRpRTVDSzNGRVlrelY4dFk?oc=5",
-   "source": "Mashable",
-   "published": "2026-12-16T23:42:24Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "69fbeccfd690",
-   "title": "9to5Mac Daily: December 16, 2026 – iOS 27.4 beta 1 changes, more",
-   "url": "https://9to5mac.com/2026/12/16/daily-december-16-2026/",
-   "source": "9to5Mac",
-   "published": "2026-12-16T23:33:23Z",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&strip=all&w=1600",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "190d37f6da6a",
-   "title": "iPadOS 27.3 gives you a new reason to open the Camera app",
-   "url": "https://9to5mac.com/2026/12/16/ipados-27-3-gives-you-a-new-reason-to-open-the-camera-app/",
-   "source": "9to5Mac",
-   "published": "2026-12-16T22:57:19Z",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/camera-app-icon-fi-highres.jpg?quality=82&strip=all&w=1600",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -126,7 +267,7 @@
    "url": "https://forums.swift.org/t/se-0573-modernize-imported-c-arrays/91773",
    "source": "Swift Evolution",
    "published": "2026-12-16T22:35:30Z",
-   "image": "https://global.discourse-cdn.com/swift/original/1X/0a90dde98a223f5841eeca49d89dc9f57592e8d6.png",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -136,7 +277,7 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa2hjX2JPRjljem44cVVkRUM5TmdGYnh1VktjSWR2MzR2VmM2bDh4UEUxREpISFRFdy1LbEJGSU1SNTFpYlVJbWdFN20yT2wyWWZYanRrTDZLV1ZlSmk4a0k3eE1aeFFudjVCeU92RGhla08zeEtia1dGRjc2SWVTNXo0V3ExcUVMUHhWVGlST2NpZGlIb1N4OEJWNVpFa0JQTXQxRWZVSmRPb2I3TllUWUxYRkw4MkRC?oc=5",
    "source": "Adafruit",
    "published": "2026-12-16T22:17:49Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -161,20 +302,6 @@
    "sub": ""
   },
   {
-   "id": "2bfe25a963e6",
-   "title": "App Store Group Purchases: Up To 5 Discount Tiers For Teams - Brand Spur",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NT1B6S3FUU1M0ZVotOU1lVm11dFo4S3Z3TUVoSmI5VGR4Sl85UUNPQ2wwNVc2UkhWLVFUS1pXUG52dXU1b2I5Tm56bVMycHlxWnVkQTRTNnZqaVV6VUExME1hbHV2OXkxWGx3SndMWWFRMkJlMGfSAXtBVV95cUxPemJHY3pKLTNnY05vVDRRTGFWZU5TVDVJb3pXSWZnVHNKWWMxYWIzQThhUzNoM1Zod0p5QzcxNUFDbUZBR3R3MGp0SFBIZVJnRXU4MzdJQ1RHaktwOEdyaWxxdzU1LV96bERGTU4zU0RnMDh2TWlFcmJSb28?oc=5",
-   "source": "Brand Spur",
-   "published": "2026-12-16T21:06:23Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [
-    "ShiftDelete.Net",
-    "dev.ua",
-    "entARABI"
-   ],
-   "sub": ""
-  },
-  {
    "id": "e2beaf2b37b9",
    "title": "Apple Starts Blocking Russian Developers Even Years After They Left the Country",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDRvbzdJX1N3Qi1FV2YxQTRkelpTMUVhd1JOMmt1UWVRU1lYZXdubVVqUVAtWXpDMGhxLU00TDctTWRoZUpyY3NveGtsVF9uMkt1aXp2SzVmaGJNa2R3enJ0eXZuaHNUTEl6UVpqMkVla0ZRX09aeFBCdUJRSVdhV2lvT0RiWWJHLTc5cjNhWF91NzVybTVtVjNmaTdydThqUGFGLXoyS3cySjB2dWdsS096d2ZINzZS?oc=5",
@@ -189,45 +316,15 @@
    "sub": ""
   },
   {
-   "id": "902738f40459",
-   "title": "iOS 27.3 has three new features I’ve used almost every day",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX002X2NDX1VsYm1mMVFlS2h1MVFSNkR3ZkU2YU5HcVJDdm9xQnV4Y0EtVTJNSmJUNWlMUk1iaFNsdEZTTzhEcVF3UDF1UDYyRlI3Rko0cVp0Z1VfOTJXajNFR0ExcEo2eG95VW1OMDZvMkhDZHFKODFKRHBJemM0NUYxRHVTNFd4VkZOV2xWVzU4X2ZM?oc=5",
-   "source": "9to5Mac",
-   "published": "2026-12-16T20:47:00Z",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/ios-27-2-apple-music-app-icon-new.jpg?quality=82&strip=all&w=1600",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "38dbd4cdad78",
-   "title": "Apple iOS 27.2 arrives soon: 7 new features on the way",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpT3JIS1U3NHowdkVvTVZQb3Q2S2ZHaHp0UE50cm9xbFRXc0VsVFpDb1d1R2p5aDZvZ09FcDZsVUZRQkIyb3Bpb0JHaWY3T29Ua3o2VEVmcU9ETjE1UXR2d0NjbnFxek83QTNaeUdKQWJxOVlYNmdGdHNPNlg?oc=5",
-   "source": "Mashable",
-   "published": "2026-12-16T20:42:27Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "106905b3ffbd",
    "title": "Web checkout keeps $94 of a $100 subscription, against $70 through the App Store",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUEpDRFhKV01TLURMSDY3bWpySnluNTBMazdUbk1vc1ZXTnc4ZHJIaS1OUGMwTzU1VHlxUVJldWdzWkswU3hOZHBpcEJnSVR2U0RCMG5CUWFQcUFYdTVBNHB4NmRVc2twMXZMNDNWVmhkeWM1X2VhUjFrZ2FsMzQwdVZxNHYwSW9mZE9GbXotSjEwa1JZOWF3X1k1TDg5Z1NlVUZBWDd4Yk1FRkZ3azZkc2M4bmYyUFBQ?oc=5",
    "source": "Business of Apps",
    "published": "2026-12-16T19:57:57Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "also": [
     "MLQ.ai"
    ],
-   "sub": ""
-  },
-  {
-   "id": "bb608b1a2559",
-   "title": "Brazil signs new digital services tax into law, targeting App Store revenue",
-   "url": "https://9to5mac.com/2026/12/16/brazil-signs-new-digital-services-tax-into-law-targeting-app-store-revenue/",
-   "source": "9to5Mac",
-   "published": "2026-12-16T19:51:15Z",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/12/brazil-app-store.jpg?quality=82&strip=all&w=1600",
-   "also": [],
    "sub": ""
   },
   {
@@ -236,6 +333,26 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMUp1UlZhNjFud3U3b2JBSUo3Y0FsVzBLcFlxYVBXMk16eVB3NnJYVW9OdXlaS2xHbm1MYUJ0TS1SVDBfMGJfX0tPbFQzNWFubk5WOTJvY3VCa1VUTk56U3NabENDdGU0bE9fajk4Z0JYaHVIMUtjUkpzanJKMFlZM1hjSUljM0MweUZOMUtvWmtmU2JtdklfZ3g4czVDS0Fsd0ZSMGg3LXpVdw?oc=5",
    "source": "UA.NEWS",
    "published": "2026-12-16T18:36:46Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "1e9bedddd51c",
+   "title": "Apple Starts Siri AI Rollout in Its Apps Alongside Third-Party Developer Preview",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUUxnZHcyTmRfSDlaRk9YdUFEdVdBTTdNZzU3ZTNGLTc3aWZMS1kyZDd4clVpSlotamJQdDlDSTlEaGNVQWhMYTBVa2xGRTdCSnBDNVJpTkVpcXpSdmQtODRwdjgzQ2xIc2toSGZsWkNnUUlNQWkxZURyTFBDMC1iNUFyVmtab1B5X3ZOT3hrZW9fNkwzSF9IR0lRU3c2bEpaY3NQSXdhVDVPZ2dGVlpveEZUeXJpZEJOUVE?oc=5",
+   "source": "CryptoRank",
+   "published": "2026-12-16T08:32:12Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "f6c254b309d9",
+   "title": "iOS 27.4 beta 1: All the new features and changes",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xMm1uSE1NWEExaE1JNnRGNU1MQll2M3dfZ2J4emV4bGlBeXVua3p2Z2NmQV9oNG5adFoxdUZSOGZIUE9QSW55U0YyRUNmUGVsZmxxdnpQWWhjdWh6c0VscFpuZklMeHFmNm1zWGN3?oc=5",
+   "source": "Cult of Mac",
+   "published": "2026-12-16T08:25:51Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -263,16 +380,6 @@
    "sub": ""
   },
   {
-   "id": "b59567bb80a9",
-   "title": "The Best New iOS 27 Features Are Hiding in Apple Wallet",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTnJYbFFUZHp3ZzZWYVFfMEQwUjY3a1BDOWZ5OGhxbGZfU2lrczlRUWhQdG5KUVZPNWtueDNFbHE2dzFQN2xPb1NXLUNoTjBuVXNWWUFMZmw3NTdibzFFQ0JNMG5QZVZnRHozQjBpT0ZBeFZaZWlBbGFBbzVpNmV3V1lwWE4zdktydXhjSg?oc=5",
-   "source": "PCMag",
-   "published": "2026-12-16T06:31:59Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "8e1a386b1f8e",
    "title": "[Pitch] Rename `Disconnected.exchange(newValue:)` to `replace(with:)`",
    "url": "https://forums.swift.org/t/pitch-rename-disconnected-exchange-newvalue-to-replace-with/91748",
@@ -291,8 +398,8 @@
    "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-b1.jpg?quality=82&strip=all&w=1600",
    "also": [
     "9to5Mac",
-    "The Mac Observer",
-    "SlashGear"
+    "Yahoo Tech",
+    "The Mac Observer"
    ],
    "sub": ""
   },
@@ -337,7 +444,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HaUM4M3NmMHRaU1NWOUk1eTFyYVlJY3BCSjRlVDRlcjlNdWJjYTBiRzNLZVhqTUh2TnBGNGRDXzNXamZHY3hZUTYwcnZhdmxCS0ZEZXFFQ3pqWF9EdEdVSDhic0ZMQQ?oc=5",
    "source": "MacRumors",
    "published": "2026-12-16T00:24:00Z",
-   "image": "https://images.macrumors.com/article-new/2026/09/iOS-27.4-Next-to-iPhone.jpg",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-hero-02.jpg?quality=82&strip=all&w=1600",
    "also": [
     "9to5Mac"
    ],
@@ -353,26 +460,6 @@
    "also": [
     "Forbes"
    ],
-   "sub": ""
-  },
-  {
-   "id": "c603f5da325c",
-   "title": "macOS 26.7.4 and macOS 15.8.4",
-   "url": "https://mjtsai.com/blog/2026/12/15/macos-26-7-4-and-macos-15-8-4/",
-   "source": "Michael Tsai",
-   "published": "2026-12-15T21:51:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "0a1a29777e3a",
-   "title": "watchOS 27.3",
-   "url": "https://mjtsai.com/blog/2026/12/15/watchos-27-3/",
-   "source": "Michael Tsai",
-   "published": "2026-12-15T21:50:49Z",
-   "image": "",
-   "also": [],
    "sub": ""
   },
   {
@@ -401,16 +488,6 @@
    "url": "https://forums.swift.org/t/pitch-guaranteed-tail-calls-with-become/91738",
    "source": "Swift Forums",
    "published": "2026-12-15T19:32:25Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "423ee934a1ab",
-   "title": "First developer betas of iOS 27.4, macOS 27.4 arrive for testing",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOHhIanlqbGlab0ZXNHNWRVVxWS1CaHlhMHdHaFVtaEJEUWwta3oxTXRQZlRtSDE2LXdSODBmREZ0dWRvS2NQV0RMdVluWlVuVDhQWHNsNjRjUjVHelNtcThIQzNibFhCQUVZazdUUmFRQmFfbEIzV2x0MDBrMkVZMEpwYUE4ZjZWRDhvSlNDb2RRNE1JUGFJdU0wTlJEVV9zZ01rUTg0WQ?oc=5",
-   "source": "AppleInsider",
-   "published": "2026-12-15T18:18:52Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -483,18 +560,18 @@
    "published": "2026-12-15T16:17:13Z",
    "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-Health-age-test.jpeg?quality=82&strip=all&w=1600",
    "also": [
+    "Yahoo Tech",
     "Tom's Guide",
-    "CNET",
-    "9to5Mac"
+    "CNET"
    ],
    "sub": ""
   },
   {
-   "id": "ae59546c5ab9",
-   "title": "Siri AI just got usage limits with iOS 27.3 — what you need to know",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHk5RGRFQWVra016Y05VRkRTQ2xpa3MyTnE3WUVSNmNqdzRzN0JMaUJhSGJ5NDh1T0NSQW5PaF92TUp2amhqYWpmcHIyaHNMc1NVWDJhYl9hVmhjS3ZRdERVRVpJYW9zSGtXRmJxMWRmU1pIQmtYb1FXMi0xWGVzMWxucjZQeEZYcHJ3WEUzX0xmd19VR1hCNmN6M2RoZ2NvMjJXbmEzOF9kcl9fOHBWMWg3RQ?oc=5",
-   "source": "Tom's Guide",
-   "published": "2026-12-15T15:20:28Z",
+   "id": "a46c35fe1c76",
+   "title": "iOS 27.3 StandBy Faces: What’s New and How to Use Them",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcllpeHdLZVRBRGlLaEZhb2J6RjhHQlRtVUpVQ25RTVF3R1hqWUFBSlhfRGt2aHZZTEFVN2RfVGdHZms5MFlTaWlsRHJJeTY0U3R0b2gtMFg4bjJieHh3SXVwT0tFR21ubVN4elFqN0o0OFBfS0ZXdEtSX0ZKOWIwdFVXR0VhUQ?oc=5",
+   "source": "TechRepublic",
+   "published": "2026-12-15T14:55:48Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -505,9 +582,10 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYV92Q0JqOEZ3ZklGdnJ5bUJnNXQzVlBVMEVUcTdPLVhUZ3dsdXkxdU1TMkxMUEJ6WVNqXzVuRzNMNDJ0RzFNOXNwazlfOWduMEtsR2Z6MDlub3p4MWo0bkRJTWFLVFBMNTRYbHR0a2ctU3Z2U2ZkS2xNY1RjNnlQREw3aWR1Si1vbWFQQlVaOEdCMVRIYzlRVFQ2YmgxdW5SaGM0?oc=5",
    "source": "Nacionale",
    "published": "2026-12-15T14:52:22Z",
-   "image": "",
+   "image": "https://images.macrumors.com/article-new/2026/12/iOS-27.3.1-on-iOS-26-Wallpaper-Feature-1-scaled.jpg",
    "also": [
-    "The Verge"
+    "The Verge",
+    "MacRumors"
    ],
    "sub": ""
   },
@@ -517,16 +595,6 @@
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeWZ4cE05akNxa3hEalB2andZX1R3RDVPSGtJajU2b0h6YURFNldGbDhEM1hjRkYxTzJJbWI1cGhIQW96U0x4bDdETWduR0l6MVdGZEJyN1gzY1BKWXFIUXR2OWhIZlQwLTdEcVJGTE56WkJNalR3UERobFJQVXREb2pIVGczY3pUdHhGcGFWdGZzTDlqRThyMU5Za1c0VUlkSVdZZVp0c1BSLW5XTklzRG9lR3VzZms4ZDk2ZDdCWVVRWmVkZ2ZOVFM4dw?oc=5",
    "source": "Tech Times",
    "published": "2026-12-15T14:29:35Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "1d692b9481e0",
-   "title": "Apple suspends developer accounts for ex-Russia users over EU crypto sanctions",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUFlVOVFudkptTms4VzF3Q1N3a25qRVV2VEJvNHhMdkU0UW56WXMtbVI0ZWlPanRtdUtIQkxOYzQteWlXU1FfRUN5QXM3cDZ3dnF3ZFhPYnFIcUFCZGUyNFQxRnVUWDBYR0JLUnI5UkUwQW1DNjNuSDhHUThnYWhVTHJLOGxxRDctWDZJSERwbDJQdXFJemdKbVNR?oc=5",
-   "source": "Meteora Web",
-   "published": "2026-12-15T14:26:59Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -577,31 +645,41 @@
    "sub": ""
   },
   {
-   "id": "ed6435e38dfd",
-   "title": "Singapore Crypto Exchange - Rapid Calculator For Android - App Store",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRUd3TVl1aFVGWDN0bTVZSmQ1S3VaeGxNZGJETXdETEloYnNzNUotNXF6OVZRemczb0dVcThXT25Odkp0LUZoLWJpdlo1Rk5mc3NvNGpZby1JRlVlbkdCbDBLcG51enM3NGNicXJRSkZFM3h6TVItLXQzRURCMzd6WjZwLThNN3h1ZGEyRFlmSkRuRFUtbXdWa2NsWFBJdHJQeU9zREZuSFNFUjdrRUhEd055Y3hSa3ZrQW9HcE0zRDJsV3hSUFRiQlFJTGNnOE5oakdRN3VYNTdia0NRVnM4djBOYU15ZUVoSkF0d0pXZ2lRd3Q4UEVzeQ?oc=5",
-   "source": "Prefeitura de Lorena",
-   "published": "2026-12-15T07:13:37Z",
+   "id": "efe3a74da0be",
+   "title": "App Store Data (2027)",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jdFRjWkJrRWR1QkZKUTVqR29KN1lpZDN6RXhFM2Z5c2NuMXZsWmFTY09WaU4yTjB2cXhMNExvcDNDcGRaemhsVTVyaXVKckliRTNUY3RHOHJSRTg?oc=5",
+   "source": "Business of Apps",
+   "published": "2026-12-15T08:00:00Z",
    "image": "",
    "also": [],
    "sub": ""
   },
   {
-   "id": "337370bbadb5",
-   "title": "iOS 26.7.4: How to Install It Without Moving to iOS 27",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SUDRpbGlMaEpjcHpkYUN3VVJrQUpFOXpwalIzamN4U2JkMnE4cTVuc04tMUl0a1FSYWlUaEdtTFYxdlN5VlZKVS1SQnk2VVFsZi1SRFFR?oc=5",
-   "source": "Digital Boom",
-   "published": "2026-12-15T05:27:14Z",
+   "id": "da40d0940158",
+   "title": "Top App Store Optimization Companies (2027)",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXa1hzdkZTQXRvLU9YTzBaZkNNWTJhaXI1ME1GNElsbXR2SXJPcHN3UVkzUmpUaEI3TkRlR2IweERieHZsdmloSzVRZlpkZXVoT1NodzVDbHpLUDJrZ2pqQ3JPcW9JQXBFU1ZiWDhzbmNub3FJ?oc=5",
+   "source": "Business of Apps",
+   "published": "2026-12-15T08:00:00Z",
    "image": "",
    "also": [],
    "sub": ""
   },
   {
-   "id": "0413368d0085",
-   "title": "GitHub Copilot Joins Claude and Gemini in Xcode 27.3",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaVWg5d0o0NldYQ1dVTFFYWS0wM0ZoeGxhcV85Y1pNU09za0VQWlFBdmVycGNvREVrYWxLSjNSSEZzS19oYjNsOHI5ZS1CaDZjNWg5bll6T2tVNTkxZlhFZXlsZDVVNjVYQ3puZjVJSF96dS1RemlDX2J3?oc=5",
-   "source": "iThinkDifferent",
-   "published": "2026-12-15T04:50:37Z",
+   "id": "87533b2119ca",
+   "title": "Apple’s next Mac update is in beta – here's what it includes",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc1g4UkhuNG5YNjV3ZmFySDNrUTZaTkdKU2J1Ymx4QXlBamlIWlRsbjVwcHV3Q25NQS00RS1Dakp4cXRnV0hmeXE2SlotUndYUWNLZUplZEhKZ050UFpOUWZjZ0NwbjlHNFpKLUc5OWlaRnZNNXBpNjljR3lUUDBhN3RhaVNCbk1kcjM1cFNzM3M?oc=5",
+   "source": "Macworld",
+   "published": "2026-12-15T08:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b59567bb80a9",
+   "title": "The Best New iOS 27 Features Are Hiding in Apple Wallet",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTnJYbFFUZHp3ZzZWYVFfMEQwUjY3a1BDOWZ5OGhxbGZfU2lrczlRUWhQdG5KUVZPNWtueDNFbHE2dzFQN2xPb1NXLUNoTjBuVXNWWUFMZmw3NTdibzFFQ0JNMG5QZVZnRHozQjBpT0ZBeFZaZWlBbGFBbzVpNmV3V1lwWE4zdktydXhjSg?oc=5",
+   "source": "PCMag",
+   "published": "2026-12-15T08:00:00Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -627,16 +705,6 @@
    "sub": ""
   },
   {
-   "id": "78ca0837028e",
-   "title": "Apple Intelligence Finally Launches in China With iOS 27.3",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pYTdub0kyczMtc2hzTmFydWF0cG1KTW1vRWJ5Mi0yNzNJQ1Z5RFlEcTFSUnRLb3cyY2dnMWtlblZpZlVUZlRKNjdfLWpXWF9xTGNZZ3lzTm5aWExYX1ROa3gxWkdkZUhkbTYxamdWbnBSSFBVaS1sdFZzZ1N4dw?oc=5",
-   "source": "MacRumors",
-   "published": "2026-12-15T00:23:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "efadbbd6b3b5",
    "title": "New in iOS 27.3: Better Health app, smarter Siri AI and more",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UXzRZUzhTcHQ3UUdCdE5IaWh3akVYYXpHSHY4MUZ0ekZma0hlR1k0NC1ObmxnM29ZaW85ZlZnSTFESU5vSXVYbUYyRnM3WW1CMlM3d2t6LXpjMlpOVUE0RFRqdkJxZXZN?oc=5",
@@ -644,70 +712,9 @@
    "published": "2026-12-14T23:59:06Z",
    "image": "",
    "also": [
-    "AppleInsider"
+    "AppleInsider",
+    "MacRumors"
    ],
-   "sub": ""
-  },
-  {
-   "id": "fcc8c61a7672",
-   "title": "iOS 27.3 Update for iPhone & iPad Released with New Features & Bug Fixes",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRGowR2tzRGZBMzlSVXJ5emZxd0N1ZXJodzE1OWlUREZoRWttdjIzTHA4bHlaS09QbHVJb3lTT0taZ3pSZm1QMUMxZm04RzZxNUxCeUZBTi1taVlRLWNfVmNJcG8tSWNtbE9ZUXotcklrSER2TW5QSm1ndEU4S0JpZ1RhQkU4dmNwdzJiZVFVOGNWZTBUVFpHMDVnRzBnbWY2VlVZ?oc=5",
-   "source": "OS X Daily",
-   "published": "2026-12-14T22:02:22Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "d9875487f043",
-   "title": "Get Dictionary Order Meaning Free For Android - App Store",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVF9vUV9leFVpN3owT1cwLTA3U0ZGWm1KcTI2ejBtcXVNdWpqZktXdGpsNm1aNm9EY1dnYjlOYTEyeUVFeWNXQ1diekpYeFZtT3ZEWlJlYmZGb3N5NTZHQWJNaXZSaHpkNThmSG51cTg3REEzTFU1WEtSTUFFNFRaRHZQVGN3SlRncUFGbzAtU29LdWJlUlhMOGJuNGpJdFhzZ1JPb1REcnNVcHQ1MVlDMC14OVljQnFMbk1WYjhB?oc=5",
-   "source": "Prefeitura de Lorena",
-   "published": "2026-12-14T21:45:23Z",
-   "image": "",
-   "also": [
-    "وزارت صحت عامه"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "4b37dff365f5",
-   "title": "Apple’s Russia sanctions sweep hit developers who had already left, Ars Technica reports",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtZWdMeW9XcEtLekRoMnVoS1laSGJTZ3VwVmR4VGRrYV9SU1hsbHpqd1dKVDFfS0FXZDQ4UHJra0RwRC1LMXJ3Tlg1WTRQdnhyM1FyWl9fTkJLZDVYQWJOTE9ocTlFWmlOYXV3dXFvb3NDYnhhTHVIVW14cw?oc=5",
-   "source": "Crypto Briefing",
-   "published": "2026-12-14T21:28:43Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "c93bc7d75f0e",
-   "title": "Hands on with everything new in iOS 27.3",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUjgwYUtxNVFXUG9jQXJyZi1SQ1BaUXFINkEtaFI3YkN2UXJqcTlXRklKR0pTM1Rwck9qcnlrN3pvdUgwNkFFNlN1WkNVcG9zcmdCMWRTVkp2ZThrQm9VZ2wwbVhsYTd4VmwtOEJMQnJabDY3TVdsSTA0NzMxRXRMRG1iVmUwYzN3YVFyUVdtRW9Gc25GVTlRVTR4b0NYRkpwWDVoWng4MA?oc=5",
-   "source": "AppleInsider",
-   "published": "2026-12-14T21:26:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "eb26bf6712a7",
-   "title": "New York Yankees Baseball Score - Quick App Launcher For Android - App Store",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNzBDclB4SUkyc0d0cWI3UGNHTjVSOUJsQ3dBUWxiVWlPRG1sc1ByTC1xMEdVY0tpb0lhczFRM3BkaW9IamVPOWV5eDV2QkRHd08wbkpmdUl2RXl1MjNaWE41bW01NjFIQzFUZ1VWRmthMHRESWhOVHdHQ0RtWWRNcVpBTkdWZEVGS3dZQ0M3QnBKSWVGRXR6cDAwcTRMZUt2LWhfNGVWUQ?oc=5",
-   "source": "Prefeitura de Lorena",
-   "published": "2026-12-14T21:22:46Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "0ae45639dd15",
-   "title": "iOS 27 and Landscape Mode: Strong Software Clues from Apple Pave the Way for a Foldable iPhone",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZWo2bXI1Qm9HUzZmOTVSRnBzVjFPRTd0UVAwM1hqdEdUY1JLRzNCTm1OUEM5d2kyUUNsdVBGSm52V20wZUJiWDJ0Slgwb010VTI5WUJiVk5YWENFdF9ScmQ2bUNzYlZGMEdwOGlaMkxIakJSS1dZWDJsY2tLc09LWU83NVEzcWRzQVFzZ09HbzVqMVhYQ1hOR21NbDI0UjBBTTY3YlFJMFJaeERrZGhOOERWaG56VnYwVGUzMFpKNXpSNFBaazFKWXB2OUhlRXA1Sjkyb3JBYlV2S1dI?oc=5",
-   "source": "آي-فون إسلام",
-   "published": "2026-12-14T19:14:44Z",
-   "image": "",
-   "also": [],
    "sub": ""
   }
  ],

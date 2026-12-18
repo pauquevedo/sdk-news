@@ -1,15 +1,15 @@
 {
- "edition": "2026-12-17",
- "generated": "2026-12-17T05:28:22Z",
+ "edition": "2026-12-18",
+ "generated": "2026-12-18T05:27:09Z",
  "sources": 354,
  "blocks": {
   "competition": {
    "highlights": 5,
-   "feed": 31
+   "feed": 30
   },
   "mediation": {
-   "highlights": 4,
-   "feed": 0
+   "highlights": 5,
+   "feed": 1
   },
   "pub-us": {
    "highlights": 5,
@@ -21,11 +21,11 @@
   },
   "pub-apac": {
    "highlights": 5,
-   "feed": 42
+   "feed": 51
   },
   "pub-china": {
    "highlights": 5,
-   "feed": 60
+   "feed": 52
   },
   "android": {
    "highlights": 5,

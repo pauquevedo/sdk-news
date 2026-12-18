@@ -1,6 +1,16 @@
 {
- "generated": "2026-12-17T05:21:56Z",
+ "generated": "2026-12-18T05:21:56Z",
  "news": [
+  {
+   "name": "Google Mobile Ads",
+   "platform": "React Native",
+   "version": "17.6.1",
+   "date": "2026-12-17",
+   "source": "npm",
+   "link": "https://www.npmjs.com/package/react-native-google-mobile-ads",
+   "seen": "2026-12-17",
+   "when": "2026-12-17"
+  },
   {
    "name": "Adjust",
    "platform": "Android",
@@ -46,16 +56,6 @@
    "when": "2026-12-14"
   },
   {
-   "name": "Google Mobile Ads",
-   "platform": "React Native",
-   "version": "17.6.0",
-   "date": "2026-12-12",
-   "source": "npm",
-   "link": "https://www.npmjs.com/package/react-native-google-mobile-ads",
-   "seen": "2026-12-12",
-   "when": "2026-12-12"
-  },
-  {
    "name": "Pangle",
    "platform": "Android",
    "version": "8.5.0.3",
@@ -65,17 +65,6 @@
    "link": "https://artifact.bytedance.com/repository/pangle/com/pangle/global/pag-sdk/",
    "seen": "2026-12-11",
    "when": "2026-12-11"
-  },
-  {
-   "name": "TopOn",
-   "platform": "Android",
-   "version": "6.6.72.1",
-   "date": "2026-12-10",
-   "source": "Maven",
-   "mediation": true,
-   "link": "https://jfrog.anythinktech.com/artifactory/overseas_sdk/com/anythink/sdk/core-tpn/",
-   "seen": "2026-12-10",
-   "when": "2026-12-10"
   }
  ],
  "rows": [
@@ -528,12 +517,12 @@
   {
    "name": "Google Mobile Ads",
    "platform": "React Native",
-   "version": "17.6.0",
-   "date": "2026-12-12",
+   "version": "17.6.1",
+   "date": "2026-12-17",
    "source": "npm",
    "link": "https://www.npmjs.com/package/react-native-google-mobile-ads",
-   "seen": "2026-12-12",
-   "when": "2026-12-12"
+   "seen": "2026-12-17",
+   "when": "2026-12-17"
   },
   {
    "name": "Unity LevelPlay",
