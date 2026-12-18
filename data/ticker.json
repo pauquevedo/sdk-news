@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-18T05:22:29Z",
+ "generated": "2026-12-18T08:03:25Z",
  "memory": [
   {
    "label": "RAM · DDR5 16Gb chip",
-   "price": 51.667,
+   "price": 51.333,
    "unit": "USD",
-   "chg": -0.64,
+   "chg": -1.28,
    "period": "1D",
-   "asof": "Dec.18 2026    11:00 (GMT+8)",
+   "asof": "Dec.18 2026    14:40 (GMT+8)",
    "src": "DRAMeXchange spot"
   },
   {
@@ -16,7 +16,7 @@
    "unit": "USD",
    "chg": -0.74,
    "period": "1D",
-   "asof": "Dec.18 2026    11:00 (GMT+8)",
+   "asof": "Dec.18 2026    14:40 (GMT+8)",
    "src": "DRAMeXchange spot"
   },
   {
@@ -25,7 +25,7 @@
    "unit": "USD",
    "chg": -0.3,
    "period": "1D",
-   "asof": "Dec.18 2026    11:00 (GMT+8)",
+   "asof": "Dec.18 2026    14:40 (GMT+8)",
    "src": "DRAMeXchange spot"
   },
   {

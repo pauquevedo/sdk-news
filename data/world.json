@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T05:22:31Z",
+ "generated": "2026-12-18T08:03:29Z",
  "cities": [
   {
    "id": "madrid",
@@ -10,11 +10,11 @@
    "lon": -3.7038,
    "tz": "Europe/Madrid",
    "weather": {
-    "temp": 6,
-    "feels": 3,
+    "temp": 8,
+    "feels": 4,
     "code": 61,
-    "wind": 14,
-    "is_day": 0,
+    "wind": 15,
+    "is_day": 1,
     "days": [
      {
       "date": "2026-12-18",
@@ -49,11 +49,11 @@
    "lon": 2.1686,
    "tz": "Europe/Madrid",
    "weather": {
-    "temp": 10,
+    "temp": 11,
     "feels": 8,
-    "code": 0,
-    "wind": 11,
-    "is_day": 0,
+    "code": 3,
+    "wind": 8,
+    "is_day": 1,
     "days": [
      {
       "date": "2026-12-18",
@@ -88,11 +88,11 @@
    "lon": 13.405,
    "tz": "Europe/Berlin",
    "weather": {
-    "temp": 6,
-    "feels": 3,
+    "temp": 4,
+    "feels": 1,
     "code": 3,
-    "wind": 10,
-    "is_day": 0,
+    "wind": 11,
+    "is_day": 1,
     "days": [
      {
       "date": "2026-12-18",
@@ -105,7 +105,7 @@
       "date": "2026-12-19",
       "code": 61,
       "max": 7,
-      "min": 3,
+      "min": 4,
       "rain": 28
      },
      {
@@ -127,10 +127,10 @@
    "lon": 116.4074,
    "tz": "Asia/Shanghai",
    "weather": {
-    "temp": 0,
+    "temp": -1,
     "feels": -5,
     "code": 2,
-    "wind": 8,
+    "wind": 5,
     "is_day": 1,
     "days": [
      {
@@ -142,14 +142,14 @@
      },
      {
       "date": "2026-12-19",
-      "code": 2,
-      "max": -1,
-      "min": -8,
+      "code": 3,
+      "max": 0,
+      "min": -7,
       "rain": 0
      },
      {
       "date": "2026-12-20",
-      "code": 0,
+      "code": 1,
       "max": 0,
       "min": -10,
       "rain": 0

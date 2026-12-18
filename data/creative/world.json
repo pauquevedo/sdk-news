@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T07:48:11Z",
+ "generated": "2026-12-18T08:09:30Z",
  "cities": [
   {
    "id": "sanfrancisco",
@@ -10,19 +10,12 @@
    "lon": -122.4194,
    "tz": "America/Los_Angeles",
    "weather": {
-    "temp": 9,
+    "temp": 8,
     "feels": 7,
     "code": 0,
-    "wind": 3,
+    "wind": 2,
     "is_day": 0,
     "days": [
-     {
-      "date": "2026-12-17",
-      "code": 45,
-      "max": 15,
-      "min": 7,
-      "rain": 0
-     },
      {
       "date": "2026-12-18",
       "code": 3,
@@ -33,9 +26,16 @@
      {
       "date": "2026-12-19",
       "code": 3,
-      "max": 17,
+      "max": 18,
       "min": 9,
       "rain": 1
+     },
+     {
+      "date": "2026-12-20",
+      "code": 81,
+      "max": 16,
+      "min": 10,
+      "rain": 85
      }
     ]
    }
@@ -49,7 +49,7 @@
    "lon": 2.1686,
    "tz": "Europe/Madrid",
    "weather": {
-    "temp": 10,
+    "temp": 11,
     "feels": 8,
     "code": 3,
     "wind": 8,
@@ -207,7 +207,7 @@
    "weather": {
     "temp": 32,
     "feels": 34,
-    "code": 1,
+    "code": 0,
     "wind": 14,
     "is_day": 1,
     "days": [

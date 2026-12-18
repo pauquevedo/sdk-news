@@ -1,7 +1,7 @@
 {
  "id": "ios",
  "title": "iOS",
- "generated": "2026-12-18T05:21:06Z",
+ "generated": "2026-12-18T07:57:01Z",
  "highlights": [
   {
    "id": "d36f5e66598c",
@@ -107,18 +107,18 @@
    "sub": ""
   },
   {
-   "id": "a6483a88a41c",
+   "id": "30c51dfc2d0c",
    "title": "iOS 27.3 gives iCloud+ subscribers two new benefits",
-   "url": "https://9to5mac.com/2026/12/17/ios-27-3-gives-icloud-subscribers-two-new-benefits/",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkpwQ19CVlVVQlpHTXFBYzNoekQtNjNfbGNXbXpFclNkZHlxUjYtY0N6NlRnT2ZmWVBmNGMzYVZfNTZrdkhWaVBPNE1kUmtpVVpCZ3ZuclRnSXQtQVNzbm80V1BwVEU4OHVVanRxQm8yT0JjWmNrSWhMbFJienN6RG8wdkZHYUwyOWc?oc=5",
    "source": "9to5Mac",
-   "published": "2026-12-17T19:38:52Z",
+   "published": "2026-12-17T19:38:00Z",
    "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/icloud-ios-27-blue.jpg?quality=82&strip=all&w=1600",
    "also": [],
    "sub": ""
   },
   {
    "id": "a6fd28cc5ad8",
-   "title": "iOS 27.4: New features and expected release date",
+   "title": "iOS 27.4: New features, release date, more",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14YmF0dW5sSWlldU1uM1VOWDBrei1fbWsyTDg1WTBkQ1NmMzlIRFFnTXJMc1V2dVJCUEVYU3loZkJPNmNqWVJ0S2h4MXZqZHdnT0Z2VzlwRk9Qd25RTGd5YWdWQlZ5MnZkWGJOOTB3VUFYYnh1NXJtTg?oc=5",
    "source": "9to5Mac",
    "published": "2026-12-17T19:11:00Z",
@@ -167,6 +167,7 @@
    "published": "2026-12-17T18:24:02Z",
    "image": "https://images.macrumors.com/article-new/2021/05/app-store-blue-banner-epic-1.jpg",
    "also": [
+    "SecNews.gr",
     "MacRumors"
    ],
    "sub": ""
@@ -203,8 +204,7 @@
    "published": "2026-12-17T12:00:00Z",
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [
-    "The Times of India",
-    "آي-فون إسلام"
+    "The Times of India"
    ],
    "sub": ""
   },
@@ -338,6 +338,16 @@
    "sub": ""
   },
   {
+   "id": "4ce6c09e7b63",
+   "title": "Apple's iOS 27.3 fixes dangerous keyboard flaw that can intercept and record your passwords",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMUhJbGEwSVRVUk9LS2dKRmp6WUdNSWhkSmdLbG8yOTNPWmxyQTVIODBTX2VwRGQzUWpEeDVDVmxYWTdBNFZiLWxVVGEzYkw0anRBa2trdnZOZndhM0xDb1BGUExCcWk2MjZ1TklvekRQWFhSS3dPTDVDbjYxZFp3eE5UOF93M3JwOFJsbUxoYUdGUFk2NzlTS09R?oc=5",
+   "source": "PhoneArena",
+   "published": "2026-12-16T18:02:05Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "1e9bedddd51c",
    "title": "Apple Starts Siri AI Rollout in Its Apps Alongside Third-Party Developer Preview",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUUxnZHcyTmRfSDlaRk9YdUFEdVdBTTdNZzU3ZTNGLTc3aWZMS1kyZDd4clVpSlotamJQdDlDSTlEaGNVQWhMYTBVa2xGRTdCSnBDNVJpTkVpcXpSdmQtODRwdjgzQ2xIc2toSGZsWkNnUUlNQWkxZURyTFBDMC1iNUFyVmtab1B5X3ZOT3hrZW9fNkwzSF9IR0lRU3c2bEpaY3NQSXdhVDVPZ2dGVlpveEZUeXJpZEJOUVE?oc=5",
@@ -398,8 +408,8 @@
    "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-b1.jpg?quality=82&strip=all&w=1600",
    "also": [
     "9to5Mac",
-    "Yahoo Tech",
-    "The Mac Observer"
+    "Forbes",
+    "SlashGear"
    ],
    "sub": ""
   },
@@ -702,19 +712,6 @@
    "published": "2026-12-15T01:18:00Z",
    "image": "",
    "also": [],
-   "sub": ""
-  },
-  {
-   "id": "efadbbd6b3b5",
-   "title": "New in iOS 27.3: Better Health app, smarter Siri AI and more",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UXzRZUzhTcHQ3UUdCdE5IaWh3akVYYXpHSHY4MUZ0ekZma0hlR1k0NC1ObmxnM29ZaW85ZlZnSTFESU5vSXVYbUYyRnM3WW1CMlM3d2t6LXpjMlpOVUE0RFRqdkJxZXZN?oc=5",
-   "source": "Cult of Mac",
-   "published": "2026-12-14T23:59:06Z",
-   "image": "",
-   "also": [
-    "AppleInsider",
-    "MacRumors"
-   ],
    "sub": ""
   }
  ],

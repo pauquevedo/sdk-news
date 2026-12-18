@@ -1,7 +1,7 @@
 {
  "id": "inspiration",
  "title": "Inspiration",
- "generated": "2026-12-18T07:45:17Z",
+ "generated": "2026-12-18T08:08:02Z",
  "highlights": [
   {
    "id": "364a7022e65a",
@@ -55,6 +55,16 @@
   }
  ],
  "feed": [
+  {
+   "id": "dcf16203f556",
+   "title": "Inside the artist's sketchbook: Matteo Piana reveals his black-and-white drawings",
+   "url": "https://www.creativebloq.com/features/inside-the-artists-sketchbook-matteo-piana-reveals-his-black-and-white-drawings",
+   "source": "Creative Bloq",
+   "published": "2026-12-18T08:00:00Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/TXsRntz3LB2C5FJYcRkQDF-1920-80.jpg",
+   "also": [],
+   "sub": "Design"
+  },
   {
    "id": "dc097c1c3a7c",
    "title": "AI時代、プロはどう作る？アドビと広がる表現の最前線 | AI時代、プロはどう作る？アドビと広がる表現の最前線：第2回soda design・柴田ユウスケ",
@@ -152,16 +162,6 @@
    "source": "Abduzeedo",
    "published": "2026-12-17T16:05:04Z",
    "image": "https://cms.abduzeedo.com/sites/default/files/originals/sesame-hero-1600.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "f7bf0db46333",
-   "title": "Who is the Future Adobe User?",
-   "url": "https://www.printmag.com/featured-design-inspiration/who-is-the-future-adobe-user/",
-   "source": "PRINT",
-   "published": "2026-12-17T16:00:00Z",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Resh-Sidhu_Headshot.png?resize=682%2C1024&quality=80&ssl=1",
    "also": [],
    "sub": "Design"
   },
@@ -294,16 +294,6 @@
    "image": "https://soranews24.com/wp-content/uploads/sites/3/2026/12/0_be1319.jpg",
    "also": [],
    "sub": "Japan"
-  },
-  {
-   "id": "09f6aec7caf8",
-   "title": "The Daily Heller: The Milton Glaser Show …",
-   "url": "https://www.printmag.com/daily-heller/the-daily-heller-the-milton-glaser-show/",
-   "source": "PRINT",
-   "published": "2026-12-17T12:00:00Z",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/012.jpg?resize=1000%2C666&quality=89&ssl=1",
-   "also": [],
-   "sub": "Design"
   },
   {
    "id": "8d62eb6b80fd",
@@ -576,16 +566,6 @@
    "sub": "Japan"
   },
   {
-   "id": "8d576c0f9579",
-   "title": "The Daily Heller: Comics With and Without Malice Toward All",
-   "url": "https://www.printmag.com/daily-heller/the-daily-heller-7/",
-   "source": "PRINT",
-   "published": "2026-12-16T12:00:00Z",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-15-at-6.14.15-PM.png?resize=488%2C595&quality=80&ssl=1",
-   "also": [],
-   "sub": "Design"
-  },
-  {
    "id": "d349ebb7af9f",
    "title": "Bill Sienkiewicz's Hawaiian Islands Comic Art Festival is a tribute to lettering and geography",
    "url": "https://www.creativebloq.com/news/bill-sienkiewiczs-hawaiian-islands-comic-art-festival-is-a-tribute-to-lettering-and-geography",
@@ -612,16 +592,6 @@
    "source": "Creative Boom",
    "published": "2026-12-16T08:00:00Z",
    "image": "https://media.creativeboom.com/224c1369-b05f-47d7-818d-16d7e90df9b8/conversions/3c0929d05ad1511cf024e65a0129fe08cd4f2bf3-medium.webp",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "f2cae3d17e48",
-   "title": "Learn to control your animation rig",
-   "url": "https://www.creativebloq.com/how-to/learn-to-control-your-animation-rig",
-   "source": "Creative Bloq",
-   "published": "2026-12-16T08:00:00Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/dgGsxivRLHjXGKvYxUyiBh-1920-80.jpg",
    "also": [],
    "sub": "Design"
   },
@@ -654,8 +624,40 @@
    "image": "",
    "also": [],
    "sub": "Campaigns"
+  },
+  {
+   "id": "bbcae01377eb",
+   "title": "Savor Kieran Culkin’s Unhinged Holiday Binge for Netflix",
+   "url": "https://musebyclios.com/advertising/watch-kieran-culkins-unhinged-holiday-binge-for-netflix/?utm_source=rss&utm_medium=rss&utm_campaign=watch-kieran-culkins-unhinged-holiday-binge-for-netflix",
+   "source": "Muse by Clios",
+   "published": "2026-12-15T15:00:00Z",
+   "image": "https://cdn.musebyclios.com/wp-content/uploads/2026/12/14113839/KC1.jpeg",
+   "also": [],
+   "sub": "Campaigns"
+  },
+  {
+   "id": "74a5cc7d16fd",
+   "title": "McDonald’s Repurposes McMuffin Packaging Into Gift Wrap For The Holidays",
+   "url": "https://community.designtaxi.com/topic/53052-mcdonalds-repurposes-mcmuffin-packaging-into-gift-wrap-for-the-holidays/",
+   "source": "DesignTAXI",
+   "published": "2026-12-15T09:37:35Z",
+   "image": "https://designtaxi.com/userfiles/forum-topic-news/thumbnail/7311/7311-w450.jpg",
+   "also": [],
+   "sub": "Design"
+  },
+  {
+   "id": "24577f8eb297",
+   "title": "Forget Symmetrical Rooms, the 'Tokonoma' Is the Japanese Design Feature That Will Solve Your Awkward TV Problem",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UbG41Xy15WU1tZ2NUbjlSaGdxUDNMdDAxTm5Gd2Q0b2hqWlV5SUk3M2hOLVA1VDdFWTJySTBSaDFlRlA3YVduQ3plTzRvRkxNeTJfYnpnZGFRTmRkbXMw?oc=5",
+   "source": "Livingetc",
+   "published": "2026-12-15T06:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": "Japan"
   }
  ],
  "sources": 22,
- "sources_failed": []
+ "sources_failed": [
+  "PRINT"
+ ]
 }

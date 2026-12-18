@@ -1,7 +1,7 @@
 {
  "id": "playables",
  "title": "Playables",
- "generated": "2026-12-18T07:45:17Z",
+ "generated": "2026-12-18T08:08:02Z",
  "highlights": [
   {
    "id": "01fa230e9203",
@@ -26,20 +26,6 @@
    "sub": ""
   },
   {
-   "id": "a7e6cdb0ea3d",
-   "title": "Admiral Media launches Playable Studio",
-   "url": "https://www.greenbaypressgazette.com/press-release/story/216882/admiral-media-launches-playable-studio/",
-   "source": "Green Bay Press-Gazette",
-   "published": "2026-12-10T23:48:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.R8Wze_5gDkh0DbHeCe379g&w=640&h=360&c=14",
-   "also": [
-    "The Detroit News",
-    "Detroit Free Press",
-    "Cincinnati Enquirer"
-   ],
-   "sub": ""
-  },
-  {
    "id": "b5fbef597e37",
    "title": "Do playable ads perform better than video ads for app installs?",
    "url": "https://craftsmanplus.com/playable-ads-vs-video-ads-app-installs/",
@@ -55,12 +41,10 @@
    "url": "https://android.gadgethacks.com/news/6-new-youtube-playables-games-add-khan-academy-ted-ed/",
    "source": "hacks",
    "published": "2026-12-17T02:02:00Z",
-   "image": "https://assets.content.technologyadvice.com/szabo_viktor_4_Qm_Sd_CP_4bh_M_unsplash_b02223a1ab.webp",
+   "image": "",
    "also": [],
    "sub": ""
-  }
- ],
- "feed": [
+  },
   {
    "id": "23ddb12d5101",
    "title": "Game Freak may consider overseas expansion for Ame Nochi Hare Onna if the Japanese version sails smoothly. “We want to make it playable for overseas fans too”",
@@ -70,7 +54,9 @@
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": ""
-  },
+  }
+ ],
+ "feed": [
   {
    "id": "a4419f2e07a6",
    "title": "Free 3D browser games to try between matches",
@@ -128,16 +114,6 @@
    "source": "Craftsman+",
    "published": "2026-12-11T09:08:00Z",
    "image": "https://craftsmanplus.com/wp-content/uploads/2026/12/playable-ad-variants-from-live-data-1586x992-1-1024x640.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "d4fcd6a8af13",
-   "title": "Reddit launches new interactive ads",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yY3VXcmFEaS1RMnZ1RVprRUNiTDA0azhndC1OVDcyR1R1V2YtbUtPNzNkZ3NzbUhXUmZnbzB3N09JSUkwQlRJbjN0VEJMbWgwQW4zTWhXX3d0YXJxY2loLUpiMmhMTDFNR2YzYUF3cGRySUNS?oc=5",
-   "source": "https://www.thekeyword.co/",
-   "published": "2026-12-11T08:00:00Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": ""
   },
@@ -217,17 +193,7 @@
    "url": "https://defold.com/2026/11/12/Creator-Spotlight-Snowfall-Games-Portentum/",
    "source": "Defold",
    "published": "2026-11-12T00:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "2663f2b48be5",
-   "title": "💯​🎉​ How to create MEME creatives with AI?",
-   "url": "https://lancaric.substack.com/p/how-do-create-meme-creatives-with",
-   "source": "Lancaric",
-   "published": "2026-11-11T06:20:02Z",
-   "image": "https://substackcdn.com/image/fetch/$s_!WEqh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F66a081d7-0abb-47f7-95f7-d8ac8cf1d91f_2560x1920.png",
+   "image": "https://defold.com/images/social/facebook-share.jpg",
    "also": [],
    "sub": ""
   },
@@ -248,16 +214,6 @@
    "source": "Defold",
    "published": "2026-11-10T00:00:00Z",
    "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "7d9a42a82250",
-   "title": "Bulldozer Master case study: 2500+ creatives a month, and a Bumblebee from Wish.",
-   "url": "https://lancaric.substack.com/p/bulldozer-master-case-study-2500",
-   "source": "Lancaric",
-   "published": "2026-11-04T01:45:56Z",
-   "image": "https://substackcdn.com/image/youtube/w_728,c_limit/MT5lN3lqjbA",
    "also": [],
    "sub": ""
   },
@@ -315,6 +271,7 @@
  "sources": 58,
  "sources_failed": [
   "Gamigion",
+  "Lancaric",
   "Luna"
  ]
 }

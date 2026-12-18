@@ -1,7 +1,7 @@
 {
  "id": "genai",
  "title": "Gen AI",
- "generated": "2026-12-18T07:45:17Z",
+ "generated": "2026-12-18T08:08:02Z",
  "highlights": [
   {
    "id": "5a742cc30813",
@@ -11,9 +11,9 @@
    "published": "2026-12-17T19:22:34Z",
    "image": "",
    "also": [
+    "LiveChennai",
     "Inshorts",
-    "Jagran Josh",
-    "The Times of India"
+    "Jagran Josh"
    ],
    "sub": "Models"
   },
@@ -65,14 +65,24 @@
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQkhERVgxM0tJUmFyLVNRTmlQQ19kQnBlT0kwTVB4TUhNS19oY1ZpcW5nWlZna0JRN0R0NG1faUszTEdQZElJay1mdG9fYy1rZzltT2ZmdE1aTHFnRTJ5Mm5pOTV6aWVrVEFMUnlxLXoxMHd4WXh5QkdKV1g2X2hpeWZhdERBTlY2Z2p5MzJaZDNndw?oc=5",
    "source": "Pandaily",
    "published": "2026-12-18T06:50:09Z",
-   "image": "",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [
-    "China Daily Global Edition"
+    "China Daily"
    ],
    "sub": "Models"
   }
  ],
  "feed": [
+  {
+   "id": "8555768d3c68",
+   "title": "Quoting Hang Xu",
+   "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+   "source": "Simon Willison",
+   "published": "2026-12-18T08:03:51Z",
+   "image": "https://static.simonwillison.net/static/2026-12-17/IMG_0670.webp",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "dc5216fa1072",
    "title": "Epic COO Outlines How AI Could Make a GTA-Style Game in Months",
@@ -94,6 +104,16 @@
    "sub": "Copyright & rules"
   },
   {
+   "id": "e73420fba4ba",
+   "title": "llm-openai-via-codex 0.1a1",
+   "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+   "source": "Simon Willison",
+   "published": "2026-12-18T07:10:13Z",
+   "image": "",
+   "also": [],
+   "sub": "Models"
+  },
+  {
    "id": "b7aee7a60aa7",
    "title": "Ex-Uber and Elevenlabs duo build disrupor London AI film studio",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbUtRQWdOQmtNWWxyNkZzRzV1UWNhU0tqa0YwQk5WYnlSZzZFazFYZGFpdFdoWjF6TGU0NGtubWh5N3ZFWXJrcUNsT1FoRDVHdXJoajI5X1FJODUwVkY4T0FMOE44c3pTdXlxV2xjUDhHSEFnM3pBR09jWjB5aHZjRFVLNjdXVnByeWppSkozMVY?oc=5",
@@ -102,6 +122,18 @@
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": "Audio & voice"
+  },
+  {
+   "id": "040944b1e5d2",
+   "title": "​Newsweek Sues OpenAI Over Alleged Copyright Infringement in AI Training",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTXdhaHhYOS1nZkZHRk1TY3d4eU5oRVotMVBHQ0tScnVFNW5jTnRNZkpBaXBBNVh2TVhsZ0JGN2JhMzY5U1dIZHhoejdfamRubjlNWTNhUnQ5Z0JPSlp6NDlxeDlzS0lsemVHYlZ3eEc4blVyR3FiMlV2ZUxOWnNXXy1ub0hwamJWU2QyUGszaGtmT3RQ?oc=5",
+   "source": "The 420.in",
+   "published": "2026-12-18T05:53:37Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [
+    "Al Jazeera"
+   ],
+   "sub": "Copyright & rules"
   },
   {
    "id": "c33b06a634c9",
@@ -115,6 +147,16 @@
     "The 420.in"
    ],
    "sub": "Copyright & rules"
+  },
+  {
+   "id": "e607800e5880",
+   "title": "OpenAI's First Hardware Device Tipped to Launch in H1 2027; Screenless Design, ChatGPT Integration Expect...",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQWJrZXBIMnFIVEJ2VU9EUTdxYTJWREVkQjdCM254Q0poc29FV2NrYVE3N2c0OGpQUGJaWjN1cGV6RnAtNUdHNVI1dnRjcU5EYjV4eXJDMmV4WFc0ek9keXF2ZjBYQkFldWxKMjQtTzgxREJWeTBEXzVHN29kZnA0d1lPeUZETkdpM3JycjBkNHRyQVAzNG1yT2VkUGJPWGFZVUJZUWZsc2FkbmN4S1Z1R2M1ONIBuAFBVV95cUxQeFpGUGZfMjdWLU5ncm93RnBUczZwRDFBMDlWRDI4MFNsUVNmRDVnMmdwdVB5XzZFbVdlbWdHR2dyVjM1bTRNOVpSQnFqd2hmTTVWOTNUbWJSa3M1QnJ3S0M4Sm9IOWo0TnB6VlZMUXE3WURUVF8wWHAtUW5hM2d0RWhiUEhOVXVfbDA4XzJTX0dsakctb25peEdoNWN2Z3lTZTIxOTR1MzlyR1ZhX2dBWjdORU03Ymgz?oc=5",
+   "source": "Gadgets 360",
+   "published": "2026-12-18T05:36:03Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": "Apps & tools"
   },
   {
    "id": "5600fbf1113f",
@@ -142,7 +184,7 @@
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVUmNJNTJaallxMEt3eGhhNlFVTmptRTMwM2hwUDZkaGtuWm44RnFremVPZ3NadVo4dlJidXVDcjk1eHcwelZ2OXlRNlNkM0JtRjJETGVVS0JCOFlycS1wQkdkRl91LTFOdUV0ZUVVdV90MlpreW5EUA?oc=5",
    "source": "OrcaRouter",
    "published": "2026-12-18T04:52:04Z",
-   "image": "",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": "Audio & voice"
   },
@@ -194,7 +236,7 @@
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcWp1dGpJLTJfNi1sa19ZZzVYazBJZG5pUVJ4VW9SOGdMOWhDa09RRzAyUTBOMlFYQ2pvWjV5cG90dUlPT21MSEVzTXlrT2paMVN4QnNJeXdUbHpJUnhwdFVjbVBIbGRSZ2VnYkxkU2sycEZTSFZNSVBsTy10SlF5bDNZRjFpQ2dlNE84TjNzRXZwekZTRVZpVmZoZ0ZZOWRWNy1HenlVZjJ2MVI0a3F0UEdNTXNuR2l0YVNqWFFCcGVLT0d4SkxmMWlhc9IB0AFBVV95cUxNcVRqajdiVlNRZDIxRGZmeHFHZnk4b3RpQ090VWhhQVlRNFhtZUxhY2R3YjNwdmhka0hKMW1senFfZE1hb0M3T2RQVjVRZnlMbTQwekdGU1JvMHlZN3JSVGNmOUNGOXRCcVdSdm5qdjZUZThfR0FrVUtjZVpsMzE2V2UzdlJueU9lWi1hdlNHSVB5NWp6SzVxWEkzaDZQZHJnbFVicDVtNXIzamtSc3VmYnJPNEFDNnJfNGxVY245ODhYZW1yQVlvRWpDVTdlMGhC?oc=5",
    "source": "Business Standard",
    "published": "2026-12-18T03:05:08Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "also": [],
    "sub": "Copyright & rules"
   },
@@ -223,8 +265,8 @@
    "title": "Huawei Introduces AI Infra 1+3+5, an Open Architecture with Built-In Security for Agentic AI",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWVBIZ2doUkdwOWxDZGNmYzhXUG5FdzJxcVJvaUFVMHBfajlESm14U2pkaVhZTjlEbWZjQTFDZ0Z3ajZJTzFBcjdOR0VSb0ppT3dEUHh4RS1iRGdiY1k3X0w1aTdWTV95UkY1aTNyenFLZGNVeW1GRW9pT0JUWkcwa1hSdXcwZkVtVW1NS1pxT0Z5ZnZQeFpvcWp1aURmYTgxMjJuMm05T3Nzd1l6enJ6ZlVfbTdBcUpaeldJamxSZjF0NG8wUjB6UWFDVkY?oc=5",
    "source": "HPCwire",
-   "published": "2026-12-18T01:52:30Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "published": "2026-12-18T01:59:31Z",
+   "image": "",
    "also": [],
    "sub": "Models"
   },
@@ -315,6 +357,19 @@
    "sub": "Models"
   },
   {
+   "id": "0e5cec5d5568",
+   "title": "Suno Introduces Spin, a Feature for Remixing AI Music Without Text Prompts",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLUx2MVd4S1RfbDhjZmlUd0xxalBvREw1QlRmeWwwbXlrdHI0bFhLaWJVdG1zS1FVZDZfN1R3czJqdm91dmV4NjhOaUpDcXN2Y3k2MHBJU19wY0EteWlpb0FPU3BRNEUzMGQySjlvUm9JNXBDaDAtbUFUQ29qaHhDeVBOWnNMdW43RXZ1alRISmxnVUlJVUd1TUZnbEZVeVVhR0NBaXhoOExudHpW0gGyAUFVX3lxTFBGUEFjWXd0WUJnYk5WOUxQU1IyVjRocFljUkNCZ0IyVGFDR0dtcnlsQVdJc05KeWtrUmVJMDE2YzQtWWFUM0FuYkVJcjBBbTJSaXF6WUJ1d1UtQ3ZleDU3cm5HYkxfZEl3Ujl3WWZQSFhOZGdjMFp1S2tLUWwyczRoS2lPV2NuZzdlMzJybGwzY1NzOHVnTlB5RzdPbF9ZQ2J6Mkw3ZVlwX1AxeDk4bnJsUHc?oc=5",
+   "source": "Mezha",
+   "published": "2026-12-17T23:08:00Z",
+   "image": "",
+   "also": [
+    "Superpower Daily",
+    "TechCrunch"
+   ],
+   "sub": "Audio & voice"
+  },
+  {
    "id": "f6064122bea7",
    "title": "Fraud and Deepfakes, Not Copyright Suits, Drive Most A.I. Losses Reaching Businesses",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaTRfaHlJcElhaU5ISmxBNVdYbEdiVzctendnWXJxXzhtOUhRaHZQcGFBMHAxVHRMT2tPSElsM2hGZmp3QjBrYUcwNDZUcW9YbE1sNHExMGFFTmxEakQ1NXZ1QWJlb29xLWs5X09aVFBUQ2lya1gtYWR4VHB6RWxVanJjckZJT0hla1E2X0thaVlSWVJ1dWVRbU9TTDF2cFFJU2NaUU5VZGc3VEM5S1pEWg?oc=5",
@@ -323,16 +378,6 @@
    "image": "",
    "also": [],
    "sub": "Copyright & rules"
-  },
-  {
-   "id": "af79ed6f25b0",
-   "title": "How Canva Helps Businesses Grow: 10 Practical Ways to Improve Marketing, Branding and Productivity",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VV2d0M0NTaHBJYUJTSWhmVklCdTNody00ZXNQNjBjRm9ocGVjQ1hpWl9WUEpJemlsUTJMT1E5MTF1bFZqX1BaX0E2SlE1eFM3d0NXd1hITW9yS0dvZEtWM0UwT2JEaTdWajRmY2RXZUc3QQ?oc=5",
-   "source": "LiveChennai",
-   "published": "2026-12-17T22:45:58Z",
-   "image": "",
-   "also": [],
-   "sub": "Apps & tools"
   },
   {
    "id": "90c967582111",
@@ -373,16 +418,6 @@
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0,0,100,100",
    "also": [],
    "sub": ""
-  },
-  {
-   "id": "d64d3f6ccd21",
-   "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOck9yVUFDOWVhekJ5enlqZlhXTmRHS3hta2NGMWdMWVU2QTR4Zl9QVzVXMXUwb0hBVVZGaDJ2ZXYwLUEyLWZ3YWQxVFdiOWN4SWszcmcwZU1HOWRNZU4tZUs1UE5rU0k4Mkx0aGFDQnhITkI0VzhoUGx3dFVBMndSWlJOSWJWUENWbzUyTFNOWDA3UjJPazRXdDRDRENJV0hjZGZUY1FZanpIUUQ5UGpuUkFYUkR0Z3AxalHSAb8BQVVfeXFMT0plamZWMldkQ3lNOEIxX3dmNWRmSWZnbHY4X1FicU4ya2hVLWQ5aVVZZ0xtd3NUNlF0SllUS183MkJMeF9FaGtCNzh4ZldYOWhaQUo0aEpxOEhZM3g3eVgyZ0VqWWNIU01Oc3dlZUJWNWprNVp3cF96eDlFT1ByVVdPVTd6RnhiTFFVNlcyanFCYUdYOUJvcHY1LXNtd2dFbDQ4SXRUTWpwRDdnNEU2SERMQ0U5N3NCakdEZVlDTk0?oc=5",
-   "source": "Al Jazeera",
-   "published": "2026-12-17T21:48:19Z",
-   "image": "",
-   "also": [],
-   "sub": "Copyright & rules"
   },
   {
    "id": "3df2963f802c",
@@ -559,6 +594,18 @@
    "sub": "Models"
   },
   {
+   "id": "ab69c6d4affa",
+   "title": "Nvidia's Torch-TensorRT-RTX cuts FLUX latency up to 3.3x on Blackwell",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPazcwdW52MWJ3eEVSWkpxX2RwTzFDWVMtcWI0MmJreU9rUTlKRlROUFVYUGFZTkgtWHRqdTJUaW03cFZiRnRJY0ZCdjJHZmFMaHR5elVUeFJiTjZCaWNLWnFPUnJrRkkwOGo4ZXJrRUtUTmFWVnU1TEFjY3E4WXJ4d25Tai1ydnBHTmNSWGJFUGw?oc=5",
+   "source": "MLQ.ai",
+   "published": "2026-12-17T18:24:58Z",
+   "image": "",
+   "also": [
+    "NVIDIA Developer"
+   ],
+   "sub": "Models"
+  },
+  {
    "id": "129a01a216f9",
    "title": "Elyx Design App Is Free and Works With Claude and ChatGPT",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04ZktHRmx0cnlBdWFxaXdPMnNMQkFLZmUyem5xM25LU3RreE9SRUszUkRvNmFreG9tMFJzWU12TWdXS0ZBQkluMy13S3dQckU0ZHc4U3V6bVlnYi1Dd3RrTTdWd3FKYzNhVkREWlpOSlVqTzcwUEE?oc=5",
@@ -579,16 +626,6 @@
    "image": "https://media.wired.com/photos/6b2438e3a270127231ddec84/master/pass/Audit-Frontier-Labs-Business.jpg",
    "also": [],
    "sub": ""
-  },
-  {
-   "id": "bd019bdbf54e",
-   "title": "Meta's Muse comes to Ray-Ban and Oakley glasses: which models, how to set your wake name, and what doesn't work yet",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTdXblgxX1FCRFBTb3BZdlpVTVdDNWE3ZjVsNl9zTFBfeEVXdGgtMHFNU1ktbzJRVWx6dFBlcnBFY3liaU9VU2JCanJTUklNM3FwdFJUcmpURENCaVJ6ZEhOMlVxam1XVU1kZFBtVjk2b3FrTnE0NktHalRmYTM0dzc2Wm55ZXNraWtjaW16RDBaMHNHTTZ3M3lPZUF2a3JrTWNXXy13?oc=5",
-   "source": "OpenTools",
-   "published": "2026-12-17T18:14:06Z",
-   "image": "",
-   "also": [],
-   "sub": "Apps & tools"
   },
   {
    "id": "2bf5df01af7b",
@@ -619,18 +656,6 @@
    "image": "",
    "also": [],
    "sub": "Apps & tools"
-  },
-  {
-   "id": "f99f86ed7ec7",
-   "title": "Suno introduces Spin to remix AI music with sliders and presets",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNekRFbTV0b0F5dEgxWkFZSFk1N0hOOTZZVmZTM21Pb211NVhRd2Eyb1FPcEZNeUNnZXJaZXFWOUFleTRZZXNTM011MzdEcGFnbHdULTNoeWdDeEFKSHpHc05YRTVTUXBpU18teW80VjdVWXVRSThxajJ0bTJ1SVFCa200U3FvMF9LUnBXZHItWkN6QlRSOFdwLUE1TEJIQQ?oc=5",
-   "source": "Superpower Daily",
-   "published": "2026-12-17T18:06:22Z",
-   "image": "",
-   "also": [
-    "TechCrunch"
-   ],
-   "sub": "Audio & voice"
   },
   {
    "id": "cc5d968f5e30",
@@ -671,31 +696,11 @@
    "image": "",
    "also": [],
    "sub": "Models"
-  },
-  {
-   "id": "3428d448e0ec",
-   "title": "Suno Launches Spin, a Mobile AI Music Stream Users Can Shape",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSWk1UUk3QWlJZHJkOUhUX3hlZDhsa1pZdE1lcHJyV3ZFaWVlN3AwanFPMzY1ZnpTQlA5R1B2VUlVNjROZ0pwNVRRdXVYQldaWnBLRmt3M3JaMnN0NGJjcE5HZDBJU0JaRlQ0T3hIaWJZdWNoNE9RWEFIbXdSS05JTnNqLXRsOUd2?oc=5",
-   "source": "Unite.AI",
-   "published": "2026-12-17T17:52:08Z",
-   "image": "",
-   "also": [],
-   "sub": "Audio & voice"
-  },
-  {
-   "id": "dfab742cb574",
-   "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
-   "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
-   "source": "The Decoder",
-   "published": "2026-12-17T17:41:20Z",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ckaude_mhs_robots.png",
-   "also": [],
-   "sub": "Apps & tools"
   }
  ],
  "sources": 48,
  "sources_failed": [
-  "Google News",
+  "Import AI",
   "VentureBeat"
  ]
 }

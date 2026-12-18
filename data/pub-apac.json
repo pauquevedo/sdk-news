@@ -1,7 +1,7 @@
 {
  "id": "pub-apac",
  "title": "Publishers · APAC",
- "generated": "2026-12-18T05:21:06Z",
+ "generated": "2026-12-18T07:57:01Z",
  "highlights": [
   {
    "id": "924fa37d2abf",
@@ -11,9 +11,9 @@
    "published": "2026-12-17T03:50:00Z",
    "image": "https://www.itvoice.in/wp-content/uploads/2026/12/ITVoice-Feature-Image-2026-12-17T171921.852.jpg",
    "also": [
+    "The Daily Jagran",
     "IT Voice Media",
-    "FoneArena.com",
-    "smartprix"
+    "FoneArena.com"
    ],
    "sub": ""
   },
@@ -26,6 +26,18 @@
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [
     "Seoul Economic Daily"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "f50dde913521",
+   "title": "Most Popular Games in India: A Beginner's Guide to 8 Big Titles",
+   "url": "https://dainikasam.assamtribune.com/article/most-popular-games-in-india-a-beginners-guide-to-8-big-titles-1624042",
+   "source": "dainikasam.assamtribune",
+   "published": "2026-12-17T02:34:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.EPgKz1V9Dz5FY59977LyTw&w=640&h=360&c=14",
+   "also": [
+    "The Assam Tribune"
    ],
    "sub": ""
   },
@@ -44,16 +56,6 @@
    "sub": ""
   },
   {
-   "id": "f50dde913521",
-   "title": "Most Popular Games in India: A Beginner's Guide to 8 Big Titles",
-   "url": "https://dainikasam.assamtribune.com/article/most-popular-games-in-india-a-beginners-guide-to-8-big-titles-1624042",
-   "source": "dainikasam.assamtribune",
-   "published": "2026-12-17T02:34:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.EPgKz1V9Dz5FY59977LyTw&w=640&h=360&c=14",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "3581512aff66",
    "title": "Sega’s massive Like A Dragon spinoff is officially playable now ahead of 2027 release",
    "url": "https://www.polygon.com/stranger-than-heaven-playable-prologue-released/",
@@ -65,6 +67,18 @@
   }
  ],
  "feed": [
+  {
+   "id": "80dc35002d2d",
+   "title": "Kakao Games reveals World of Dokkaebi showcase teaser",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CbEpHZW9idGhZVTJuRjRfX3htUXRYRWRLSi1BUVZUTTVJdG4yZlppWHh1eEw2Rkktakhpc3JneXlWWGx3Q2NhdHNCTVRHWEhZS01aTXVSakZCQ2pL?oc=5",
+   "source": "게임메카",
+   "published": "2026-12-18T07:10:54Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [
+    "매일경제"
+   ],
+   "sub": ""
+  },
   {
    "id": "136d50a6f81f",
    "title": "Woolworths, Coles & Myer Among Australia’s Top 10 Most Emotional Christmas Ads",
@@ -96,24 +110,12 @@
    "sub": ""
   },
   {
-   "id": "7de4c96fa141",
-   "title": "realme Launches AceFPS Gaming Tech, Claims 185 FPS on realme 17 Ultra",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQlh0QnlYWUFXNzVYOWNMRFRVbjd4Z0szV2VKZHNkMzIycGkxa01pYkhjaFA5VUpCR2JMNjV6a1dGMkdmZzFhNUF2NTE0aEdKUTd6dzA4NzMtaVpZWl9aSWdQTDZtMGo2dGstbVRiUmVFVTJYazdsb3NQYm5RV3pyQk5QRG9GbF9XWkdubXdIRjRWT3p0RzdTb1JNVFlxOVJhZEJYTVhTQk1leHRZbWJLSEJkMTlSQQ?oc=5",
-   "source": "TalkEsport",
-   "published": "2026-12-17T14:00:43Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [
-    "PCQuest"
-   ],
-   "sub": ""
-  },
-  {
    "id": "097a5bbabe0b",
    "title": "NEXON Developers on Keeping Game Stories Alive in the Skip Era",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CcUw3Q2xYRnQxRFlkZUt0MmhRdFRzWV85TnhLSjhiYzk3SkZhWFNsMFgtcEU3NENiVV9wMndsWTJtMDdGSWJmYnJkWnl3Vm11d0w3dGh6aFZoUXgwd2pfTXQ0WjEyZFUxdFE?oc=5",
    "source": "게임뷰",
    "published": "2026-12-17T13:00:00Z",
-   "image": "",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": ""
   },
@@ -125,18 +127,6 @@
    "published": "2026-12-17T12:43:00Z",
    "image": "https://www.4gamer.net/games/982/G098245/20261217051/SS/001.jpg",
    "also": [],
-   "sub": ""
-  },
-  {
-   "id": "d9050a9e8795",
-   "title": "Kakao Games exhibits traditional collaborative items for Dokkaebi World",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jQWVxSFU0VTJCalFWMWNDcnppR2preEtRWmVvMkZvM19aQ3ZxeFpJS0lxMk5tdXJESWd5Xy16dExUMkVIVDJnZjU2THlLeHZya1k2TV9pQ1lRdmtu?oc=5",
-   "source": "게임메카",
-   "published": "2026-12-17T08:54:41Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [
-    "매일경제"
-   ],
    "sub": ""
   },
   {
@@ -200,12 +190,12 @@
    "sub": ""
   },
   {
-   "id": "e02472af6a8c",
-   "title": "ゲームフリーク完全新作『雨のちハレ女』本日サービス開始のお ...",
-   "url": "https://www.sankei.com/pressrelease/prtimes/4RD6ZLJCCFMMRFUGETYYAZDACQ/",
-   "source": "産経ニュース",
+   "id": "68e0b6177fbb",
+   "title": "realme 17 Ultra 185 AceFPS: Can it keep mobile games smooth for longer?",
+   "url": "https://www.pcquest.com/smartphones/realme-acefps-185-fps-gaming-realme-17-ultra-12918763",
+   "source": "PCQuest",
    "published": "2026-12-17T05:00:00Z",
-   "image": "https://www.sankei.com/resizer/v2/https%3A%2F%2Fdpgdieoe6npux.cloudfront.net%2Fprtimes%2FMJKMVSBLMBJNTHFOQIOLUCON5A?auth=8e68932bec3e79c555bcbecac8bd255d3ff7344805ce4c4ad1126edc1dc2e1a2&quality=50&smart=true&width=1200&height=675",
+   "image": "https://img-cdn.publive.online/fit-in/1200x675/pcq/media/media_files/2026/12/17/realme-introduces-acefps-its-proprietary-gaming-technology-system-setting-a-new-benchmark-with-185-fps-and-sustained-stability-2026-12-17-18-10-54.jpeg",
    "also": [],
    "sub": ""
   },
@@ -225,7 +215,7 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12OFRxMi1nQ3JvUFNUUXJwX2xYX2U4UF82R25ZU080UGYxTHpGS1ppazNSS2RuSzVUQ2JaZXljS1g2eVUzRVY4c2JOOENoMldBS3p3aVRJcWlVeWVCbkd2d1BBa2trR2RZcFo5MVV4UFM?oc=5",
    "source": "Korea IT Times",
    "published": "2026-12-17T02:02:16Z",
-   "image": "",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": ""
   },
@@ -282,6 +272,16 @@
    "sub": ""
   },
   {
+   "id": "653bbe888087",
+   "title": "Best Betting Apps in India - Top Bookmaker Apps for December 2026)",
+   "url": "https://www.goal.com/en-in/betting/best-betting-apps-in-india/blt3635ce8f27e17d2d",
+   "source": "GOAL",
+   "published": "2026-12-15T22:00:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.jqiL9vDto4YboTD3x_IZhA&pid=News",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "0eb57e34c784",
    "title": "Elden Ring, Armored Core and More Bandai Namco Games Join Xbox’s Disc-to-Digital Program",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUXM3TkU5VWUtZmEzMm1XX1RCamV4aE05TGJTYjJuVXNmVnlXYlBQRElmUGtnZk9vQ0w2dUE5cnVWTm9IdEdwb3FMX0RmY0FFVDJqOElJNWl0ZVpNc29Zd1k3dU5NU0I0RV9xUWNSUER0cHgzUzlEcnFjN3BncEEzekhnYVM2eTNXbGQ5S0t0dUxYLWhmdVFxWEpZSG5EdVBsal9oYjhQRzVBWHpzZUE?oc=5",
@@ -327,6 +327,16 @@
    "also": [
     "Inven Global"
    ],
+   "sub": ""
+  },
+  {
+   "id": "f6d901066fb7",
+   "title": "Top 10 Mobile Game Development Companies In 2027: USA, India And Global Leaders",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82UUhWY0t0Q04zWVFlY3V3ZDFLRHdFLXp1ZzJyMmlpLXYzQUNYY0lDbGxZWHlHaERzQ0tQaTRUbDlOZE91NjBJSXlKX1h5ME1UdXRrdE1RM00wS21RWVV3bU9QeW4zcE9FUVcycnRQZVJ6XzhRcVF1cmZaZw?oc=5",
+   "source": "Geek Vibes Nation",
+   "published": "2026-12-15T08:00:00Z",
+   "image": "",
+   "also": [],
    "sub": ""
   },
   {
@@ -404,6 +414,18 @@
    "sub": ""
   },
   {
+   "id": "5c5a4d9feee8",
+   "title": "Realme unveils ‘Own Your Game’ brand slogan, sharpens focus on mobile gaming",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbnFhbVFlSld3d0pFWmtIX2V6M1VzWnd1OTVlT2lFdllaTEJyX0tjZlNtdU4yWmMzaE1wRGVCTHU3eFByeHVPTTVVemlXb0RHakFXRHdYWUZ3RGpWR2lVVWY4UFlGM25aaFkyNkJQaXE5Y2dMalRrM29wQm1RLWZPMmR1SHJ4U1BPMlgxcWhwTHNjOGExMWtrZng0ZFFvU2x5dzdzZ1hYaFZzaE1wRHlzOFJVNUlYVk4yRWZoRHp3SjlkTVNUWE5RbTRRUlptU19sRUpqVkxHNkdJckJlenEwWjM2SmpjdTVrYzZvd9IB8gFBVV95cUxNM3QxMm5YRFdTbzFCeVpUSUkxU1pUSXRrVGNYc25rcVRNaENrR2hJYUxLOGRLT0lucjJrRHBfRDZGYlU2TVNHZWhadklNWWhlM25nODRfLWxJQXlUN181WXcxaFYzdWwtZlItWHctYl9tNk9LcmhGVXVwN1cwV19EU1oteTZZQnhYTHZ2VFFVWUFJeklTbjl5aFRlR20tMFZjZGtrSkd0WHlDRGc4SVE4TkFWN0tsN0pfaWpFM1NOMTdWaFdTN1RhMHFRQmlSU3hCT3B4U3lGWXMyc1I4dC1GYXZORWRxYXVJOXc5ajhrYzQ3QQ?oc=5",
+   "source": "ET BrandEquity",
+   "published": "2026-12-14T10:50:00Z",
+   "image": "",
+   "also": [
+    "BMI"
+   ],
+   "sub": ""
+  },
+  {
    "id": "96dd58e86519",
    "title": "LINE Games Approves Paid-In Capital Increase Targeting Kakao Games",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSEx1V1hTTGxKeXNEOC1lR2doV2lIS1lYMmVJazhEYVB2RXJRX2doTGh1TEdnM0x3czlXRU1EVVl5b25qdTQ5ek9oSlVxdlZ0WmJVRlM2dDk5RWs0c2JhQTFpa2IwWEFua1RKWFVZc1lmaDJBTmNhdDkyaWFzZk5FZ2U5bUo4dk8zUkUtSThNVWh6eUdnMlBFT3dNalF5Xzlfa3lfbjB5UEZfMF96THc?oc=5",
@@ -446,19 +468,6 @@
    "sub": ""
   },
   {
-   "id": "f21f70034186",
-   "title": "Realme unveils ‘Own Your Game’ brand slogan, sharpens focus on mobile gaming",
-   "url": "https://brandequity.economictimes.indiatimes.com/news/business-of-brands/realme-unveils-own-your-game-brand-slogan-sharpens-focus-on-mobile-gaming/136722401",
-   "source": "ET BrandEquity",
-   "published": "2026-12-14T02:50:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.Y4BSLb7HiXwNgmSMwBvpgQ&pid=News",
-   "also": [
-    "Best Media Info",
-    "BMI"
-   ],
-   "sub": ""
-  },
-  {
    "id": "ecf4035a7f68",
    "title": "Kakao Games Signs Global Business Agreement for 15 Chatbot Games",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSXBEdl92T2lBN08zVkZJaWNtMmJQZklINGtudmV1OVBndmhXR3pFcXZPVXZZTEd5WkdWNEJnTVczXzgwRWxidE5jaHVxSE9DN1kyVDlmeEtDeS1CbTAwVGg5eUJfQ00xeEhmdFA4ODJ5NjVHVnBkWDdFbHBjMmFXMWRvaTlLa0I3TkJIYVRPYzB6VkVsMGJBOEtYTi1NSGFZZlhqWkk1WGFEeEE?oc=5",
@@ -489,15 +498,13 @@
    "sub": ""
   },
   {
-   "id": "dcb8f25fea8a",
-   "title": "Top 10 Best Game Development Companies in India in 2027",
-   "url": "https://www.inventiva.co.in/trends/top-10-best-game-development-companies-in-india-in-2027/",
+   "id": "cfc24e329a06",
+   "title": "Top 10 Best Gaming Smartphones in India in 2027",
+   "url": "https://www.inventiva.co.in/trends/top-10-best-gaming-smartphones-in-india-in-2027/",
    "source": "Inventiva",
-   "published": "2026-12-13T22:50:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.GQHo734VNps7_JBfnlc1tw&pid=News",
-   "also": [
-    "Geek Vibes Nation"
-   ],
+   "published": "2026-12-13T23:47:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.blfjjavpYv7ryX0km3m6Og&pid=News",
+   "also": [],
    "sub": ""
   },
   {
@@ -511,11 +518,11 @@
    "sub": ""
   },
   {
-   "id": "4e30fb205de9",
-   "title": "India’s gaming hardware gap",
-   "url": "https://www.msn.com/en-in/money/general/india-s-gaming-hardware-gap/ar-AA2jrIl5",
-   "source": "PCQuest on MSN",
-   "published": "2026-12-12T21:41:12Z",
+   "id": "ee3121e3cfbd",
+   "title": "Lost Order returns: Granblue Fantasy maker Cygames revives its shelved game as a turn-based RPG",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNHFFVEtEWjRXVjJvSjFZUl96c0xPRTlacGNkSnZ2dzZUQ01aN0ZIa2laRWlqcWE1TC1KNXY0a0pKWDN4cERXNjI0MmM3RUNVcjJhbFNpNHJ2MEV5NGxISE1naGtzWEQ0U2FfVXZUQ3UyUVhYX2t4WWFwZGFWLXk5ZXBaRWJGQXlHU3RKUEpValFJZw?oc=5",
+   "source": "Martin Cid Magazine",
+   "published": "2026-12-13T07:00:00Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -566,36 +573,6 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRY0p3R2ZUUldnRmpOcEh6T1JwdVZVSW9MTW04aHd4czVDRURuMlVvSlZsLWt2eWZnajRrdzNkN0xJT1ZFbXR5cENhNTgzU2lYWGtSbVNsbHpmRHpiNmtKY1d6anVpM1hBYkpoV3VR?oc=5",
    "source": "au Webポータル",
    "published": "2026-12-11T08:11:40Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "f02406595e7a",
-   "title": "おすすめ放置ゲームランキング40選！無料アプリからブラウザ対応なども紹介!!【2026年最新版】｜Appliv Games",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSb29BMWdKVWxWVzdqTWRkcUNYclNOTlNtU1ZYQVdFQnVJempEN19PXzM2THJ3MElaeGdoc2NUMVRVRDU4NnltcC1WNlRrN1B6WTRB?oc=5",
-   "source": "Appliv Games",
-   "published": "2026-12-11T08:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "89b79411ff39",
-   "title": "Kakao Games to Officially Launch PC Online Game 'Path of Exile' on Dec. 12",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rcFgyNzIyc0FJWFBoc2RsLVFSU09hZkRfa0ljR2ZhZWc5MFNFNnptWUF5S19sbUNKczRvVWtwbUxRWWE1U3hDRU5SLTE0SURpamJBdy11N21nZzljc1V6M21qNTU?oc=5",
-   "source": "아시아경제",
-   "published": "2026-12-11T06:36:06Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "7081d2b49a43",
-   "title": "Cygames' Lost Order Game Launches for iOS, Android, PC via Steam in 2027",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYVBwazBkU2JmY0FOcTdMRjBCV0YzMko2LWxBRUxhbDc3WkQ1cGpISXV0cFdRbThjS0hmazAxT2RVcDlCbThrZ3RTSS1oQ1RZR1p3Vl9iVHg4ZVBOMEhXdXJIZndGcldSRU0yQmVJOXA1cDhRX3Z1NzFoMTBYM0xKLThGQWxlZ3pWellGZ1B4bVFZeWRsU01nMzFaUGNHdjFjYjRKd2dUS2ZyRjRLVUkwLWpGYVJPcFZSWGxYcFZxXzR5NFF4?oc=5",
-   "source": "Anime News Network",
-   "published": "2026-12-11T06:35:33Z",
    "image": "",
    "also": [],
    "sub": ""

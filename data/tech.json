@@ -1,7 +1,7 @@
 {
  "id": "tech",
  "title": "Tech",
- "generated": "2026-12-18T05:21:06Z",
+ "generated": "2026-12-18T07:57:01Z",
  "highlights": [
   {
    "id": "1fb6862d6253",
@@ -62,6 +62,26 @@
   }
  ],
  "feed": [
+  {
+   "id": "7d65d08804f2",
+   "title": "Kafka On Video Call: Digital Arrests And Crisis Of Police Legitimacy",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbW1neEZ1S1RGZjZTNnEwa0Foc1Q3WFdzMFdUcDZpeGhnaHN5aWt0MnB5TFNDS0txcTM5cFhkcWtjTGczTTdBU0o5SnFvV1JvVWNDODlIeWhjVkRUUVQyMk1JdmRpVC1peG5xWmZfZTBINDREVWJUN2hfRzAwSEpCR0NPLUZxMEVDRnprMGFIalp5WURLU3N1QzQzc3DSAaIBQVVfeXFMTVNJRmhRUnhub2FHVTdEYzI1Qnlra1J3MFNOVUFuazVvQnVNVWViQU51RjY4UnE1c0FQRklMdWU5ejV3bFZOT3BlTW5JV015Y1phVHFnOVd4WEd6RzdaNVNEVm0zaXVIRXRya3FoTUh1THRIVUhMWDduNm1MN3dud3hfYnhnbzJsQmgxMFZqemtXNTBkYnBiVlZKQW1sWXVEWDlB?oc=5",
+   "source": "Live Law",
+   "published": "2026-12-18T05:00:08Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "33c883f1b4af",
+   "title": "The Hacker News community in your city",
+   "url": "https://meet.hn",
+   "source": "Hacker News",
+   "published": "2026-12-18T04:55:30Z",
+   "image": "https://meet.hn/og-800-600.png",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "282588a14001",
    "title": "Making a tiny FPGA + MCU SoM",
@@ -208,7 +228,7 @@
    "url": "https://blog.magnolia-ca.eu/hello/",
    "source": "Hacker News",
    "published": "2026-12-17T20:30:57Z",
-   "image": "https://blog.magnolia-ca.eu/images/magnolia_hello.png",
+   "image": "",
    "also": [
     "Lobsters"
    ],
@@ -292,16 +312,6 @@
    "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
    "source": "Kubernetes",
    "published": "2026-12-17T18:30:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "8500004188df",
-   "title": "1Password autofill leaked name, email and partial card numbers",
-   "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-   "source": "Hacker News",
-   "published": "2026-12-17T17:43:42Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -654,16 +664,6 @@
    "url": "https://iabtechlab.com/get-philosophical-about-digital-advertising-standards/",
    "source": "IAB Tech Lab",
    "published": "2026-12-16T19:13:33Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "37da35f5a613",
-   "title": "Fix Broken Postgres CDC With Data Mirroring",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MQmFpZDdGUEx4T01TTDlxaEs3QmwxdGlKcUVoQTRWTzQ5dWJmUDQ5LXcyNDZ3dWtBbHNSTWIyMndlVklnSXJHc1dlaXdBUEZzemp3Y3VMRWk4ZjhJYW1lRUVrUjBHajdqcGFxWHR1RUFvRjFaSHVUNGhMRU4?oc=5",
-   "source": "Snowflake",
-   "published": "2026-12-16T19:06:08Z",
    "image": "",
    "also": [],
    "sub": ""
