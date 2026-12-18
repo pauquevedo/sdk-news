@@ -1,0 +1,409 @@
+{
+ "generated": "2026-12-18T07:48:11Z",
+ "cities": [
+  {
+   "id": "sanfrancisco",
+   "name": "San Francisco",
+   "country": "US",
+   "county": "US-CA",
+   "lat": 37.7749,
+   "lon": -122.4194,
+   "tz": "America/Los_Angeles",
+   "weather": {
+    "temp": 9,
+    "feels": 7,
+    "code": 0,
+    "wind": 3,
+    "is_day": 0,
+    "days": [
+     {
+      "date": "2026-12-17",
+      "code": 45,
+      "max": 15,
+      "min": 7,
+      "rain": 0
+     },
+     {
+      "date": "2026-12-18",
+      "code": 3,
+      "max": 16,
+      "min": 8,
+      "rain": 1
+     },
+     {
+      "date": "2026-12-19",
+      "code": 3,
+      "max": 17,
+      "min": 9,
+      "rain": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "barcelona",
+   "name": "Barcelona",
+   "country": "ES",
+   "county": "ES-CT",
+   "lat": 41.3874,
+   "lon": 2.1686,
+   "tz": "Europe/Madrid",
+   "weather": {
+    "temp": 10,
+    "feels": 8,
+    "code": 3,
+    "wind": 8,
+    "is_day": 1,
+    "days": [
+     {
+      "date": "2026-12-18",
+      "code": 61,
+      "max": 14,
+      "min": 10,
+      "rain": 48
+     },
+     {
+      "date": "2026-12-19",
+      "code": 3,
+      "max": 18,
+      "min": 10,
+      "rain": 40
+     },
+     {
+      "date": "2026-12-20",
+      "code": 3,
+      "max": 15,
+      "min": 10,
+      "rain": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "munich",
+   "name": "Munich",
+   "country": "DE",
+   "county": "DE-BY",
+   "lat": 48.1351,
+   "lon": 11.582,
+   "tz": "Europe/Berlin",
+   "weather": {
+    "temp": 2,
+    "feels": -1,
+    "code": 3,
+    "wind": 8,
+    "is_day": 1,
+    "days": [
+     {
+      "date": "2026-12-18",
+      "code": 3,
+      "max": 7,
+      "min": 2,
+      "rain": 10
+     },
+     {
+      "date": "2026-12-19",
+      "code": 61,
+      "max": 8,
+      "min": 2,
+      "rain": 18
+     },
+     {
+      "date": "2026-12-20",
+      "code": 80,
+      "max": 8,
+      "min": 3,
+      "rain": 50
+     }
+    ]
+   }
+  },
+  {
+   "id": "berlin",
+   "name": "Berlin",
+   "country": "DE",
+   "county": "DE-BE",
+   "lat": 52.52,
+   "lon": 13.405,
+   "tz": "Europe/Berlin",
+   "weather": {
+    "temp": 4,
+    "feels": 1,
+    "code": 3,
+    "wind": 11,
+    "is_day": 1,
+    "days": [
+     {
+      "date": "2026-12-18",
+      "code": 3,
+      "max": 7,
+      "min": 4,
+      "rain": 13
+     },
+     {
+      "date": "2026-12-19",
+      "code": 61,
+      "max": 7,
+      "min": 4,
+      "rain": 28
+     },
+     {
+      "date": "2026-12-20",
+      "code": 61,
+      "max": 8,
+      "min": 4,
+      "rain": 66
+     }
+    ]
+   }
+  },
+  {
+   "id": "beijing",
+   "name": "Beijing",
+   "country": "CN",
+   "county": null,
+   "lat": 39.9042,
+   "lon": 116.4074,
+   "tz": "Asia/Shanghai",
+   "weather": {
+    "temp": -1,
+    "feels": -5,
+    "code": 2,
+    "wind": 5,
+    "is_day": 1,
+    "days": [
+     {
+      "date": "2026-12-18",
+      "code": 3,
+      "max": 0,
+      "min": -8,
+      "rain": 0
+     },
+     {
+      "date": "2026-12-19",
+      "code": 3,
+      "max": 0,
+      "min": -7,
+      "rain": 0
+     },
+     {
+      "date": "2026-12-20",
+      "code": 1,
+      "max": 0,
+      "min": -10,
+      "rain": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "manila",
+   "name": "Manila",
+   "country": "PH",
+   "county": null,
+   "lat": 14.5995,
+   "lon": 120.9842,
+   "tz": "Asia/Manila",
+   "weather": {
+    "temp": 32,
+    "feels": 34,
+    "code": 1,
+    "wind": 14,
+    "is_day": 1,
+    "days": [
+     {
+      "date": "2026-12-18",
+      "code": 51,
+      "max": 33,
+      "min": 26,
+      "rain": 55
+     },
+     {
+      "date": "2026-12-19",
+      "code": 51,
+      "max": 33,
+      "min": 26,
+      "rain": 53
+     },
+     {
+      "date": "2026-12-20",
+      "code": 51,
+      "max": 32,
+      "min": 26,
+      "rain": 45
+     }
+    ]
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "date": "2026-12-24",
+   "city": "Manila",
+   "name": "Christmas Eve",
+   "local": "Christmas Eve",
+   "national": true
+  },
+  {
+   "date": "2026-12-25",
+   "city": "Barcelona",
+   "name": "Christmas Day",
+   "local": "Navidad",
+   "national": true
+  },
+  {
+   "date": "2026-12-25",
+   "city": "Berlin",
+   "name": "Christmas Day",
+   "local": "Erster Weihnachtstag",
+   "national": true
+  },
+  {
+   "date": "2026-12-25",
+   "city": "Manila",
+   "name": "Christmas Day",
+   "local": "Araw ng Pasko",
+   "national": true
+  },
+  {
+   "date": "2026-12-25",
+   "city": "Munich",
+   "name": "Christmas Day",
+   "local": "Erster Weihnachtstag",
+   "national": true
+  },
+  {
+   "date": "2026-12-25",
+   "city": "San Francisco",
+   "name": "Christmas Day",
+   "local": "Christmas Day",
+   "national": true
+  },
+  {
+   "date": "2026-12-26",
+   "city": "Barcelona",
+   "name": "St. Stephen's Day",
+   "local": "Feast of Saint Stephen",
+   "national": false
+  },
+  {
+   "date": "2026-12-26",
+   "city": "Berlin",
+   "name": "St. Stephen's Day",
+   "local": "Zweiter Weihnachtstag",
+   "national": true
+  },
+  {
+   "date": "2026-12-26",
+   "city": "Munich",
+   "name": "St. Stephen's Day",
+   "local": "Zweiter Weihnachtstag",
+   "national": true
+  },
+  {
+   "date": "2026-12-30",
+   "city": "Manila",
+   "name": "Rizal Day",
+   "local": "Araw ng Kamatayan ni Dr. Jose Rizal",
+   "national": true
+  },
+  {
+   "date": "2026-12-31",
+   "city": "Manila",
+   "name": "Last Day of The Year",
+   "local": "Huling Araw ng Taon",
+   "national": true
+  },
+  {
+   "date": "2027-01-01",
+   "city": "Barcelona",
+   "name": "New Year's Day",
+   "local": "Año Nuevo",
+   "national": true
+  },
+  {
+   "date": "2027-01-01",
+   "city": "Beijing",
+   "name": "New Year's Day",
+   "local": "元旦",
+   "national": true
+  },
+  {
+   "date": "2027-01-01",
+   "city": "Berlin",
+   "name": "New Year's Day",
+   "local": "Neujahr",
+   "national": true
+  },
+  {
+   "date": "2027-01-01",
+   "city": "Manila",
+   "name": "New Year's Day",
+   "local": "Bagong Taon",
+   "national": true
+  },
+  {
+   "date": "2027-01-01",
+   "city": "Munich",
+   "name": "New Year's Day",
+   "local": "Neujahr",
+   "national": true
+  },
+  {
+   "date": "2027-01-01",
+   "city": "San Francisco",
+   "name": "New Year's Day",
+   "local": "New Year's Day",
+   "national": true
+  },
+  {
+   "date": "2027-01-06",
+   "city": "Barcelona",
+   "name": "Epiphany",
+   "local": "Día de Reyes / Epifanía del Señor",
+   "national": true
+  },
+  {
+   "date": "2027-01-06",
+   "city": "Munich",
+   "name": "Epiphany",
+   "local": "Heilige Drei Könige",
+   "national": false
+  },
+  {
+   "date": "2027-01-18",
+   "city": "San Francisco",
+   "name": "Martin Luther King, Jr. Day",
+   "local": "Martin Luther King, Jr. Day",
+   "national": true
+  },
+  {
+   "date": "2027-02-06",
+   "city": "Beijing",
+   "name": "Chinese New Year (Spring Festival)",
+   "local": "春节",
+   "national": true
+  },
+  {
+   "date": "2027-02-06",
+   "city": "Manila",
+   "name": "Chinese New Year",
+   "local": "Chinese New Year",
+   "national": true
+  },
+  {
+   "date": "2027-02-12",
+   "city": "San Francisco",
+   "name": "Lincoln's Birthday",
+   "local": "Lincoln's Birthday",
+   "national": false
+  },
+  {
+   "date": "2027-02-15",
+   "city": "San Francisco",
+   "name": "Presidents Day",
+   "local": "Washington's Birthday",
+   "national": true
+  }
+ ]
+}

@@ -1,0 +1,674 @@
+{
+ "id": "adtech",
+ "title": "Ad tech",
+ "generated": "2026-12-18T07:45:17Z",
+ "highlights": [
+  {
+   "id": "70dfe9a0ae5f",
+   "title": "AppLovin makes $1.5bn offer to acquire Criteo",
+   "url": "https://www.pocketgamer.biz/applovin-makes-15bn-offer-to-acquire-criteo/",
+   "source": "PocketGamer.biz",
+   "published": "2026-12-17T10:32:00Z",
+   "image": "https://media.pocketgamer.biz/images/142732/90509/applovin-makes-15bn-offer-to-acquire-criteo_l660.jpg",
+   "also": [
+    "MobileGamer.biz",
+    "Digiday",
+    "Adweek"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "73771b289506",
+   "title": "Moloco Appoints Padmasree Warrior as Lead Independent Director",
+   "url": "https://www.martechcube.com/moloco-appoints-padmasree-warrior-as-lead-independent-director/",
+   "source": "MarTech Cube",
+   "published": "2026-12-17T06:45:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.lSY5clWsO22VCXUOHXynUQ&w=640&h=360&c=14",
+   "also": [
+    "Podcasting Today",
+    "citybiz",
+    "PodcastingToday"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "28da37017353",
+   "title": "It’s Official: The Trade Desk Sunsets Solimar",
+   "url": "https://www.adexchanger.com/programmatic/its-official-the-trade-desk-sunsets-solimar/",
+   "source": "AdExchanger",
+   "published": "2026-12-17T14:00:42Z",
+   "image": "https://www.adexchanger.com/wp-content/uploads/2023/06/The-Trade-Desk-Jeff-Green-Kokai-launch-scaled.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a6f3f7e85bd9",
+   "title": "DOOH Goes Native: Displayce Opens its Technology to Every Ad Tech Platform",
+   "url": "https://www.exchangewire.com/blog/2026/12/17/dooh-goes-native-displayce-opens-its-technology-to-every-ad-tech-platform/",
+   "source": "ExchangeWire",
+   "published": "2026-12-17T13:44:53Z",
+   "image": "https://cdn.exchangewire.com/wp-content/uploads/2025/03/Displayce-Logo-650x320-.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c5c250b8c759",
+   "title": "Moloco Enlists DCX To 'Grow' Business 12/16/2026",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX0VjemsyUkExQjUwWlpQSm9vSXhDUGFBUDVxcXIzaDZJdXFNUWdrLWdXeHFlWF85TEZQeVdyYkE1emh5OWJQRDNxVlB5TVhMdTFYdUlSV3N3LWl3QjlLaTNHS0dyMVR2aXByM2RaVi1idE10UkkwOWdHU3ZUSVhiZE5YaHA0UnlOYW13LWFUV056N29XbVJ6cW53?oc=5",
+   "source": "MediaPost",
+   "published": "2026-12-17T19:55:39Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "2867d4221d6c",
+   "title": "AppLovin Offers $27.50 a Share in Cash to Buy Criteo",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRTVBQ0Y0Y3lEc0RxQW1jZGNNblJjVVJEalFhLUZEdU5FVWFPYmtDU1dZQnVHSUhyMWlyaWhhcFdZd0RmNF9qOW9LX19BdDBfNlNrQ1R2TlktYWZwOTBDWUVPcmpzbDNYU25FU2ROUDdKejA1em9CMmxGc01LVWxNYzViY2l0dw?oc=5",
+   "source": "Briefs Finance",
+   "published": "2026-12-17T21:29:00Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [
+    "The Information"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "270a836f57e0",
+   "title": "AppLovin And Criteo Have A Deal, But Can They Make It Happen?",
+   "url": "https://www.adexchanger.com/mobile/applovin-and-criteo-have-a-deal-but-can-they-make-it-happen/",
+   "source": "AdExchanger",
+   "published": "2026-12-17T20:52:23Z",
+   "image": "https://www.adexchanger.com/wp-content/uploads/2025/01/lastofthehighflyers_crop_detail.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "2d6f54add37e",
+   "title": "AppLovin could accelerate access to big brands with $1.5 billion Criteo deal",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV3FzYWM5czhBUGFYMlBWYm0tcE5rMzRFVVUwaVowOVBXSnJGNF95RURVeE5MZ01COFFxZ3pCa21NbEp2LU5iY003NmJwT2UxbXg3NzdsQVhDeEVuS2lzTnZQSGdnRmZEZVNWSVI1QVN5SjNBb1dvaVMxSUlfVTBkaFVLU3FoMXBwY3RURU5qT2tlQWhTb21wVmtVUmktbTFzV2hERUpDT0kyZ2NQZ2ZOd2dIVjNQSzl6Q3B0aUJCSW1pTDB3eDNlOC01cnk5bVVGNmZXTzJ3Z0NGSldKdUln?oc=5",
+   "source": "Proactive financial news",
+   "published": "2026-12-17T20:00:00Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "5c670593345e",
+   "title": "TripleLift’s CTV business grows 61 percent as exchange expands",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IbDlMV3BMYzZFQUZ0WThYaHJJcnRhVk5vck1NM1pQSHFoZGhuWV9XY0NYN3RTRVZDNmt3aklNM3daR0RCbXo1cTZRbXV3REtsS1hsNDQ5elVBbC11bmlLMWs1Vi1Bdw?oc=5",
+   "source": "TheDesk.net",
+   "published": "2026-12-17T19:42:13Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "2a57d899c749",
+   "title": "Why the CLI Is the Best Interface for Agent-Driven SDK Integration",
+   "url": "https://tenjin.com/blog/why-the-cli-is-the-best-interface-for-agent-driven-sdk-integration/",
+   "source": "Tenjin",
+   "published": "2026-12-17T15:50:37Z",
+   "image": "https://tenjin.com/wp-content/uploads/2026/12/CLI-Interface_social.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "695fec034297",
+   "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
+   "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+   "source": "TechCrunch",
+   "published": "2026-12-17T15:14:50Z",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/05/GettyImages-2259084458.jpg?resize=1200,801",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "07389bb85f2a",
+   "title": "“The lifespan of creative content has decreased, and there are more testing cycles,” — Konstantin Ivanov from AdQuantum on the results of 2026",
+   "url": "https://app2top.com/itogi-2026/the-lifespan-of-creative-content-has-decreased-and-there-are-more-testing-cycles-konstantin-ivanov-from-adquantum-on-the-results-of-2026-300256.html",
+   "source": "App2Top",
+   "published": "2026-12-17T15:00:31Z",
+   "image": "https://app2top.com/wp-content/uploads/2026/12/Bez-nazvaniya-1-1-768x403.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b390967ac4c9",
+   "title": "AppLovin earns in two days what Criteo earned in nine months",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ3dBLUxTak5MTmhyWlg0Z1VfM3VDMDlCb3liMi1HUEdNejVFQlVJMjZfQVFYbEZxZDBZS0VCc2lpT3duejA1Z3pvMzdjeEtjcFVWOV8xNGl6OElXWjhPTmMwZWhZSHdSc3VOYmhVUFRGSEpIZU5RS1RvRzBPWDJXUi1mVzE?oc=5",
+   "source": "PPC Land",
+   "published": "2026-12-17T14:50:39Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "0886c73d7636",
+   "title": "What 2026 Taught Us About AI And CTV",
+   "url": "https://www.adexchanger.com/the-big-story/what-2026-taught-us-about-ai-and-ctv/",
+   "source": "AdExchanger",
+   "published": "2026-12-17T13:00:22Z",
+   "image": "https://www.adexchanger.com/wp-content/uploads/2023/10/Big-Story-podcast-square.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "3f77fc2ce169",
+   "title": "How rewarded apps win high-intent users on Connected TV",
+   "url": "https://www.adikteev.com/blog/how-rewarded-apps-win-high-intent-users-on-connected-tv",
+   "source": "Adikteev",
+   "published": "2026-12-17T11:57:48Z",
+   "image": "https://www.adikteev.com/hubfs/Thumbnail_CTV-rewarded-apps-transparent%202.gif",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "d0ac4c6a6eac",
+   "title": "Trade Signals for Media & Marketing: The Trade Desk unlocks regional signals behind 90% of sales happening in general and modern trade",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPeXBZZ29mMlFxaVhvYXZYQTBRMGhKQUxlWlNuZWV3a0ZXMFlwUHdHSFdHSEQ3VWM0UEVCcExzWlU4eEpGVmNKc24xYVZtbGNYaDlXZGRzcTdwMDlBVVNOTVl1S1JBdGdIN2pxNG54Y01uRlV4Vm4ybGhXY09qd3Zoc2tzMXJoemNPZWhrcVlkakF2VnpuWGg1czhDQV9yQXlUQ1JOeWk0eGc2OWY4TW94ZkpHUXdBNGY4UEI3QzlsNGJjdlJLUUdXM3Y1c0NETTJHOV9uS256NzVLYm1VZGVDWEhNdHBpdTRyTzZXVjFpWW9Wb0NlalE1UHNFV0Q?oc=5",
+   "source": "adobo Magazine",
+   "published": "2026-12-17T10:39:34Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "4b8350fa8484",
+   "title": "Programmatic Advertising: What I Learned Reading 15 Companies' Results",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZzkxcXFHT0x0aXRoaDFVVy1VTFZ0WFdXVDk1bzczcmJncndFWWd2TmlWOHBaNzliTjZpYWxhX05jNERzNDJXSmd5SGswQTkyNVMzX3FtcUNuMzVoVkpvQU1JY29JN1B4QjlVQThzRkwxRmFGQWhIQUVFeGIxUWVMQm5Kbw?oc=5",
+   "source": "Market.us",
+   "published": "2026-12-17T10:07:09Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "50819e351470",
+   "title": "SmartyAds Extends Pixalate Partnership to Fight Ad Fraud Across CTV, Mobile App & Web Traffic",
+   "url": "https://www.exchangewire.com/blog/2026/12/17/smartyads-extends-pixalate-partnership-to-fight-ad-fraud-across-ctv-mobile-app-web-traffic/",
+   "source": "ExchangeWire",
+   "published": "2026-12-17T10:00:00Z",
+   "image": "https://cdn.exchangewire.com/wp-content/uploads/2026/12/Exchangewire_SmartyAds_x_Pixalate_650x320.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "8cc6fa592c8a",
+   "title": "AppLovin Is Buying Into Ad Tech With a $1.5 Billion Offer for Criteo",
+   "url": "https://247wallst.com/investing/2026/12/17/applovin-is-buying-into-ad-tech-with-a-1-5-billion-offer-for-criteo/",
+   "source": "24/7 Wall St.",
+   "published": "2026-12-17T09:13:00Z",
+   "image": "https://247wallst.com/wp-content/uploads/2026/12/applovin-is-buying-into-ad-tech-with-a-1-5-billion-featured-1797490270523.webp",
+   "also": [
+    "TheDesk.net"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "97253df681f1",
+   "title": "Digest: AppLovin and Criteo Defend Deal as Pro-Competition Move; Meta Rolls Out Settlement-Mandated Teen Safety Tools",
+   "url": "https://www.exchangewire.com/blog/2026/12/17/digest-applovin-and-criteo-defend-deal-as-pro-competition-move-meta-rolls-out-settlement-mandated-teen-safety-tools/",
+   "source": "ExchangeWire",
+   "published": "2026-12-17T09:00:00Z",
+   "image": "https://cdn.exchangewire.com/wp-content/uploads/2026/12/Gemini_Generated_Image_5e46cd38116319a9.jpeg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "cc4851988104",
+   "title": "AppsFlyer: Mobile Marketing Trends in 2026 | GameDev Reports is powered by Mellow",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mekRnbm9yZVN3OXdVWDRqNTFXMVBvc2J4RHEzVlBCM2N5NVF2dG9GV3NYZHJLVHYzNjktTWswUjR3QlhXLWdPdWo2bjVzUWJGZjVEaDRzWUxnTDFXQTlERjd0bUM4VUlrd01UTXFiNEdfY0NWaVpTRkhINA?oc=5",
+   "source": "Substack",
+   "published": "2026-12-17T08:30:33Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "242e6511292e",
+   "title": "AppLovin bids $1.5bn for Criteo as Google walls off search results past 30",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVXBBYTdaY0NBdFdQaGZ6dEk1U3VYMEo3bmotZnpiYlZuQVB2b1FCVHRDZkJzeGdYWmJDWk5CbTlOREZsbVdVeFl6OEFCTTgtMUIyZUlGYy1LNXFtSjY4bVpzWUdEMHpCVWZKRU1lUlhFT1Z2RFNIU0I5UmlLZkdReDNlaXg3M1JKX2dKNVQxYk4tVWJWNkE?oc=5",
+   "source": "PPC Land",
+   "published": "2026-12-17T06:40:36Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "ff12ca704284",
+   "title": "Daily Research News Online no. 40746 - AppLovin Announces Criteo Bid",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kZ3hlZG54cjNiYUpWS3VzLTJ0Sy1vb0hlYTRyTU1GZE5BTWJQMElPSnRfUkFrZy03OTFkQTNsckEwZ2xIT2hzV3RwMFFHa2JPenc?oc=5",
+   "source": "MrWeb",
+   "published": "2026-12-17T03:05:28Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a35fe2a949c7",
+   "title": "The Hidden Cost of New Revenue: WideOrbit on Agentic Media Workflows",
+   "url": "https://www.adexchanger.com/inside-the-stack/the-hidden-cost-of-new-revenue-wideorbit-on-agentic-media-workflows/",
+   "source": "AdExchanger",
+   "published": "2026-12-16T21:30:41Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "8228de6694e3",
+   "title": "AppLovin Just Made A $1.5 Billion Move",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMkxEbnVzY2luVEkweFFXVXlMUm90UmppenR1cmlJVUhWWEV6ZXk3MFRiVkRkTHhDUVRLTnh6NDZQcGpxNTFFQlQ2VXcxeFQzcHRYVDV2bWFzTkE2R0pRMDJ4dW5GcW9sdnhlZklBVGlFT1NBQV9XYWRMRFNQeHk1NWUyYzFXUkhobXhZQ0J3SWtyNmt0Ykp5YVpaVUJhTTdpcnNv?oc=5",
+   "source": "Investor's Business Daily",
+   "published": "2026-12-16T18:48:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "dbf154395754",
+   "title": "Moloco scales data pipelines with borderless Lakehouse",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdGhFN2N5U0VWVXNCOW1Udzk1QnNobHpLVVd5cjNNT1RXVDE3enRVdlAxbmF0X242TWN0cTVvSkJDbHRaSVdYY3JFUUVLUHkyVUpoRjZ2dVc0TExYWlpibzZTallBNy1UYVA4Q1lxN3ZPMV9taTMzaUhGTDBhV29rb05LWUlHcHNjbThJRms5TjhaclpjOTFWVWhYNkZtMl9xTGFocklPQmZEZ0s5?oc=5",
+   "source": "Google Cloud",
+   "published": "2026-12-16T18:11:15Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "85a3051242d8",
+   "title": "AppLovin (APP) makes binding US$27.50-a-share Criteo bid",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GMEJ5UDI5VEdpSmhXQml1Rlczb1VwYmZwaVlXcThnZ2xPNHdVWVQwelBQMktPclFIaXlES0lnY3lGeHZ5ZWhtMlE2YnFzSkxNSFVqQ08yWllSTHVaNFFFWXlkdGk3bXJaNGZJcldNRHRFWGRHMzVOdU53?oc=5",
+   "source": "Mugglehead Investment Magazine",
+   "published": "2026-12-16T15:17:23Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "29d9bd8f19fb",
+   "title": "AppLovin offers $1.5bn for Criteo to sell its consumer ads in the EU",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUlpYWFYtS0NaOGphQjEyNUZ1ZzdmS3ZKUGVCbXRXdS1RX2dQbVpHc0l0d3R6Z2EzaVpTTXZPMGtjdnpzMm5ZWnIwbGV4QkhCdVRBZEVCNW1kelpKekJfR2dLLUNBelJWbEphS0czYUJ6bjF0THVjUXVKOGNXcjRWQVN4Ny1WMkNVRkczNjdn?oc=5",
+   "source": "PPC Land",
+   "published": "2026-12-16T14:40:04Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "2e1d0a6f4af1",
+   "title": "Mizuho Splits Ad-Tech Rivals: Starts AppLovin at Outperform, Trade Desk at Underperform",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uVXVvSUIwa01tVDlsTHZObVBqTGtpXzgzMXhXS19zZ3Bqak9CM2RsMGFicnMtM1hDNGFZN0ZyY2Q0T2FpTEFGOFM2dWthbjlaLWdoMGdFVGZzbmVvSGZreklGTVF6UnpETHVHaURWNk9McXZrTFE?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-16T14:35:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "918a65ec5948",
+   "title": "AppLovin and Trade Desk Diverge in Adtech Battle",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN2R4bTFvbnlCSkhCdDZLWjJGcmdVbHI3YnhxdFBiWUtjY3BSZ3ozVW1HYXRwR3FFZE9ndHBOam05YWkzbjRVdFpoZ2EwQnp5RDAxS2gwb2R6TGtNclVYYktrUkxnenkxQkd2bi1EbUYydTc3MThIc0RjYVJDZUVmZnFXenZYdElkVV9GaGV2bmd6Sm8?oc=5",
+   "source": "TradingPedia",
+   "published": "2026-12-16T14:15:42Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "78be12759b8a",
+   "title": "Siri AI can now run your app, and Singular can measure it for you",
+   "url": "https://www.singular.net/blog/measure-siri-ai-app-intents/",
+   "source": "Singular",
+   "published": "2026-12-16T13:48:40Z",
+   "image": "https://www.singular.net/wp-content/uploads/2026/12/siri-ai-app-intents-singular-1024x576.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "3c89146be5c1",
+   "title": "AppLovin vs. Microsoft: Ray Dalio Cut Big Tech by 69% to Chase a 4.7x Ad-Tech Surge",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcDJqeHBhQ2FIb29QZGdBdWVmcDctTlpBYnYxa3JUZlZOZDJTTGQxWkJnN0RxaDJCMjBHWTN5YnRncmVfbHJoNFRUc1plQjdXa0lXeXloRW5XY3FzWU1GaTJ1UDBKMmFUVTY3dURvS21nWHRZd0FzSV9iWFFKQjdvNmxlZ2NZbXBrRnJRT0l0SDVMT2dUX1FBWmFqNHBpQkJ2S0VmY1JfS1ZuZ0xVRm5pcjZBVDNCLUpmMmpmM2hwV2hGQQ?oc=5",
+   "source": "24/7 Wall St.",
+   "published": "2026-12-16T13:45:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "998a1818ac53",
+   "title": "AppLovin's $1.5 billion bid to buy Criteo shows adtech's biggest player holds the cards",
+   "url": "https://www.msn.com/en-us/money/general/applovin-s-1-5-billion-bid-to-buy-criteo-shows-adtech-s-biggest-player-holds-the-cards/ar-AA2jIdPZ",
+   "source": "Insider on MSN",
+   "published": "2026-12-16T13:03:53Z",
+   "image": "https://www.bing.com/th?id=ONUT.m-u-RYcfI7phpJ6RtnPHHA&pid=News",
+   "also": [
+    "Reuters on MSN",
+    "Mobile Marketing Reads",
+    "marketech apac"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "95f72864b5cc",
+   "title": "Ubisoft appoints Roger Collum as general manager of Creative House 4",
+   "url": "https://www.pocketgamer.biz/ubisoft-appoints-roger-collum-as-general-manager-of-creative-house-4/",
+   "source": "PocketGamer.biz",
+   "published": "2026-12-16T13:00:00Z",
+   "image": "https://media.pocketgamer.biz/images/142703/90501/ubisoft-appoints-roger-collum-as-general-manager-of-creative-house-4_l660.jpg",
+   "also": [
+    "GamesIndustry.biz"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "a6f82419e1a5",
+   "title": "Simplifying Omnichannel Advertising for Buyers and Publishers",
+   "url": "https://www.magnite.com/blog/simplifying-omnichannel-advertising-for-buyers-and-publishers/",
+   "source": "Magnite",
+   "published": "2026-12-16T13:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "375500baeb6b",
+   "title": "Who will you meet at PG Connects London 2027?",
+   "url": "https://www.pocketgamer.biz/who-will-you-meet-at-pg-connects-london-2027/",
+   "source": "PocketGamer.biz",
+   "published": "2026-12-16T11:42:00Z",
+   "image": "https://media.pocketgamer.biz/images/142358/90271/pgc-ldn-27-attending-companies_l660.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "80c4a9271054",
+   "title": "VideoWeek Podcast: #62 Rajeev Goel, PubMatic",
+   "url": "https://videoweek.com/2026/12/16/videoweek-podcast-62-rajeev-goel-pubmatic/",
+   "source": "VideoWeek",
+   "published": "2026-12-16T10:35:05Z",
+   "image": "https://videoweek.com/wp-content/uploads/2026/12/62-Podcast-Rajeev-Goel-1200x600-1-1024x512.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "436bf00abe3d",
+   "title": "Screencore Outlines its Publisher-First Programmatic Strategy for 2027",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY19aLXdLbENYdExYS09NRDVzdzN6OWVOWEtEVzMxN01OVlhKN1htVExTcHN0RWFJQTZhSlZrLTBCX1JZcEdMdy1UWHZfWTFwY1ZDUGJsdjFtWTdwZVFUQnRpR1VlYVVtREd1YWtTYXp5ck9pTWo4elpMYmNTUEZfQmNuRGV5WmJZOVl2MFpUSmpHOFV1b0twT0tLWW5QVmE5QjZzXzJWMTNlak44YVBPa1F1WTljTTA?oc=5",
+   "source": "ExchangeWire",
+   "published": "2026-12-16T09:05:19Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c38408adfb81",
+   "title": "Affle Appoints Mohit T as Senior Director for mediasmart, Creative & Design",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYmkxYl9ERjJyODZwdWZfNDg4d2FTUG80S0hJWV9mYmZvRWRyQlFfMWNMNV9ZeW8teUh2QTd4clNLQXQ0RFpvSVVlSGF6NlFMMi1qOXlzVlJjTkxVN3RMc2FiUDBVQkdsVjhicTh3Ni12WWNWQXp2Y3ZQamNxQzRkZ1QwaGFBTTJIZmlVYXMweERBZ1EzZlFNZVRjai1ndldIXzNrRTJzdWg2VHl4cDZrdlNoVDRJWjFyNWc3NWIyUUFmZWprVzZr?oc=5",
+   "source": "IMPACT Magazine",
+   "published": "2026-12-16T06:22:49Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c78868bb0577",
+   "title": "Why Dentsu’s iProspect sees PMPs taking 70% of programmatic spend for some clients",
+   "url": "https://digiday.com/media-buying/why-dentsus-iprospect-sees-pmps-taking-70-of-programmatic-spend-for-some-clients/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Digiday",
+   "published": "2026-12-16T05:01:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a0656eaae94b",
+   "title": "AppLovin To Acquire Criteo For $1.5 Billion",
+   "url": "https://www.adexchanger.com/commerce/applovin-to-acquire-criteo-for-1-5-billion/",
+   "source": "AdExchanger",
+   "published": "2026-12-16T02:52:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.PyAscFXqUGAJy-Md493rcw&pid=News",
+   "also": [
+    "www.trendingtopics.eu",
+    "App2Top"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "73e8c6640b65",
+   "title": "Study of 107,000 Meta Ads Goes Viral",
+   "url": "https://adtechradar.com/2026/12/15/meta-ads-study-paid-social/",
+   "source": "AdTechRadar",
+   "published": "2026-12-15T23:49:59Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "3bc822e48171",
+   "title": "Trade Desk shares jump 7% on YouTube report Google's Dan Taylor disputes",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUXlZODRUU0gyMjRkREZOOVY5b0l1TUhIeW91aTR5SnEyVmg0WE9BdXc2aFRleUpEMWlNTEItbkpIMVM0dHIzVDVLZVF6UHY5YlNVUHkxbms4T3E4cHBZRGZHMXhxQWlHNWpmNEx1UzJJQkFBSE1PU1hBWDZJZjU4Y1JPeUVtUEtnSjE5VGYtZm02QQ?oc=5",
+   "source": "PPC Land",
+   "published": "2026-12-15T21:05:01Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "95dc1bbcbd73",
+   "title": "Tiger Global leads Series C round for Moloco",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ2pHSEQtc0NHUTkwT0NmU1RuT29HQzdWbTUxYjNiVHYyWkN0N2Q3cXRNUVJWMHNJWUo3QURwS214eHhHOU9wQ0lPdVpHc1RDLU85djl1b2xFNWtmWFo4NW5KV3dwSnlwMkVjaWhsanBYQ0RSRGhvb3lGVVVwckkxSktja3lETFZnWjFacTJEN29sUQ?oc=5",
+   "source": "PEI Private Equity",
+   "published": "2026-12-15T18:09:33Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "14e73d75d85c",
+   "title": "How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse",
+   "url": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse",
+   "source": "cloud",
+   "published": "2026-12-15T16:00:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.2cBiK1-HV2MtlMzV9URdHA&pid=News",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "fec9888c003b",
+   "title": "RZR Global Launches RZR Radar Suite to Rewrite the Rules of Programmatic Retargeting",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNF9QeS1xNjF5OVRZbWlJNnRfS3FRakNHeHRyMVpqR0FQSXpLeFg3Y2pDZXlBQkpDS2N0R0p6Z09oWDhzdmVVVXprb3NfYVlfNy1NRVItUGFUaVJxLUZaNnZyUWdNc01LRFM2R3RsTGhEYk0zaUZVUFlxVVY2X1k1Q0syU2tFZDJkT3Z2Z1lhMHhkWERiR0VMX1ZxV2Y3YXpNUmZ3Y3JmU0pybl9tTk9IMlpjTU1CTWtkY0NUdVpkR0ZIMDlMOVdyVmd0clpHRF83TS1haW52OFNVd3lFRFZRUDMxWGsySTFDd0o2bWxJUdIB9AFBVV95cUxNcXowMWZlRFhFS3VXVGpCN0lhTmllbkRMTnpXcF9RRnYyOExYQndfNGxQRGZMQ1B6YnFaVGRFTlV3UGhXY0RqY3lMSDk0WlVTcU1lV3NhS2N3bU55S0pyd3pFSjB2bFlvd0YtNEZtcmwtLUVEY2NJbjFKaUZNRC1CWWZnbl9PQ1VjQ3RjZVFEUkZsYTQyMFNhcmEyU3AtU0FQRU1FRmUteERZV1VnSmExVDZpSllRRVFOWGpTV2dNak5taU5ORVRDMHBNMm52LTFXWFEtRFd5MTRsTGN1OThRZEJjcV9wdXlneWRQSHN3Uk1lYndD?oc=5",
+   "source": "The Manila Times",
+   "published": "2026-12-15T14:08:19Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "8693724ea8e0",
+   "title": "VDO.AI enters China through partnership with BlueFocus’s programmatic platform BlueX",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYTM0MkdPajZ2Ty04VVh1R3N3Z2NjTmM2NzdEdFBtQnI3V0ZzeWh6WmFVUXZZSm54MDg1dFJUMDhIakFEWU9pOUZHX2cxV2FoRnhFUnVlV0padE50WTVSNUFZM1hYVUEtMERFTzgtQmtTQjFwUnJmRHRUNkltRGFCcXdKbVZQSmw0aW1ZUTJQNWdjSDZSeFIzWDB2RjJKbUEtQWdnVGhieHVNY1k?oc=5",
+   "source": "MediaBrief",
+   "published": "2026-12-15T10:09:41Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e6e39e467fb5",
+   "title": "The Meta Ads handbook for subscription apps",
+   "url": "https://www.revenuecat.com/blog/growth/meta-ads-handbook-subscription-apps",
+   "source": "RevenueCat",
+   "published": "2026-12-15T09:00:00Z",
+   "image": "https://cdn.sanity.io/images/c3qnx9b0/production/87460a9afcfe15800e013d0e441573ccef213688-1600x800.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "4761ee38ce58",
+   "title": "Top Demand-Side Platforms (2027)",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10M2JneWR1amxzTExHb1BrQkdXRDJzdEg5ZHhEMEhSdkFsdHRzd1BFSzdRYV9Bbmo2TFZqNzJ0ODhTTWViMGwxM2l4WWZCd0wyT0ZTY3BFYTYyZ3Q1Zl81blR2WFQ?oc=5",
+   "source": "Business of Apps",
+   "published": "2026-12-15T08:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "909e259e42eb",
+   "title": "Top CTV Advertising Platforms (2027)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zU2ZOa2Fyem4xQjdnb2RPRWFQMUM3VUkxdmdJZko2d28waWRHeDRJUEVWQWhQZkdLUFNYSzJBQ0pya0VSdnFiX090X3FvNTQtdE14enNlZFBydkhLR1VDYVphcGpWTlhReFRv?oc=5",
+   "source": "Business of Apps",
+   "published": "2026-12-15T08:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "d363e9c72811",
+   "title": "Programmatic’s supply chain falls short of buyers’ demands as agencies seek to tighten control",
+   "url": "https://digiday.com/media-buying/programmatics-supply-chain-falls-short-of-buyers-demands-as-agencies-seek-to-tighten-control/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Digiday",
+   "published": "2026-12-15T05:01:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "80da7dff31f6",
+   "title": "Disney+ will soon include TikTok videos from fans and creators",
+   "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+   "source": "TechCrunch",
+   "published": "2026-12-14T18:17:53Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "08fc7e0c23b3",
+   "title": "Flipp brings its app inventory to The Trade Desk",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS2puOGFMRS1Tdmh6TFRUWkh5NS1JbFE4a1NoZUh5ak5PSWhLZ0l0V3FWTjNDSjFJZUFyQWJZOGR6dUNhd0RLWVVJSG14QU1pZkdueExTN0FhUjMwOEhXTktBcUh0bXduMHpiUDcyQmJuNWp3Q0t6ZHpCT0lYZ2t2LXN2amhlNWVNNEZGcXBvYw?oc=5",
+   "source": "Media in Canada",
+   "published": "2026-12-14T16:22:04Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "9ec9825e50f1",
+   "title": "Indian Marketers Shift Focus To Existing Customers As iOS Retargeting Spend Jumps 190%: AppsFlyer",
+   "url": "https://www.bwmarketingworld.com/article/indian-marketers-shift-focus-to-existing-customers-as-ios-retargeting-spend-jumps-190-appsflyer-638417",
+   "source": "BW Marketing World",
+   "published": "2026-12-14T16:00:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.LDngGArUny_t1bdI3x5fyA&pid=News",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "039896068163",
+   "title": "How Magnite and Walmart Connect Are Simplifying Commerce Media Activation",
+   "url": "https://www.magnite.com/blog/how-magnite-and-walmart-connect-are-simplifying-commerce-media-activation/",
+   "source": "Magnite",
+   "published": "2026-12-14T13:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "4d9cb8757e29",
+   "title": "Jobs digest: moves and promotions at Scopely, Nexon, Roblox, Apple, SciPlay, AppLovin, more",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY2Zyd0lzY1N4cGtTeHVKRmRFamdoVzdYVElCNzZUYjlaYkdvYXJXQmhwNGNVSFd4RGhqS1FlZmxZcDRrOVI2T3Z1SEtfZEtKbEpOYzhDOHZaYVdTcXFyVDhRenNMVEdHaXAxYWtOWlRrTXg0V0pkRlVPcDMwUjRydko0X1JDOVZVR242emRGRFBVbVhvUm43YmtyREFmaTlWMXRGdmhjdHdMcmJaNnhIQkpLWQ?oc=5",
+   "source": "Mobilegamer.biz",
+   "published": "2026-12-14T12:44:29Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "afd7861ac6a1",
+   "title": "Why Good Run Media Is Bringing Programmatic Ad Sales To Regional Cable",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTFRMdWY4YXZPOTUzbWZpMXp0NFVjZ3o5Ni1TcjZBUnZhcjJJRnNkZnNGSmEwWWFaekVpY3BPbk1uand4a2lwR0JpUmtlcGwtcmwzUF9yZ1FyaDNwSndsUjl4T1BHSFNOalp6dDVlaXo1ZUl2SEI3bWFtWEFONnVNRWNEZGdiWnBtLUxUbGF2UW53M3Y0b3lrUw?oc=5",
+   "source": "TVREV",
+   "published": "2026-12-14T10:35:01Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b14a611e0312",
+   "title": "Moloco takes its ‘Grow Beyond’ brand campaign to OOH across global markets",
+   "url": "https://www.media4growth.com/showcase/campaigns/moloco-takes-its-grow-beyond-brand-campaign-to-ooh-across-global-markets-87950",
+   "source": "Media4Growth",
+   "published": "2026-12-13T23:20:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.J6C8OcPPY2efAnwKt1PKFw&pid=News",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "7dab7f79dc46",
+   "title": "How did Kevin Appier make his money?",
+   "url": "https://www.celebritynetworth.com/richest-athletes/richest-baseball/kevin-appier-net-worth/",
+   "source": "CelebrityNetWorth",
+   "published": "2026-12-12T16:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "4cd8f92fe77d",
+   "title": "Top TikTok Marketing Agencies (2026)",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85blBObUFIU0hLV1p0MGZ6OVpnU1d3cXhheGRxZmJxV2tvWDUzUDc4aGxxUV9JRG9McURLUWxTSXlscHdnd0lfdnpZdzFjLWFYRE9HTlhKc0dJVFIzYnFz?oc=5",
+   "source": "Business of Apps",
+   "published": "2026-12-12T08:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "13a63f4a34a8",
+   "title": "Agentic shopping accounted for a tiny percentage of sales in 2026. How big could it get in 2027?",
+   "url": "https://www.marketingbrew.com/stories/agentic-shopping-growth-obstacles-to-adoption?utm_source=&utm_medium=syndication&utm_campaign=feed",
+   "source": "Marketing Brew",
+   "published": "2026-12-11T15:45:52Z",
+   "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=78;0;78;0/https://storage.morningbrew.com/image/2026-11-16/image-0d0f1da69671804bc51b8c83d93e0eed6b0b4f76-1500x1000-jpg/MKB-AI-Shopping-BlackFriday-BHB-111626.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "08fe21454f97",
+   "title": "JPMorgan Lifts AppLovin to Overweight, Sees Next-Gen AXON Driving Revenue Beat",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yV0d0UWcySWFSMFVFMkVWX21icjFCYjV0dnRHMzQzMFRwendkYVQ0Vk9hbHdNaGw2eHpZMzM2X1ZNQnJHbXozS29GdThNNWVqTl82dl9WcVgzSjQxcTdzYU9wZ2VXZHQ3cEZNb3BVRVR3blAxOXc?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-11T14:55:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "dc777966ca97",
+   "title": "Retail TouchPoints Reflections 2026: AppsFlyer’s Elissa Brown",
+   "url": "https://www.retailtouchpoints.com/executive-viewpoints/retailtouchpoints-com-reflections-2026-appsflyers-elissa-brown/622403/",
+   "source": "Retail TouchPoints",
+   "published": "2026-12-11T12:00:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.91QVrkhoqtpZZruaeXqDbQ&pid=News",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "495e36a5964c",
+   "title": "The Trade Desk's third-quarter revenue slipped ...",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX0FGUU5JNHN2NnVBTUx3dW85NlpzN3V2Wk5PalVxbkU0akpoamd2dmItX0piWlZXdm13MGI5N0dyVm5nR25ULTNyU0FCSENOWjl5RWxtY0IyYlNKbmhwWXVsbDlVYUNTc29XS1hBa2FzcFc4eHQ1RFltTk5VRnJnNlRESV94UDRBYnhfeGRnZ3dLTWY1d0VNRA?oc=5",
+   "source": "Pluang",
+   "published": "2026-12-11T09:04:26Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "sources": 62,
+ "sources_failed": [
+  "Gamigion"
+ ]
+}

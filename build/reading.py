@@ -14,17 +14,19 @@ from pathlib import Path
 
 import requests
 
+from . import edition
+
 CLAUDE_MODEL = os.environ.get("CLAUDE_MODEL", "claude-sonnet-5-5")
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-4-carbon")
 NOW = datetime.now(timezone.utc)
-DATA = Path("data")
-GROUPS = {"business": ["competition", "mediation", "dsps"],
+DATA = edition.DATA
+GROUPS = getattr(edition.src, "READING_GROUPS", None) or {"business": ["competition", "mediation", "dsps"],
           "publishers": ["pub-us", "pub-emea", "pub-apac", "pub-china"],
           "tech": ["android", "ios", "tech", "radar"]}
 ADVICE = re.compile(r"\b(buy|sell|you should|we recommend|investors should|go long|go short)\b", re.I)
 NUM = re.compile(r"(?<![\w.])\d+(?:,\d{3})*(?:\.\d+)?")
 
-PROMPT = """You write the daily reading for "SDK News", the morning paper of a team that builds a mobile in-app advertising
+SDK_PROMPT = """You write the daily reading for "SDK News", the morning paper of a team that builds a mobile in-app advertising
 SDK (Android, iOS, backend, QA, product and sales), spread over Madrid, Barcelona, Berlin and Beijing. Below are today's
 headlines per block (JSON). {angle}
 
@@ -44,8 +46,11 @@ Return only a JSON object: {{"<block id>": {{"lead": "max 55 words: what is goin
 
 Headlines:
 """
-ANGLE = {"claude": "You are Claude. Your angle: what changes for the product, the integration and the people who sell it. Be as funny as Gemini, not polite: you may tease Gemini once.",
+SDK_ANGLE = {"claude": "You are Claude. Your angle: what changes for the product, the integration and the people who sell it. Be as funny as Gemini, not polite: you may tease Gemini once.",
          "gemini": "You are Gemini. Your angle: the risk, the exception or what most readers will miss. You may tease Claude once."}
+
+PROMPT = getattr(edition.src, "READING_PROMPT", None) or SDK_PROMPT
+ANGLE = getattr(edition.src, "READING_ANGLE", None) or SDK_ANGLE
 
 
 def facts(block):
@@ -53,6 +58,9 @@ def facts(block):
     if not p.exists():
         return None
     d = json.loads(p.read_text())
+    if block == "radar" and edition.NAME == "creative":
+        return {"new_generative_models_last_14_days": [{"model": r["name"], "lab": r["lab"], "kind": r["kind"], "date": r["when"]}
+                                                        for r in d.get("news", [])][:25]}
     if block == "radar":
         return {"new_versions_last_7_days": [{"sdk": r["name"], "platform": r["platform"], "version": r["version"],
                                              "date": r["when"]} for r in d.get("news", [])][:20]}

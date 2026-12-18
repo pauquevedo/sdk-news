@@ -182,6 +182,25 @@ body.logcat .meme .lob button{background:#21262d;color:#8b949e}
 @media(max-width:640px){.meme .lob{order:1}#memeB{order:2}}
 @media(max-width:640px){.meme .wrap{flex-wrap:wrap;gap:8px}.meme .txt{flex-basis:100%;order:3}}
 </style>
+<style>
+/* The switch between the two papers. Same bar on both pages, whatever the layout. */
+.world{background:#0b0b0c;border-bottom:1px solid #2a2a2a;font-family:"IBM Plex Sans Condensed","Arial Narrow",sans-serif}
+.world .wrap{display:flex;justify-content:center;gap:0;padding-top:8px;padding-bottom:8px}
+.world a{display:flex;align-items:center;gap:9px;padding:7px 20px 7px 14px;border:1.5px solid #444;color:#a8a8a8;background:#161616;min-width:0;text-decoration:none;transition:background .15s,color .15s}
+.world a:first-child{border-radius:999px 0 0 999px;border-right:0}.world a:last-child{border-radius:0 999px 999px 0}
+.world a .e{font-size:19px;line-height:1}
+.world a b{display:block;font-weight:600;font-size:14.5px;letter-spacing:.09em;text-transform:uppercase;line-height:1.15}
+.world a small{display:block;font-size:11.5px;letter-spacing:.02em;line-height:1.2;opacity:.8;white-space:nowrap}
+.world a:hover{color:#fff;background:#222}
+.world a[aria-current="page"][data-world="sdk"]{background:#3ddc84;border-color:#3ddc84;color:#062813}
+.world a[aria-current="page"][data-world="creative"]{background:#ff5436;border-color:#ff5436;color:#fff}
+.world a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media(max-width:480px){.world a{padding:6px 13px 6px 10px;gap:7px}.world a small{display:none}.world a b{font-size:13.5px}}
+</style>
+<nav class="world" aria-label="Choose your paper"><div class="wrap">
+<a href="./" data-world="sdk" aria-current="page"><span class="e">⚙️</span><span><b>SDK</b><small>The Daily Fill Rate</small></span></a>
+<a href="creative/" data-world="creative"><span class="e">🎨</span><span><b>Creative</b><small>The Daily Hook Rate</small></span></a>
+</div></nav>
 <div class="meme" role="note"><div class="wrap">
 <span class="lob" role="group" aria-label="Lobby"><button type="button" data-lob="android" aria-pressed="true">🤖 Android lobby</button><button type="button" data-lob="ios" aria-pressed="false">🍎 iOS lobby</button></span>
 <span class="txt" aria-live="polite"><strong id="memeN">Reason #…</strong> <span id="memeW">why Android is better than iOS:</span> <span id="memeT">…</span></span>

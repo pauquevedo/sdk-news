@@ -10,7 +10,9 @@ from pathlib import Path
 import feedparser
 import requests
 
-from .sources import PODCASTS
+from . import edition
+
+PODCASTS = edition.src.PODCASTS
 
 UA = "Mozilla/5.0 (compatible; sdk-news/1.0; podcast reader)"
 NOW = datetime.now(timezone.utc)
@@ -45,8 +47,7 @@ def main():
     with ThreadPoolExecutor(max_workers=8) as ex:
         eps = [e for lst in ex.map(show, PODCASTS) for e in lst]
     eps.sort(key=lambda e: e["published"], reverse=True)
-    Path("data").mkdir(exist_ok=True)
-    Path("data/podcasts.json").write_text(json.dumps({"generated": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"), "episodes": eps[:80]},
+    (edition.DATA / "podcasts.json").write_text(json.dumps({"generated": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"), "episodes": eps[:80]},
                                                      ensure_ascii=False, indent=1))
     print(f"podcasts: {len(eps)} episodes from {len({e['show'] for e in eps})} shows")
 

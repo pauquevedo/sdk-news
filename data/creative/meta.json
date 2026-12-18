@@ -1,0 +1,35 @@
+{
+ "edition": "2026-12-18",
+ "generated": "2026-12-18T07:48:11Z",
+ "sources": 260,
+ "blocks": {
+  "creative": {
+   "highlights": 5,
+   "feed": 60
+  },
+  "genai": {
+   "highlights": 5,
+   "feed": 60
+  },
+  "strategy": {
+   "highlights": 5,
+   "feed": 27
+  },
+  "video": {
+   "highlights": 5,
+   "feed": 60
+  },
+  "playables": {
+   "highlights": 5,
+   "feed": 25
+  },
+  "adtech": {
+   "highlights": 5,
+   "feed": 59
+  },
+  "inspiration": {
+   "highlights": 5,
+   "feed": 60
+  }
+ }
+}
