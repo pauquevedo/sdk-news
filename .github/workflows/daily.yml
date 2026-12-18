@@ -20,60 +20,67 @@ jobs:
       - name: Already built today?
         id: check
         run: |
-          # Skip only if this morning's edition exists (built after 02:00 UTC today). A late-night manual run does not count.
-          fresh=$(python3 -c "import json,datetime as d;g=json.load(open('data/meta.json')).get('generated','');t=d.datetime.now(d.timezone.utc).replace(hour=2,minute=0,second=0,microsecond=0);print(1 if g and d.datetime.fromisoformat(g.replace('Z','+00:00'))>=t else 0)" 2>/dev/null || echo 0)
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$fresh" = "1" ]; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "This morning's edition is already out."; fi
+          # Each paper is checked on its own: it is skipped only if this morning's edition exists (built after 02:00 UTC
+          # today). So if the SDK paper is out but the creative one failed, the next try builds only the creative one.
+          fresh() { python3 -c "import json,sys,datetime as d;g=json.load(open(sys.argv[1])).get('generated','');t=d.datetime.now(d.timezone.utc).replace(hour=2,minute=0,second=0,microsecond=0);print(1 if g and d.datetime.fromisoformat(g.replace('Z','+00:00'))>=t else 0)" "$1" 2>/dev/null || echo 0; }
+          sdk=0; creative=0
+          if [ "${{ github.event_name }}" = "schedule" ]; then sdk=$(fresh data/meta.json); creative=$(fresh data/creative/meta.json); fi
+          echo "sdk=$sdk" >> "$GITHUB_OUTPUT"; echo "creative=$creative" >> "$GITHUB_OUTPUT"
+          if [ "$sdk" = "1" ] && [ "$creative" = "1" ]; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "Both papers are already out this morning."; fi
+          echo "Already out: SDK=$sdk creative=$creative"
       - uses: actions/setup-python@v5
         if: steps.check.outputs.skip != '1'
         with: { python-version: "3.12", cache: pip }
       - if: steps.check.outputs.skip != '1'
         run: pip install -r requirements.txt
       - name: News
-        if: steps.check.outputs.skip != '1'
+        if: steps.check.outputs.sdk != '1'
         run: python -m build.news
       - name: Version radar
-        if: steps.check.outputs.skip != '1'
+        if: steps.check.outputs.sdk != '1'
         run: python -m build.radar || echo "radar skipped"
       - name: Podcasts
-        if: steps.check.outputs.skip != '1'
+        if: steps.check.outputs.sdk != '1'
         run: python -m build.podcasts || echo "podcasts skipped"
       - name: Tech ticker (RAM, GPU memory, chip stocks)
-        if: steps.check.outputs.skip != '1'
+        if: steps.check.outputs.sdk != '1'
         run: python -m build.ticker || echo "ticker skipped"
       - name: Weather and holidays
-        if: steps.check.outputs.skip != '1'
+        if: steps.check.outputs.sdk != '1'
         run: python -m build.world || echo "world skipped"
       - name: Claude and Gemini readings (a failure never stops the edition)
-        if: steps.check.outputs.skip != '1'
+        if: steps.check.outputs.sdk != '1'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python -m build.reading || echo "readings skipped"
       - name: Meta and RSS
-        if: steps.check.outputs.skip != '1'
+        if: steps.check.outputs.sdk != '1'
         run: python -m build.site
       # The creative team's paper (creative/, data/creative/). Same engine with EDITION=creative.
       # It runs after the SDK paper is complete and a failure here never stops the edition.
       - name: Creative paper · news
-        if: steps.check.outputs.skip != '1'
+        if: steps.check.outputs.creative != '1'
         env: { EDITION: creative }
-        run: python -m build.news || echo "creative news skipped"
+        id: cnews
+        # Its meta is written only if this step worked, so a failed creative build is picked up by the next try.
+        run: python -m build.news && echo "ok=1" >> "$GITHUB_OUTPUT" || echo "creative news skipped"
       - name: Creative paper · model radar, podcasts, weather and holidays
-        if: steps.check.outputs.skip != '1'
+        if: steps.check.outputs.creative != '1'
         env: { EDITION: creative }
         run: |
           python -m build.models || echo "creative radar skipped"
           python -m build.podcasts || echo "creative podcasts skipped"
           python -m build.world || echo "creative world skipped"
       - name: Creative paper · Claude and Gemini readings
-        if: steps.check.outputs.skip != '1'
+        if: steps.check.outputs.creative != '1'
         env:
           EDITION: creative
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python -m build.reading || echo "creative readings skipped"
       - name: Creative paper · meta and RSS
-        if: steps.check.outputs.skip != '1'
+        if: steps.check.outputs.creative != '1' && steps.cnews.outputs.ok == '1'
         env: { EDITION: creative }
         run: python -m build.site || echo "creative meta skipped"
       - name: Publish
