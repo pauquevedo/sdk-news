@@ -1,19 +1,28 @@
 {
  "id": "strategy",
  "title": "Strategy",
- "generated": "2026-12-18T08:08:02Z",
+ "generated": "2026-12-19T05:32:15Z",
  "highlights": [
   {
-   "id": "eba05381691a",
-   "title": "Liftoff launches AI-based Creative Intelligence to close gap between user motivations and ad strategy",
-   "url": "https://gamesbeat.com/liftoff-launches-ai-based-creative-intelligence-to-close-gap-between-user-motivations-and-ad-strategy/",
+   "id": "8cbdd2fd39aa",
+   "title": "New ideas for modern mobile game user acquisition | GamesBeat: Hollywood & Games",
+   "url": "https://gamesbeat.com/new-ideas-for-modern-mobile-game-user-acquisition-gamesbeat-hollywood-games/",
    "source": "gamesbeat",
-   "published": "2026-12-15T05:45:00Z",
-   "image": "https://gamesbeat.com/wp-content/uploads/2026/12/Motivation-Alignment.jpg",
+   "published": "2026-12-18T06:30:00Z",
+   "image": "https://gamesbeat.com/wp-content/uploads/2026/12/berkley.jpg",
    "also": [
-    "Quiver Quantitative",
-    "GamesBeat"
+    "AppAgent"
    ],
+   "sub": ""
+  },
+  {
+   "id": "bc632298e140",
+   "title": "Foundress Friday: Meet Candace Claiborn, Creative Strategist at House of Clai Ventures",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPajVyWWF1TDhXOXJhMDdUZ05xbU5wTW5neEQ3c0NmSDd1NVZWX0tFQzNxSG81WVRuR1NjdVdqbHN6ZFBDRThwODRCMGVnWmQ5SWRSNEJTOGhJVWk3V0JudHpiMkhtZEJuR1E1LVMyNUtfRi1HUU0yMmhib0M1WHNaMHFyZV9VLU1kR2lZeHlMUGpBbTVPMXdRc2djSGxKazRFak5NZEItQ3UwbjRrbHNob0pJS2lOR0k3NVV5cHNERzJoeEhoT2c3aTZ2RkhwNnlvNE5BdHpxYkFfamxkNW10YlY2UzU?oc=5",
+   "source": "Arizona Foothills Magazine",
+   "published": "2026-12-18T23:26:15Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
    "sub": ""
   },
   {
@@ -43,18 +52,8 @@
    "title": "Drop Magic's Loic Berthelot: A TikTok UGC Farm Took Software Sales From $40K to $150K a Month",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tdEdJOEZjQV9vaFZjbHlKTGpfWEhfYkpoQVFsWlpaeWMtdThSRzFFT3V6QXJvYkxOLXk4STJoZkI5ZnhwRGZnMk0ySnc4V2RIekpUaUdyTHd0UGM?oc=5",
    "source": "BigGo Finance",
-   "published": "2026-12-16T20:09:55Z",
+   "published": "2026-12-16T20:08:00Z",
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "94def4b1c1ef",
-   "title": "Advertisers Up 55.8% in LatAm: How Game Publishers Can Scale UA and Protect Revenue",
-   "url": "https://admiral.media/latam-mobile-game-marketing-trends-2026/",
-   "source": "Admiral Media",
-   "published": "2026-12-17T06:50:33Z",
-   "image": "https://admiral.media/wp-content/uploads/2026/12/latam-mobile-games-report-2026-01.jpg",
    "also": [],
    "sub": ""
   }
@@ -71,11 +70,21 @@
    "sub": ""
   },
   {
-   "id": "1086e1ad707e",
-   "title": "I Built a $1.8M SaaS: Here's My Exact Playbook｜Starter Story",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zNWVJdzVhMTg1RWR6WUVtekpid1lPeXlQUDlqWFFodnlvU3JSdFFrYzIwUTJnUlE2dVp2a2hIakgtVkhTalZnY2VsWjd2RV9CSEJ5ZVc1aHRkYzByVGRN?oc=5",
-   "source": "finance.biggo.com",
-   "published": "2026-12-16T18:56:16Z",
+   "id": "94def4b1c1ef",
+   "title": "Advertisers Up 55.8% in LatAm: How Game Publishers Can Scale UA and Protect Revenue",
+   "url": "https://admiral.media/latam-mobile-game-marketing-trends-2026/",
+   "source": "Admiral Media",
+   "published": "2026-12-17T06:50:33Z",
+   "image": "https://admiral.media/wp-content/uploads/2026/12/latam-mobile-games-report-2026-01.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "f056c8565417",
+   "title": "Google shares three ways to scale ad creative with AI and creators in 2027",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcEtwaGRVR3VPX1p2YU9qVmkwdHRCdUhCTHpja2pyZE1OcVRTMFk5VXFBUlZvZzVocW9VM1lTLW1fYktEQlNDd1NUdGZEX05BbmVIQlR6Zm11U2ZFR256VHNweklWRVV2dzA5MWdOenJlWmxiem5hOGlnckFCSjhGNWhuVG5OXzdpbi1PdjJOSFZ4ODIyT3ZWYzFOY3dkUmlFX0lyRTgtTG5ZRlpJM29V?oc=5",
+   "source": "Search Engine Land",
+   "published": "2026-12-16T18:18:20Z",
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": ""
@@ -97,16 +106,6 @@
    "source": "Craftsman+",
    "published": "2026-12-16T09:12:00Z",
    "image": "https://craftsmanplus.com/wp-content/uploads/2026/12/craftsman-play-platform-1586x992-1-1024x640.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "2b4938f87bcf",
-   "title": "Google shares three ways to scale ad creative with AI and creators in 2027",
-   "url": "https://searchengineland.com/google-shares-three-ways-to-scale-ad-creative-with-ai-and-creators-in-2027-504498",
-   "source": "Search Engine Land",
-   "published": "2026-12-16T05:18:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.VwLdJ5dxA4JynIt2bhFVPQ&w=640&h=360&c=14",
    "also": [],
    "sub": ""
   },
@@ -140,6 +139,20 @@
    "published": "2026-12-15T08:00:00Z",
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
+   "sub": ""
+  },
+  {
+   "id": "eba05381691a",
+   "title": "Liftoff launches AI-based Creative Intelligence to close gap between user motivations and ad strategy",
+   "url": "https://gamesbeat.com/liftoff-launches-ai-based-creative-intelligence-to-close-gap-between-user-motivations-and-ad-strategy/",
+   "source": "gamesbeat",
+   "published": "2026-12-15T05:45:00Z",
+   "image": "https://gamesbeat.com/wp-content/uploads/2026/12/Motivation-Alignment.jpg",
+   "also": [
+    "Quiver Quantitative",
+    "The Manila Times",
+    "GamesBeat"
+   ],
    "sub": ""
   },
   {
@@ -213,16 +226,6 @@
    "sub": ""
   },
   {
-   "id": "f303684bc079",
-   "title": "Why UGC Creator Xin Yi Li-Forrester Believes a Good Ad Starts With the Strategy Behind It",
-   "url": "https://www.netinfluencer.com/why-ugc-creator-xin-yi-li-forrester-believes-a-good-ad-starts-with-the-strategy-behind-it/",
-   "source": "netinfluencer",
-   "published": "2026-12-11T04:52:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.feGVdxWWzRuIGHAftvNRAA&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "eb7a2f27d7c3",
    "title": "Friday Field Notes: More Advertising Doesn’t Mean More Attention",
    "url": "https://craftsmanplus.com/friday-field-notes-more-advertising-doesnt-mean-more-attention/",
@@ -233,43 +236,11 @@
    "sub": ""
   },
   {
-   "id": "8295211b1ed1",
-   "title": "UGC or Influencer Marketing? 26 Experts Pick One for the Rest of Q4",
-   "url": "https://www.netinfluencer.com/ugc-or-influencer-marketing-26-experts-pick-one-for-the-rest-of-q4/",
-   "source": "netinfluencer",
-   "published": "2026-12-11T04:33:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.AwFL7pWdqmc7j_kTyQ4sqA&pid=News",
-   "also": [
-    "Net Influencer"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "dda4b0d294f5",
-   "title": "10 Popular AI UGC Video Generators for 2027, Ranked",
-   "url": "https://www.findarticles.com/popular-ai-ugc-video-generators/",
-   "source": "findarticles",
-   "published": "2026-12-11T03:19:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.1njT83GQ0k1WnCBELUeJdg&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "bcf06e0b288a",
    "title": "Global app marketing ad spend reaches $142 billion in 2026 as user acquisition costs rise",
    "url": "https://www.mobilemarketingreads.com/global-app-marketing-ad-spend-2026/?utm_source=rss&utm_medium=rss&utm_campaign=global-app-marketing-ad-spend-2026",
    "source": "Mobile Marketing Reads",
    "published": "2026-12-10T09:32:08Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "e4e323843bc0",
-   "title": "Video Editing App Marketing: How to Turn Creators Into Paying Subscribers",
-   "url": "https://admiral.media/video-editing-app-marketing/",
-   "source": "Admiral Media",
-   "published": "2026-12-10T08:50:32Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -291,16 +262,6 @@
    "source": "Social Media Examiner",
    "published": "2026-12-08T10:30:00Z",
    "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "57ee89720284",
-   "title": "Veteran studio Belka Games has allocated nearly $10 million for a user acquisition campaign",
-   "url": "https://app2top.com/news/veteran-studio-belka-games-has-allocated-nearly-10-million-for-a-user-acquisition-campaign-299770.html",
-   "source": "App2Top",
-   "published": "2026-12-08T06:26:38Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/Studio-42-3-768x399.jpg",
    "also": [],
    "sub": ""
   },
@@ -337,7 +298,6 @@
  ],
  "sources": 57,
  "sources_failed": [
-  "Gamigion",
   "Lancaric"
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T08:02:49Z",
+ "generated": "2026-12-19T05:25:45Z",
  "news": [
   {
    "name": "Google Mobile Ads",
@@ -54,17 +54,6 @@
    "link": "https://repo1.maven.org/maven2/com/fyber/marketplace-sdk/",
    "seen": "2026-12-14",
    "when": "2026-12-14"
-  },
-  {
-   "name": "Pangle",
-   "platform": "Android",
-   "version": "8.5.0.3",
-   "date": "2026-12-11",
-   "source": "Maven",
-   "mediation": false,
-   "link": "https://artifact.bytedance.com/repository/pangle/com/pangle/global/pag-sdk/",
-   "seen": "2026-12-11",
-   "when": "2026-12-11"
   }
  ],
  "rows": [

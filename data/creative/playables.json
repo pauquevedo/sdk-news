@@ -1,8 +1,22 @@
 {
  "id": "playables",
  "title": "Playables",
- "generated": "2026-12-18T08:08:02Z",
+ "generated": "2026-12-19T05:32:15Z",
  "highlights": [
+  {
+   "id": "c0a4b3ca0c96",
+   "title": "Netflix tests instantly playable mini-games on Android",
+   "url": "https://www.pocketgamer.biz/netflix-tests-instantly-playable-mini-games-on-android/",
+   "source": "PocketGamer.biz",
+   "published": "2026-12-18T15:46:00Z",
+   "image": "https://media.pocketgamer.biz/images/131864/90532/netflix-games_l660.jpg",
+   "also": [
+    "Pocket Gamer.biz",
+    "What's on Netflix",
+    "TechnoSports Media Group"
+   ],
+   "sub": ""
+  },
   {
    "id": "01fa230e9203",
    "title": "Helix Ad Network: What Voodoo’s Gaming Ad Network Means for Playable Ads",
@@ -14,15 +28,25 @@
    "sub": ""
   },
   {
-   "id": "e9195bd1e122",
-   "title": "Netflix Is Testing Instantly Playable Mini-Games on Mobile",
-   "url": "https://www.whats-on-netflix.com/news/netflix-is-testing-instantly-playable-mini-games-on-android/",
-   "source": "What's on Netflix",
-   "published": "2026-12-17T05:38:00Z",
-   "image": "https://www.whats-on-netflix.com/wp-content/uploads/2026/12/netflix-testing-instant-games-on-mobile.jpg",
+   "id": "923e315301db",
+   "title": "‘Grand Theft Auto VI’ meets agency life in this playable holiday card",
+   "url": "https://www.campaignlive.com/article/grand-theft-auto-vi-meets-agency-life-playable-holiday-card/1978124",
+   "source": "Campaign Live",
+   "published": "2026-12-18T13:19:00Z",
+   "image": "https://cached.imagescaler.hbpl.co.uk/resize/scaleHeight/150/cached.offlinehbpl.hbpl.co.uk/news/SUC/Brownstein-Group-GTA-holiday-UWP-CUS.jpg",
    "also": [
-    "TechnoSports Media Group"
+    "Campaign US"
    ],
+   "sub": ""
+  },
+  {
+   "id": "a22ba90ca4e8",
+   "title": "PixiJS v8.24.0 Released",
+   "url": "https://gamedev.net/news/7931-pixijs-v8240-released/",
+   "source": "GameDev.net",
+   "published": "2026-12-18T13:51:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.buggDlMY6NjgXQHpr8ElNg&w=640&h=360&c=14",
+   "also": [],
    "sub": ""
   },
   {
@@ -32,6 +56,28 @@
    "source": "Craftsman+",
    "published": "2026-12-15T09:05:00Z",
    "image": "https://craftsmanplus.com/wp-content/uploads/2026/12/playable-ads-vs-video-ads-1586x992-1-1024x640.png",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "babf42f80a0a",
+   "title": "Announcing the Defold + GameMaker Jam!",
+   "url": "https://defold.com/2026/12/18/Defold-GameMaker-Jam/",
+   "source": "Defold",
+   "published": "2026-12-18T00:00:00Z",
+   "image": "https://defold.com/images/posts/defold-gamemaker-jam/Defold_GameMaker_Jam_Date_1600x1000.webp",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "23ddb12d5101",
+   "title": "Game Freak may consider overseas expansion for Ame Nochi Hare Onna if the Japanese version sails smoothly. “We want to make it playable for overseas fans too”",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOcE5ZLU5HNTVNbzg0VHEyUzFuY1lwOUdxMEVfLWZUeGx2M0hYME15OHl5OHdHWE1yNHJCMUpvUFFKd21hemNJRC16QUtKMExwYkppaTlHOHlwLTZrUldjZVBibkdTTUJIY2pNa1M0XzN6TU5qQ0FoTEluT2VRNk02bWl5d2hNUjMzeTFhUVVhcXgxNlk3LWxGMW1jTThYSERpdnd4TnZ5bWpEVTR5TEJ3SGQ3ZXFIbkRjVllHSWJzc0N5WTV0Y0ZOVS1qeXptUFA3RVEyYjdlMFdMMHBkSFRhc3RtU2YxYlNqNUNJbTNYNDhmeTBGNVQ5bktqQ01Eb0piVnJqdEF4M2t1S25oY3RvM3B1VUZyWUpWUHZRWg?oc=5",
+   "source": "AUTOMATON",
+   "published": "2026-12-17T08:18:04Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": ""
   },
@@ -45,18 +91,6 @@
    "also": [],
    "sub": ""
   },
-  {
-   "id": "23ddb12d5101",
-   "title": "Game Freak may consider overseas expansion for Ame Nochi Hare Onna if the Japanese version sails smoothly. “We want to make it playable for overseas fans too”",
-   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOcE5ZLU5HNTVNbzg0VHEyUzFuY1lwOUdxMEVfLWZUeGx2M0hYME15OHl5OHdHWE1yNHJCMUpvUFFKd21hemNJRC16QUtKMExwYkppaTlHOHlwLTZrUldjZVBibkdTTUJIY2pNa1M0XzN6TU5qQ0FoTEluT2VRNk02bWl5d2hNUjMzeTFhUVVhcXgxNlk3LWxGMW1jTThYSERpdnd4TnZ5bWpEVTR5TEJ3SGQ3ZXFIbkRjVllHSWJzc0N5WTV0Y0ZOVS1qeXptUFA3RVEyYjdlMFdMMHBkSFRhc3RtU2YxYlNqNUNJbTNYNDhmeTBGNVQ5bktqQ01Eb0piVnJqdEF4M2t1S25oY3RvM3B1VUZyWUpWUHZRWg?oc=5",
-   "source": "AUTOMATON",
-   "published": "2026-12-17T08:18:04Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [],
-   "sub": ""
-  }
- ],
- "feed": [
   {
    "id": "a4419f2e07a6",
    "title": "Free 3D browser games to try between matches",
@@ -193,7 +227,7 @@
    "url": "https://defold.com/2026/11/12/Creator-Spotlight-Snowfall-Games-Portentum/",
    "source": "Defold",
    "published": "2026-11-12T00:00:00Z",
-   "image": "https://defold.com/images/social/facebook-share.jpg",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -204,16 +238,6 @@
    "source": "Game World Observer",
    "published": "2026-11-10T13:40:29Z",
    "image": "https://gameworldobserver.com/wp-content/uploads/2026/11/Screen-Shot-11-10-26-at-03.58-PM-768x403.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "0452a3c48945",
-   "title": "Defold release 1.14.1",
-   "url": "https://defold.com/2026/11/10/Defold-1-14-1/",
-   "source": "Defold",
-   "published": "2026-11-10T00:00:00Z",
-   "image": "",
    "also": [],
    "sub": ""
   },
@@ -270,7 +294,6 @@
  ],
  "sources": 58,
  "sources_failed": [
-  "Gamigion",
   "Lancaric",
   "Luna"
  ]

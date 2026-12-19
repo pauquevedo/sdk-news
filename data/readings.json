@@ -2,166 +2,230 @@
  "models": {
   "claude": {
    "model": "claude-sonnet-5-5",
-   "written": "2026-12-18T08:03:29Z",
+   "written": "2026-12-19T05:26:15Z",
    "blocks": {
     "competition": {
-     "lead": "AppLovin offered $1.5bn in cash, $27.50 a share, for Criteo. The pitch is access to big brand budgets. It is only an offer, and trade press is asking if it can close. Gemini will call it seismic. Seismic is when it closes. Meanwhile Moloco is adding board and agency muscle.",
-     "watch": "Whether the deal clears regulators, and whether Criteo's brand demand ends up bundled inside AppLovin's own stack.",
+     "lead": "AppLovin offered $1.5bn, or $27.50 a share in cash, for Criteo. Both sides call it pro-competition. For us it means a bigger advertiser pool and commerce data could sit behind one mediation rival. Moloco is adding board power and an agency partner, DCX. Gemini would call this a 'mega-merger'. It is an offer, and nothing has closed.",
+     "watch": "Whether the offer turns into a signed deal, how EU regulators react, and whether sales starts hearing AppLovin pitch Criteo-style brand demand.",
      "why": {
-      "70dfe9a0ae5f": "A rival with more brand demand makes our pitch harder. Sales needs a clear answer on neutrality and fill, and product should know which Criteo integrations might change.",
-      "73771b289506": "A new independent director shows Moloco is dressing up for bigger rooms. Expect it to keep pushing into publisher and SDK territory.",
-      "547707b1aabe": "Analyst notes on Verve show how outsiders value a rival. Useful for sales as a cheat sheet on competitor positioning.",
-      "c5c250b8c759": "Moloco hiring an agency says brand and marketing spend is rising. Expect louder claims in the deals we compete for.",
-      "d66a4f527efa": "InMobi's co-founder argues for brand-building and traditional media in the AI era. Advertisers may shift budgets away from pure performance, which changes what in-app formats must prove."
+      "70dfe9a0ae5f": "A $1.5bn bid means a rival may gain brand and retail advertisers. Expect tougher fill and pricing talks, and prepare a clear answer for publishers who ask how we compare.",
+      "73771b289506": "Moloco is adding board-level experience. Read it as a sign it wants to keep growing as a serious demand source. Sales should expect it in more deal comparisons.",
+      "b4e2fe9e62c3": "Verve is pitching retail media and its ATOM product against the walled gardens. If it lands, publishers will ask us for retail-style audiences inside the SDK.",
+      "c5c250b8c759": "Moloco hired DCX to 'grow' the business. That means more marketing and agency push, so more competition for the same app developers we are courting."
      }
     },
     "mediation": {
-     "lead": "Google is telling Android mediation teams to prepare adapters built against the GMA Next-Gen SDK. That is real work for us. Elsewhere, Google's Meridian measurement tool shipped updates, and OpenAI's ad revenue claim is stirring debate. Just one more adapter, they said.",
-     "watch": "Google's Next-Gen adapter timeline, and whether our Android adapters build and test cleanly against it before partners ask.",
+     "lead": "The useful item is Google's note on Android mediation adapters built against the GMA Next-Gen SDK. That is more adapter work, so: just one more adapter. The rest is mostly API housekeeping. DV360 API v5 is now generally available and Ad Manager API is too. Meridian is measurement, not SDK. OpenAI's $3 Billion ad claim is still only debated.",
+     "watch": "Google's adapter guidance for Next-Gen, which of our adapters need changes, and whether Gradle survives the extra builds.",
      "why": {
-      "05dd5c6e158d": "Our Android adapters may need rebuilding against the new Google SDK. Plan the QA matrix and partner comms early, because Gradle will not rush for us.",
-      "790f379b753a": "Advertisers are getting better tools to measure media effects over time. Expect sharper questions about the incremental value of in-app ads.",
-      "44cedf594699": "Meridian keeps adding full-funnel and geo features. Sales should expect buyers to arrive with modeled results and challenge our reporting.",
-      "2662b40d2ae3": "A disputed OpenAI ad revenue claim means a new player may compete for ad budgets. Treat it as a signal, not a fact."
+      "790f379b753a": "Meridian v2.3.0 is a marketing-mix measurement tool. It is not SDK work, but advertisers who use it will judge our channel on cleaner incrementality numbers.",
+      "2662b40d2ae3": "OpenAI's $3 Billion ad revenue claim is disputed. If true, a new ad channel competes for the same brand budgets. Treat it as a signal, not a fact.",
+      "44cedf594699": "The Meridian v2.0 to v2.2 recap covers GeoX, Full-Funnel MMM and JAX speedups. Buyers are getting better at measuring full-funnel value, so our reporting must hold up.",
+      "05dd5c6e158d": "Android adapters built against GMA Next-Gen need prep. Check each adapter's dependencies and test fill early. Android is still better than iOS, but it is not free.",
+      "a47b3018c356": "DV360 API v5 reaching general availability means buyer-side integrations will move. Backend should check any workflow that touches it before old versions turn into support tickets."
      }
     },
     "dsps": {
-     "lead": "The money story is Connected TV. TripleLift's CTV business grew 61 percent, Samsung Ads calls 2027 the CTV year, and Instagram is eyeing TV. The Trade Desk is retiring Solimar. For a mobile SDK, that means in-app competes harder for the same video budgets.",
-     "watch": "Whether buyers start asking for cross-screen packages that bundle our in-app inventory with CTV, and how ATT-limited attribution affects that story.",
+     "lead": "Retail media keeps spreading. Dollar General is going off-site, Displayce opens DOOH tech to every platform, and 2027 is the year to watch. For us, advertisers are looking for new places to spend. Meanwhile, Airbridge is explaining attribution when users deny ATT: SKAdNetwork, AdAttributionKit and AdServices. CocoaPods remains dead.",
+     "watch": "Retail brands buying mobile inventory off-site, and how well our iOS attribution works when users deny ATT.",
      "why": {
-      "a6f3f7e85bd9": "DOOH tech opening to every ad platform shows buying is spreading across channels. Our inventory will be compared with more formats.",
-      "28da37017353": "The Trade Desk shutting down Solimar signals consolidation of its product line. Check whether any partner or client plans relied on it.",
-      "df48378c9a6f": "Instagram moving toward TV shows walled gardens chasing video budgets. Our rewarded and video formats should be pitched on measurable outcomes.",
-      "5c670593345e": "61 percent CTV growth at an exchange shows where supply and demand are moving. Sales should be ready with a mobile video story.",
-      "ba78a7378778": "Samsung Ads says 2027 is the CTV year. Expect budget reallocation talks in planning cycles, so prepare in-app proof points now."
+      "361d12f15922": "Retail media was quieter in 2026, with more expected in 2027. Plan for retail advertisers asking for mobile placements and proof of results.",
+      "73ba9f1bb3af": "Dollar General going off-site shows retailers want audiences beyond their own channels. Mobile apps are one place to look, so sales should have an inventory story ready.",
+      "543ca1b9bfcb": "A Jampp co-founder profile is a reminder that mobile UA veterans keep moving around. Their networks and ideas can feed new competitors or partners.",
+      "a6f3f7e85bd9": "Displayce opening DOOH tech to every ad tech platform shows channels merging into one buying flow. Expect buyers to ask why mobile is harder to plug in.",
+      "d0b85fbd1b08": "Mobile game user acquisition is looking for new ideas. Game publishers are our core customers, so sales should listen to what they now expect from ad partners."
      }
     },
     "pub-us": {
-     "lead": "Roblox is adding VideoAmp to measure video ad reach, so buyers will want proof everywhere. US video game spending rose 31% to $7.14bn in November, driven by GTA 6 and Ocarina of Time. Lovable now vibe-codes native iOS and Android apps. Expect more tiny apps asking for \"just one more adapter\".",
-     "watch": "Whether third-party measurement spreads to other in-app video inventory, and whether Google's codeless Auto ads change what publishers expect from SDK setup.",
+     "lead": "Rewarded UA is getting expensive and strategic: NCSoft buys 70% of Scrambly for $126M. Roblox now shows ads before free mobile games, skippable after 5 seconds. Pixalate says sleep-for-cash Android apps cost advertisers $75m a year. Fraud and ad quality are now headline news.",
+     "watch": null,
      "why": {
-      "54d9121a4cad": "Roblox bringing in outside reach measurement means buyers will ask every video network for the same proof. Check that your video events and reporting could survive an audit.",
-      "73699de19f6a": "A record month driven by GTA 6 and Ocarina of Time is console and premium money, not mobile ad money. Sales should not wave this slide at buyers without mobile numbers.",
-      "5a403761dea6": "Astrology apps in India are tied to job search and exam prep, so they get daily use. Utility-style apps are real monetization customers. Regional content and category filters matter for ad safety.",
-      "c8e41075ba2c": "Vibe-coders will ship native apps without knowing what Gradle is. They want a one-line integration that works. Your docs and sample code become the product, and the build had better not take forever."
+      "e3aa5622815e": "Every launch is a possible new integration. Small games ship fast, so check which ones need mediation support and which ones will email sales asking why the SDK is not in their build.",
+      "9cc27dae7b98": "A publisher paying $126M for 70% of a rewarded UA platform shows that rewarded demand is valuable. Expect rewarded formats and attribution to be tested harder in sales calls.",
+      "154dffabb65d": "A pre-roll skippable after 5 seconds sets a new format for free mobile games. Skip rates and view-through become the numbers buyers will ask SDK vendors about.",
+      "86bbcce4f57f": "A new licensed mobile game means a likely ad-funded launch. Check that the SDK handles a traffic spike on day one, because Gradle will not help us then.",
+      "12685825a8d3": "Manticore dropped its web engine for an AI-made social platform. Platforms keep shifting, so SDK teams should ask where the ad slots will live and whether any SDK is welcome there."
      }
     },
     "pub-emea": {
-     "lead": "Devs are furious about Roblox pushing ads into mobile games. Gemini would call that a \"dynamic ecosystem pivot\". It is a revolt. Meanwhile, more mobile games ship in 2026 but earn less, while Bus Traffic Fever! earned $7M in October by copying Parking Jam. Israel has record revenue and layoffs. Crowded market, tight budgets.",
-     "watch": "Whether developer backlash over forced ads spreads beyond Roblox, and whether lower earnings per game push studios to cut ad load or change mediation partners.",
+     "lead": "Recap season. Everyone explains 2026 and guesses 2027, and Gemini will probably call it a pivotal moment. For an ad SDK team, the real signals: a big Naruto title is heading global in 2027, creators are uneasy about Roblox ads, and China's overseas revenue hit $23.72bn.",
+     "watch": "Watch Netflix testing instantly playable mini-games on Android, and the Roblox creator pushback. Both shape which ad formats and placements partners will accept.",
      "why": {
-      "4014fabfe40f": "Devs reject ads they cannot control. Controls over placement, frequency and opt-out are a selling point, not a nice-to-have. Sales can pitch this directly against forced formats.",
-      "1601fec93396": "More releases and lower earnings mean more small studios fighting for the same ad budgets. Fast integration and fill rate matter more than a long feature list.",
-      "d7b44cbe6aa9": "The record US market is great for headlines, but SDK revenue follows mobile sessions and ad demand, not GTA VI sales. Keep the pitch tied to mobile numbers.",
-      "7ee94f0fda19": "Record revenue alongside layoffs means studios are cutting cost while chasing revenue. Teams that want ad income without much engineering work are good prospects. Support load will matter.",
-      "252f1ad3a0c9": "A copycat genre hit $7M in October. Trend-driven clones scale fast and need monetization from day one. Be ready for lots of similar puzzle games asking for the same setup."
+      "fd4666a62ccd": "Big anime IP, global launch in 2027: a new publisher to court and a new integration to support. Get ready now, before the 'just one more adapter' request arrives.",
+      "2374afab4244": "Trend recaps feed 2027 plans. Check which trends match your ad formats, and which ones your sales deck still pretends are not happening.",
+      "f6dbded6a30e": "Talk of AI in 2027 mostly means more games chasing the same players. More supply means tougher competition for ad demand, so optimization and fill quality matter more.",
+      "ff7ebf02948a": "Creator concerns about Roblox ads show that ads inside user-made worlds can annoy the people who build them. Placement rules and ad quality are part of the product.",
+      "cb824aff53d9": "An outside look at in-app advertising shapes how brands and agencies see you. Good moment to check your pitch: clear formats, measurement and brand safety."
      }
     },
     "pub-apac": {
-     "lead": "NCsoft bought Italian reward platform Scrambly to grow casual gaming. Kakao Games won global publishing rights to Dragon Flight Idle. realme launched AceFPS, tuning phones for frames and stability. Android phones chasing frames again, obviously. For an SDK team, rewards and idle games are ad-friendly territory.",
-     "watch": "Whether reward platforms become direct competitors or partners for rewarded video, and how device-level performance tuning affects ad load and frame stability.",
+     "lead": "NC is taking control of Italian reward platform Scrambly for $126 million to grow casual gaming. In India, apps struggle with retention, engagement and monetisation, and Dream11 is rebuilding as an AI sports platform a year after the real-money ban. Gemini would call it a seismic shift. It's publishers buying their own reward inventory.",
+     "watch": "Whether big publishers keep rewarded and engagement tools in-house, and whether Indian apps shift budget from real-money models to ad-funded retention.",
      "why": {
-      "924fa37d2abf": "Vendor-level frame tuning means ad views and SDK threads run on heavily tweaked Android devices. Test on these phones, because frame drops during ad playback get blamed on the SDK.",
-      "a51fec7f71ed": "A big publisher is buying a reward platform instead of building one. Rewards are becoming core to casual gaming. Check how your rewarded formats compare, and whether this is a partner or a rival.",
-      "f50dde913521": "Popular-title lists for India show where the big audiences are. Sales can use them to target the studios behind these games, and QA should test on common regional devices.",
-      "90957c289792": "Idle games are a natural fit for rewarded ads. A new global publisher for Dragon Flight Idle is a potential customer. Check which markets it will launch in and what its ad needs are.",
-      "3581512aff66": "A premium release with a 2027 date is mostly a console story. For mobile ad sales, it is a reminder that attention is competing with big releases around launch windows."
+      "a51fec7f71ed": "A publisher buying a reward platform means more reward-based engagement is owned in-house. Expect tougher talks on rewarded formats, mediation slots and who controls that demand.",
+      "f3ab8f18a0e5": "$126 million for a reward platform shows how much value sits in user engagement loops. Sales can use it to argue that rewarded and incentive formats deserve premium positioning.",
+      "10f1300dd281": "Brands eyeing esports in India want engagement, not just impressions. Think sponsorship-style placements and in-game formats, which the SDK and its reporting need to support.",
+      "8ff861d9f243": "Retention, engagement and monetisation are the pain points. If the SDK helps apps earn without driving users away, with frequency controls and good rewarded flows, that is the pitch for India."
      }
     },
     "pub-china": {
-     "lead": "Washington is restricting China's access to Nvidia chips, so Alibaba and Tencent are eyeing US data centers. Saudi Arabia's Savvy Group completed a $55 Billion EA acquisition and becomes a new rival for Chinese games going overseas. HoYoverse published player data rights and privacy contacts. Compliance is now part of the product.",
-     "watch": "Whether compute limits slow AI features in ad optimization, and how a EA-Savvy giant changes who buys ads and SDKs in games.",
+     "lead": "China's tech giants are squeezing chip costs and betting on in-house AI, while games chase release-day spikes. For an ad SDK team, the signals are in the small items: AppLovin's Criteo deal, a $63 million Kuaishou fine. Gemini would call it a paradigm shift. It's chips and patch notes.",
+     "watch": "Whether AppLovin's Criteo deal changes mediation dynamics, and whether Kuaishou's $63 million fine for unverified merchants pushes platforms toward stricter partner checks.",
      "why": {
-      "432b5c38fd97": "Chip limits affect where AI models run and what they cost. If your ad ranking or creative tools use AI, ask where compute lives and whether prices could change.",
-      "7bfa49f922a9": "Publishing data rights and privacy contacts is becoming standard. Your SDK should make it easy for publishers to disclose what it collects. Sales will get asked for this in every deal.",
-      "a08355438101": "A cat-and-mouse game over AI chips means unstable supply for Chinese partners. Plan for partner delays on AI features, and do not promise joint roadmaps that depend on chips.",
-      "6219af691ddb": "Tencent Cloud is pushing cloud and AI for Japanese enterprises. A big cloud player is expanding in Japan, so check hosting, data location and partner options for Japanese customers.",
-      "f13210d5ed27": "A $55 Billion EA deal creates a giant that can negotiate hard on ad terms and bring its own tools. Chinese studios going abroad face a new rival, so watch their budgets."
+      "48f1cbcece49": "Reported price-cut demands show Chinese giants are squeezing suppliers. Expect the same pressure on ad partners: sharper fee talks, so sales needs a clear value story beyond rev share.",
+      "8dbd2596c245": "A new HoYoverse title means a new potential partner. Sales should check early whether it monetizes with ads or only in-app purchases, and prepare the integration pitch.",
+      "b89aeb56460b": "If Alibaba and Tencent move AI workloads to US data centers, data routing gets more complex. Backend and legal should check where ad requests and user data actually travel.",
+      "b289f0d30aa6": "miHoYo registering a site for its own AI model Wuyong shows studios building AI in-house. Creative generation may follow, so keep ad formats and asset pipelines flexible.",
+      "a36c2cd713f0": "NetEase says choosing well matters more once tech gives more options. Same for mediation: every 'just one more adapter' adds choice, and also maintenance. Pick partners by performance."
      }
     },
     "android": {
-     "lead": "Android 18 Beta 2 is out with fixes, and one Pixel misses it. Reports also mention a location privacy feature that shows which apps can see approximate location, plus AV2 codec prep. For an ad SDK, that means more privacy UI and new video paths. Gradle builds still take forever, but XDL for Declarative Gradle is a start.",
-     "watch": "How Android 18 handles approximate location for apps, and whether AV2 reaches video ad playback. Test your SDK on the beta now.",
+     "lead": "Android 18 Beta 2 is out on eligible Pixels. The headlines mention lock screen apps, a new notification option and gamepad deadzone controls. Each is a new place where ad rendering and lifecycle can break. Run the test suite on the beta now. Gradle also announced XDL, so your build can keep taking forever in a declarative way.",
+     "watch": "Samsung's Galaxy Store warnings for unverified developers could scare off publisher installs. Also watch the Kotlin 2.5.20 dev builds and today's AndroidX release.",
      "why": {
-      "bba034b78911": "Beta 2 is the cheap moment to find breakage. Run the demo app and every mediation adapter on it before the stable release lands on sales calls.",
-      "70267b534a12": "Better Bluetooth audio is a small change, but video ads with sound are your problem. QA should check volume and audio focus on headsets.",
-      "3e8fc564f212": "Canary 1 of Stingray 2 is for a side branch. Try it to catch plugin issues early, but never ship release builds from it.",
-      "e53cf76d54f9": "XR is a new surface, so product should ask whether it ever becomes ad inventory. No ad format is mentioned here, so just keep it on the radar.",
-      "e55e311015e9": "Declarative Gradle may eventually make build config simpler. With many adapters and variants, even small build-time wins add up for Android and CI."
+      "989b8cf739c7": "Beta 2 on Pixels is the cue to run ad load, render and lifecycle tests. Publishers will soon ask whether the SDK works on Android 18.",
+      "3e8fc564f212": "A Canary build is for a side install, not your main machine. Check that the sample app and any SDK build plugin still sync.",
+      "cbd068f0c0d7": "Kotlin is nudging people to build new apps. Every new app is a potential publisher, so check that your quick-start works in Kotlin.",
+      "e53cf76d54f9": "XR is a new kind of screen, with open questions about ad formats and measurement. Too early to build, not too early to ask.",
+      "e55e311015e9": "Declarative Gradle with XDL may change how build files look. Read it if it affects how publishers add your SDK."
      }
     },
     "ios": {
-     "lead": "iOS 27.4 public beta is open, so testers can now break your ad flows. Apple also pushes the App Store into enterprise with group subscriptions, and Copilot is GA in Xcode 27.3. Epic says Apple withheld App Store financial records. CocoaPods is dead, so nobody should be surprised Copilot suggests Swift Package Manager.",
-     "watch": "Whether publishers shift toward paid group plans, which compete with ad revenue, and what the 27.4 betas change in Safari and in-app browsers.",
+     "lead": "iOS 27.4 is in beta, and Apple is also pushing the App Store towards enterprise with group subscriptions. Meanwhile an iOS 27 bug let apps reach the camera without permission. Android fans, keep the smugness short. For an ad SDK, privacy scrutiny and new business models both matter.",
+     "watch": "Run ad rendering and consent flows on the iOS 27.4 beta. Follow whether Apple tightens permission checks after the camera bug.",
      "why": {
-      "d36f5e66598c": "Public beta means real users on new Safari behavior. Check that click-through landing pages and in-app browser flows still work on 27.4 before release.",
-      "437a5b6faf66": "Group subscriptions give publishers another way to earn besides ads. Sales should ask partners whether paid team plans will shrink their ad-supported user base.",
-      "a3daea5b2091": "Copilot in Xcode helps write adapters faster. Review AI-written code on consent, privacy and ad callbacks, where a small bug becomes a big incident.",
-      "be057d66401a": "A stable 1.0 Swift SDK for MCP makes agent tooling easier to build on iOS. Not urgent for ads, but useful for internal tools and demos.",
-      "ee7e01630446": "A Mac spam filter update. Nothing for the SDK here. Skip it unless your inbox is full of ad-fraud pitches."
+      "d36f5e66598c": "Safari search options are a small change, but a public beta means real users soon. Test click-through and in-app browser flows.",
+      "2edae48a092f": "Developer account changes can ripple into publisher lists and payouts. Sales and compliance should check which accounts they depend on.",
+      "437a5b6faf66": "Group subscriptions could pull some apps from ad-funded towards paid models. Product should think about which publishers this affects.",
+      "be057d66401a": "Official Swift tooling for agents reaches 1.0. Ask whether your SDK docs and samples are easy for a coding agent to follow.",
+      "819168e90316": "A new device name in 27.4 may bring new screen shapes. Check ad layouts once real details appear."
      }
     },
     "tech": {
-     "lead": null,
-     "watch": "Whether OpenProposal v1.0 shows up in partner requests, and whether your backend would survive its own 24-hour outage.",
+     "lead": "Coding agents are everywhere today. GitHub has Noodles, Perplexity swaps models mid-task (very Gemini, changing the punchline halfway through), and Grafana's agent observability is GA. Outlook was down for 24 hours. Your integrators will use agents on your docs, and your partners will have bad days.",
+     "watch": "Docs and samples that agents can read. Timeouts and fallbacks for when a partner or ad server goes dark.",
      "why": {
-      "1fb6862d6253": "Big money going to a data platform signals that event-heavy analytics is a crowded, funded space. Backend should know the options before the next reporting rewrite.",
-      "e5556e6553d5": "A 24-hour outage is a reminder to plan failure modes. Ad requests should time out, fall back and never block the host app.",
-      "8ced7fc55336": "On-device text and image decisions on Android could help with creative checks or context signals. Product should look at the privacy trade-offs before promising anything.",
-      "f309254f35bf": "Agents buying media is now a finalized spec. Sales and product should work out what it means for mediation, demand partners and how your inventory is described.",
-      "4658e4532dd8": "The $25B valuation shows the database market blurring. For an SDK team it is context, not an action, unless your data stack is up for review."
+      "c727b4ff951e": "Backend can watch AI agents like any other service. Useful if your backend uses them, otherwise nod and move on.",
+      "ad34b55fc7be": "If specs become input for agents, clear written specs for each adapter pay off twice: for people and for tools.",
+      "e5556e6553d5": "A 24 hour outage is a reminder that an ad SDK must fail quietly. A partner going down should never crash a publisher's app.",
+      "64d30054e1fa": "Switching models mid-task may save cost, but generated adapter code still needs human review before it ships.",
+      "9857ff3bb446": "Not tech news. An obituary slipped into the feed. Condolences to the family. Nothing here for the SDK team."
      }
     },
     "radar": {
-     "lead": "A busy week for SDK releases, mostly Android. Google Mobile Ads has 25.6.0 on Android and 17.6.1 on React Native. Prebid Mobile is at 3.5.0, Adjust at 5.9.0, DT Exchange at 8.5.2 and Pangle at 8.5.0.3. Just one more adapter, they said.",
-     "watch": "Compatibility between Google Mobile Ads 25.6.0, Prebid Mobile 3.5.0 and the Pangle and DT Exchange adapters. Update the matrix before partners ask.",
+     "lead": "Five SDK releases in seven days. Four are Android: Adjust 5.9.0, Prebid Mobile 3.5.0, Google Mobile Ads 25.6.0 and DT Exchange 8.5.2. The fifth is Google Mobile Ads for React Native 17.6.1. Each one is a possible adapter compatibility question. Just one more adapter, as usual.",
+     "watch": "Read the changelogs for Prebid 3.5.0 and Google Mobile Ads 25.6.0 first. Check mediation adapters still build and fill.",
      "why": {}
     }
    },
    "usage": [
     {
-     "input_tokens": 3209,
+     "input_tokens": 3252,
      "cache_creation_input_tokens": 0,
      "cache_read_input_tokens": 0,
      "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
      },
-     "output_tokens": 2299,
+     "output_tokens": 2439,
      "output_tokens_details": {
-      "thinking_tokens": 946
+      "thinking_tokens": 877
      },
      "service_tier": "standard",
      "inference_geo": "global",
      "speed": "standard"
     },
     {
-     "input_tokens": 5285,
+     "input_tokens": 5148,
      "cache_creation_input_tokens": 0,
      "cache_read_input_tokens": 0,
      "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
      },
-     "output_tokens": 3876,
+     "output_tokens": 6194,
      "output_tokens_details": {
-      "thinking_tokens": 1735
+      "thinking_tokens": 3580
      },
      "service_tier": "standard",
      "inference_geo": "global",
      "speed": "standard"
     },
     {
-     "input_tokens": 3927,
+     "input_tokens": 1661,
      "cache_creation_input_tokens": 0,
      "cache_read_input_tokens": 0,
      "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
      },
-     "output_tokens": 3905,
+     "output_tokens": 528,
      "output_tokens_details": {
-      "thinking_tokens": 2208
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    {
+     "input_tokens": 1709,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 1861,
+     "output_tokens_details": {
+      "thinking_tokens": 1366
+     },
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    {
+     "input_tokens": 1643,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 1161,
+     "output_tokens_details": {
+      "thinking_tokens": 632
+     },
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    {
+     "input_tokens": 1767,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 1842,
+     "output_tokens_details": {
+      "thinking_tokens": 1295
+     },
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    {
+     "input_tokens": 3645,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 3949,
+     "output_tokens_details": {
+      "thinking_tokens": 2476
      },
      "service_tier": "standard",
      "inference_geo": "global",
@@ -171,179 +235,180 @@
   },
   "gemini": {
    "model": "gemini-4-carbon",
-   "written": "2026-12-18T08:03:29Z",
+   "written": "2026-12-19T05:26:15Z",
    "blocks": {
     "competition": {
-     "lead": "Mobile performance giants are hunting brand budgets and EU consumer reach. A $1.5 billion cash offer looks brutal when the buyer makes the target's nine-month earnings in two days. Most miss the real threat: independent SDKs without big-brand demand pipes risk getting boxed out of publisher waterfalls.",
-     "watch": "Watch pushback on pro-competition claims while rivals quietly fortify boards and data pipelines for a brand-dollar fight.",
+     "lead": "Rivals are shopping for brand budgets. AppLovin dropped a $1.5bn cash bid for Criteo to crack EU consumer ads. Regulators might ruin the party, as both companies already defend the deal as pro-competition. Meanwhile, Moloco and Verve are quietly arming up for retail media and growth.",
+     "watch": "Watch EU antitrust scrutiny on AppLovin and Criteo. A stalled deal gives competing SDKs time to pitch nervous brand buyers.",
      "why": {
-      "70dfe9a0ae5f": "Merging top mediation with big-brand EU consumer demand creates a massive closed loop. Rival SDKs risk losing auctions before the Gradle build even finishes.",
-      "73771b289506": "Adding a Lead Independent Director signals serious governance maturation. Expect sharper enterprise discipline and tougher competition for top publisher integrations.",
-      "547707b1aabe": "Fresh analyst scrutiny on rival supply platforms puts margin efficiency in the spotlight. Sales teams should expect tougher publisher negotiations on revenue shares.",
-      "c5c250b8c759": "Performance rivals hiring outside growth help proves pure user-acquisition math hits a ceiling. SDK sales decks must learn to speak brand marketing fast.",
-      "d66a4f527efa": "Competitors preaching brand-building in the AI era means pure performance inventory is crowded. Product and QA must ensure rich brand formats render without bugs."
+      "70dfe9a0ae5f": "AppLovin wants Criteo's brand demand and EU footprint. The hidden risk is merging legacy ad stacks without wrecking auction latency.",
+      "73771b289506": "Adding a Lead Independent Director signals heavy governance cleanup. Expect Moloco to push harder on enterprise credibility when pitching big publishers.",
+      "b4e2fe9e62c3": "Verve is betting on ATOM and retail media to bypass walled gardens. Privacy-safe targeting on iOS remains painful, confirming Android superiority.",
+      "bbd2f24d579e": "A 7.0% stock jump gives AppLovin stronger currency to poach engineers or fund publisher guarantees. Sales teams should expect aggressive rev-share offers.",
+      "c5c250b8c759": "Hiring an agency to grow business means Moloco wants broader brand dollars, not just gaming budgets. Competition for diversified demand is tightening."
      }
     },
     "mediation": {
-     "lead": "While ad tech argues over AI revenue claims, Google is quietly replacing the plumbing under mediation, measurement models, and buying APIs. Most miss the engineering risk. Falling behind on core SDK architecture changes breaks publisher apps much faster than a chatbot steals ad budgets.",
-     "watch": "Watch GMA Next-Gen SDK migration timelines on the superior Android OS, alongside buyers shifting budgets toward full-funnel media mix models.",
+     "lead": "Google is rewriting both the pipes and the scoreboard. GMA Next-Gen SDK updates and API rollouts force migration work, while Meridian MMM lets Google grade cross-channel media effects. Elsewhere, OpenAI's $3 Billion ad revenue claim has Claude nervously checking its server bills.",
+     "watch": "GMA Next-Gen SDK migration timelines on Android. Slow adapter updates get SDKs kicked out of publisher waterfalls fast.",
      "why": {
-      "790f379b753a": "Time-varying media mix models often punish last-click mobile installs. Backend bidding logic risks losing spend if SDK traffic fails new incrementality checks.",
-      "2662b40d2ae3": "A debated $3 billion revenue claim risks pulling experimental budgets away from in-app placements. Even Claude gets nervous when rival chatbots eye ad dollars.",
-      "44cedf594699": "Faster full-funnel modeling pushes advertisers beyond basic install math. Product and sales need strong engagement metrics ready before buyers rewrite network scorecards.",
-      "05dd5c6e158d": "Core Google SDK shifts bring breaking changes and QA headaches. Tell mobile engineering to cancel weekend plans for just one more adapter.",
-      "a47b3018c356": "General availability for v5 programmatic APIs usually starts the clock on old endpoints. Backend teams must upgrade integrations before automated deals silently drop bids."
+      "790f379b753a": "Time-varying media effects in Meridian v2.3.0 let advertisers question short-term in-app spikes. SDK traffic could lose budget if MMM models undervalue mobile.",
+      "2662b40d2ae3": "Whether that $3 Billion figure holds up or not, AI chat ads are siphoning experimental brand budgets away from new in-app formats.",
+      "44cedf594699": "Google pushing Full-Funnel MMM from v2.0 to v2.2 means buyers will judge SDK inventory on incrementality, not cheap last-click installs.",
+      "05dd5c6e158d": "Breaking changes incoming for Android mediation. Product will swear it is just one more adapter, right before QA uncovers lifecycle crashes.",
+      "a47b3018c356": "Display & Video 360 API v5 hitting general availability means backend integrations must drop old endpoints soon or risk silent bidding failures."
      }
     },
     "dsps": {
-     "lead": "Demand platforms are chasing CTV and outdoor screens while retiring legacy buying tools. Most miss the squeeze on mobile apps. Big screens celebrate 61 percent growth surges, while mobile navigates a $2B EU fine over addictive design, shorter creative lifespans, and malicious bots roaming agentic ecosystems.",
-     "watch": "Watch CLI-driven agentic SDK integrations and post-ATT attribution shifts. At least CocoaPods is dead, leaving iOS devs spare time to fight bots.",
+     "lead": "Retail media missed focus in 2026. Still, DoorDash's $17B Instacart play and off-site expansion show commerce data is eating DSP roadmaps for 2027. Most readers miss the squeeze. Retail budgets want off-site app reach, while post-ATT attribution rules keep shifting under iOS traffic.",
+     "watch": "Pre-2027 attribution checks across SKAdNetwork and AdAttributionKit. Broken postbacks quietly kill DSP spend while CocoaPods stays dead in a ditch.",
      "why": {
-      "a6f3f7e85bd9": "Opening outdoor ad tech natively to every platform gives omnichannel DSPs another easy budget outlet. Mobile bid streams need rich context signals to defend spend.",
-      "28da37017353": "Sunsetting a major DSP interface disrupts trader habits and supply filters. Backend and sales must verify existing deal pipes survive the migration intact.",
-      "df48378c9a6f": "Social giants fighting for TV budgets squeezes open CTV inventory. Displaced video buyers could bounce back to high-attention mobile in-app placements.",
-      "5c670593345e": "A 61 percent CTV surge shows where exchange roadmaps point. Mobile SDKs risk losing SSP engineering attention unless in-app video performance stays sharp.",
-      "ba78a7378778": "Big 2027 CTV predictions lock up annual video budgets early. Sales must pitch interactive mobile formats as the missing performance layer alongside TV."
+      "361d12f15922": "After a quiet 2026, retail networks need real reach in 2027. In-app SDKs supporting clean audience signals can capture that spillover demand.",
+      "73ba9f1bb3af": "Off-site expansion means retail data is hunting for cheap mobile impressions. Bid requests need clean metadata so DSPs recognize high-intent shoppers.",
+      "543ca1b9bfcb": "Veteran mobile DSP founders surfacing in the news often precedes stealth UA tooling or advisory moves. Watch where seasoned programmatic talent lands next.",
+      "a6f3f7e85bd9": "DOOH plugging natively into every ad tech platform creates a sneaky rival. Billboards never trigger ATT prompts, stealing friction-free brand spend from mobile.",
+      "d0b85fbd1b08": "Gaming UA is chasing Hollywood-style hooks because pure algorithmic targeting plateaued. SDKs must render heavy interactive creatives without tanking app frame rates."
      }
     },
     "pub-us": {
-     "lead": "Console hits pushed US game spending up 31% to $7.14bn, quietly starving mobile screen time. Meanwhile, Google Ad Manager pushes codeless Auto ads, RZR hides ads from up to 16 user groups, and Anthropic eats niche AI apps—though Claude still cannot fix a broken SDK integration. Consolidation and vibe-coded apps reshape publisher supply.",
-     "watch": "Google's codeless Auto ads and RZR's 16-group ad-shielding signal publishers want automated yield without burning loyal users. Manual waterfall setups look riskier.",
+     "lead": "Publishers are buying their own rewarded UA pipes while Roblox rolls out skippable pre-rolls. Meanwhile, Pixalate estimates sleep-for-cash apps drain $75m a year from Android advertisers—still superior to iOS, even comatose. Most readers will miss how scam ads and fake engagement quietly poison programmatic buyer trust across open mediation.",
+     "watch": "Meta sharing Muse data across apps to improve ad targeting. Watch rival networks panic and demand 'just one more adapter' by next sprint.",
      "why": {
-      "54d9121a4cad": "Brand budgets demand cross-screen proof. When Roblox brings in VideoAmp, independent ad SDKs without rock-solid video reach verification risk losing brand demand to walled gardens.",
-      "73699de19f6a": "A $7.14bn console November steals player hours from mobile. Expect mobile session lengths and ad impressions to dip while players sit on couches instead of phones.",
-      "c7436015039c": "EA-Savvy forming and Stillfront selling off means publisher cap tables are shifting. Sales must guard existing SDK contracts before new owners force 'just one more adapter' purges.",
-      "5a403761dea6": "Job and exam anxiety drives high daily retention in Indian astrology apps. Sales often miss non-gaming inventory here, though backend needs sharp filtering for low-value requests.",
-      "c8e41075ba2c": "Vibe-coded native apps will flood stores with messy lifecycle code. QA and support should brace for crash logs from developers who still think CocoaPods is alive."
+      "e3aa5622815e": "Big franchises like Angry Birds and Minecraft Dungeons dropping new releases means fresh UA spend, though major studios punish buggy SDKs immediately.",
+      "9cc27dae7b98": "NCSoft paying $126M for 70% of Scrambly shows major publishers buying rewarded UA pipes directly, bypassing traditional ad networks.",
+      "154dffabb65d": "Roblox normalizing pre-roll ads skippable after 5 seconds shifts player habits and pulls brand video budgets away from open-market SDKs.",
+      "86bbcce4f57f": "Anime hits on Android and iOS usually lean hard on IAP. Sales needs a sharp hybrid-monetization pitch to win an integration.",
+      "12685825a8d3": "Pivoting to AI-made social games means floods of instant titles. Great for raw ad request volume, terrifying for QA and brand-safety filters."
      }
     },
     "pub-emea": {
-     "lead": "Mobile release volume is surging in 2026 while per-game revenue shrinks, fueled by AI clones flooding stores. Even markets hitting record revenue, like Israel, face layoffs. Worse, Roblox forcing ads onto angry developers shows the hidden risk of aggressive monetization: push ugly ad UX, and creators revolt before a Gradle build finishes.",
-     "watch": "AI clones flooding app stores create massive SDK onboarding volume, but high churn and store-ban risks could poison ad network quality scores.",
+     "lead": "Studios are lining up 2027 slates, yet platform risk is the real story. Thief VR earned 20 times less than expected, Netflix is testing instant Android mini-games, and iOS 27.3 gives Siri over 30 in-app actions. If Siri bypasses app screens, ad impressions vanish. Even Claude would spot that revenue cliff.",
+     "watch": "China's overseas gaming revenue reached $23.72bn in 2026. Expect aggressive global UA buyers with no patience for broken, dead CocoaPods integrations.",
      "why": {
-      "4014fabfe40f": "Forced ad placements trigger developer backlash. Pitching clean, opt-in SDK formats to studios furious at platform mandates is an easy opening for sales.",
-      "1601fec93396": "More games earning less means higher onboarding overhead for smaller payouts. Self-serve SDK docs must be airtight so support does not drown in low-yield integrations.",
-      "d7b44cbe6aa9": "Console blockbusters setting US financial records pull ad-watching casuals away, squeezing mobile user acquisition margins right during December holiday traffic.",
-      "7ee94f0fda19": "Record revenue paired with layoffs means studios are cutting engineering staff. Leaner publisher teams will refuse complex SDK updates that break existing builds.",
-      "252f1ad3a0c9": "Bus Traffic Fever! pulling $7M in October proves puzzle clones still print cash. Fast sales outreach to trending subgenres captures peak ad volume before clones saturate."
+      "fd4666a62ccd": "A global 2027 Naruto launch signals massive future UA campaigns. Backend and sales teams should track which mediation stack wins that publisher.",
+      "2374afab4244": "Looking back at 2026 trends reminds product teams that yesterday's winning ad formats already suffer banner blindness. Refresh templates early.",
+      "f6dbded6a30e": "As AI reshapes gamer retention in 2027, static ad placements inside dynamic game loops will feel dated and tank conversion rates.",
+      "ff7ebf02948a": "Creator backlash over Roblox ads is a warning: clumsy ad UX drives developers away. Keep SDK rendering light and non-disruptive.",
+      "cb824aff53d9": "Design media scrutinizing in-app advertising means microscopic close buttons draw public heat. QA should flag toxic ad creatives before publishers complain."
      }
     },
     "pub-apac": {
-     "lead": "High console prices in India—₹64,990 for a PS5 and ₹5,999 for GTA 6—lock players into free mobile games. Meanwhile, Korean publishers pivot toward ad-adjacent models: NCsoft bought reward platform Scrambly, and Kakao grabbed an idle game. Superior Android hardware like realme's AceFPS also raises the bar on frame stability.",
-     "watch": "Traditional publishers buying reward platforms like Scrambly signals vertical integration. Independent rewarded-ad SDKs risk getting cut out of casual user acquisition loops.",
+     "lead": "India's app economy is fighting retention and monetization headaches after the real-money gaming ban forced Dream11 toward AI sports. Meanwhile, Korea's NC is spending $126 million on Italy's Scrambly to scale casual gaming. Emerging markets demand lightweight revenue tools, not bloated SDKs slower than a Monday Gradle build.",
+     "watch": "Dream11 relaunching as an AI sports platform post-ban creates huge non-gambling ad inventory in India. Sales should watch how they monetize.",
      "why": {
-      "924fa37d2abf": "Proprietary frame-stability tech ruthlessly exposes main-thread stalls. Heavy ad rendering or bloated WebViews that drop frames under AceFPS will get an SDK disabled fast.",
-      "a51fec7f71ed": "NCsoft buying an Italian reward platform shows hardcore publishers building in-house rewarded user acquisition, bypassing independent ad networks for casual expansion.",
-      "f50dde913521": "With PS5 starting at ₹64,990 locally, India stays firmly free-to-play territory. Winning SDK share in major local titles delivers massive impression scale if binary size stays tiny.",
-      "90957c289792": "Idle games live on rewarded video loops. Kakao taking Dragon Flight Idle global creates an immediate sales opening before global mediation stacks lock.",
-      "3581512aff66": "Playable builds ahead of a 2027 release keep gamer attention glued to core franchises, raising user acquisition costs for mobile publishers buying APAC traffic."
+      "924fa37d2abf": "Proprietary frame-rate tech like realme's AceFPS aggressively kills background tasks for stability. Android engineers must verify ad pre-fetching survives strict OEM memory management.",
+      "a51fec7f71ed": "NCsoft acquiring an Italian reward platform proves hardcore publishers now rely on casual, ad-supported loops to offset brutal UA costs.",
+      "f3ab8f18a0e5": "Dropping $126 million for Scrambly validates rewarded user acquisition. Product teams should watch how playtime rewards compete with standard rewarded video budgets.",
+      "10f1300dd281": "Brands entering Indian esports hate jarring interruptions. Full-screen interstitials kill live tournament vibes, creating demand for native in-game ad placements.",
+      "8ff861d9f243": "Indian apps struggling with retention and monetization need smart eCPM tuning so aggressive ad frequency does not churn price-sensitive users."
      }
     },
     "pub-china": {
-     "lead": "Exporting Chinese games just got tougher. Savvy Group's $55 billion EA deal builds a huge Western rival, while US chip limits push Alibaba and Tencent toward US data centers. Cheap AI creatives—$0.03 images and 45-second videos—will flood ad networks, though Kuaishou's $62.2m penalty shows unvetted ads bring painful fines.",
-     "watch": "Cheap 45-second AI video and $0.03 image generation mean creative volume explodes. Backend caching and ad-quality scanners must prepare for automated asset spam.",
+     "lead": "Hardware politics are forcing Alibaba and Tencent toward US data centers while squeezing Korean chip prices. Yet most will miss the ad-tech bombshell buried in local market flashes: AppLovin jumping 5% on news of acquiring Criteo, alongside Kuaishou eating a $62.2m penalty over unvetted takeaway stores. Consolidation and compliance bite hard.",
+     "watch": "AppLovin acquiring Criteo merges giant web retargeting and mobile ad pools. Independent SDKs face tougher bidding competition for performance budgets.",
      "why": {
-      "432b5c38fd97": "Shifting compute to US data centers alters server routing. Backend bidding endpoints peering with Chinese cloud giants could hit unexpected cross-region latency spikes.",
-      "7bfa49f922a9": "Exporters formalizing player data rights raise compliance stakes. Any SDK leaking device identifiers—especially on inferior iOS builds—risks immediate removal by cautious publishers.",
-      "a08355438101": "AI chip shortages threaten machine-learning bidding models. Backend teams relying on heavy GPU inference for auction predictions face tighter cloud capacity.",
-      "6219af691ddb": "Tencent Cloud expanding enterprise AI in Japan gives Chinese game exporters smoother local infrastructure, intensifying competition for Japanese publisher accounts.",
-      "f13210d5ed27": "Facing a $55 billion Savvy-EA giant overseas, Chinese studios must bid harder for global users, increasing reliance on high-yield ad mediation to recover spend."
+      "48f1cbcece49": "ByteDance, Alibaba, and Tencent demanding chip price cuts shows severe cloud cost pressure. Backend teams should keep ad-serving inference lean and cheap.",
+      "8dbd2596c245": "HoYoverse expanding the Honkai franchise locks huge player hours inside pure-IAP ecosystems, leaving less gamer attention for ad-funded titles.",
+      "b89aeb56460b": "Chinese giants routing compute through US data centers complicates network topology. Backend engineers must watch cross-region ad request latency and privacy compliance.",
+      "b289f0d30aa6": "miHoYo building an in-house AI model named Wuyong shows top studios automating production. Ad networks will need sharper AI creative tools to impress them.",
+      "a36c2cd713f0": "NetEase notes that more tech choices make wise selection vital. Translation for publishers: delete bloated rival SDKs before app crash rates explode."
      }
     },
     "android": {
-     "lead": "Android 18 Beta 2 is out, quietly prepping AV2 video codecs and clearer location privacy warnings. Readers cheering new previews will miss how stricter location indicators scare users into revoking permissions. That tanks geo-targeted eCPMs. At least Android remains the superior OS for real engineering.",
-     "watch": "Watch Android 18's location privacy prompt and AV2 codec prep. Video ad rendering and location-enriched bid requests face quiet breaking changes.",
+     "lead": "Lock-screen app mechanics and notification shifts in Android 18 Beta 2 threaten standard ad viewability metrics. Meanwhile, Samsung plans Galaxy Store warnings for unverified developers, risking supply drops on alternative app stores. Android remains superior to iOS, even while developers test running Swift logic natively via swift-java.",
+     "watch": "Watch Samsung Galaxy Store verification warnings and Android 18 lock-screen behavior before publishers blame the SDK for dropped impressions.",
      "why": {
-      "bba034b78911": "QA loses a test target as one Pixel phone misses out. Early SDK stability checks on Beta 2 are mandatory before publishers blame ad views for crashes.",
-      "70267b534a12": "Dual-channel Bluetooth changes alter audio routing. Video ads hijacking headphone audio focus will annoy users faster if mute states fail.",
-      "3e8fc564f212": "Canary IDE updates break build plugins first. Verify SDK integration scripts compile cleanly before impatient developers flood support channels.",
-      "e53cf76d54f9": "Android XR apps need native spatial ad formats. Ignoring XR forfeits early inventory, even if rendering immersive interstitials sounds painful.",
-      "e55e311015e9": "Declarative Gradle changes how publishers declare dependencies. Update integration docs early or face broken builds, especially since Gradle builds take forever to debug."
+      "989b8cf739c7": "New lock-screen behaviors and system-app visibility rules could break background ad preloading and viewability measurement on Pixel test devices.",
+      "3e8fc564f212": "Canary IDE updates routinely break SDK test harnesses. QA should check that publisher integration guides survive the Stingray 2 Canary 1 toolchain.",
+      "cbd068f0c0d7": "Pushing developers to ship shelved app ideas brings fresh long-tail publisher leads, though most indie apps churn before generating meaningful ad volume.",
+      "e53cf76d54f9": "Spatial apps break flat banner and interstitial assumptions. Product must weigh whether custom XR ad placements justify the engineering distraction.",
+      "e55e311015e9": "XDL aims to simplify build configs, though Gradle builds still take forever and early declarative setups risk breaking custom SDK packaging scripts."
      }
     },
     "ios": {
-     "lead": "Apple pushed iOS 27.4 betas while courting enterprise software with group subscriptions for up to 100 people. The hidden risk is Apple nudging utility publishers away from ad monetization toward corporate seats. Developers also got Sign in with Claude for plugins, handy for generating polite apologies when Xcode breaks.",
-     "watch": "Watch Apple asking developers if the App Store remains their preferred marketplace alongside Epic's financial record allegations. Fragmented stores complicate SDK attribution.",
+     "lead": "Leaks in iOS 27.4 hint at an iPhone Duo, which will wreck hardcoded ad aspect ratios. Worse, an iOS 27 bug allowed silent camera access without the green dot. Expect harsher Apple privacy audits on external SDKs soon. At least CocoaPods is dead so dependency cleanups hurt less.",
+     "watch": "Watch Apple's inevitable privacy crackdown after the iOS 27 camera permission bug; ad SDKs always take collateral damage.",
      "why": {
-      "d36f5e66598c": "Safari search changes in 27.4 could disrupt web-view bounce tracking and click-through attribution when in-app ads open external browser landings.",
-      "437a5b6faf66": "Enterprise group subscriptions tempt productivity publishers to ditch ad-supported tiers. That shrinks available iOS ad inventory outside of gaming.",
-      "a3daea5b2091": "Copilot hitting Xcode without a beta means AI-written integration code reaches production faster, probably hallucinating broken podfiles even though CocoaPods is dead.",
-      "be057d66401a": "Swift's MCP SDK reaching 1.0 brings standardized AI agent plumbing to iOS apps. Conversational interfaces will break traditional banner placements.",
-      "ee7e01630446": "Tighter local spam filtering means lazy outbound sales pitches to iOS publishers vanish faster. Keep outreach technical and specific."
+      "d36f5e66598c": "Browser search tweaks can disrupt web-view click-through flows and attribution redirects after users tap performance ads.",
+      "2edae48a092f": "Account origin flags create compliance and payout traps. Sales and finance must vet relocated publisher accounts carefully before signing monetization contracts.",
+      "437a5b6faf66": "Enterprise billing options nudge productivity publishers away from ad monetization, shrinking non-gaming inventory for sales teams.",
+      "be057d66401a": "Version 1.0 lets teams wire internal documentation and build tools into AI assistants, speeding up automated iOS integration support for publishers.",
+      "819168e90316": "Hardware hints for an iPhone Duo mean foldable or multi-window layouts. Full-screen interstitials and MRAID resizing logic will break without dynamic screen bounds."
      }
     },
     "tech": {
-     "lead": "IAB Tech Lab finalized OpenProposal v1.0 for media-buying agents right as ClickHouse raised $500 million at a $25B valuation. Readers chasing AI coding toys will miss that programmatic dealmaking and ad analytics are re-architecting around autonomous buyers. Backend query latency and schema strictness just became sales requirements.",
-     "watch": "Watch the post-mortem on Outlook going down for 24 hours. Relying on single email providers freezes programmatic deal ops during outages.",
+     "lead": "Agent tooling is maturing with observability and mid-task model swapping. That redundancy helps, since Hacker News found three bugs in Anthropic's verified Rattle parser—nice formal verification, Claude. Elsewhere, a 24-hour Outlook blackout proves that relying on email for live operations is a trap.",
+     "watch": "Watch AI token costs and parser edge cases as engineers connect local coding assistants to shared repositories.",
      "why": {
-      "1fb6862d6253": "ClickHouse raising $500 million for agentic data stacks signals rising expectations for instant impression analytics exposed directly to automated buyers.",
-      "e5556e6553d5": "A 24-hour email outage stalls publisher billing disputes and ad-server alerts. Keep backup communication channels ready for ad-ops emergencies.",
-      "8ced7fc55336": "Fast on-device text and image decisions let Android SDKs score contextual signals or screen bad creatives locally without backend latency.",
-      "4658e4532dd8": "Blurring database boundaries at a $25B valuation tempts teams to mix billing and bid logs until heavy analytical queries starve production."
+      "c727b4ff951e": "Backend teams deploying AI agents on data pipelines can finally trace token burn and latency spikes before cloud bills explode.",
+      "ad34b55fc7be": "Shared agent planning speeds up feature specs turning into pull requests, which will swamp QA unless automated SDK regression tests stay tight.",
+      "e5556e6553d5": "A 24-hour email outage stalls ad-ops troubleshooting and billing approvals. Critical SDK incident alerts must never depend on email.",
+      "64d30054e1fa": "Swapping models mid-task cuts vendor lock-in during SDK refactoring, though mixed coding patterns across pull requests will test reviewers' patience.",
+      "9857ff3bb446": "The news scraper confused a 1927-2026 obituary with Apache Kafka. Take note: naive keyword matching ruins contextual ad targeting in the exact same way."
      }
     },
     "radar": {
-     "lead": "Android mediation churn is peaking. Google Mobile Ads 25.6.0 (plus 17.6.1 on React Native), Prebid Mobile 3.5.0, Adjust 5.9.0, DT Exchange 8.5.2, and Pangle 8.5.0.3 all shipped recently. iOS stayed suspiciously quiet, leaving QA to untangle dependency clashes across Android wrappers. Time for just one more adapter.",
-     "watch": "Watch Google Mobile Ads 25.6.0 colliding with Prebid Mobile 3.5.0. Simultaneous updates across header bidding and mediation invite silent auction regressions.",
+     "lead": "Rival and partner SDK updates piled up over the last 7 days, concentrated on Android. Google Mobile Ads shipped 25.6.0 for Android and 17.6.1 for React Native, alongside Prebid Mobile 3.5.0, Adjust 5.9.0, and DT Exchange 8.5.2. Clear the sprint for just one more adapter update.",
+     "watch": "Watch mediation compatibility and dependency clashes across Google Mobile Ads 25.6.0, Prebid Mobile 3.5.0, and DT Exchange 8.5.2 on Android.",
      "why": {}
     }
    },
    "usage": [
     {
-     "promptTokenCount": 2348,
-     "candidatesTokenCount": 927,
-     "totalTokenCount": 7806,
+     "promptTokenCount": 2370,
+     "candidatesTokenCount": 970,
+     "totalTokenCount": 8290,
      "promptTokensDetails": [
       {
        "modality": "TEXT",
-       "tokenCount": 2348
+       "tokenCount": 2370
       }
      ],
      "candidatesTokensDetails": [
       {
        "modality": "TEXT",
-       "tokenCount": 927
+       "tokenCount": 970
       }
      ],
-     "thoughtsTokenCount": 4531,
+     "thoughtsTokenCount": 4950,
      "serviceTier": "standard"
     },
     {
-     "promptTokenCount": 3635,
-     "candidatesTokenCount": 1382,
-     "totalTokenCount": 11279,
+     "promptTokenCount": 3584,
+     "candidatesTokenCount": 1310,
+     "totalTokenCount": 13007,
      "promptTokensDetails": [
       {
        "modality": "TEXT",
-       "tokenCount": 3635
+       "tokenCount": 3584
       }
      ],
      "candidatesTokensDetails": [
       {
        "modality": "TEXT",
-       "tokenCount": 1382
+       "tokenCount": 1310
       }
      ],
-     "thoughtsTokenCount": 6262,
+     "thoughtsTokenCount": 8113,
      "serviceTier": "standard"
     },
     {
-     "promptTokenCount": 2874,
-     "candidatesTokenCount": 1077,
-     "totalTokenCount": 9846,
+     "promptTokenCount": 2704,
+     "candidatesTokenCount": 1040,
+     "totalTokenCount": 9255,
      "promptTokensDetails": [
       {
        "modality": "TEXT",
-       "tokenCount": 2874
+       "tokenCount": 2704
       }
      ],
      "candidatesTokensDetails": [
       {
        "modality": "TEXT",
-       "tokenCount": 1077
+       "tokenCount": 1040
       }
      ],
-     "thoughtsTokenCount": 5895,
+     "thoughtsTokenCount": 5511,
      "serviceTier": "standard"
     }
    ]

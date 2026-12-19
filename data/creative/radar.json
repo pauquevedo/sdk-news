@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-18T08:08:48Z",
+ "generated": "2026-12-19T05:32:58Z",
  "new_days": 14,
  "news": [
   {
-   "name": "Meshy T3 Preview",
-   "lab": "Meshy",
-   "kind": "3D",
+   "name": "Seedance 2.6",
+   "lab": "Bytedance",
+   "kind": "Video",
    "tasks": [
-    "text to 3D",
-    "image to 3D"
+    "text to video",
+    "image to video"
    ],
-   "when": "2026-12-17",
-   "link": "https://fal.ai/models/meshy/t3-preview/text-to-3d",
-   "image": "https://v3b.fal.media/files/b/0ab6cf46/0jyJjmcBvyz4gXeIskn1k.jpg",
-   "note": "Meshy T3 Preview generates a 3D mesh from a text prompt of up to 800 characters. It defaults to mostly four-sided faces and also supports triangle meshes, optional textures and hum",
+   "when": "2026-12-18",
+   "link": "https://fal.ai/models/bytedance/seedance-2.6/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab6dbbf/mG_RkPxnA0JHuRuIUhoTa.jpg",
+   "note": "Dreamina Seedance 2.6 generates 4 to 30 second video with native audio from a text prompt at 720p, 1080p or 4K.",
    "source": "fal.ai"
   },
   {
@@ -27,6 +27,20 @@
    "link": "https://fal.ai/models/pixelcut/expand",
    "image": "https://v3b.fal.media/files/b/0ab6d07a/JcYzB-crSF8uBBlcZkSEP.jpg",
    "note": "Pixelcut Expand extends images beyond their original borders, generating surrounding content that continues the scene’s lighting, surfaces, and perspective. It supports independent",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Meshy T3 Preview",
+   "lab": "Meshy",
+   "kind": "3D",
+   "tasks": [
+    "text to 3D",
+    "image to 3D"
+   ],
+   "when": "2026-12-17",
+   "link": "https://fal.ai/models/meshy/t3-preview/text-to-3d",
+   "image": "https://v3b.fal.media/files/b/0ab6cf46/0jyJjmcBvyz4gXeIskn1k.jpg",
+   "note": "Meshy T3 Preview generates a 3D mesh from a text prompt of up to 800 characters. It defaults to mostly four-sided faces and also supports triangle meshes, optional textures and hum",
    "source": "fal.ai"
   },
   {
@@ -54,6 +68,19 @@
    "link": "https://fal.ai/models/minimax/h3-max/director/start-session",
    "image": "https://v3b.fal.media/files/b/0ab6ad26/9SI2aRDvrxsFCyGe72rou.jpg",
    "note": "Start Session endpoint for H3 Max Director",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Topaz Bit Depth Video",
+   "lab": "Topaz Labs",
+   "kind": "Video",
+   "tasks": [
+    "video to video"
+   ],
+   "when": "2026-12-16",
+   "link": "https://fal.ai/models/topaz/bit-depth/video",
+   "image": "https://v3b.fal.media/files/b/0ab69801/AfCvPDqZeZkDs2vgPPIEk.jpg",
+   "note": "Convert 8-bit SDR video to 10-bit with Topaz Labs Hyperion 3 Bit-Depth, removing banding in gradients while keeping the source resolution and SDR (BT.709) color.",
    "source": "fal.ai"
   },
   {
@@ -263,23 +290,36 @@
    "image": "https://v3b.fal.media/files/b/0ab5c2cc/h_CAaEjzFBdFgUTWrTOoG_fal-complement-coral-ice-2000x1126.png",
    "note": "Happy Wan generates video from text prompts with optional audio, configurable resolution, duration, and aspect ratio.",
    "source": "fal.ai"
-  },
-  {
-   "name": "Tripo H3.5",
-   "lab": "Tripo3D",
-   "kind": "3D",
-   "tasks": [
-    "text to 3D",
-    "image to 3D"
-   ],
-   "when": "2026-12-04",
-   "link": "https://fal.ai/models/tripo3d/h3.5/text-to-3d",
-   "image": "https://v3b.fal.media/files/b/0ab50f39/aVl3i_rM7a3DhwtKKJp1M.jpg",
-   "note": "Tripo H3.5 generates detailed 3D models from text descriptions, with geometric surface detail, crisp edges, clean surfaces, and distinct structural features.",
-   "source": "fal.ai"
   }
  ],
  "rows": [
+  {
+   "name": "Seedance 2.6",
+   "lab": "Bytedance",
+   "kind": "Video",
+   "tasks": [
+    "text to video",
+    "image to video"
+   ],
+   "when": "2026-12-18",
+   "link": "https://fal.ai/models/bytedance/seedance-2.6/text-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab6dbbf/mG_RkPxnA0JHuRuIUhoTa.jpg",
+   "note": "Dreamina Seedance 2.6 generates 4 to 30 second video with native audio from a text prompt at 720p, 1080p or 4K.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Topaz Bit Depth Video",
+   "lab": "Topaz Labs",
+   "kind": "Video",
+   "tasks": [
+    "video to video"
+   ],
+   "when": "2026-12-16",
+   "link": "https://fal.ai/models/topaz/bit-depth/video",
+   "image": "https://v3b.fal.media/files/b/0ab69801/AfCvPDqZeZkDs2vgPPIEk.jpg",
+   "note": "Convert 8-bit SDR video to 10-bit with Topaz Labs Hyperion 3 Bit-Depth, removing banding in gradients while keeping the source resolution and SDR (BT.709) color.",
+   "source": "fal.ai"
+  },
   {
    "name": "Muse Video 2",
    "lab": "Meta",
@@ -802,33 +842,6 @@
    "link": "https://fal.ai/models/alibaba/wan-3.0-prime/text-to-video",
    "image": "https://v3b.fal.media/files/b/0aa793dd/pgwWiHzdAkUN08U5j8_6f.jpg",
    "note": "Wan 3.0 Prime Text-to-Video transforms written prompts into polished videos with accelerated generation, fluid motion, strong scene fidelity, and coherent visual storytelling. Buil",
-   "source": "fal.ai"
-  },
-  {
-   "name": "Avatar IV",
-   "lab": "HeyGen",
-   "kind": "Video",
-   "tasks": [],
-   "when": "2026-08-24",
-   "link": "https://openrouter.ai/heygen/avatar-iv",
-   "image": "",
-   "note": "HeyGen: Avatar IV is an image-to-video model that animates a single photo into an expressive, lip-synced talking-head video. Rather than only matching mouth shapes to words, it int",
-   "source": "OpenRouter"
-  },
-  {
-   "name": "H3 Max",
-   "lab": "fal",
-   "kind": "Video",
-   "tasks": [
-    "text to video",
-    "video to video",
-    "image to video",
-    "worlds"
-   ],
-   "when": "2026-08-23",
-   "link": "https://fal.ai/models/minimax/h3-max/text-to-video",
-   "image": "https://v3b.fal.media/files/b/0aa7657e/LlavC7cCdZ_GGyvyglA82.jpg",
-   "note": "fal's H3 Max is a post-trained variant of MiniMax H3, tuned for stronger prompt adherence and better aesthetics while co-optimized with our custom inference stack for higher throug",
    "source": "fal.ai"
   },
   {
@@ -1360,16 +1373,16 @@
    "source": "fal.ai"
   },
   {
-   "name": "Topaz Denoise Image",
+   "name": "Topaz Sharpen Image",
    "lab": "Topaz Labs",
    "kind": "Image",
    "tasks": [
     "image editing"
    ],
    "when": "2026-08-11",
-   "link": "https://fal.ai/models/topaz/denoise/image",
-   "image": "https://v3b.fal.media/files/b/0aa5f57d/o7bBPRADnl9iXyGs6pukA.jpg",
-   "note": "Professional photo denoising powered by Topaz Labs. Normal, Strong and Extreme presets clean noise at source resolution; Denoise Max adds generative detail recovery. Best for high-",
+   "link": "https://fal.ai/models/topaz/sharpen/image",
+   "image": "https://v3b.fal.media/files/b/0aa5f57e/XIwrfBLh3f7aCCK5WUnQW.jpg",
+   "note": "Professional photo sharpening powered by Topaz Labs. Models tuned per blur type (lens, motion, portrait, wildlife), plus Super Focus for generative recovery of severely blurred sho",
    "source": "fal.ai"
   },
   {
@@ -2450,11 +2463,26 @@
  ],
  "labs": [
   {
-   "lab": "Meshy",
+   "lab": "Bytedance",
+   "Video": {
+    "name": "Seedance 2.6",
+    "when": "2026-12-18",
+    "link": "https://fal.ai/models/bytedance/seedance-2.6/text-to-video"
+   },
    "3D": {
-    "name": "Meshy T3 Preview",
-    "when": "2026-12-17",
-    "link": "https://fal.ai/models/meshy/t3-preview/text-to-3d"
+    "name": "Seed3D 3.0",
+    "when": "2026-12-16",
+    "link": "https://fal.ai/models/bytedance/seed3d/v3"
+   },
+   "Audio": {
+    "name": "Seed TTS 3.0",
+    "when": "2026-11-24",
+    "link": "https://fal.ai/models/bytedance/seed-tts/v3"
+   },
+   "Image": {
+    "name": "Seedream 5.0 Pro US",
+    "when": "2026-11-14",
+    "link": "https://fal.ai/models/bytedance/seedream/v5/pro/us/text-to-image"
    }
   },
   {
@@ -2471,26 +2499,24 @@
    }
   },
   {
-   "lab": "Bytedance",
+   "lab": "Meshy",
    "3D": {
-    "name": "Seed3D 3.0",
-    "when": "2026-12-16",
-    "link": "https://fal.ai/models/bytedance/seed3d/v3"
-   },
-   "Audio": {
-    "name": "Seed TTS 3.0",
-    "when": "2026-11-24",
-    "link": "https://fal.ai/models/bytedance/seed-tts/v3"
-   },
+    "name": "Meshy T3 Preview",
+    "when": "2026-12-17",
+    "link": "https://fal.ai/models/meshy/t3-preview/text-to-3d"
+   }
+  },
+  {
+   "lab": "Topaz Labs",
    "Video": {
-    "name": "Seedance 2.5 Flash",
-    "when": "2026-11-15",
-    "link": "https://fal.ai/models/bytedance/seedance-2.5/flash/text-to-video"
+    "name": "Topaz Bit Depth Video",
+    "when": "2026-12-16",
+    "link": "https://fal.ai/models/topaz/bit-depth/video"
    },
    "Image": {
-    "name": "Seedream 5.0 Pro US",
-    "when": "2026-11-14",
-    "link": "https://fal.ai/models/bytedance/seedream/v5/pro/us/text-to-image"
+    "name": "Topaz Upscale Image",
+    "when": "2026-08-11",
+    "link": "https://fal.ai/models/topaz/upscale/image/creative"
    }
   },
   {
@@ -2800,20 +2826,12 @@
     "when": "2026-10-28",
     "link": "https://fal.ai/models/tbc/mischief-1/image-to-video"
    }
-  },
-  {
-   "lab": "Mureka",
-   "Audio": {
-    "name": "Mureka 9",
-    "when": "2026-10-26",
-    "link": "https://fal.ai/models/mureka/v9/generate/instrumental"
-   }
   }
  ],
  "counts": {
-  "3D": 41,
+  "Video": 162,
   "Image": 200,
-  "Video": 160,
+  "3D": 41,
   "Audio": 70
  },
  "note": "Dates are the day each model was listed in fal.ai's or OpenRouter's public catalogue."

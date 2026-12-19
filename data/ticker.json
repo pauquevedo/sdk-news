@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T08:03:25Z",
+ "generated": "2026-12-19T05:26:12Z",
  "memory": [
   {
    "label": "RAM · DDR5 16Gb chip",
@@ -7,7 +7,7 @@
    "unit": "USD",
    "chg": -1.28,
    "period": "1D",
-   "asof": "Dec.18 2026    14:40 (GMT+8)",
+   "asof": "Dec.18 2026    18:10 (GMT+8)",
    "src": "DRAMeXchange spot"
   },
   {
@@ -16,7 +16,7 @@
    "unit": "USD",
    "chg": -0.74,
    "period": "1D",
-   "asof": "Dec.18 2026    14:40 (GMT+8)",
+   "asof": "Dec.18 2026    18:10 (GMT+8)",
    "src": "DRAMeXchange spot"
   },
   {
@@ -25,7 +25,7 @@
    "unit": "USD",
    "chg": -0.3,
    "period": "1D",
-   "asof": "Dec.18 2026    14:40 (GMT+8)",
+   "asof": "Dec.18 2026    18:10 (GMT+8)",
    "src": "DRAMeXchange spot"
   },
   {
@@ -69,78 +69,78 @@
   {
    "label": "$NVDA",
    "note": "GPU overlord",
-   "price": 137.77,
+   "price": 141.22,
    "unit": "USD",
-   "chg": 11.75,
-   "chg_w": 9.72,
+   "chg": 2.5,
+   "chg_w": 10.73,
    "period": "1D",
-   "asof": "Dec 17",
+   "asof": "Dec 18",
    "src": "Yahoo Finance"
   },
   {
    "label": "$AMD",
    "note": "CPU + GPU",
-   "price": 507.18,
+   "price": 512.84,
    "unit": "USD",
-   "chg": 11.6,
-   "chg_w": 24.48,
+   "chg": 1.12,
+   "chg_w": 22.02,
    "period": "1D",
-   "asof": "Dec 17",
+   "asof": "Dec 18",
    "src": "Yahoo Finance"
   },
   {
    "label": "$INTC",
    "note": "CPU",
-   "price": 58.59,
+   "price": 58.8,
    "unit": "USD",
-   "chg": 9.21,
-   "chg_w": 9.97,
+   "chg": 0.36,
+   "chg_w": 7.59,
    "period": "1D",
-   "asof": "Dec 17",
+   "asof": "Dec 18",
    "src": "Yahoo Finance"
   },
   {
    "label": "$MU",
    "note": "RAM maker",
-   "price": 859.81,
+   "price": 806.37,
    "unit": "USD",
-   "chg": 7.24,
-   "chg_w": 21.14,
+   "chg": -6.22,
+   "chg_w": 6.56,
    "period": "1D",
-   "asof": "Dec 17",
+   "asof": "Dec 18",
    "src": "Yahoo Finance"
   },
   {
    "label": "$TSM",
    "note": "makes everyone's chips",
-   "price": 357.07,
+   "price": 355.06,
    "unit": "USD",
-   "chg": 7.1,
-   "chg_w": 10.12,
+   "chg": -0.56,
+   "chg_w": 7.28,
    "period": "1D",
-   "asof": "Dec 17",
+   "asof": "Dec 18",
    "src": "Yahoo Finance"
   },
   {
    "label": "$AAPL",
    "note": "iOS lobby",
-   "price": 328.73,
+   "price": 337.76,
    "unit": "USD",
-   "chg": 0.66,
-   "chg_w": -3.72,
+   "chg": 2.75,
+   "chg_w": -0.26,
    "period": "1D",
-   "asof": "Dec 17",
+   "asof": "Dec 18",
    "src": "Yahoo Finance"
   },
   {
    "label": "$GOOGL",
    "note": "Android lobby",
-   "price": 279.92,
+   "price": 282.49,
    "unit": "USD",
-   "chg": 5.23,
-   "chg_w": 2.92,
+   "chg": 0.92,
+   "chg_w": 5.07,
    "period": "1D",
-   "asof": "Dec 17",
+   "asof": "Dec 18",
    "src": "Yahoo Finance"
   }
  ],
@@ -148,7 +148,7 @@
   "label": "AI HYPE INDEX",
   "note": "average of NVDA, MSFT, GOOGL, META, AMZN, AVGO, TSM, AMD",
   "price": null,
-  "chg": 6.88,
+  "chg": 1.32,
   "period": "1D",
   "src": "our average of Yahoo Finance closes",
   "n": 8
