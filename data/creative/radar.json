@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T05:32:58Z",
+ "generated": "2026-12-20T09:14:43Z",
  "new_days": 14,
  "news": [
   {
@@ -17,19 +17,6 @@
    "source": "fal.ai"
   },
   {
-   "name": "Pixelcut Expand",
-   "lab": "Pixelcut",
-   "kind": "Image",
-   "tasks": [
-    "image editing"
-   ],
-   "when": "2026-12-17",
-   "link": "https://fal.ai/models/pixelcut/expand",
-   "image": "https://v3b.fal.media/files/b/0ab6d07a/JcYzB-crSF8uBBlcZkSEP.jpg",
-   "note": "Pixelcut Expand extends images beyond their original borders, generating surrounding content that continues the scene’s lighting, surfaces, and perspective. It supports independent",
-   "source": "fal.ai"
-  },
-  {
    "name": "Meshy T3 Preview",
    "lab": "Meshy",
    "kind": "3D",
@@ -41,6 +28,19 @@
    "link": "https://fal.ai/models/meshy/t3-preview/text-to-3d",
    "image": "https://v3b.fal.media/files/b/0ab6cf46/0jyJjmcBvyz4gXeIskn1k.jpg",
    "note": "Meshy T3 Preview generates a 3D mesh from a text prompt of up to 800 characters. It defaults to mostly four-sided faces and also supports triangle meshes, optional textures and hum",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Pixelcut Expand",
+   "lab": "Pixelcut",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-12-17",
+   "link": "https://fal.ai/models/pixelcut/expand",
+   "image": "https://v3b.fal.media/files/b/0ab6d07a/JcYzB-crSF8uBBlcZkSEP.jpg",
+   "note": "Pixelcut Expand extends images beyond their original borders, generating surrounding content that continues the scene’s lighting, surfaces, and perspective. It supports independent",
    "source": "fal.ai"
   },
   {
@@ -2486,6 +2486,14 @@
    }
   },
   {
+   "lab": "Meshy",
+   "3D": {
+    "name": "Meshy T3 Preview",
+    "when": "2026-12-17",
+    "link": "https://fal.ai/models/meshy/t3-preview/text-to-3d"
+   }
+  },
+  {
    "lab": "Pixelcut",
    "Image": {
     "name": "Pixelcut Expand",
@@ -2496,14 +2504,6 @@
     "name": "Pixelcut Looping Video",
     "when": "2026-09-29",
     "link": "https://fal.ai/models/pixelcut/looping-video"
-   }
-  },
-  {
-   "lab": "Meshy",
-   "3D": {
-    "name": "Meshy T3 Preview",
-    "when": "2026-12-17",
-    "link": "https://fal.ai/models/meshy/t3-preview/text-to-3d"
    }
   },
   {
@@ -2830,8 +2830,8 @@
  ],
  "counts": {
   "Video": 162,
-  "Image": 200,
   "3D": 41,
+  "Image": 200,
   "Audio": 70
  },
  "note": "Dates are the day each model was listed in fal.ai's or OpenRouter's public catalogue."

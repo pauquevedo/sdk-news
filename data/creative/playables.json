@@ -1,7 +1,7 @@
 {
  "id": "playables",
  "title": "Playables",
- "generated": "2026-12-19T05:32:15Z",
+ "generated": "2026-12-20T09:13:50Z",
  "highlights": [
   {
    "id": "c0a4b3ca0c96",
@@ -40,12 +40,12 @@
    "sub": ""
   },
   {
-   "id": "a22ba90ca4e8",
-   "title": "PixiJS v8.24.0 Released",
-   "url": "https://gamedev.net/news/7931-pixijs-v8240-released/",
-   "source": "GameDev.net",
-   "published": "2026-12-18T13:51:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.buggDlMY6NjgXQHpr8ElNg&w=640&h=360&c=14",
+   "id": "dca37229ed16",
+   "title": "6 New YouTube Playables Games Add Khan Academy, TED-Ed",
+   "url": "https://android.gadgethacks.com/news/6-new-youtube-playables-games-add-khan-academy-ted-ed/",
+   "source": "hacks",
+   "published": "2026-12-17T20:00:00Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -82,12 +82,22 @@
    "sub": ""
   },
   {
-   "id": "dca37229ed16",
-   "title": "6 New YouTube Playables Games Add Khan Academy, TED-Ed",
-   "url": "https://android.gadgethacks.com/news/6-new-youtube-playables-games-add-khan-academy-ted-ed/",
-   "source": "hacks",
-   "published": "2026-12-17T02:02:00Z",
-   "image": "",
+   "id": "36ccfb89ffe8",
+   "title": "What has become of PlayCanvas in 2026?",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYkVKcDNpQmMySjZHUWFWT2NoRFY5aWMzY3F4R2otUlR3QkpTX1Bsc3QtbjZiLU1KSHQ4ZE1ZQlc4NndlMk0wTWY1cGdpNzhRWFRwNEZCbmEzcVRQRHg4QUpXc2E2ZjhrZS00SHFGdDgwU2tsNDNRMlBWTndxckp2Y2Q0SlI?oc=5",
+   "source": "Foro3D",
+   "published": "2026-12-17T00:01:23Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a32b268ef889",
+   "title": "What has become of Phaser in 2026?",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wVmwwblltWVRDdktRVXY5UUdrWEpDSW8yVmQtRERyempOdHM1b2paTFZqUGhtazQ3bkpHVDVPck4xRjdEdXhuYjVrQWhEbm9kNVg3SzkyVUhfV1ZJd1FBejhXTDNnNjBKRDF4dGhwa2lZTHh3VEM4aUk0QU1ydlU?oc=5",
+   "source": "Foro3D",
+   "published": "2026-12-16T23:50:35Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": ""
   },
@@ -294,7 +304,9 @@
  ],
  "sources": 58,
  "sources_failed": [
+  "Gamigion",
   "Lancaric",
-  "Luna"
+  "Luna",
+  "VideoWeek"
  ]
 }

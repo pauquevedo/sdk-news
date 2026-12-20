@@ -1,64 +1,144 @@
 {
  "id": "pub-us",
  "title": "Publishers · US",
- "generated": "2026-12-19T05:21:11Z",
+ "generated": "2026-12-20T09:09:19Z",
  "highlights": [
   {
-   "id": "e3aa5622815e",
-   "title": "New release roundup: Silver Palace, Minecraft Dungeons, Angry Birds: Egg Wars, and more",
-   "url": "https://www.pocketgamer.biz/new-release-roundup-silver-palace-minecraft-dungeons-angry-birds-egg-wars-and-more/",
-   "source": "PocketGamer.biz",
-   "published": "2026-12-18T18:36:00Z",
-   "image": "https://media.pocketgamer.biz/images/142795/90539/new-release-roundup_l660.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "9cc27dae7b98",
-   "title": "NCSoft Buys 70% of Rewarded UA Platform Scrambly for $126M!",
-   "url": "https://www.gamigion.com/ncsoft-buys-70-of-rewarded-ua-platform-scrambly-for-126m/",
+   "id": "48e9d336ed96",
+   "title": "Only 6% of IAA Mini-Games Reach Break-Even",
+   "url": "https://www.gamigion.com/only-6-of-iaa-mini-games-reach-break-even/",
    "source": "Gamigion",
-   "published": "2026-12-18T11:15:38Z",
-   "image": "https://www.gamigion.com/wp-content/uploads/2026/11/anel.jpeg",
+   "published": "2026-12-19T21:28:34Z",
+   "image": "https://media.licdn.com/dms/image/v2/D5612AQEoetgtwR0u-w/article-inline_image-shrink_1000_1488/B56aKPIM0pJsAM-/0/1797697621522?e=1799280000&v=beta&t=l9w9sIwxbT7epvYUePKmEXFk5dPpRPqtnRHl37KxenM",
    "also": [],
    "sub": ""
   },
   {
-   "id": "154dffabb65d",
-   "title": "Ads now play before free Roblox mobile games, skippable after 5 seconds",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSmR1ME45VDA5SXpaUTlnWFJWRmFHblJJcGpSSV9EcDlGcEtaempBTEVHSnpKYVlLZkFySzQyVlNmcHRlYnRNWEo3ZHBiX3J0VVZBTGY4SHNnM29HMEduVFFfZUV6bXpvVlhScjg5X0c0dF9JZWpNaWEzNXpMYUgtaU1XbU1wa3lVOGpJbGpmNUtOZw?oc=5",
-   "source": "PPC Land",
-   "published": "2026-12-18T21:10:57Z",
+   "id": "c55c4e33f057",
+   "title": "The top mobile games industry trends of the year | Week in Mobile Games podcast",
+   "url": "https://www.pocketgamer.biz/the-top-mobile-games-industry-trends-of-the-year-week-in-mobile-games-podcast/",
+   "source": "PocketGamer.biz",
+   "published": "2026-12-19T13:11:00Z",
+   "image": "https://media.pocketgamer.biz/images/142799/90541/mobile-gaming-trends-2026_l660.jpg",
+   "also": [
+    "Pocket Gamer.biz"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "a06a2ed4ddc3",
+   "title": "Chainsaw Man Devil Crush Opens Pre-Registration on Android and iOS",
+   "url": "https://www.enduins.com/news/chainsaw-man-devil-crush-opens-pre-registration-on-android-and-ios",
+   "source": "enduins",
+   "published": "2026-12-19T16:00:00Z",
+   "image": "https://www.enduins.com/wp-content/uploads/2026/12/01-chainsaw-man-devil-crush.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "fc43cad9832a",
+   "title": "New game digest: Minecraft Dungeons, Ananta, Suikoden, Demon Hunter and more",
+   "url": "https://mobilegamer.biz/new-game-digest-minecraft-dungeons-ananta-suikoden-demon-hunter-and-more/",
+   "source": "MobileGamer.biz",
+   "published": "2026-12-18T12:09:25Z",
+   "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/12/new-game-digest-2.jpg?fit=1200%2C552&ssl=1",
+   "also": [
+    "Mobilegamer.biz"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "ef60c760cebb",
+   "title": "Skeleton Grow: a solo-made idle RPG with zero ads and no pay-to-win, out now on Android, web and itch.io",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdDVUM1BsSEJUdnJNSTFFUDdMVGFjTXJjSm91endKVnZ0NWFULVlaS0ZYSzI4VUM2QWRzcUhKeVE2VWliR1hueVZ2c29SdmlDc2tkenFVdEpkZGVIeGZCc0U4S2xEUmR1M1k1dmNEWWJ2YUpRcmRHeWFBd0JkZVhNQlpueVFQcmhKSmtJZzZpbFlJTGV6eks1ejBEUGFjUQ?oc=5",
+   "source": "Games Press",
+   "published": "2026-12-19T11:02:55Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "89e69759c91c",
+   "title": "1047 Games clarifies it is focused on indie games with no live services",
+   "url": "https://gamesbeat.com/1047-games-clarifies-it-is-focused-on-indie-games-with-no-live-services/",
+   "source": "GamesBeat",
+   "published": "2026-12-20T00:28:00Z",
+   "image": "https://gamesbeat.com/wp-content/uploads/2026/06/Empulse_Keyart_Horizontal-1024x576.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "adb113c1a6b5",
+   "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+   "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+   "source": "TechCrunch",
+   "published": "2026-12-19T18:00:00Z",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/x4-classic-doggy-wallpaper.jpeg?resize=1200,675",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "ce64895a9cfe",
+   "title": "New Official Data: The 2026 China Game Market",
+   "url": "https://www.gamigion.com/new-official-data-the-2026-china-game-market/",
+   "source": "Gamigion",
+   "published": "2026-12-19T16:59:53Z",
+   "image": "https://media.licdn.com/dms/image/v2/D5612AQEtcYMXx6P_Uw/article-inline_image-shrink_1000_1488/B56aKPEB6ELAAI-/0/1797696530139?e=1799280000&v=beta&t=uiXmQ5xhE4ud__-qH-ztSGmtRSqv6Uh42Nn1643r_Yk",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "bd089f029f1b",
+   "title": "Dragon Quest RPG: The Cursed Tree and the Chosen Isle capitalizes on the narrative strength of the studio that developed Another Eden and Heaven Burns Red",
+   "url": "https://www.rpgsite.net/preview/21986-dq-rpg-closed-beta-impressions",
+   "source": "RPG Site",
+   "published": "2026-12-19T13:29:00Z",
+   "image": "https://images.rpgsite.net/articles/thumbnail/a3ecf1c/21986/original/dqrpg-thumb.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "0aa4a7cd52b3",
+   "title": "South Africa Gaming Industry: Mobile Is 91% of Spend",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNME91bDVfZTc0ZE9JdUE4eVVjamtZeHlfVHNjYjVEend5alRWTG5sX1ZsYnRwanIyYlJJUHhVMzF0WkpsOWp6NndQV2I4R3NjU1hNSkpRcF9ETXRjNDdMUlV0MUNNSlRHekRiRHYwcmpqNENjdHBLLWRySVMzLThUUDVadjI5UmJGanhJVlVBTFlJYzQ?oc=5",
+   "source": "shattered.io",
+   "published": "2026-12-19T12:38:13Z",
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": ""
   },
   {
-   "id": "86bbcce4f57f",
-   "title": "Chainsaw Man Devil Crush Announced for Android and iOS",
-   "url": "https://finalweapon.net/2026/12/18/chainsaw-man-devil-crush-announced-for-android-and-ios/",
-   "source": "Final Weapon",
-   "published": "2026-12-18T13:43:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.nl4nxZd6g8dWrMVMuOPPMA&w=640&h=360&c=14",
-   "also": [
-    "Siliconera"
-   ],
+   "id": "23a39c8c3908",
+   "title": "Tidy Room Hit #1 in Just 11 Days, and the Copycats Are Already Coming",
+   "url": "https://www.gamigion.com/tidy-room-hit-1-in-just-11-days-and-the-copycats-are-already-coming/",
+   "source": "Gamigion",
+   "published": "2026-12-19T10:53:23Z",
+   "image": "https://www.gamigion.com/wp-content/uploads/2026/12/1797667718840-992x1240.gif",
+   "also": [],
    "sub": ""
   },
   {
-   "id": "12685825a8d3",
-   "title": "Manticore Games abandons web game engine and pivots to Harmony, a social platform for games made with AI",
-   "url": "https://gamesbeat.com/manticore-games-abandons-web-game-engine-and-pivots-to-harmony-a-social-platform-for-games-made-with-ai/",
-   "source": "gamesbeat",
-   "published": "2026-12-18T07:00:00Z",
-   "image": "https://gamesbeat.com/wp-content/uploads/2026/12/Harmony_Platform_002.jpg",
-   "also": [
-    "GamesBeat"
-   ],
+   "id": "4b3a5ff34fa5",
+   "title": "Eastrock Games has released Pyxis: AFK Idle Dungeon RPG, a pixel-art idle dungeon RPG for iOS and Android.",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaTdLWlJsTHdFNXF3eDJSQVlGLTdsZi1yWDhVaEVoOVZZWExRZ2RDNGRlZzZ4MHNDV0tCcngwcHZJTy1PT0xyQjc3VG1HcXZvLVd6ei1Sdm1MY0VyY2J4bFlNMXAtVzBrSVloM3ViMjN5eHFreDBYdElhZVVVVlRoSVVCNnJqTzU2RnNRSEdObS1lT0NucFJBcXM4eDdmQQ?oc=5",
+   "source": "Games Press",
+   "published": "2026-12-19T05:37:30Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
    "sub": ""
-  }
- ],
- "feed": [
+  },
+  {
+   "id": "33aa353716e9",
+   "title": "Why Mobile Gaming Works Best in Short, Deliberate Sessions",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYmQ1ems1U1Znd09OaXlyS2pOS1hYRC1xNHFEalpDQ2hzN1RKaDhKNHNJRlFQM013cTBfTEozZUlxRkozWlRZVk8xMnRPTXA1S3VGYjdqdlVTcGtzYXhNS19HNXJTbjJzZkd0bWUxNnM3QmlsendLUFJLT1c0eU82RjM0MVhKeVJBSFlyRm53?oc=5",
+   "source": "FilmInk",
+   "published": "2026-12-19T04:01:14Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "b4514e1d69a3",
    "title": "Meta to Share Muse Data Across Apps To Improve Ad Targeting",
@@ -66,6 +146,18 @@
    "source": "The Information",
    "published": "2026-12-19T00:00:35Z",
    "image": "",
+   "also": [
+    "AdTechRadar"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "458beccd73c5",
+   "title": "100 Best Apps for Twitch Streaming",
+   "url": "https://www.thetechedvocate.org/100-best-apps-for-twitch-streaming/",
+   "source": "The Tech Edvocate",
+   "published": "2026-12-18T23:57:00Z",
+   "image": "https://www.thetechedvocate.org/wp-content/uploads/2026/11/featured-image-1794983527436.jpg",
    "also": [],
    "sub": ""
   },
@@ -100,21 +192,21 @@
    "sub": ""
   },
   {
-   "id": "20d152f71776",
-   "title": "Abdallah Elshabrawy Brings Arab Culture to Simulation and Puzzle Games",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbFNBYU1acVdHTzJrOTM2emZVdzUyNXNNSmJlR0lDNjFxSWhLWFBkRWpFTkw2TWRqQm0zdHBKM3VfanZ3bmQta3JIYWlSWHdfZ0luR1RINmtPSkdUR3dGa2hzOGVyb1MzT2wtTTZEVFQxR0VpdlZ3T3VuQWhEMjI4X0cxTGMzU1BpNHFYQVA1X3RoWTVHSW13VXRiY1F5V2RGTzRrVlJpd3pseGRPalFoTWN4YnljeXRGSmk5LUtn?oc=5",
-   "source": "We are Tech",
-   "published": "2026-12-18T21:29:28Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "id": "004f6be1154b",
+   "title": "New BAFTA Game Awards Chair on ‘GTA 6’ Launch’s ‘Hugely Pivotal’ Impact on British Gaming Industry, Plans for Anniversary Show",
+   "url": "https://variety.com/2026/gaming/news/bafta-game-awards-gta-6-british-gaming-charu-desodt-1236978788/",
+   "source": "Variety",
+   "published": "2026-12-18T21:15:00Z",
+   "image": "https://variety.com/wp-content/uploads/2026/11/GTA-6-3.jpg",
    "also": [],
    "sub": ""
   },
   {
-   "id": "5b3d0921977c",
-   "title": "Pixalate estimates sleep-for-cash Android apps cost advertisers $75m a year",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeFNlejhNWmhTNVo4Y0NVN3lIUF9LSm9RY0hyS3BVbjBhdnZsRjhuYzl1WVlZbEVGc0Q0N1hwdEM5NjZqOHVkdFdRSkFUY3JrMG5kZV9oQVR1VEx5S1JTMlZETHpvUG9mb3Y1enZyc085YWlUQXJDQlVrUXowVUwyeXdPbWdobXlOeHY0SzZzV3Z3dHhvc1Vz?oc=5",
+   "id": "154dffabb65d",
+   "title": "Ads now play before free Roblox mobile games, skippable after 5 seconds",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSmR1ME45VDA5SXpaUTlnWFJWRmFHblJJcGpSSV9EcDlGcEtaempBTEVHSnpKYVlLZkFySzQyVlNmcHRlYnRNWEo3ZHBiX3J0VVZBTGY4SHNnM29HMEduVFFfZUV6bXpvVlhScjg5X0c0dF9JZWpNaWEzNXpMYUgtaU1XbU1wa3lVOGpJbGpmNUtOZw?oc=5",
    "source": "PPC Land",
-   "published": "2026-12-18T21:00:54Z",
+   "published": "2026-12-18T21:10:57Z",
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": ""
@@ -125,7 +217,17 @@
    "url": "https://gamesbeat.com/roblox-acquires-customuse-and-flowstate-to-bolster-ai-generation-capabilities/",
    "source": "GamesBeat",
    "published": "2026-12-18T20:32:00Z",
-   "image": "https://gamesbeat.com/wp-content/uploads/2026/06/Roblox.jpg",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e3aa5622815e",
+   "title": "New release roundup: Silver Palace, Minecraft Dungeons, Angry Birds: Egg Wars, and more",
+   "url": "https://www.pocketgamer.biz/new-release-roundup-silver-palace-minecraft-dungeons-angry-birds-egg-wars-and-more/",
+   "source": "PocketGamer.biz",
+   "published": "2026-12-18T18:36:00Z",
+   "image": "https://media.pocketgamer.biz/images/142795/90539/new-release-roundup_l660.jpg",
    "also": [],
    "sub": ""
   },
@@ -145,7 +247,7 @@
    "url": "https://gamesbeat.com/the-game-awards-wishlist-race-the-witcher-iv-tops-2m-bioshock-remake-hits-1m/",
    "source": "GamesBeat",
    "published": "2026-12-18T18:03:00Z",
-   "image": "https://gamesbeat.com/wp-content/uploads/2026/12/witcher-iv.jpg",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -156,16 +258,6 @@
    "source": "Game Developer",
    "published": "2026-12-18T16:45:00Z",
    "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blteea59a9ed415677f/6b25574b0f6dde296f47dc18/strangerthanheavensteam.jpg?width=720&quality=80&disable=upscale",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "13f3440478b2",
-   "title": "IO Interactive is working on a new James Bond game with Amazon",
-   "url": "https://gamesbeat.com/io-interactive-is-working-on-a-new-james-bond-game-with-amazon/",
-   "source": "GamesBeat",
-   "published": "2026-12-18T16:42:00Z",
-   "image": "https://gamesbeat.com/wp-content/uploads/2026/12/007-2.jpg",
    "also": [],
    "sub": ""
   },
@@ -205,7 +297,7 @@
    "url": "https://www.adweek.com/commerce/harry-potters-hedwig-flies-across-ubers-map-in-a-new-ad-feature/",
    "source": "Adweek",
    "published": "2026-12-18T14:23:23Z",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/Uber-Harry-Potter.jpg?w=600&h=315&crop=1",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -250,54 +342,12 @@
    "sub": ""
   },
   {
-   "id": "fc43cad9832a",
-   "title": "New game digest: Minecraft Dungeons, Ananta, Suikoden, Demon Hunter and more",
-   "url": "https://mobilegamer.biz/new-game-digest-minecraft-dungeons-ananta-suikoden-demon-hunter-and-more/",
-   "source": "MobileGamer.biz",
-   "published": "2026-12-18T12:09:25Z",
-   "image": "",
-   "also": [
-    "Mobilegamer.biz"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "5f0fdd0823c9",
-   "title": "Fayetteville man who recently moved to Arkansas wins jackpot playing mobile lottery app",
-   "url": "https://www.5newsonline.com/article/news/lottery/fayetteville-man-who-recently-arkansas-jackpot-mobile-lottery-app/527-26a828b0-d109-409e-908f-368ce746e73e",
-   "source": "5NEWS",
-   "published": "2026-12-18T12:07:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.zNpsSpgzdIt7k-hp9TJ0Vw&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "c6ce95c6578e",
-   "title": "Why ‘Dune: Part Three’ Will Follow Streaming Strategy Of Previous Film",
-   "url": "https://www.forbes.com/sites/timlammers/2026/12/18/why-dune-part-three-will-follow-streaming-strategy-of-previous-film/",
-   "source": "Forbes",
-   "published": "2026-12-18T11:52:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.GCh2FBeVHl9BkE408UBWkQ&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "978351ed992a",
-   "title": "Idle Game FTUEs in 4X Games",
-   "url": "https://www.gamigion.com/idle-game-ftues-in-4x-games/",
+   "id": "9cc27dae7b98",
+   "title": "NCSoft Buys 70% of Rewarded UA Platform Scrambly for $126M!",
+   "url": "https://www.gamigion.com/ncsoft-buys-70-of-rewarded-ua-platform-scrambly-for-126m/",
    "source": "Gamigion",
-   "published": "2026-12-18T10:51:25Z",
-   "image": "https://miro.medium.com/v2/resize:fit:1400/1*ar-bWMC4gl7KzWDDkXN-9w.jpeg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "77bd4b3271f7",
-   "title": "PAYDAY: Who Made BILLIONS Betting on Türkiye’s Dream Games?!",
-   "url": "https://www.gamigion.com/payday-who-made-billions-betting-on-turkiyes-dream-games/",
-   "source": "Gamigion",
-   "published": "2026-12-18T09:26:29Z",
-   "image": "https://www.gamigion.com/wp-content/uploads/2026/12/Ekran-Resmi-2026-12-18-11.32.38-1240x173.png",
+   "published": "2026-12-18T11:15:38Z",
+   "image": "https://www.gamigion.com/wp-content/uploads/2026/11/anel.jpeg",
    "also": [],
    "sub": ""
   },
@@ -322,26 +372,6 @@
    "sub": ""
   },
   {
-   "id": "952b1f57c2b3",
-   "title": "How big acquisitions reshape creativity in games",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejE4cG1JZWgteGFhc2VOOTBlMDlDblRHenJSN0kyVGh5MjAydm5LblBVMlc3YjJ6UWV2UF9NYUUxdTVvTVJSV2piRWZGVTc1UnV5NTJSYnFSbHdFS2J0cHEtOXUwaGhMYkt2NndHeW1UeGRkVlRra2l2RURxb3R2djRMSFVGYjd5S2oteXNMYWR2ZEk?oc=5",
-   "source": "virus.hr",
-   "published": "2026-12-18T09:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "647d97e50858",
-   "title": "Movers and Shakers in Mobile Gaming: November 2026",
-   "url": "https://www.gamigion.com/movers-and-shakers-in-mobile-gaming-november-2026/",
-   "source": "Gamigion",
-   "published": "2026-12-18T08:31:37Z",
-   "image": "https://www.gamigion.com/wp-content/uploads/2026/12/2026-12-Revenue-Nov-2026-Movers-Shakers-Mobile-Gaming-Lexi-Gamigion-1-1240x930.png",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "ae456f4beb5e",
    "title": "Roblox taps VideoAmp to bring cross-media measurement to its video advertising business",
    "url": "https://www.mobilemarketingreads.com/roblox-videoamp-video-ad-measurement-partnership/?utm_source=rss&utm_medium=rss&utm_campaign=roblox-videoamp-video-ad-measurement-partnership",
@@ -362,6 +392,26 @@
    "sub": ""
   },
   {
+   "id": "c60a2c61cd34",
+   "title": "Best Budgeting App Brands in the World 2026: Top 10 Ranked",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeDF6QTdUYnk0bEFBelNKQlJKMm5IamNGRDNLel9IZ25rSWFRMGd1NVlJZEd6VDh6LVFENzdDWm94ZFFUMUZKNHRYS3N0UWRZYktKTDdfeHlCRi1UTVBmV3hFR1ZVTkFwSTI1RkxKZDFsMEhyeGF5UWxuc3FjbTJXR2dn?oc=5",
+   "source": "Global Brands Magazine",
+   "published": "2026-12-18T05:19:15Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "8979451330b5",
+   "title": "Mangamo app announces shutdown",
+   "url": "https://www.comicsbeat.com/mangamo-app-announces-shutdown/",
+   "source": "The Beat",
+   "published": "2026-12-18T04:45:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.3WbsGWNrYhxA8DiPek0qZw&pid=News",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "6f5cfc91a9a3",
    "title": "Blast to Host Largest Esports Event in North American History in Las Vegas in 2028",
    "url": "https://variety.com/2026/digital/news/blast-esports-event-las-vegas-2028-1236976074/",
@@ -369,18 +419,6 @@
    "published": "2026-12-18T03:30:00Z",
    "image": "https://variety.com/wp-content/uploads/2026/12/Premier-Vegas-2028_SponsorStack02.jpg",
    "also": [],
-   "sub": ""
-  },
-  {
-   "id": "6b7295ebe035",
-   "title": "The creator of the jeweler simulator Master of Jewelry is seeking a publisher and funding to complete development",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uZGFJeVBBLS1rcURjdEVsbi1pNlNSdS01cUFuZUtqaXFQdzVmczRVdDJLMUJqVTJmSENsMm96OVNZdExFV0JzZFQ5bnkwSEcyOGc?oc=5",
-   "source": "WN Hub",
-   "published": "2026-12-18T03:16:58Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/Screen-Shot-12-17-26-at-06.57-PM-768x403.png",
-   "also": [
-    "App2Top"
-   ],
    "sub": ""
   },
   {
@@ -424,22 +462,22 @@
    "sub": ""
   },
   {
+   "id": "efbd72bd0a75",
+   "title": "NCsoft acquires Italian reward platform Scrambly to expand casual gaming service",
+   "url": "https://biz.heraldcorp.com/article/10973402",
+   "source": "Herald Business",
+   "published": "2026-12-17T23:31:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "5a403761dea6",
    "title": "Astrology app boom in India reveals links with job search, exam preparation",
    "url": "https://www.business-standard.com/technology/tech-news/astrology-app-boom-in-india-reveals-links-with-job-search-exam-preparation-126121800353_1.html",
    "source": "Business Standard",
    "published": "2026-12-17T22:45:00Z",
    "image": "https://www.bing.com/th?id=ONUT.fqStnSwdE2Kf1EBs4emKug&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "8d15e236c81f",
-   "title": "Only 28% of restaurants surveyed by the ACCC profit from delivery apps",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX2NWOGM5UWxKVVZVWFRfdURaR1Z1bHA1aU03cnBYcjByQ3hhMXVOSW4tcEk3X3JKWlRnZDl1VnNVUlQ5am44cnVjSXNqbC1rX01mZWhXaUFXMDRfV2pKVEV3VktpMnZBNksxRC1rSjkyaHBhaXFPSUMxNWN0YXBYdDlma1F5SzJSTWNod2lqSU0?oc=5",
-   "source": "PPC Land",
-   "published": "2026-12-17T21:00:41Z",
-   "image": "",
    "also": [],
    "sub": ""
   },
@@ -504,16 +542,6 @@
    "sub": ""
   },
   {
-   "id": "30b22ade2b33",
-   "title": "Wiz Khalifa’s New Venture Blends Gaming, Fitness",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNmpSa0k5SG1GRGE5Z25XbHVLNGtJb3lIWW1TUFh2SXBKMldtQWQ1MTFVRkg0cjIyeDFGb3Bra29mQnUzWHVoZzBhM1V3cTl0Ymh0eThsakNhcnVrRnRPWk15Z2RCM0lnVkMtd0g0S2s4WUcwZWk0YU1yM1h2b1ViRnJJbFpGdUhWaG11cmEzYzE?oc=5",
-   "source": "Athletech News",
-   "published": "2026-12-17T18:06:15Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "d0057f4a5e39",
    "title": "RZR sorts app users into up to 16 groups to keep ads off loyal ones",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZUZvVUlYYU5rcWpZRnhMUFZINEJXWmtCbTBvLThwYlVZYkx0MEdJRF9PVWRGT05FaVV4b1NfdFJ2NlYyUDJCREM0RE14V3ZEUE9lelBoS3d3UWhQMW5tNS1oVUc1RmxCWXhnS2thdS0zbTlVdTYzcDYtbkpTS2M4ZnhVeEpRMXFnUGNUVVRn?oc=5",
@@ -544,12 +572,32 @@
    "sub": ""
   },
   {
+   "id": "dce7d137a3ea",
+   "title": "The creator of the jeweler simulator Master of Jewelry is seeking a publisher and funding to complete development",
+   "url": "https://app2top.com/razy-skivaetsya-investor-izdatel/the-creator-of-the-jeweler-simulator-master-of-jewelry-is-seeking-a-publisher-and-funding-to-complete-development-300262.html",
+   "source": "App2Top",
+   "published": "2026-12-17T16:03:45Z",
+   "image": "https://app2top.com/wp-content/uploads/2026/12/Screen-Shot-12-17-26-at-06.57-PM-768x403.png",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "f495e4a6a26f",
    "title": "The Halide camera app is now faster at capturing photos",
    "url": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
    "source": "The Verge",
    "published": "2026-12-17T15:50:56Z",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/halide1_4cf5fb.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c1bcc4a74f98",
+   "title": "From a $1.8bn exit to a second hit: Spyke Games CEO Rina Onur Şirinoğlu on starting again",
+   "url": "https://www.pocketgamer.biz/spyke-games-rina-onur-sirinoglu-peak-exit-second-hit/",
+   "source": "PocketGamer.biz",
+   "published": "2026-12-17T15:50:00Z",
+   "image": "https://media.pocketgamer.biz/images/142746/90499/rinaarticle_l660.jpg",
    "also": [],
    "sub": ""
   },
@@ -597,16 +645,6 @@
    "sub": ""
   },
   {
-   "id": "070ca009e7f1",
-   "title": "PGC London 2027: conference content for the global games industry",
-   "url": "https://www.pocketgamer.biz/pgc-london-2027-conference-content-for-the-global-games-industry/",
-   "source": "PocketGamer.biz",
-   "published": "2026-12-17T12:00:00Z",
-   "image": "https://media.pocketgamer.biz/images/142697/90506/pgc-ldn27-pgbiz-article-image-trackreveal-1200x600_l660.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "483b3372d789",
    "title": "The 11 biggest games industry stories of 2026 | Year in Review",
    "url": "https://www.gamesindustry.biz/the-11-biggest-games-industry-stories-of-2026-year-in-review",
@@ -627,52 +665,11 @@
    "image": "https://app2top.com/wp-content/uploads/2026/12/Homeworld-3-768x432.jpg",
    "also": [],
    "sub": ""
-  },
-  {
-   "id": "c7436015039c",
-   "title": "On the podcast: EA-Savvy superteam forms, what the Clash creators did next, Scopely’s new investment, Stillfront’s sell-off, more",
-   "url": "https://mobilegamer.biz/subscribe-to-the-mobilegamer-biz-podcast-now/",
-   "source": "MobileGamer.biz",
-   "published": "2026-12-17T11:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "211546ff5ab0",
-   "title": "EU opens door to faster state aid for games studios",
-   "url": "https://www.pocketgamer.biz/eu-opens-door-to-faster-state-aid-for-game-studios/",
-   "source": "PocketGamer.biz",
-   "published": "2026-12-17T10:40:00Z",
-   "image": "https://media.pocketgamer.biz/images/135926/90511/european-union-flag-pexels_l660.jpg",
-   "also": [
-    "GamesIndustry.biz"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "71991e6b0307",
-   "title": "The studio behind Homeworld Mobile and Dawn of Ages has filed for bankruptcy",
-   "url": "https://app2top.com/news/the-studio-behind-homeworld-mobile-and-dawn-of-ages-has-filed-for-bankruptcy-300235.html",
-   "source": "App2Top",
-   "published": "2026-12-17T10:13:35Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/The-Desolation-768x432.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "f0eddb91dfc5",
-   "title": "EA and Savvy Games Merge Into Savvy Entertainment, Putting Pokémon GO Under One Roof",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmWVh3Z3FYYlNEenVhVktOT0ZMUFF3N1JUSlZwLTZBN2l1Y0lOckxRUmxvR1FZNDk2X2Rja0VsTG5JajhuYTZUdjVhZGx4amVrMWdQcFZhT1dmeWx4T0hmc3NGWGNKNU9hWExuVC1HYkdBM21aa0I4UG1Ucw?oc=5",
-   "source": "Happy Gamer",
-   "published": "2026-12-17T09:06:28Z",
-   "image": "",
-   "also": [],
-   "sub": ""
   }
  ],
  "sources": 56,
  "sources_failed": [
-  "Lancaric"
+  "Lancaric",
+  "VideoWeek"
  ]
 }

@@ -1,7 +1,7 @@
 {
  "id": "competition",
  "title": "Competition",
- "generated": "2026-12-19T05:21:11Z",
+ "generated": "2026-12-20T09:09:19Z",
  "highlights": [
   {
    "id": "70dfe9a0ae5f",
@@ -13,8 +13,18 @@
    "also": [
     "MobileGamer.biz",
     "Digiday",
-    "Investor's Business Daily on MSN"
+    "Adweek"
    ],
+   "sub": ""
+  },
+  {
+   "id": "f3809c2055dc",
+   "title": "Running on fumes: SpiceJet advises cabin crew to take other jobs as airline awaits liftoff power",
+   "url": "https://www.msn.com/en-in/money/general/running-on-fumes-spicejet-advises-cabin-crew-to-take-other-jobs-as-airline-awaits-liftoff-power/ar-AA2jUC5g",
+   "source": "Business Today on MSN",
+   "published": "2026-12-19T01:00:54Z",
+   "image": "https://www.bing.com/th?id=ONUT.DsVI5TGtsTY6L4r8G954cA&w=640&h=360&c=14",
+   "also": [],
    "sub": ""
   },
   {
@@ -52,19 +62,19 @@
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": ""
-  },
-  {
-   "id": "c5c250b8c759",
-   "title": "Moloco Enlists DCX To 'Grow' Business 12/16/2026",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX0VjemsyUkExQjUwWlpQSm9vSXhDUGFBUDVxcXIzaDZJdXFNUWdrLWdXeHFlWF85TEZQeVdyYkE1emh5OWJQRDNxVlB5TVhMdTFYdUlSV3N3LWl3QjlLaTNHS0dyMVR2aXByM2RaVi1idE10UkkwOWdHU3ZUSVhiZE5YaHA0UnlOYW13LWFUV056N29XbVJ6cW53?oc=5",
-   "source": "MediaPost",
-   "published": "2026-12-17T19:55:39Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [],
-   "sub": ""
   }
  ],
  "feed": [
+  {
+   "id": "d942e151d645",
+   "title": "Preparing first Ariane 6 with four boosters and liftoff",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTkFiSURxc1pwUXc1U0p1Q2lKeWNnS1lOTFJ2N0lKTi1nLUFKckt5QW9XZnBVY3RzaVJmTXRLVnlWQk10dk1wQTRmd2h1UXZQTEZVRVgyNXpPOGpQMU5GV19KanVKOHRJaDNqdjFycGRVTmZEV01vajdVbkg2cXpvVTJvS1loSEN5VzVTRw?oc=5",
+   "source": "ESA",
+   "published": "2026-12-18T16:42:36Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "547707b1aabe",
    "title": "Research Note english – Verve Group Media SE - 17.12.2026",
@@ -104,7 +114,9 @@
    "source": "Proactive financial news",
    "published": "2026-12-17T20:00:00Z",
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [],
+   "also": [
+    "Yahoo! Finance Canada"
+   ],
    "sub": ""
   },
   {
@@ -160,6 +172,16 @@
    "sub": ""
   },
   {
+   "id": "242e6511292e",
+   "title": "AppLovin bids $1.5bn for Criteo as Google walls off search results past 30",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVXBBYTdaY0NBdFdQaGZ6dEk1U3VYMEo3bmotZnpiYlZuQVB2b1FCVHRDZkJzeGdYWmJDWk5CbTlOREZsbVdVeFl6OEFCTTgtMUIyZUlGYy1LNXFtSjY4bVpzWUdEMHpCVWZKRU1lUlhFT1Z2RFNIU0I5UmlLZkdReDNlaXg3M1JKX2dKNVQxYk4tVWJWNkE?oc=5",
+   "source": "PPC Land",
+   "published": "2026-12-17T06:40:36Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "ff12ca704284",
    "title": "Daily Research News Online no. 40746 - AppLovin Announces Criteo Bid",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kZ3hlZG54cjNiYUpWS3VzLTJ0Sy1vb0hlYTRyTU1GZE5BTWJQMElPSnRfUkFrZy03OTFkQTNsckEwZ2xIT2hzV3RwMFFHa2JPenc?oc=5",
@@ -205,7 +227,17 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUlpYWFYtS0NaOGphQjEyNUZ1ZzdmS3ZKUGVCbXRXdS1RX2dQbVpHc0l0d3R6Z2EzaVpTTXZPMGtjdnpzMm5ZWnIwbGV4QkhCdVRBZEVCNW1kelpKekJfR2dLLUNBelJWbEphS0czYUJ6bjF0THVjUXVKOGNXcjRWQVN4Ny1WMkNVRkczNjdn?oc=5",
    "source": "PPC Land",
    "published": "2026-12-16T14:40:04Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "918a65ec5948",
+   "title": "AppLovin and Trade Desk Diverge in Adtech Battle",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN2R4bTFvbnlCSkhCdDZLWjJGcmdVbHI3YnhxdFBiWUtjY3BSZ3ozVW1HYXRwR3FFZE9ndHBOam05YWkzbjRVdFpoZ2EwQnp5RDAxS2gwb2R6TGtNclVYYktrUkxnenkxQkd2bi1EbUYydTc3MThIc0RjYVJDZUVmZnFXenZYdElkVV9GaGV2bmd6Sm8?oc=5",
+   "source": "TradingPedia",
+   "published": "2026-12-16T14:15:42Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -215,7 +247,7 @@
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcDJqeHBhQ2FIb29QZGdBdWVmcDctTlpBYnYxa3JUZlZOZDJTTGQxWkJnN0RxaDJCMjBHWTN5YnRncmVfbHJoNFRUc1plQjdXa0lXeXloRW5XY3FzWU1GaTJ1UDBKMmFUVTY3dURvS21nWHRZd0FzSV9iWFFKQjdvNmxlZ2NZbXBrRnJRT0l0SDVMT2dUX1FBWmFqNHBpQkJ2S0VmY1JfS1ZuZ0xVRm5pcjZBVDNCLUpmMmpmM2hwV2hGQQ?oc=5",
    "source": "24/7 Wall St.",
    "published": "2026-12-16T13:45:00Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -230,27 +262,17 @@
    "sub": ""
   },
   {
-   "id": "998a1818ac53",
+   "id": "fdbd51fb772b",
    "title": "AppLovin's $1.5 billion bid to buy Criteo shows adtech's biggest player holds the cards",
-   "url": "https://www.msn.com/en-us/money/general/applovin-s-1-5-billion-bid-to-buy-criteo-shows-adtech-s-biggest-player-holds-the-cards/ar-AA2jIdPZ",
+   "url": "https://www.msn.com/en-us/news/other/applovins-15-billion-bid-to-buy-criteo-shows-adtechs-biggest-player-holds-the-cards/ar-AA2jIdPZ",
    "source": "Insider on MSN",
    "published": "2026-12-16T13:03:53Z",
    "image": "https://www.bing.com/th?id=ONUT.m-u-RYcfI7phpJ6RtnPHHA&pid=News",
    "also": [
-    "Adweek",
     "Reuters on MSN",
-    "marketech apac"
+    "marketech apac",
+    "FlipItMoney"
    ],
-   "sub": ""
-  },
-  {
-   "id": "80c4a9271054",
-   "title": "VideoWeek Podcast: #62 Rajeev Goel, PubMatic",
-   "url": "https://videoweek.com/2026/12/16/videoweek-podcast-62-rajeev-goel-pubmatic/",
-   "source": "VideoWeek",
-   "published": "2026-12-16T10:35:05Z",
-   "image": "https://videoweek.com/wp-content/uploads/2026/12/62-Podcast-Rajeev-Goel-1200x600-1-1024x512.jpg",
-   "also": [],
    "sub": ""
   },
   {
@@ -287,11 +309,11 @@
    "sub": ""
   },
   {
-   "id": "e1644f046125",
-   "title": "Verve Group Media SE (VERS.XD) Latest Press Releases & Corporate News - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxazZ5dUJ1TWNBMWo1eC14YXU0Ql96c1dDaVpOUkc2U1hmdFA1dEJVeTlVLWdObGdGWTluaW1EUW9OZ21oM0QtX2FHUl9RS0N0cFBld0hKMFVkZ0w4bVpWVnVtWTBROGpNYlE?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-15T16:05:10Z",
+   "id": "c5c250b8c759",
+   "title": "Moloco Enlists DCX To 'Grow' Business 12/16/2026",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX0VjemsyUkExQjUwWlpQSm9vSXhDUGFBUDVxcXIzaDZJdXFNUWdrLWdXeHFlWF85TEZQeVdyYkE1emh5OWJQRDNxVlB5TVhMdTFYdUlSV3N3LWl3QjlLaTNHS0dyMVR2aXByM2RaVi1idE10UkkwOWdHU3ZUSVhiZE5YaHA0UnlOYW13LWFUV056N29XbVJ6cW53?oc=5",
+   "source": "MediaPost",
+   "published": "2026-12-15T16:05:12Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -375,30 +397,11 @@
    "image": "",
    "also": [],
    "sub": ""
-  },
-  {
-   "id": "849434ee0e7d",
-   "title": "ULA starts stacking Starliner-1’s ride, with liftoff still TBA",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBOay1qSTNkcWRad0FZcms5ZkliRWRtNDVIRFpxOGxVVHBHREhZaTYyVEtvWUlyTlhWcGVsekJRa3ZYenNvaXNQTQ?oc=5",
-   "source": "Digg",
-   "published": "2026-12-13T08:22:17Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "18950cf73963",
-   "title": "Netflix Won the World Cup With a Bid No Ad Network Could Pay",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT0RWOVlCaFViX280aTZ1VGhDRGFqMGhJaWlqeXVCR0Q4Wi1BdlZtanVwaHdkcTVRTzlHN2V5QXA1cTVLMU1tY0UwektWZEZ0M19teFE4VUl0eng0R2JoWHVEeUdQcEd6a3RGa0RzVUVROHRvZ3VaTjlyUFI2emx6Tk45RVhIUQ?oc=5",
-   "source": "Business Model Analyst",
-   "published": "2026-12-12T13:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
   }
  ],
  "sources": 62,
  "sources_failed": [
-  "Lancaric"
+  "Lancaric",
+  "VideoWeek"
  ]
 }

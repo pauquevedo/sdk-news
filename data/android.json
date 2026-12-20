@@ -1,20 +1,30 @@
 {
  "id": "android",
  "title": "Android",
- "generated": "2026-12-19T05:21:11Z",
+ "generated": "2026-12-20T09:09:19Z",
  "highlights": [
   {
-   "id": "989b8cf739c7",
-   "title": "Google Distributes Android 18 Beta 2 to Eligible Pixel Devices",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAyNWNWUWxsalpIaHMyaHJzTllJQXRjb0RaVDg2Z1RCYm9TT3phWHp6LVppOHNRUXV3ekpmT1FGYkxWcTdrS291TDBrT3lrd3ZvQ0xVYTdIcjJha3o2OThDZlh3?oc=5",
-   "source": "재경일보",
-   "published": "2026-12-18T13:27:14Z",
+   "id": "7895c24de0fd",
+   "title": "Google releases Android 18 Beta 2 as biweekly update cycle speeds up",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQnVwM0x5WXI2MlQwdzVUa28wZ2NVcTkwV2Vrd3N0ZWRGcFZIbWFOU3Zfc1lJZlpmUTVaLUhZU2t5QnhYZXMzV09uZWtQX1lqUXhDLTdkelhfVndvNEwxR2FTMjdyVnVkM21MTVQtcV9Fc1pHaV95VmJUei14WVZSZmJiaFhrWkxVaXFBY1F1X2Y?oc=5",
+   "source": "ARYnews.tv",
+   "published": "2026-12-19T09:32:00Z",
    "image": "https://www.androidauthority.com/wp-content/uploads/2024/11/Redacted_notification_on_lock_screen_on_Pixel_9_Pro_running_Android_16_DP1.jpg",
    "also": [
-    "The Eastern Herald",
-    "jetstream.blog",
-    "Android Authority"
+    "PhoneArena",
+    "Android Central",
+    "The Eastern Herald"
    ],
+   "sub": ""
+  },
+  {
+   "id": "f424988c6810",
+   "title": "Debugging Android performance with Perfetto and Coroutines: Start with the trace",
+   "url": "https://proandroiddev.com/debugging-android-performance-with-perfetto-and-coroutines-start-with-the-trace-9f56194c7289?source=rss----c72404660798---4",
+   "source": "ProAndroidDev",
+   "published": "2026-12-19T20:19:23Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*i1eeAW6WwBmzqL_ZEUrGXQ.png",
+   "also": [],
    "sub": ""
   },
   {
@@ -23,7 +33,7 @@
    "url": "https://androidstudio.googleblog.com/2026/12/android-studio-stingray-2-canary-1-now.html",
    "source": "Android Studio",
    "published": "2026-12-17T17:50:54Z",
-   "image": "https://4.bp.blogspot.com/-mCmVQQTHNyY/WvXzt24fYAI/AAAAAAAAJIc/HPOvJli3pV4gemKxdMsHbzQ4x8x7TXriwCLcBGAs/s1600/studio-icon-canary-home_2x.png",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -46,19 +56,113 @@
    "image": "https://developer.android.com/static/blog/assets/1216_ABL_187_Aura_feature_drop_moment_x_Catalyst_Program_03_b07bcbc389_VwNoY.webp",
    "also": [],
    "sub": ""
-  },
-  {
-   "id": "e55e311015e9",
-   "title": "Introducing XDL for Declarative Gradle",
-   "url": "https://blog.gradle.org/declarative-gradle-xdl",
-   "source": "Gradle",
-   "published": "2026-12-17T05:00:00Z",
-   "image": "https://blog.gradle.org/images/2026/declarative-gradle-xdl/provenance-in-the-editor.png",
-   "also": [],
-   "sub": ""
   }
  ],
  "feed": [
+  {
+   "id": "17b78debaff6",
+   "title": "build-2.5.20-dev-9029",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9029",
+   "source": "Kotlin releases",
+   "published": "2026-12-20T01:06:32Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "4250b40e7b6e",
+   "title": "Android 18 System Apps: Beta 2 Code Hints at Grouping Related Packages Under One Service",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWVVoSUVXN0h1R05RbDQ2WWRZa05ySm5VMmNUSnRTREtGQmtBb21EOHdrOEE1Nkl5M1o2UjRKRm1NdUlTSmpUcFhWZlVDWVZVTEJ2dmFqeVRMbm5aQnhHZGJGbDdfYnMyZTlkTmd4MjdGVTlidFM2aHpVZ2JKSkVmQjA4WjU0MWZ5MDhfZUJEcWZUUm1NODBwa3VJN0lVdGJhOU5wVExJbWE3U0JsN3kzX0dBUlJrYndaTlctY2FTRlJuYnRnUTQ5ZWY2QnMwUV9pTDlvUmZn?oc=5",
+   "source": "Tech Times",
+   "published": "2026-12-19T22:16:59Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "ff93da808090",
+   "title": "Developer Revenue Sharing Expands on Y8",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRTW5yLXdVUjhSeGJDU2pNeVB4MC1HRVVVVk5DaWtZQmRGdnJTTlptRUk5bkl1X2NiQ3BRRDhtTUJnbkFaMTd5RlZKUW50cHo3aXFaYjNrc3EtdDdGYlZFLWtTekdMbTZCWU9nWUlNM180VkhMTjRyanktdmFhZw?oc=5",
+   "source": "App Developer Magazine",
+   "published": "2026-12-19T22:00:24Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "d1d31f4a9143",
+   "title": "Jetpack Compose Lifecycle: Enter, Recompose, Leave",
+   "url": "https://proandroiddev.com/jetpack-compose-lifecycle-enter-recompose-leave-91f40d49fe08?source=rss----c72404660798---4",
+   "source": "ProAndroidDev",
+   "published": "2026-12-19T20:26:23Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*G_eQZ_ezISfL6PPgEW12oQ.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b1de6ef544b3",
+   "title": "Google Play developer account in Nigeria: $25 fee, 15% cut",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOejhTMFo1VGh4RHRsdHRPZmtzdUZ4NkxROWt2OGg4bDRoRXlVLWVaQjFmenExNmphcmxweC1UeTE4emFaWlBZcW9KSE5vTkVaTFN0WUstNzZQOWVIdlNFRUZSTmpodXFKQXlMTlVmY2gyZXJWVFQxOWU0SXc2VVVVdEZPRHZWRVR2TTRfeENTZ0ZHVVQ1V2RvdWZ2cWpHOU1hVVNMR2pCNDc?oc=5",
+   "source": "TheRadar",
+   "published": "2026-12-19T19:10:01Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "4c8222d0fce2",
+   "title": "build-2.5.20-dev-9025",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9025",
+   "source": "Kotlin releases",
+   "published": "2026-12-19T17:00:33Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b0f8f47ade4d",
+   "title": "build-2.5.20-dev-9024",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9024",
+   "source": "Kotlin releases",
+   "published": "2026-12-19T15:40:04Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "8f3889ccfa18",
+   "title": "Google is preparing a new Easter Egg for Android 18. It has also hinted at a new logo and color",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51OU9VSmZKU3FkV180UWZrNnVRMkZ3Sjh3dktxVjJmU3FVVm5LQUxGTEZxYUtiYzNOWWxLbnY4TUFzVHBkZ3MtbWpGVmFKNHZGeXlsR05QeXF5c3ZYMlA4RU5aa3pyQURH?oc=5",
+   "source": "Samsung Magazine",
+   "published": "2026-12-19T07:01:04Z",
+   "image": "https://www.androidauthority.com/wp-content/uploads/2026/06/android-17-logo-green-background-outside-1-scaled.jpg",
+   "also": [
+    "Android Authority"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "7eabd95d8e50",
+   "title": "Google Just Teased Android 18 for the First Time—Here Is What’s Coming",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nbzZCcmZfemJPdDFJNHFjSzcxNDZRbWpoU2R0U0kyd0taeGRqZW1zc21kOU9JVWl1aGZ4cldnRkRBM056V01pSFM3eFVUTTB0NElHRWY5cFJZN3BmSmJpNUswbmtaeTJDQ3o5alMxSllqZzRYNko1M2ZSTkNyZmM?oc=5",
+   "source": "nokiapoweruser.com",
+   "published": "2026-12-19T06:05:48Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "39f05c730e23",
+   "title": "Samsung Readies Clearer Galaxy Store Warnings for Apps From Unverified Developers",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbFpVem4tb2psOHZQcm0wR0dlM25GMUJZRWo4ZlVqb1FTZm1DS29Wd1hVbmdjQmtsTTZaek0tdkFSQnNfOFhEdUhnb3k2MVctR3ZWTFM4eUF5cmtoSm5RTFRHaThvUjdEcWRVSEhTSjhuNm40NGg5eXlRWktGWVFiS3J5bkg?oc=5",
+   "source": "Talk Android",
+   "published": "2026-12-19T04:34:50Z",
+   "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/Galaxy-Store-home-page-on-Samsung-phone-scaled.jpg",
+   "also": [
+    "Android Authority"
+   ],
+   "sub": ""
+  },
   {
    "id": "12687d226de0",
    "title": "build-2.5.20-dev-9017",
@@ -70,22 +174,12 @@
    "sub": ""
   },
   {
-   "id": "2cc261df68f0",
-   "title": "build-2.5.20-dev-9016",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9016",
-   "source": "Kotlin releases",
-   "published": "2026-12-19T00:51:06Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "fb5cb375d3be",
-   "title": "build-2.5.20-dev-9010",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9010",
-   "source": "Kotlin releases",
-   "published": "2026-12-18T23:04:44Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "id": "a46daada9fce",
+   "title": "Write like me, without the typos",
+   "url": "https://chrisbanes.me/posts/write-like-me/",
+   "source": "Chris Banes",
+   "published": "2026-12-19T00:00:00Z",
+   "image": "https://chrisbanes.me/posts/write-like-me/feature.webp",
    "also": [],
    "sub": ""
   },
@@ -96,26 +190,6 @@
    "source": "Foro3D",
    "published": "2026-12-18T22:40:36Z",
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "a031a4c93ee9",
-   "title": "Samsung prepares fresh Galaxy Store warnings for apps from unverified developers",
-   "url": "https://www.androidauthority.com/samsung-galaxy-store-unverified-developer-messages-3748487/",
-   "source": "Android Authority",
-   "published": "2026-12-18T22:07:17Z",
-   "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/Galaxy-Store-home-page-on-Samsung-phone-scaled.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "ac3f4550f72b",
-   "title": "build-2.5.20-dev-9004",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9004",
-   "source": "Kotlin releases",
-   "published": "2026-12-18T21:26:17Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
    "also": [],
    "sub": ""
   },
@@ -147,7 +221,7 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TVk1UU2lfNzZJZDVpRTZUWTBiVk5uNnBtMkRPcU1pcVNXbmo5ZEN5MWxSci0yMGVPU2s3R2puMDhBSHltX2VGRDVqS2lmcUNkMjdyMWQ5WGhhTFJwd3M0VlBOaHZXb2MtR3lKQ05VMUVCRm5sazFYS2k1b0wyeTA?oc=5",
    "source": "App Developer Magazine",
    "published": "2026-12-18T21:00:23Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -167,7 +241,7 @@
    "url": "https://developer.android.com/jetpack/androidx/versions/all-channel#december_18_2026",
    "source": "AndroidX releases",
    "published": "2026-12-18T18:00:00Z",
-   "image": "https://developer.android.com/static/images/social/android-developers.png",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -199,8 +273,22 @@
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ucVZkWFZzN1dwZmRfWlVVSktFbGJCX2F1akhiR2JjVmxFTTl4cl9XVWFsaXZjb1loWXRlVlczVFo1aTJBcEd2VFBSRnBxVE1iV0M3emhsb2p4emUzVzZVenFMcXN2OFRzdnBiV3AtVmpXeFJkc2pjSllR?oc=5",
    "source": "App Developer Magazine",
    "published": "2026-12-18T13:30:48Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "also": [],
+   "sub": ""
+  },
+  {
+   "id": "989b8cf739c7",
+   "title": "Google Distributes Android 18 Beta 2 to Eligible Pixel Devices",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAyNWNWUWxsalpIaHMyaHJzTllJQXRjb0RaVDg2Z1RCYm9TT3phWHp6LVppOHNRUXV3ekpmT1FGYkxWcTdrS291TDBrT3lrd3ZvQ0xVYTdIcjJha3o2OThDZlh3?oc=5",
+   "source": "재경일보",
+   "published": "2026-12-18T13:27:14Z",
+   "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/06/Android-17-launch-logo-5.jpg?quality=82&strip=all&w=1600",
+   "also": [
+    "jetstream.blog",
+    "YugaTech",
+    "9to5Google"
+   ],
    "sub": ""
   },
   {
@@ -209,24 +297,20 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYmFmWjg3eHBIYkFtcVhOT3hwcVlwQjBHdVJjNzBQbVZDOWNiRE5HTXQyM2NJYnhHNWRVUEFwM3JZQXJCTmhPb1NIUTd1TGZ5WnM1bUhsaE1tejZGbGJLTUc0S2JmT1hmQTFXeF9LS0U3WHJzbTBVallHMXJEb0ljanJJM0lHa0JCRER3aGlQUkpObF8tOTlOQ1hHVQ?oc=5",
    "source": "Smartprix",
    "published": "2026-12-18T12:13:47Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "also": [
     "Techjaja"
    ],
    "sub": ""
   },
   {
-   "id": "40d9c95fcbbf",
-   "title": "Google releases Android 18 Beta 2 with fixes and a few surprises",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbHZlMTBDYW1jcVNlSjc0Ylh3UGg5NF92M2N1ZjhpUDlhN2VyRFV0UjFzLWFHNU9YWDc4RXYxVFhFbjBrT2pNQkllTFZXR0J3bEYtR0ZKWEFsblQ2c0RGQkpZcU5wdVN3bE9xN25MRTNISTZ5SVo5cUNqQThlXzZwMFNOQmFfT0Fsb2ZsNjJhTU91T19RVVMwZVRvUjFVcXhEVEN2bzgyc0FraVVPUTdmTzJVbGF5bEFwNFB2OUxFWWd6QVM2UEEwTWxDdw?oc=5",
-   "source": "Android Central",
-   "published": "2026-12-18T10:03:51Z",
-   "image": "",
-   "also": [
-    "PhoneArena",
-    "Android Authority",
-    "Голос Сокальщини"
-   ],
+   "id": "b4229f909667",
+   "title": "Samsung’s Android XR glasses with a display could launch in October 2027",
+   "url": "https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/",
+   "source": "Android Authority",
+   "published": "2026-12-18T11:48:33Z",
+   "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/Google-Intelligent-Eyewear-21.jpg",
+   "also": [],
    "sub": ""
   },
   {
@@ -288,21 +372,21 @@
    "sub": ""
   },
   {
-   "id": "253dafa9a80b",
-   "title": "You'll want to be careful if you're thinking about the Android 18 Beta 2 update",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lZEl5WWxhRjgxYWpWMGx2Q1U0QmpSS2k5aVN2enlsamExYXh0TFpCSDVXRGpFWnRGd3NQck5oX0lxejhkUFRiOUp4ODR0MEVZemtfQXBkSldxb2plV29WdUtWblZ1aF9X?oc=5",
-   "source": "Android Police",
-   "published": "2026-12-18T02:13:00Z",
+   "id": "a3455469ea79",
+   "title": "Android 18 Beta 2 Finally Arrives with Fixes for Several Issues",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU2V0Q3pCalFoYnZ5cUY5SlVLQXI1SmE2VFY1LVN0OV93UHBxUmpOTUpXTWRGNkstNU9oOEU0dVMteE02VnZaTFF0NERFNTQ5NDhYWlFSS1YxSVRqOXAtX2NzWmNxNG9tbm5tcXBNd0JzVzF1ZlRHb3lkdWx0d3JEQzlYeThrMkktT20yd2c1RTZfZ3ZpMHZVWEFCZERid9IBowFBVV95cUxNOHZ6SWpkMmFuaTA3M1NUbmswMlZNNHh5QXJibGNrM1E2RXJYUUxIV2VTTDRaSnZKY2IzRDk4X3g3MzBHMUhBdG9QVjNRSmV2TTBaOFI3SlREWHdjOW1Nczd5dHl3Vm1KZEUxamZNc2YxTmdEUEs4Q2hJbldBVktqUzF0SnNjeE9md2dxcDFtTGJLNWZuT1Z0d1lONmhwLXZldFBJ?oc=5",
+   "source": "Phandroid",
+   "published": "2026-12-18T06:21:11Z",
    "image": "",
    "also": [],
    "sub": ""
   },
   {
-   "id": "e8dd0dd0db48",
-   "title": "Chrome 161 Beta Adds Color Mix",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyWENEaVNEYkFhX1lSOVd1S2xIQ0ZqbjhNSlhhbndPNUJleU9Gb0o4TS1RTEwzNE5IcGcwOHFGUG9ZWHJVV1Q2WTBqeVJxeUVnNjZJNElBUzYyWlR0eEptOG5LbFFjdU5tbldzdDY3WndkZw?oc=5",
-   "source": "App Developer Magazine",
-   "published": "2026-12-17T23:30:39Z",
+   "id": "253dafa9a80b",
+   "title": "You'll want to be careful if you're thinking about the Android 18 Beta 2 update",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lZEl5WWxhRjgxYWpWMGx2Q1U0QmpSS2k5aVN2enlsamExYXh0TFpCSDVXRGpFWnRGd3NQck5oX0lxejhkUFRiOUp4ODR0MEVZemtfQXBkSldxb2plV29WdUtWblZ1aF9X?oc=5",
+   "source": "Android Police",
+   "published": "2026-12-18T02:13:00Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -318,31 +402,11 @@
    "sub": ""
   },
   {
-   "id": "50b7197aaf0d",
-   "title": "Jersey City Developers Owe More Than $6M In Late Tax Abatement Payments, Audit Shows",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQWloRlNyejB0LUpTdWJyQUhvUkJpTU9iU3VEYnBrU0dNU3lJTE9HT2J4QWljcHZ1emlVa3RTUUlkT3hMUkJmV0VIT0RoTWhmWnYyeE1WeTNiMEg0eXVOY0JwTHNCdlBQNi10TW0wTTBhYUtndUIwa1lDeVNzbTY2T294QXdhanpBYjRNbDNXekZLNkNNeWVEUlpGcDRfZWUzeGxjdzJmTkFnWGlIQXNiS1ZrdmFFQdIB0gFBVV95cUxNR0RlTERscGZlT1NhQTNJMmkxWkZ2SWxuS3g5aFNCODlPQnkyQTliOEVidGEwYnRsSnNQUlF5SzlKaVZxdHVVVkU4RjdKTC05c1RhZHNPc2FEVlYzN0htbnBpZ0lHZkpvVG5FSE5OdFpFM1dvWmpxa2ZoWU83aVoyOFRHR0FlX2tmemlkTUJJTnVzRTl4TXVtVWFaN3lEdkVvVDhjbWtkLXJCWlY2QzZETWdRVGxhTHNUcTJiRXBTN0F1eEt6SDNjSWFiTHozUzFPLXc?oc=5",
-   "source": "Patch",
-   "published": "2026-12-17T21:12:08Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "a1c0b3730a1b",
    "title": "Android Studio Rabbit 3 Patch 1 now available",
    "url": "https://androidstudio.googleblog.com/2026/12/android-studio-rabbit-3-patch-1-now.html",
    "source": "Android Studio",
    "published": "2026-12-17T17:35:44Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "0390bb103473",
-   "title": "Android 18 could boost older Bluetooth audio without new hardware",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQVYwc1FuSXdTV1pjNVVXZ2llRkZVQ0RSZlp6c0FtREc1NkdTT3VTTERxZlJ3YWxyMVhDV1pGRHZ2c3ZDWWVVaDBMdnJ2RVIwdHJMNDNud0E4MllxS1RJZG5jUnFhT3ptTllScEczR1FFYm5QTWZIV3pweExzUFE4aEJpTHMtVGMzUHdYWVQyYTY1Qm4yNDEyWGRyVzRtS25yanFoSy1jSnBMazlPWGpFZ0hB?oc=5",
-   "source": "NewsBytes",
-   "published": "2026-12-17T14:42:28Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -365,9 +429,18 @@
    "published": "2026-12-17T06:00:07Z",
    "image": "",
    "also": [
-    "NewsBytes",
     "Gadgets 360"
    ],
+   "sub": ""
+  },
+  {
+   "id": "e55e311015e9",
+   "title": "Introducing XDL for Declarative Gradle",
+   "url": "https://blog.gradle.org/declarative-gradle-xdl",
+   "source": "Gradle",
+   "published": "2026-12-17T05:00:00Z",
+   "image": "https://blog.gradle.org/images/2026/declarative-gradle-xdl/provenance-in-the-editor.png",
+   "also": [],
    "sub": ""
   },
   {
@@ -463,16 +536,6 @@
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQXzZ6WFdNWlZXVW40cTlzakU5YlBiQVdZdVNaODhNY2J3cFpuTzhTY3BEZVBqeGNfQm5LemhaTlN3MmFvZ0tZYTdhZW5NdkhtcURNc2NVT2drU1o4U2JjVnNXRGpSd05yWmlLN01RNEc3cVFpMXNKNjl0UzAxUzhNQ05KcFVucTJLd1V2VkR6Zw?oc=5",
    "source": "Yahoo Tech",
    "published": "2026-12-16T08:48:01Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "6c5910956a39",
-   "title": "HyperOS 4 Eligible Devices List: Will Your Xiaomi, Redmi, Poco Phone Get the Android 17 Update?",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JR0RlQ04xUWJaYzVSTk9IOEttMUtpajRfbFZ0cVg2b2lQb1dZcVNkd3ZrWlg1U3dJSVZUbWQ0RjNfMjFXZWRnRlZ2c1ozVGdMREdMX3k5ZzM0Nk1MdFNwUV9aeUpMOUEtcWxSQ1piVlgzVk0?oc=5",
-   "source": "Beebom Gadgets",
-   "published": "2026-12-16T08:06:34Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -627,74 +690,12 @@
    "sub": ""
   },
   {
-   "id": "6e5e34e2a876",
-   "title": "Google may add spam call blocking by number prefix to Android 18",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEd5SVhyNGd6Z29jLWF6MDllZ3dySXdDbDRhbnVLMlhyVEFHQ0RkM0QxSF9UdWVvTFQ4ZmdDa1hiMV9xVmNOQ25YZHJFbWJISzU3bmhvZ1ZNQ0ZQQl9IQk1WYUN5RnlKcHVXWG5seEgtRWNEbjUzdTQ2TGhHY2Q2TElzQTRiY0Jta2VlM3hFR29DR3pfZEo3SjFLd19TSV8zQ3dj?oc=5",
-   "source": "mediasat.info",
-   "published": "2026-12-14T21:23:52Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "637037290571",
    "title": "Android 18 Could Make Location Permissions a Little More Transparent",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONDIyQWdveGNFdkduZk8wS0lnMTdUOEZNeEQ1RFFtZDNVRDd5c3RneHZCQldJZ2RvX2N5akhKRHlZSXNySkI1QXZKQ2hyQlhxdGdFcWtBdnZISHRLeWpPb0ltdVVXaU44QjdGcVJpX0dtaVhneW8tVmlTeC12MlZEdWJ6TFYwbDVpWVhLLWN5S1U5eE9aYzhUdnJBN01lZzduTGVpNFk1RkxCV3NfWTNIOUxXeC0?oc=5",
    "source": "Android Headlines",
    "published": "2026-12-14T20:19:05Z",
    "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "34e14210d7f3",
-   "title": "Android 18 Beta 1 now lays AV2 groundwork, but playback must wait",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPXzlIaVZvd0N3dEp3Z3dROFV4YlNzTkVPUWppN3M5azB5cWl6TTFzbE12MnlnQW5TWmJyWDJhZ2I4NXBFRHdMM0wzclROX19aNTFCeW9rVmJjZnJMWHVHeEdEODYzT0Rmb0lBcWx1MWdTUFg0SmVGNVVFakc2RUxtN2lVUm44VFJ5RHZ4ZjZSVXh1ejBjWmlCQmdRbTV4UQ?oc=5",
-   "source": "Softonic",
-   "published": "2026-12-14T18:21:36Z",
-   "image": "",
-   "also": [
-    "Android Authority"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "4b66e3e32575",
-   "title": "Android 18 will let users block groups of phone numbers by their prefixes",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nNkFUS2x5cmFtZDBtQTd0RmFrcUVTeXVab20wQzlaMUJVOGo5ZXJfdjhQZ3pqQVZrcU9SdGlWdU0wbUcxNDcwdm12WWc5c3VLd1hKSW1YTlNpVGEtOUJvREx2WlVOVmdVaHM0cWp3OHBYakXSAXhBVV95cUxPRXRGejMydHdxVXc3eVJmNDlxazJuQUpzaHo4YzBpMGtKRjNBZmpHbnljdkltbnpTMWUxTXhnREV5LUtjVFlmOGJ6SEdGaGV5YWdDRkxCb1hrZ21xNGdRMWdfR2c3Y1RVcUlVdFFzZTM3UW1fdl9TTmM?oc=5",
-   "source": "Mezha",
-   "published": "2026-12-14T18:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "062e9b0c176e",
-   "title": "Kotlin Toolchain 0.15: Kotlin 2.5 and KAR Format Support",
-   "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/",
-   "source": "Kotlin Blog",
-   "published": "2026-12-14T16:18:54Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "1b8b89c375c9",
-   "title": "YouTube on Android Auto: parked video and Android 17",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQVFOY1pOSmV3bE44TUNxRXpfekZDMkk4bWI0Wm9Ia2h3bjVTZVJTSXFUSjZ1VWxGMVVZMHN6eXRzelZLMHIyemxiaG1WNVF1TW13TEdGbkhITy1sQVJWbi0xY2QxVVpXNzBuSDBGUWRJWHd1YWlMSm5tNnBwd1N2UjdvcHdldFI4TEdtOTlXRXhtTEdlZ0dwNjdn?oc=5",
-   "source": "NeoTeo",
-   "published": "2026-12-14T15:00:41Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "0aa213d8fbc6",
-   "title": "Compose Multiplatform Turns 5: Stories From the Team and the Community",
-   "url": "https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-turns-5-stories-from-the-team-and-the-community/",
-   "source": "Kotlin Blog",
-   "published": "2026-12-14T13:10:58Z",
-   "image": "https://blog.jetbrains.com/wp-content/uploads/2026/12/Konstantin.jpeg",
    "also": [],
    "sub": ""
   }

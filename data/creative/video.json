@@ -1,32 +1,47 @@
 {
  "id": "video",
  "title": "Video",
- "generated": "2026-12-19T05:32:15Z",
+ "generated": "2026-12-20T09:13:50Z",
  "highlights": [
   {
-   "id": "9faf91ea2c22",
-   "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLVdxM0pCMHZVeXR3Sm90alk0eExzRldZd21QX1Q3YkxkN0RscUxDYlJIeHFwSnFrM1JZUUprSHR2Zm4zYkhnRV9NLVBEQUNUaUx1bW92VWN4Y1BrUVo5SWpaMTlrODdhbnNkLUppVV93MzJKZ3JJOEc5XzU4Y3ZNYTB3?oc=5",
-   "source": "Pkrevenue.com",
-   "published": "2026-12-18T14:48:26Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "id": "bea38b53c793",
+   "title": "Kling AI Launches Kling 4.5 Preview With 45-Second Video",
+   "url": "https://www.usatoday.com/press-release/story/62965/kling-ai-launches-kling-4-5-preview-with-45-second-video/",
+   "source": "USA TODAY",
+   "published": "2026-12-19T00:39:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.4syGPkkev4QLjbHEmK-YCw&w=640&h=360&c=14",
    "also": [
-    "ARYnews.tv",
-    "YourStory.com",
-    "bsinews.id"
+    "Vietnam Investment Review",
+    "lapaasvoice.com",
+    "The Tennessean"
    ],
    "sub": "Releases"
   },
   {
-   "id": "30920975cd93",
-   "title": "ByteDance Runs Seedance AI Video on $30 Chips Repurposed From Five-Year-Old Search and Recommendation Hardware",
-   "url": "https://xenospectrum.com/en/bytedance-seedance-inference-chips/",
-   "source": "xenospectrum",
-   "published": "2026-12-17T23:09:00Z",
-   "image": "https://media.xenospectrum.com/bytedance_seedance_repurposed_ai_chips_dcd9834f0c.webp",
+   "id": "e56df0d33afb",
+   "title": "Meta Expands Muse With New AI Video and Image Tools",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14Unc3dlVXRDVsT3I3bzdTNnJNMGVpemxadGVfUHpfdXE5akMyU3VzRkVlcGhNWVRfVVNRbTVPNy0zMkZXelZBZ3d0OHkwZUVtdXI1XzlIclQyVHBRdmQ4bEUwSGp5QkpZ?oc=5",
+   "source": "WeRSM",
+   "published": "2026-12-19T23:38:50Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [
-    "36Kr",
-    "XenoSpectrum"
+    "Pkrevenue.com",
+    "ARYnews.tv",
+    "YourStory.com"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "06014605336c",
+   "title": "Meet Zeng Yan, the 29-year-old Chinese engineer behind ByteDance's hit AI video model Seedance",
+   "url": "https://e.vnexpress.net/news/tech/personalities/meet-zeng-yan-the-29-year-old-chinese-engineer-behind-bytedance-s-hit-ai-video-model-seedance-5156436.html",
+   "source": "VnExpress International",
+   "published": "2026-12-18T20:59:00Z",
+   "image": "https://vcdn1-english.vnecdn.net/2026/12/15/medium9-1797323470-9732-1797324004.png?w=680&h=0&q=100&dpr=1&fit=crop&s=IEWbD0_GQUqd1JHfO8io9g",
+   "also": [
+    "BigGo Finance",
+    "finance.biggo",
+    "eu.36kr.com"
    ],
    "sub": ""
   },
@@ -45,36 +60,266 @@
    "sub": ""
   },
   {
-   "id": "bdb23be3c3f8",
-   "title": "HeyGen Adds Likeness Protection to AI Avatars After CEO Was Targeted by Deepfake Scam",
-   "url": "https://www.netinfluencer.com/heygen-adds-likeness-protection-to-ai-avatars-after-ceo-was-targeted-by-deepfake-scam/",
-   "source": "netinfluencer",
-   "published": "2026-12-18T04:21:00Z",
-   "image": "https://www.netinfluencer.com/wp-content/uploads/2026/12/heygen-adds-likeness-protection-to-ai-avatars-after-ceo-was-targeted-by-deepfake-scam-20261218_121906-215f86.jpg",
+   "id": "debb6cc75071",
+   "title": "PixVerse Review: Up to 60-Second AI Videos From One Prompt",
+   "url": "https://www.unite.ai/pixverse-review/",
+   "source": "Unite.AI",
+   "published": "2026-12-19T11:39:00Z",
+   "image": "https://www.unite.ai/wp-content/uploads/2026/12/pixverse.png",
+   "also": [],
+   "sub": "How-to"
+  }
+ ],
+ "feed": [
+  {
+   "id": "a8fde622fc74",
+   "title": "Muse Video 2 Tops Higgsfield’s Video Arena",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wVkNtMWEwZ09TY0lrdURGdWU3YjFaMGlTVEJaY3BhX0JmcEI5elNHdUxZMlVJRFNCRVc2dUxYN3RRaHBjQ2hUWHNNRHE1WVNWbndmUFZIdWdwN0ZHT25sYmg4YU1aRzBrQ3A3ekNxX0x5LTM3Vm11d3ZhWQ?oc=5",
+   "source": "remio",
+   "published": "2026-12-20T03:30:28Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "d747cf611477",
+   "title": "JiMeng Launches Seedance 2.6, ByteDance's Video AI Reclaims Global Leadership",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRUVMMDBwUWlYT1dJcFVwSG5zZF8zb0dhYTdHNE5FN3dtNW4zT2dTS0lQZlJiRHVkNEZ0Ny1WQ2VJSTZxcXI0WlNRd1c1Rl9jZXQ2SlpGU0s5bjlPVzZkZVJObGI4LU1fTkNKV2RsZ19rVXdFelBldHV6VXdDNllUWEZwZkVwbWN3aXg0ckZ2VHZFMkkwdnEwM2NkV1UzR0k3cl9YeER4VXc5UUgyZHdN?oc=5",
+   "source": "KuCoin",
+   "published": "2026-12-20T03:03:54Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [
-    "Net Influencer"
+    "Caixin Global",
+    "TechNode"
+   ],
+   "sub": "Releases"
+  },
+  {
+   "id": "ae14f6bf1d1f",
+   "title": "How to Use Seedance 2.6 Flash for Creative Tennis Video Editing",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZzlEMzAyZjNkc1ZLbmsteG1YZ1B6Skt2Y096bktzYnMtU1ZFWUI1U1poVVlob2J1dzdjbUNWVXhNR1VZcVlJV2FHQ1pzb1FaMzJEYWY2UFpVNGdEVTZ5NWFBWHZsdktXNEZHQjZ1dVhkaFM2RmZmSk1xdzRlX1lvb0hQMXVKWnRwaWNqRmNqeTA0dnVZX1RYN2h0SWg?oc=5",
+   "source": "World Tennis Magazine",
+   "published": "2026-12-19T18:28:01Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": "How-to"
+  },
+  {
+   "id": "a07b245d1872",
+   "title": "AI Image and Video Generator: Create Stunning Visual Content with AI",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeVpjUFZWQXozQWVDTXlrR3JEeWwtS2hiQ0pTOEpkSmh4V1RZTVV5QlN6VzBMTFhKNVpwNmRnR0IyOVkwazVGazdvR2cwWmxWMDBEVFJtRFlqRUhTU2JQLVFsQmlhelNuZEFEUU1xYTBFM2l2blZGVmtjQ01Hbm5sTm1OM0x0TGRjc1dBTlZKS3N6Mlp3eXRj?oc=5",
+   "source": "TyN Magazine",
+   "published": "2026-12-19T17:06:38Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "28897e136b96",
+   "title": "Muse Video 2 Benchmarks Broken Down: How Meta Jumped from #12 to #1 Across Arena and Artificial Analysis",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSVV6WGMyanQ3UDNmZnYyR3pGd3BXbDZFdjBHaF8teWZuamtySlpUbHIwZW00WWwzVGJCc0gtMXdzLTJoZjB2ZlNWU1hDRlByM0x4SWlKdTJrZ3lwbVNidEtVeVMtWTdtOExWVVh5STZqZmlwSjFWOWZfRHgyRXhfUjk4ZFo2S0NWZld6Yi1ROWlLUFFPMFZaR0I2V1ZNdDdKVVZyczEzYVN2bVY1N0xlWVdMUnFjOVUzcEVreUk0eHBKa0Jj?oc=5",
+   "source": "TechBullion",
+   "published": "2026-12-19T15:47:05Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [
+    "Crypto Briefing"
    ],
    "sub": ""
   },
   {
-   "id": "de4bae9392f5",
-   "title": "ByteDance steps up sales of AI videos licensed for films and actors",
-   "url": "https://www.digitaltoday.co.kr/en/view/141330/bytedance-steps-up-sales-of-ai-videos-licensed-for-films-and-actors",
-   "source": "DigitalToday",
-   "published": "2026-12-18T05:45:00Z",
-   "image": "https://cdn.digitaltoday.co.kr/news/photo/202612/723749_670847_5934.jpg",
+   "id": "30366a7ebd02",
+   "title": "AI Film Day Lisbon: Make & Screen Your Short Film in One Day",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTmRUWnU0OTNWM040X2hMVzZ5bGsxNmFIbS1fQldjUEVpZG1OU0FBRVRacUJIVWdQdlRlaThMYW5LZjktQzA2NVJHNlpRZUN0QU5LSkFPU2VyY0RkLUlNUWtIejdPQjlSODB3dXJMNzZPOGV4SThabUZid3Z0S2RkYVBKb1B0UzZQRHhqZ1hmNXl0U1c2bFlUNEZ4b19ubXJubGlhREk1ZW5rWEU4UkRxQ3hYS0F6UG5pVVp6UW1WRkQwX2cyREdOdw?oc=5",
+   "source": "Superpower Daily",
+   "published": "2026-12-19T12:54:24Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": ""
-  }
- ],
- "feed": [
+  },
+  {
+   "id": "98145dc4e4fc",
+   "title": "AI Video Editing: How to Hold a Reaction Shot Longer Without Reshooting",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU2Q4MENwUHpXRU1IMm5DaVVKRlRtS1lrenlPcTh1SzYzaXhfaGloTE1sTkxRQWljOVp1Q1VLTWVSelNkUHdYR0NvM1BkSWVBWndkT2UzYmVadGszdzVrMGhRZ1NUV3FjYUl1Qy1wYXhjcVhxcEQtNkVFMXRzbWF2cmFBN3UwZkgyZDFaNmI1NEF1bGtGRDNRZzJSX2xCRUtuMGU2YjZR?oc=5",
+   "source": "PW",
+   "published": "2026-12-19T11:41:36Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": "How-to"
+  },
+  {
+   "id": "be615f34f97b",
+   "title": "Dragon-1.0: An AI Model for Action-Conditioned Robot Video Generation",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcGVNQmJzYXByWndLME81eVA4Y19CY0FBVVdOZEU1RFotVjJfVEhRTTVmRlBnN3o0VGVvaUFTemJ5OUVaWU5KVUFWWVFpUXNDZDE1aHk5VmZUTkVsSFdjX25FWi1FUmxnUlRMQ2RwaDY4V25fLU5xQVlHblF3LUo3MEpaTER3am04YlZ2cTBCNmJkbGl0?oc=5",
+   "source": "HackerNoon",
+   "published": "2026-12-19T11:00:49Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "cf371cfa97bf",
+   "title": "ByteDance Seedance 2.6 API Launches with Pricing Adjustments and Resolution Changes",
+   "url": "https://www.kucoin.com/news/flash/bytedance-seedance-2-6-api-launches-with-pricing-adjustments-and-resolution-changes",
+   "source": "kucoin",
+   "published": "2026-12-19T10:04:00Z",
+   "image": "https://assets.staticimg.com/@kudos/runtime/2.0.0/assets/og-ea52b6f9440e857c.jpg",
+   "also": [],
+   "sub": "Releases"
+  },
+  {
+   "id": "e8982475a58f",
+   "title": "TikTok Expands AI Video Generation Tools in Symphony Ad Suite",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLV9oVzM5a3RwSUFlbFhrUXpNaUJuX3ItbmQ2LXQyaE5aT1pfTVg2M0xUbGFzRjFVaF9GV3VrNkhMa09JR0JyeGx3cktfaEdsdnY4T3JkdC1QSjVEU29TTlhLOUtUSTQ2M0RzVEU3S2E3WHZNMzdLOWF1SW1MSkY0ZTJBN051SXlMNHo4X25UbTBfbUg0VVB3bktiMVlOMTBtQVE?oc=5",
+   "source": "TechJuice",
+   "published": "2026-12-19T09:59:35Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c35829a8d0cf",
+   "title": "HeyGen Identity Vault: A Consent Check for AI Avatars",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RcWJvVlhkSm1yUFVBSnV6ekJvZ05XZzgzTlhobHhJZllXUmktekZ4amhCYlc1RzhPTjRGS0ltOUZhWnlWNl9LNFBYZE43QjBoRUl0Zm5TTFprVUJVYTVYRkwzbnhCVW56dlpOZg?oc=5",
+   "source": "Kazi Magazine",
+   "published": "2026-12-19T09:56:23Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "0c2af59578ce",
+   "title": "fal Adds Seedance 2.6 Video Generation API",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIMWhpTlYwUWhCN0NPbnFzeHNrdFoyamhFUG4xT1BSMVR6dnRlVnYxWDY1YXk1Z2NYSkdDUEZ6d0pUdU1XRG1RbXl0Y2hkSXI5VHhLOWFjSDJTWWRxUEpIRHVsZElxaTVvSkVIX1ZQMmNyN1lKUUtlVzBhbjM?oc=5",
+   "source": "remio",
+   "published": "2026-12-19T08:50:22Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e7e2e5205501",
+   "title": "Andrew Garfield takes brutal swipe at AI filmmaking after unusual Hollywood experiment",
+   "url": "https://tribune.com.pk/story/2646389/andrew-garfield-takes-brutal-swipe-at-ai-filmmaking-after-unusual-hollywood-experiment",
+   "source": "The Express Tribune",
+   "published": "2026-12-19T08:03:00Z",
+   "image": "https://i.tribune.com.pk/media/images/andrew-garfield1791807388-0/andrew-garfield1791807388-0-640x480.webp",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "4cc9ea457e49",
+   "title": "Prime Video introduces new lip-sync technology on Maxton Hall",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaDZfb19EaDk3UFg4WWRPTUhseTlZQ2NRY3ZmNDB3UFJ5dldSZTJnRlV6aEduTG1rSFdRLW03dVBmYW1vbFFvNUU5RnlCUjZaV0dFYTdjTmlWZFdqYXZ3enZjdkYxOGdkaXJ6MkVWLVlybmhVaV9HZ1lJRDlRX19MWDJzR1lITWVxRXpXdXdwWkhBTnlBWGdvZFJTemIwLV9mNzllOHlR?oc=5",
+   "source": "FilmInk",
+   "published": "2026-12-19T06:17:41Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": "Releases"
+  },
+  {
+   "id": "321b1eba74f2",
+   "title": "Studios tighten AI video QA rules as Kling 4.0 AI enters 2027 planning",
+   "url": "https://markets.chroniclejournal.com/chroniclejournal/article/pulsebulletin-2026-12-19-studios-tighten-ai-video-qa-rules-as-kling-40-ai-enters-2027-planning",
+   "source": "markets.chroniclejournal",
+   "published": "2026-12-19T06:01:00Z",
+   "image": "https://pulsebulletin.com/wp-content/uploads/2026/12/ZIGGY-AI-LLC-300x169.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "076e7083b3fb",
+   "title": "Best Synthesia alternatives in 2026",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHRQblVQTHRLVkZMSjFmaXFaVW5mTTlWS3RiendEZ1R0VkN6WlVndHhYSWRJbm9FN253dTlIN1Nva3lxZDA5OUdkYWRqXzUweDd2eDVNU2R4NzFvSUprRXhyTHlZTFVEbkpsV2dZVEU4TVJZU1JwNWpFa2x2Y1ljSFY1VzVIVHBoSHZN?oc=5",
+   "source": "iTWire",
+   "published": "2026-12-19T05:40:08Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "2879bc41d6d6",
    "title": "Create Avengers: Doomsday-Style AI Videos: Try This Viral Prompt and 5 Websites",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVFlfRVQweC14ZXl5SFBxdU1jbjJGYU5VckxHVjZHRjlRVnEySURPdk1UV01kSlRORG5EalpaSWM4d3RRVjlZTEJ4VWU2cUdnTk9NRDdTS0doNThXSEljWk9RbEdTbkZnaWg3TjRMdGpyZmNDeW5hTEdxYlRtOHhtYXBZZmpOMjIyd1Z6QnZiaHJxMHBtRUdGNi1IVmpqcTlEWFpNekFCa1ZWUGpOc0dFSTk4Sm5jRVJqd0ludFFMRQ?oc=5",
    "source": "Sakshi Post",
    "published": "2026-12-19T04:21:15Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "ee8217eb0577",
+   "title": "Higgsfield Adds Up to Six Visual References to Kling 4.5 Video",
+   "url": "https://bitcoinfoundation.org/news/ai/higgsfield-adds-up-to-six-visual-references-to-kling-4-5-video/",
+   "source": "bitcoinfoundation",
+   "published": "2026-12-19T03:03:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.7VEPg26G76cfV6p1t-ukww&pid=News",
+   "also": [
+    "Bitcoin Foundation",
+    "remio"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "bc64f31246e0",
+   "title": "Google Flow is bringing the director’s chair to AI filmmaking",
+   "url": "https://www.msn.com/en-us/technology/artificial-intelligence/google-flow-is-bringing-the-director-s-chair-to-ai-filmmaking/ar-AA2jVDj5",
+   "source": "Digital Trends on MSN",
+   "published": "2026-12-19T02:53:29Z",
+   "image": "https://www.bing.com/th?id=ONUT.kjS2nzSSEjMg41XiZ54YgQ&pid=News",
+   "also": [
+    "Digital Trends"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "f4e6088eb422",
+   "title": "What Is Muse Video 2? A Guide to Meta’s AI Video Generator and Its Creative Applications",
+   "url": "https://pctechmag.com/2026/12/what-is-muse-video-2-a-guide-to-metas-ai-video-generator-and-its-creative-applications/",
+   "source": "PC Tech Magazine",
+   "published": "2026-12-19T02:21:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.79nmWjYCUPTF7jsUt-yIcA&pid=News",
+   "also": [
+    "The Sunday Guardian"
+   ],
+   "sub": "How-to"
+  },
+  {
+   "id": "d9513acacb1e",
+   "title": "Xmax AI Launches X2.2 Real-Time AI Video Model That Edits Reality Instead of Generating It",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxONkFBVEVzVkkydG9ia0xpTEJ1bWtEbEctTjJPMmh5TlpwTkxRVFc1ZEJoNmFuYXlVbFRjRURNRjdIdlhtV3BxMHV4VXNVaVlqM0RnY3RRZDRVWXNiM0xWVURjSy0yZjFXeUtUVE94alhDc2pqbmFCWVkxX3dMQXY0MzNtUlVIVUcySEZyLUprRUFhcEdDa0hFb2xhMl81Y3ZBbHdzeWxVSUxpUzdhRVEtcjFwX0N6QjR4N0hJZnJOcFlGZUZwLXhjNHlrcGxwRGpDSGhPZ3QxN0Z4ZFFtNHI3OTQ5RHdPU1p6SUlVX2J4d2hkOFJTNkRmUGVhbTFiWm1IdVFPREwtRzQ2UQ?oc=5",
+   "source": "WBOC TV",
+   "published": "2026-12-19T00:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": "Releases"
+  },
+  {
+   "id": "d6504e703a6a",
+   "title": "16-year-old US student builds AI video app overnight, generates nearly $23,000 in sales in one day",
+   "url": "https://e.vnexpress.net/news/tech/personalities/16-year-old-us-student-builds-ai-video-app-overnight-generates-nearly-23-000-in-sales-in-one-day-5156336.html",
+   "source": "VnExpress International",
+   "published": "2026-12-18T22:33:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.OaRy97uaSTFuWz7Fzekp8g&pid=News",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "230ef5a220ae",
+   "title": "ChatGPT Makes Videos Now, Without AI Video",
+   "url": "https://www.youtube.com/shorts/wCq0FKZOAqA",
+   "source": "Skill Leap AI",
+   "published": "2026-12-18T19:30:52Z",
+   "image": "https://www.youtube.com/v/wCq0FKZOAqA?version=3",
+   "also": [],
+   "sub": "How-to"
+  },
+  {
+   "id": "feba317265c9",
+   "title": "Seedance 2.6 is more powerful, but isn't HappyWan far more appealing?",
+   "url": "https://eu.36kr.com/en/p/4119515991971713",
+   "source": "eu.36kr",
+   "published": "2026-12-18T18:06:00Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -85,7 +330,9 @@
    "source": "Theoretically Media",
    "published": "2026-12-18T17:53:36Z",
    "image": "https://www.youtube.com/v/MAkBpsgcjeY?version=3",
-   "also": [],
+   "also": [
+    "Digg"
+   ],
    "sub": "How-to"
   },
   {
@@ -94,7 +341,7 @@
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMWV9zUEJHRnBDR3FVdlJSbEhJWTFxTUhybkh1cWdJQUwwS2hEeldRM0F2Ny1lM0oxZ3pXRUhwWm55T0VUZkJscEl1YnJDM1RkT1NKZG1mOThEZE5KQ2tUMC03UktjOVVIQU9pWmJJc3paQjhJelhOWUVIbw?oc=5",
    "source": "Technobezz",
    "published": "2026-12-18T17:52:35Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "also": [],
    "sub": "How-to"
   },
@@ -104,19 +351,39 @@
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSWNGYWtobFRadGRwcGZBQ1RPZmUwVFlvLW1sY3BtRmR6elRsVENWZHUtcTVqR0ZZeG9EalpLcllmT09DVnVmdDlibUJvTTFmREZ3enRyMW1FRVdkcmFTSWxxbXd3VV8tXy1CLU5MMmlSU3hSSXBmak5MNW9Qa2lZS191LUVEdFRjVVVVb0JGanp0STVtNV80?oc=5",
    "source": "Quasa.io",
    "published": "2026-12-18T17:25:28Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "also": [],
    "sub": ""
   },
   {
-   "id": "cf371cfa97bf",
-   "title": "ByteDance Seedance 2.6 API Launches with Pricing Adjustments and Resolution Changes",
-   "url": "https://www.kucoin.com/news/flash/bytedance-seedance-2-6-api-launches-with-pricing-adjustments-and-resolution-changes",
-   "source": "kucoin",
-   "published": "2026-12-18T14:17:00Z",
-   "image": "https://assets.staticimg.com/@kudos/runtime/2.0.0/assets/og-ea52b6f9440e857c.jpg",
+   "id": "43e4daabcb4b",
+   "title": "Skip the Timeline Editor: Building 45-Second 1080p Product Explainer Videos with Native Audio in HappyWan",
+   "url": "https://pctechmag.com/2026/12/skip-the-timeline-editor-building-45-second-1080p-product-explainer-videos-with-native-audio-in-happywan/",
+   "source": "PC Tech Magazine",
+   "published": "2026-12-18T16:00:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.G1iKOxglOxtR8vMGHOagQQ&pid=News",
    "also": [],
-   "sub": "Releases"
+   "sub": ""
+  },
+  {
+   "id": "dc77982c414c",
+   "title": "Denis Villeneuve Takes A Stand Against AI Filmmaking With A Javier Bardem Example",
+   "url": "https://www.comicbasics.com/denis-villeneuve-takes-a-stand-against-ai-filmmaking-with-a-javier-bardem-example/",
+   "source": "Comic Basics",
+   "published": "2026-12-18T16:00:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.PlegwhgXW3Myu85RW1VGMw&pid=News",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "9f59d3997d23",
+   "title": "Higgsfield Promotes Soul 2.0 for Consistent Fashion Campaign Imagery",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWmVseHlfdURBOVBGYm9hNExTQ0hrZER0TzIzWUlMclZQNmUwMXF5OHFOWXdVTXpId1Z1bDFXT0JibEp2MFNfbFVHLVlZVGE1cmI1UnJhOTFmNzFfNjBucFRUWEZCQ1Y2aWVUaVZzdGk0VC1IUkFTc1ZQMHJQQUdybDk5RHVrUlU5bGNZTEtGV2EtV3BO?oc=5",
+   "source": "Unite.AI",
+   "published": "2026-12-18T14:24:06Z",
+   "image": "",
+   "also": [],
+   "sub": ""
   },
   {
    "id": "e6455372b60c",
@@ -124,7 +391,7 @@
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVVBtSTBtTVBuNHJHdGpnM0hKSnQ0UzdfWEl4Qm1DR0NLRjZfTUhwVkI1cmYtUEY0T2w0a292R1RvQi1mZXQ0Yld4WmF3S2pPVmJ2U0J5NGVNeEsweF9rY09WdXlQUjNqRXU1WGxxNTA5S1EtcGZ2VFRqNml1NTAwa25R?oc=5",
    "source": "Dynamic Business",
    "published": "2026-12-18T12:41:24Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -134,7 +401,17 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSFpfUEJtcDhNQ0ExRkNpU3FBXzJ5N1BEVnF4aXJSWHZJc05PTWlQRlhmeGNWNi1rb3I4VE1jaGFYQXhuT1BGalFZREhzeG9XRGtibW5qTXJjeS1iYzZBalZQb2p3N2R0b3dWaHoyWVIwRHQ2MklzYkZENlNPTzdtajRCMmhUODRnWGhteEhvdDgzVWw3eU1OVHJPNzZMcEd3a1pScnc3dUhwdw?oc=5",
    "source": "Yorkshire Magazine",
    "published": "2026-12-18T12:39:21Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "105b472589e1",
+   "title": "HeyGen Adds Likeness Protection To AI Avatars After CEO Was Targeted By Deepfake Scam",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWWZhdE9XM1hlemtHWEVueXkzUlY0Z2tnd2JzOFJLVmUwWlhnTi1iVmthR0MwcTdWc3pyOFI3UWU5ZHZEV0FhcGpZZkh4RXFIYkJONFBZcGxvclJpX1FHc2hIdGtEd1ZRdmNWOS1lMGhINjBYWUg0VnVEQ25pU0dtc0VOelBsa0hZZGhRTkl5S013QmdFYUVuRTNHTXJOcjdvdWFwZU1qeXhBTmVNMWVGaXdKWlZSUlU?oc=5",
+   "source": "Net Influencer",
+   "published": "2026-12-18T12:20:53Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -144,17 +421,17 @@
    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE52LUFJMWJHVDNZZHN6cFY5WjNjTXJVbGRJUldaMGFVa09OYXU2YmdtSEZVaktFaXduaDFPMWMxNnJKZw?oc=5",
    "source": "Digg",
    "published": "2026-12-18T12:17:41Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "also": [],
    "sub": "Releases"
   },
   {
-   "id": "a53b00abe717",
+   "id": "e0b9c85ac61d",
    "title": "Realism is at a level I've never seen: Muse Video 2 is wowing users",
-   "url": "https://www.msn.com/en-us/entertainment/general/realism-is-at-a-level-i-ve-never-seen-muse-video-2-is-wowing-users/ar-AA2jSQcv",
+   "url": "https://www.msn.com/en-us/news/other/realism-is-at-a-level-ive-never-seen-muse-video-2-is-wowing-users/ar-AA2jSQcv",
    "source": "TechRadar on MSN",
    "published": "2026-12-18T11:00:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.R-Y7mrJ6l4Y6qynmbu4RVQ&w=640&h=360&c=14",
+   "image": "https://www.bing.com/th?id=ONUT.R-Y7mrJ6l4Y6qynmbu4RVQ&pid=News",
    "also": [],
    "sub": ""
   },
@@ -169,22 +446,12 @@
    "sub": ""
   },
   {
-   "id": "678f67f47030",
-   "title": "Higgsfield Adds Kling 4.5 Reference-to-Video",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBySDFNUVotRm1qWWpYTXJKQmxLMV9JWFJCM19wQWprQVJOM1I1NFUwcl9WZjhsNFB0MmpheWd3aU9vWUppRko5RGUzbVA1YmloWEZ6T3RYZ0c5cU1SRURYbmtqN2ZhRTd0dlZIeWFHTW5paExtWjlFM05qNDI3QzA?oc=5",
-   "source": "remio",
-   "published": "2026-12-18T09:02:09Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "8cf1a8ec1e6a",
    "title": "Japanese AI-Native Original Universe \"Tomorrow Factory\" Launches on YouTube With a Short AI Film and an Interview With Its AI Actor",
    "url": "https://www.afp.com/en/external-communications/japanese-ai-native-original-universe-tomorrow-factory-launches-youtube",
    "source": "Agence France-Presse",
    "published": "2026-12-18T09:00:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.38v5lLhJuft10axce9EzXw&w=640&h=360&c=14",
+   "image": "https://www.bing.com/th?id=ONUT.38v5lLhJuft10axce9EzXw&pid=News",
    "also": [],
    "sub": "Releases"
   },
@@ -194,7 +461,7 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQUJQZWIwcFdad2JlR3F6N0N2VG9KeFphTnhLcF9wckw1U1B3X2JCY0RCOTM4UEtUbzJEVzQ0cHo4U1lrdHRqMkY5ZmJJQVZWbXR5Qk5NejNTbE1HT283c0MweW5FV1duOXdXS09vUkhjTW9ab1lEUENKZHRBNHZ6MFdPTGdTNjIwSW92Wm5PbTBZcGxZMXNBRXlBWVlGdC1L?oc=5",
    "source": "Big News Network.com",
    "published": "2026-12-18T07:38:00Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -204,19 +471,7 @@
    "url": "https://cybernews.com/partner-content/best-platforms-to-use-muse-video-2-0-metas-latest-release/",
    "source": "Cybernews",
    "published": "2026-12-18T06:46:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.n3rC-tBeqNz0jwWEiDizVw&w=640&h=360&c=14",
-   "also": [
-    "The Sunday Guardian"
-   ],
-   "sub": "Releases"
-  },
-  {
-   "id": "4589fe1db5b8",
-   "title": "Higgsfield Launches Soul 2.0 for Consistent Fashion Campaign Imagery",
-   "url": "https://www.unite.ai/higgsfield-launches-soul-2-0-for-consistent-fashion-campaign-imagery/",
-   "source": "Unite.AI",
-   "published": "2026-12-18T06:24:00Z",
-   "image": "https://www.unite.ai/wp-content/uploads/2026/12/higgsfield-launches-soul-2-0-for-consistent-fashion-campaign-imagery.webp",
+   "image": "https://www.bing.com/th?id=ONUT.n3rC-tBeqNz0jwWEiDizVw&pid=News",
    "also": [],
    "sub": "Releases"
   },
@@ -226,16 +481,6 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1McG5waE1nb3ZaeVE4NGZHald5dFVMT2RCVHdDUGtFQlNtUWhDY0gyVGVEWXlaMEFoR3lyb0VJXzFFM0hmaEVSYklTVGc1RzlOSTVsb3IyX3dvTHJtYkFPc21SMTIxM3hY?oc=5",
    "source": "Memeburn",
    "published": "2026-12-18T01:14:33Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "50e0a4376e84",
-   "title": "[IT Lounge] Incross 'Criteo Award' · \"A Gift for Myself↑\" · Mopic 'Supports Sangmyung University' · Mohat '183MW Solar Power' · 'Pullover Remover Transactions Surge' · AB180 'Joined AWS Program' · EST 'Revealed Lip Sync Technology at New Lips' · Yogi-Oh",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01TXpVeG9zZElHMjNNWmpHeFZxT3VYakFFTXFEc2toMjBVZmZQZ0k4Ym9CblNGODIxeVZkZ0hmYWJ6T3haRDVwOVIxTzVKcGYzd3pmYS05RWZHSGs0TGw1QlFFZ0VpWjIwaFdCNA?oc=5",
-   "source": "뉴스웍스",
-   "published": "2026-12-18T00:25:23Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -293,16 +538,6 @@
    "sub": "Releases"
   },
   {
-   "id": "253e9633ad5b",
-   "title": "Meta Muse Video 2: how to make realistic AI videos and UGC ads | John Savage AI",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBSRUNBbVFkampPcHlOcmtHY3R5RlV1YVE3UWZoOGpnUzE3TFFhYUdDTTgxNE5JVTRnNHlV?oc=5",
-   "source": "Howl.Link",
-   "published": "2026-12-17T22:47:08Z",
-   "image": "",
-   "also": [],
-   "sub": "How-to"
-  },
-  {
    "id": "4ce658c97653",
    "title": "Gemini Omni Flash Video Model: Price, Free Access, Limits",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2ZjZ6V0pJeWpmeEQwQkZRU1BWdjdvdlBHMDMxaUE2aEl0azhJaHdIZWU0Qjd2RUhnOFFDWFdsd25KZDdGMmJQeldzMGNOY0E?oc=5",
@@ -323,11 +558,23 @@
    "sub": "How-to"
   },
   {
+   "id": "259c50a14c83",
+   "title": "How Small Businesses Can Create Social Media Videos with an AI Video Generator",
+   "url": "https://nasilemaktech.com/small-business-social-media-videos-with-ai/",
+   "source": "Nasi Lemak Tech",
+   "published": "2026-12-17T19:03:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.H8xcqvile9fVlSLCpK-vKw&pid=News",
+   "also": [
+    "Tribune Online on MSN"
+   ],
+   "sub": ""
+  },
+  {
    "id": "c98c57ed899e",
    "title": "HeyGen Adds Face-Lock Verification to Block Unauthorized AI Avatars",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tSzhXZ2dlQ3JHVUo3VVBSUVVuOVM5VmFZNS1CX2pvMEJyRGNQQUdnRS14SnN4MzQwa0h3MXZGYmxkYXBHQ1dYM2tqaW03b1FoUXVqd3ZWZXRDS2NGOXBfbkc1b1B1SGVHbmd4TlYzLVNpM0RxZnc?oc=5",
    "source": "BigGo Finance",
-   "published": "2026-12-17T18:35:00Z",
+   "published": "2026-12-17T18:39:53Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -385,6 +632,16 @@
    "sub": ""
   },
   {
+   "id": "cb2b70f356cd",
+   "title": "Kling 4.5 Preview now available on AI Gateway",
+   "url": "https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway",
+   "source": "vercel",
+   "published": "2026-12-17T16:00:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.JXD9Qn6aGC9Pq7L184c9kQ&pid=News",
+   "also": [],
+   "sub": "Releases"
+  },
+  {
    "id": "78708500d015",
    "title": "Runway vs Kling AI in 2026: Features, Pricing & Differences",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DTjB5VlVNdTA4X1A2RlAyOUU0MGl4ck4zSDdXTUhwMUNUazZNTms4NWpCdmppTmJ1YzVVckp5aDRuekttdFBJQUNyWVdKYVUwaWhtLTJVN1A?oc=5",
@@ -427,283 +684,19 @@
    "sub": "How-to"
   },
   {
-   "id": "d62855fb3b67",
-   "title": "Best AI tools for animated stories with consistent characters: Kling AI alternatives compared",
-   "url": "https://itwire.com/guest-articles/guest-opinion/best-ai-tools-for-animated-stories-with-consistent-characters-kling-ai-alternatives-compared",
-   "source": "iTWire",
-   "published": "2026-12-17T12:30:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.WTfXuT9dglQ0HFq1Kms5hQ&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "2331ead593a3",
-   "title": "CapCut and Seedance Tools Handle First and Last Frames Differently",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV0xZUkxsRHdwMGV2VzZhRHlINU0tTFFyQTlzMG1fbEJhUXR1Y1ZMNDdMdVF2cTF1U0lFbEdPd0QyZTMzcmVLdmE3S0VxX25Mczdtb24xd1VKc2JvUC1tajBrelBEc0VkX3ZWSVdBVDRlZUN5S0pnaURDeWNsOFFyX0RUYmlmZnBRNFo0cUltcHRVOGo0UlZWMmVtQzZzbzQ?oc=5",
-   "source": "Nerdbot",
-   "published": "2026-12-17T11:56:48Z",
+   "id": "850ad9a5cf9e",
+   "title": "Science & Tech: AI videos create buzz for ByteDance after US",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONC12RW1SWmFobVUzc1paX2FrejNkTVZPRVNLSThXRnNiSzFJQktRMzZsOFJUOWR5enZCd2hIaGdJcVRhaC1kcUVNU2t3dkJGZEFpRTV4dno4bjNvaTQtbld4Y0ZyUFl6eEw5ZWNqdzNVZFVEclRmR2NLaE4yNmF1Q2lqZXpFYjVmTmcwellVLTM2cHYzREVLcWltY25qSHBOdERfYWROcGNYZw?oc=5",
+   "source": "NewVision.co.ug",
+   "published": "2026-12-17T13:00:05Z",
    "image": "",
    "also": [],
-   "sub": ""
-  },
-  {
-   "id": "fbd6b940dafe",
-   "title": "Kling3.io Launches Workflow-Driven Kling 4.5 Video Studio and Comprehensive Feature Guide for Commercial Creators",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPS0VuRzlXeFJIQmZjcGFtSW5MMzRwWWEwUWtvYmFnbko2WUpWT1BiZzRLd250TWFMNkM4SlRLMnFIQTlockJISUVQVWtlcUNmbmFVODRjRngxMmFWUFJLU0JWSm9KSW43RE81OGE1RHRGZS1oNlF3ZHQ2dGZmV1E1d1duMjF4bFhOcktTMFpiU1RpZmhyaHF0TVMzZmJINm5XeWk1cy1FLTlWRzJzdVI0SnExam5MSEgyUnRRQ3JtdU9wS29CeldWQnJxX2xSUEpZQk5lRnZNSGN1RDlvcWJieTNtdjFYNklKTXV5TmNWdVNJeWJrOS1fcnBKejd1bmlDUk1QVWpVaw?oc=5",
-   "source": "StreetInsider",
-   "published": "2026-12-17T11:27:48Z",
-   "image": "",
-   "also": [],
-   "sub": "How-to"
-  },
-  {
-   "id": "d62515c1393e",
-   "title": "From Seedance 2.6 to World Models: New AI Trends at the Volcengine Force Conference | On the Frontline",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91ZGpNX3dEcFNKZDFnZnZvc195WjFqMlpyLVZMMDRIS1VDb0NPbXNQWGRrM2dFQ2NDS0FObDVLOE5wZXNsRXNPWWotb3VfaEl6UHc?oc=5",
-   "source": "Longbridge",
-   "published": "2026-12-17T10:52:17Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "69d41e986ef4",
-   "title": "Muse Video 2 vs Seedance 2.6: Live Now vs 4K Later",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAydmJ2Qkk3STQzcm1xU1VNNm9yemhoUGUtVE9WR3VHaUxhSDhnRkNwZ3kzZHg1eElJdHNaOVZvTkc4eHplV082d3NIdFd1YU1EaWZvR1JmQmJhWENoNmRLUmNZcXQtd3pDeE1z?oc=5",
-   "source": "OrcaRouter",
-   "published": "2026-12-17T08:34:03Z",
-   "image": "",
-   "also": [],
-   "sub": "How-to"
-  },
-  {
-   "id": "af92dd058854",
-   "title": "Meta AI Video Generator: How It Works & Is It Free (2026)",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvLXMxWUdGcU9neXd3Z1c2V3VEV0VhNEVLTjdicWhYcVFTcnZ5ZlpqQm9FVXRFVUdxNGdPeGFyRXBhRE1TWUFuVjhZSUJWcHhKQzE0Y3pGQQ?oc=5",
-   "source": "Fello AI",
-   "published": "2026-12-17T08:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "d6a2d764c43e",
-   "title": "Best Free AI Video Generators 2026: Daily Credits Compared",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05R1VuQ3ZaMFdnZUJOZTVCc25ibHlfSWJIa0dfTHpabVlaVzdsUXVQeEhpY2VEQzd0b0pRV2dBQTFEUXB5MmVJemphaG1VWUFXY1VPblhOWlN1LUxZd0tn?oc=5",
-   "source": "Fello AI",
-   "published": "2026-12-17T08:00:00Z",
-   "image": "",
-   "also": [
-    "Techiexpert.com"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "6d23015d634c",
-   "title": "Trey Farley's 2027 predictions: what's next for AI video, and what's overhyped",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTjNtcktjT2tEcGlzcl9vLU9tZFpSUEVSc0lkby1WZVdmdnJCWGVwNy1FVnREUVk0VzRlcUtJVTk1YWdvcTE3VldJUFNxXzh6MzFlUFNyQ0E1QzYzMldQSE5PT3RDdlRmQXBYREtjMnlBYUZadXI1akFBclk3WlVZRkVmQlhlbVp4Rmp1enhZSXR3N25Kd3JKUEJyNmo4WVktQkx1SGlR?oc=5",
-   "source": "Creative Moment",
-   "published": "2026-12-17T08:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "bf2839ce72fb",
-   "title": "After GPT-6.3 took the industry by storm, the \"middle layer\" of AI video is collapsing.",
-   "url": "https://eu.36kr.com/en/p/4116904126482432",
-   "source": "eu.36kr",
-   "published": "2026-12-17T07:43:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.az_gJS2FbMbFqPoJYLtk3Q&pid=News",
-   "also": [
-    "36Kr"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "bc3a983fa3a1",
-   "title": "Dancing around potholes: BJP Karnataka trolls Congress government with AI video on Bengaluru roads",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdjAzQzU1RHgxc0pWR3JBYUlGOUpoMmpWOTJxdUtiSWpQdHFLeC14ZXVPREh1dG91REZsUDBMQzR5RVRRelBUa0g4UFVkSUt4QS1UZlp2UjUxVUwtc0J1VjdxYWgwVGx6dGZtMzlKaHEzYThDdnpZdFpWVF9pc2s1TkdseDJmSmJ6Q1dGbV82NTlVRGRtbGREdW5GXzlmemFpN0xQcGVSbzBNWi1kbjJMNGY0NmE1NkR3bEU1S3B0enhmUEFGOVVFem5pbV9WSmF4a25Kd09EdENWZTRDMEFtSXBDOVktN3FqNHBkMXZoQ25EeGhLSFprbmRJdEIwZ9IB_gFBVV95cUxOdjAzQzU1RHgxc0pWR3JBYUlGOUpoMmpWOTJxdUtiSWpQdHFLeC14ZXVPREh1dG91REZsUDBMQzR5RVRRelBUa0g4UFVkSUt4QS1UZlp2UjUxVUwtc0J1VjdxYWgwVGx6dGZtMzlKaHEzYThDdnpZdFpWVF9pc2s1TkdseDJmSmJ6Q1dGbV82NTlVRGRtbGREdW5GXzlmemFpN0xQcGVSbzBNWi1kbjJMNGY0NmE1NkR3bEU1S3B0enhmUEFGOVVFem5pbV9WSmF4a25Kd09EdENWZTRDMEFtSXBDOVktN3FqNHBkMXZoQ25EeGhLSFprbmRJdEIwZw?oc=5",
-   "source": "The Times of India",
-   "published": "2026-12-17T07:08:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "291f206bf60b",
-   "title": "ByteDance revamps AI compute strategy as overseas markets drive Seedance revenue",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR0ZMSnRZcmVKWlJZR1FtUUZEX2tTR2lRRTlkT1FITEpnWHVGdldZWkZlSE05Z3VXQUhXX1Rqb0R1YXdaeFhDYmpEVV9VbmZhbGl1bmdjYmRvUEtJbmhTVzVSRVl6em9MdUNXVGhtVUFKYjRIZnoxVG1KUnpsN1lTOXNxZTFwdzkxQ3Z2eG5iTno1YVJIN1JmXzRWWQ?oc=5",
-   "source": "digitimes",
-   "published": "2026-12-17T06:22:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "e439fae3d498",
-   "title": "Koyal pitches Act 3 as an AI film studio, minus the prompt juggling",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5PZWFZQVZSVENzYWg4QzkxYVN6aFB6eFdFRldibGYwaGdrdENNbklNdHlKUHNpZUcxbE9BZl9TcG1OQQ?oc=5",
-   "source": "Digg",
-   "published": "2026-12-17T06:17:26Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "f4d002e974ef",
-   "title": "media-generation-seedance-in-article-0-b09f2afd-92d5-4739-b16f-6c3d3b7f6cd8",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQUkwTENYSUhPSV9qWWlZVFE2aVVpMExBM3JGcXFSdjRKZjVleXpWTVQyMGJrQ1ZEa1F0MlZNdTBYMzhtaF9tcWFHdTlVQWkwNnM1anJ2Z0JtZlB2U2ZjYmhaUmhkVUVPdjVnRTdrZGtCNU1GSjlVcDluYm9RbFlBMVU3N3E0TG1paVI5VzNSSVAxSTRvU1E2eGc5UjFOQmMxX2ZpYW1ORVJIWW43X0gtNEJ3V3F1cFZSdUdvN3U1Wm5ibUR3THg2S2dRZk8zMGY3dVJYb1BPTjZUTXRQU2JldG80VWNBaU5sNHNRSVVVa1Zjc3hk?oc=5",
-   "source": "PC Tech Magazine",
-   "published": "2026-12-17T05:45:33Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "05d1211086e2",
-   "title": "How Higgsfield built a fast-growing business around AI video",
-   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-   "source": "TechCrunch",
-   "published": "2026-12-17T04:53:24Z",
-   "image": "https://www.bing.com/th?id=ORMS.32a98841ad6843c5d4928a0b25fd0d74&pid=News",
-   "also": [
-    "TechCrunch on MSN",
-    "London School of Business and Research (LSBR)"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "e320e266e2eb",
-   "title": "Can Meta’s $2.40 AI Video Beat Seedance on a Product Ad?",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByaFFfbnM5MF91VDlVNVFwZHc2LUo2TXo2Y2pEdUFvaGxaQmlRdFBVMTBlTE5INXRWZXU0dk1SNGk4ZEpqbDlJRlBxN21uNDVfUDV0UTFya3RQZ0NBT2UtbUxpZjlIYlA0SVdPTUxCSTZfSndnWUE?oc=5",
-   "source": "Kingy AI",
-   "published": "2026-12-17T04:34:22Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "ea8a5d6fa400",
-   "title": "Higgsfield unmasks Black Falcon as HappyWan—and pitches 45-second AI videos",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBGV2lXQS0xQnlTcHNaUUhrYWxYYmVzR2x6VkxfZTJJa3EzR29lNEt1NUFoRjlkelZ6MWcybF85T21lZw?oc=5",
-   "source": "Digg",
-   "published": "2026-12-17T03:04:32Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "dbb7246d13bd",
-   "title": "How a Y Combinator-backed video startup is trying to take the pain out of AI filmmaking",
-   "url": "https://www.businessinsider.com/koyal-ai-film-startup-raises-3-million-y-combinator-2026-12",
-   "source": "Insider",
-   "published": "2026-12-17T02:00:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.fkui2_oPqw7uA09qBuwATQ&pid=News",
-   "also": [
-    "AOL.co.uk",
-    "Business Insider"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "e06c669cdedf",
-   "title": "Artlist Sold a Year of Unlimited Seedance 2.5 for $500 and Delivered a Week",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR1dmZlRETkZCbFNYdzB0Z0V5Uzh4M05teDctUzdJV1VKWlh2eHBDbUVQZ1hjSFdNN3RacHJfWW5tNXZveTQ5UkZBbjR0LU95YkpBWnpjdzdKT1BqVktxR3YyeVBoS1FqeTlvRURkMk5RVlBvVlFiUzVwb0ExeFpyamY3WXRpQkd3d1VMOTlTbDFDazdZRWdPOHpzM3E4Zw?oc=5",
-   "source": "CineD",
-   "published": "2026-12-17T01:46:03Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "b636b61f1e2d",
-   "title": "Muse Video 2 vs Runway Gen 4.5: A Model vs a Studio",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FdTZmWUw4RF9kTTNud0FCamZuN1cxTmk3R3ByTUxaS1ZRYmgtdVRjR3hxbVhQQmlSUzRZM1hnZWhmVTYtQk9Jcm1wX1BTUlZfQ2dVVlhzVW5OZjk3MHpxRkFfOW0wdWRJT3ZXNzJB?oc=5",
-   "source": "OrcaRouter",
-   "published": "2026-12-17T00:59:09Z",
-   "image": "",
-   "also": [],
-   "sub": "How-to"
-  },
-  {
-   "id": "a55b8e23d05b",
-   "title": "Muse Video 2 vs Google Veo 3.1: Price, Elo, Limits",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JTlAyRlpEd1ZieVNwMXhoLXRGSTZUNW5wLTFJMFdIYU4zSXVWRzRKU19IS3ZTcWJ2cTBnOFpSMUpUX2tGTVhJOVpfLUZZTkFkLUpWQWNRX1B1UW5zRFBqWFlvTzRrenFNbkQyeVBn?oc=5",
-   "source": "OrcaRouter",
-   "published": "2026-12-17T00:54:18Z",
-   "image": "",
-   "also": [],
-   "sub": "How-to"
-  },
-  {
-   "id": "f73c3c636744",
-   "title": "Meta’s Muse Video 2 ranks first on five of six Artificial Analysis video leaderboards",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fMWNaYmx0WkY2TEw3Wk0wMjl0TmRBSUFUY2RwSGZEeVltc1QzZ2lnNUFCNmtpQ0ExMElTMmEyNThxSlRzRE1mTlNoMUpNODV0bFYxVkNVOFFieVVPUm1GR1VvdFVKUDJwbzlnelJRTmY?oc=5",
-   "source": "Crypto Briefing",
-   "published": "2026-12-17T00:36:08Z",
-   "image": "",
-   "also": [
-    "Unite.AI"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "8543a6704efa",
-   "title": "Meta Muse Video 2: Multi-Shot AI Video With Sound Tops Text-to-Video Rankings",
-   "url": "https://www.cined.com/meta-muse-video-2-multi-shot-ai-video-with-sound-tops-text-to-video-rankings/",
-   "source": "CineD",
-   "published": "2026-12-17T00:27:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.AQKzo8cpmLwVt_3q5pqMlg&pid=News",
-   "also": [
-    "KuCoin",
-    "dukagjini.com",
-    "CEO Economy"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "9da3530de3e2",
-   "title": "Google Artists AI Lessons 2026: Flow, Veo, Lyria 4",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOW0ydnNkd0prZGFaSUlmdEM4WXFSQmktUXlScXY4bDVfOTRhdzJyZXEtU3FlMXpGeGtoUjRySkFDZnhtYWEwV2FuSmpQTUppR0pIdVIzRXVEa0twbUJ0VGNwUlY5NmRfOVBHV2FLa3kwSGs3Rnc3akFHV3BVakJxTG9qSVk0XzBHdlA5b3RBdy1FUlNQcGlld3oyYTBieEFZdFVPekY4WXZIZmFtMDZINVJubzZZRGZnV3c?oc=5",
-   "source": "explainx.ai",
-   "published": "2026-12-17T00:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "8109b0c98c07",
-   "title": "PixVerse V7 vs Luma Ray 3.2: Finished Clip or Plate",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ndzJGOEVHQzI0RFd1SGJEY3l4LXBWVzF2ZGs3VTM5dThqWnU5UldmWWdhbjJKQjZ6d2hDQ0MtXzhUUDlGalN0aE5TN1RBakpwYzduVmhLWDNqY0FUc1plYTVldzk3eVFWenc?oc=5",
-   "source": "OrcaRouter",
-   "published": "2026-12-16T23:46:13Z",
-   "image": "",
-   "also": [],
-   "sub": "How-to"
-  },
-  {
-   "id": "a1fa1eb6e6b0",
-   "title": "Flow AI Video Expands Its AI Video Generator for TikTok, Reels and YouTube Shorts",
-   "url": "https://www.financialcontent.com/article/247pressrelease-2026-12-17-flow-ai-video-expands-its-ai-video-generator-for-tiktok-reels-and-youtube-shorts",
-   "source": "financialcontent",
-   "published": "2026-12-16T23:00:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.8XFRToRpKQ87EV4xdTyQzA&pid=News",
-   "also": [
-    "FinancialContent"
-   ],
    "sub": ""
   }
  ],
  "sources": 67,
  "sources_failed": [
-  "AI Filmmaking Academy",
-  "Curious Refuge",
   "Import AI",
-  "Matt Wolfe",
-  "MattVidPro",
-  "Runway",
-  "Skill Leap AI",
   "VentureBeat"
  ]
 }
