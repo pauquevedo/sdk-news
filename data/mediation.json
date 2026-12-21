@@ -1,64 +1,13 @@
 {
  "id": "mediation",
  "title": "Mediation",
- "generated": "2026-12-21T05:20:59Z",
- "highlights": [
-  {
-   "id": "790f379b753a",
-   "title": "Meridian v2.3.0: Time-varying media effects, combining models, and new educational videos",
-   "url": "https://developers.google.com/ads/blog/posts/2026/12/meridian-v23-time-varying-media-effects-and-combining-models",
-   "source": "Google Ads Developer Blog",
-   "published": "2026-12-18T00:00:00Z",
-   "image": "https://developers.google.com/ads/blog/images/meridian-v23-roi-by-interval.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "44cedf594699",
-   "title": "Meridian v2.0 to v2.2 recap: Meridian GeoX, Full-Funnel MMM, JAX speedups, and non-negative baselines",
-   "url": "https://developers.google.com/ads/blog/posts/2026/12/meridian-v20-to-v22-release-recap",
-   "source": "Google Ads Developer Blog",
-   "published": "2026-12-17T00:00:00Z",
-   "image": "https://developers.google.com/ads/blog/images/meridian-v20-measurement-trifecta.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "05dd5c6e158d",
-   "title": "Prepare for Android mediation adapters built against GMA Next-Gen SDK",
-   "url": "https://developers.google.com/ads/blog/posts/2026/12/prepare-for-android-mediation-adapters-built-with-next-gen",
-   "source": "Google Ads Developer Blog",
-   "published": "2026-12-11T00:00:00Z",
-   "image": "https://www.gstatic.com/devrel-devsite/prod/v44f2b410b630921124fa07b0778c464f7712d8f06e1bd27c873fa41e09eb5079/developers/images/opengraph/white.png",
-   "also": [
-    "PPC Land"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "a47b3018c356",
-   "title": "Promoting Display & Video 360 API v5 to general availability",
-   "url": "https://developers.google.com/ads/blog/posts/2026/12/promoting-display-video-360-api-v5",
-   "source": "Google Ads Developer Blog",
-   "published": "2026-12-11T00:00:00Z",
-   "image": "https://www.gstatic.com/devrel-devsite/prod/v44f2b410b630921124fa07b0778c464f7712d8f06e1bd27c873fa41e09eb5079/developers/images/opengraph/white.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "0bc5f2f46deb",
-   "title": "The Google Ad Manager API is now generally available",
-   "url": "https://developers.google.com/ads/blog/posts/2026/12/the-google-ad-manager-api-is-now-generally-available",
-   "source": "Google Ads Developer Blog",
-   "published": "2026-12-08T00:00:00Z",
-   "image": "https://www.gstatic.com/devrel-devsite/prod/v44f2b410b630921124fa07b0778c464f7712d8f06e1bd27c873fa41e09eb5079/developers/images/opengraph/white.png",
-   "also": [],
-   "sub": ""
-  }
- ],
+ "generated": "2026-12-21T08:10:25Z",
+ "max_age_h": 48,
+ "highlights": [],
  "feed": [],
  "sources": 61,
  "sources_failed": [
+  "Gamigion",
   "Lancaric"
  ]
 }

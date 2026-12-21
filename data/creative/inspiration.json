@@ -1,7 +1,8 @@
 {
  "id": "inspiration",
  "title": "Inspiration",
- "generated": "2026-12-21T05:25:24Z",
+ "generated": "2026-12-21T08:19:08Z",
+ "max_age_h": 48,
  "highlights": [
   {
    "id": "c737270ba27a",
@@ -12,6 +13,16 @@
    "image": "https://www.stashmedia.tv/wp-content/uploads/standard-entry-fees-extended-to-8-jan-1920x1080-1.jpg",
    "also": [],
    "sub": "Motion"
+  },
+  {
+   "id": "861806e4075c",
+   "title": "How Koto Reimagined the AWS Brand Identity",
+   "url": "https://abduzeedo.com/how-koto-reimagined-aws-brand-identity/",
+   "source": "Abduzeedo",
+   "published": "2026-12-20T16:06:24Z",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/aws-hero-1600.jpg",
+   "also": [],
+   "sub": "Design"
   },
   {
    "id": "b196a09b9286",
@@ -34,6 +45,18 @@
    "sub": "Japan"
   },
   {
+   "id": "0fedb1c153e2",
+   "title": "Donald Trump Sued Over Lake Ontario’s ‘Lake America’ Rebrand In New York Lawsuit",
+   "url": "https://community.designtaxi.com/topic/54163-donald-trump-sued-over-lake-ontarios-lake-america-rebrand-in-new-york-lawsuit/",
+   "source": "DesignTAXI",
+   "published": "2026-12-21T08:04:36Z",
+   "image": "https://designtaxi.com/userfiles/forum-topic-news/thumbnail/7325/7325-w450.jpg",
+   "also": [],
+   "sub": "Design"
+  }
+ ],
+ "feed": [
+  {
    "id": "ab719ec051cc",
    "title": "Shelf Life 140: The 2026 Best of Shelf Life",
    "url": "https://thedieline.com/shelf-life-140-the-2026-best-of-shelf-life/",
@@ -44,24 +67,32 @@
    "sub": "Design"
   },
   {
-   "id": "98b244053e02",
-   "title": "2026 was a landmark year for video game art – here are 10 games that impressed",
-   "url": "https://www.creativebloq.com/features/2026-was-a-landmark-year-for-video-game-art-here-are-10-games-that-impressed",
-   "source": "Creative Bloq",
-   "published": "2026-12-20T14:00:00Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/FiFkVavixv6FsUoa4iaKVg-1920-80.jpg",
-   "also": [],
-   "sub": "Design"
-  }
- ],
- "feed": [
-  {
    "id": "555dce60b854",
    "title": "‘Brother Bear’ Co-Director Launches Free Animation Browser-Based App",
    "url": "https://community.designtaxi.com/topic/54099-brother-bear-co-director-launches-free-animation-browser-app-that-leaves-ai-out-of-the-picture/",
    "source": "DesignTAXI",
    "published": "2026-12-21T01:20:26Z",
    "image": "https://designtaxi.com/userfiles/forum-topic-news/thumbnail/7323/7323-w450.jpg",
+   "also": [],
+   "sub": "Design"
+  },
+  {
+   "id": "0648a9b5bbdb",
+   "title": "Best of the Week: Pentagram, Klim Type Foundry, and AREA 17",
+   "url": "https://abduzeedo.com/best-week-pentagram-klim-type-foundry-and-area-17/",
+   "source": "Abduzeedo",
+   "published": "2026-12-20T14:04:04Z",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_best-of-week-2026-W51.jpg",
+   "also": [],
+   "sub": "Design"
+  },
+  {
+   "id": "98b244053e02",
+   "title": "2026 was a landmark year for video game art – here are 10 games that impressed",
+   "url": "https://www.creativebloq.com/features/2026-was-a-landmark-year-for-video-game-art-here-are-10-games-that-impressed",
+   "source": "Creative Bloq",
+   "published": "2026-12-20T14:00:00Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/FiFkVavixv6FsUoa4iaKVg-1920-80.jpg",
    "also": [],
    "sub": "Design"
   },
@@ -86,6 +117,26 @@
    "sub": "Design"
   },
   {
+   "id": "5ae5d88a3de6",
+   "title": "Typography: Shuffle Variable by Local Type Co.",
+   "url": "https://abduzeedo.com/typography-shuffle-variable-local-type-co/",
+   "source": "Abduzeedo",
+   "published": "2026-12-20T05:45:49Z",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_shuffle.jpg",
+   "also": [],
+   "sub": "Design"
+  },
+  {
+   "id": "0addec000b0e",
+   "title": "Field Unit: Disciplined Minimalist Web Design",
+   "url": "https://abduzeedo.com/field-unit-disciplined-minimalist-web-design/",
+   "source": "Abduzeedo",
+   "published": "2026-12-20T04:01:41Z",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_field-unit-minimal-gallery-minimal-gallery.jpg",
+   "also": [],
+   "sub": "Design"
+  },
+  {
    "id": "9bda28356afd",
    "title": "Osaji Kyoto, a Former Sake Brewery Reimagined as a Café and Concept Store",
    "url": "https://pen-online.com/travel/osaji-kyoto-a-former-sake-brewery-reimagined-as-a-cafe-and-concept-store/",
@@ -96,6 +147,16 @@
    "sub": "Japan"
   },
   {
+   "id": "363295e2ff95",
+   "title": "Book Design: Gold-Foil Craft for This Is Absolutely Real",
+   "url": "https://abduzeedo.com/book-design-gold-foil-craft-absolutely-real/",
+   "source": "Abduzeedo",
+   "published": "2026-12-19T22:01:22Z",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_this-absolutely-real-packaging-world.jpg",
+   "also": [],
+   "sub": "Design"
+  },
+  {
    "id": "6fb73e69e2fd",
    "title": "From Alien to The Witcher, this artist's pencil sketches capture movie and game characters in a different light",
    "url": "https://www.creativebloq.com/features/from-alien-to-the-witcher-this-artists-pencil-sketches-capture-movie-and-game-characters-in-a-different-light",
@@ -104,558 +165,10 @@
    "image": "https://cdn.mos.cms.futurecdn.net/JLPi8QUQtvHqaQhywtGj2G-1920-80.jpg",
    "also": [],
    "sub": "Design"
-  },
-  {
-   "id": "7dba76430307",
-   "title": "btrax - Design Across Japan and America",
-   "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5vYW5QbFVlTjJiRGpIbDZDTGFUZTZPOGZWZXdlSndSNWpKMXJBUkJpbVIwU0dSZlBKeVRnVVlB?oc=5",
-   "source": "yespress.io",
-   "published": "2026-12-19T02:40:55Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [],
-   "sub": "Japan"
-  },
-  {
-   "id": "67611cbeaad0",
-   "title": "Design revealed for reconstruction of Tokyo’s Harajuku Station, opens this spring",
-   "url": "https://soranews24.com/2026/12/19/design-revealed-for-reconstruction-of-tokyos-harajuku-station-opens-this-spring/",
-   "source": "SoraNews24",
-   "published": "2026-12-19T01:00:07Z",
-   "image": "https://soranews24.com/wp-content/uploads/sites/3/2026/12/2_164195.jpg",
-   "also": [],
-   "sub": "Japan"
-  },
-  {
-   "id": "a2f850a98b87",
-   "title": "Steelworks Hops to it for Oakley’s 2026 Holiday Campaign",
-   "url": "https://www.stashmedia.tv/steelworks-hops-to-it-for-oakleys-2026-holiday-campaign/",
-   "source": "Stash",
-   "published": "2026-12-18T17:46:30Z",
-   "image": "https://www.stashmedia.tv/wp-content/uploads/Oakley-2026-Holiday-Campaign-Brutalist-Hive-by-Steelworks-STASH-MAGAZINE4-1920x1080.jpg",
-   "also": [],
-   "sub": "Motion"
-  },
-  {
-   "id": "a1d9ad39cb06",
-   "title": "Portia Munson’s Diaphanous Bridal Chamber Drips with Lace and Tulle",
-   "url": "https://www.thisiscolossal.com/2026/12/portia-munson-her-chamber-installation/",
-   "source": "Colossal",
-   "published": "2026-12-18T17:41:25Z",
-   "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/munson-2.jpg",
-   "also": [],
-   "sub": "Art"
-  },
-  {
-   "id": "17c73130d9a3",
-   "title": "Ticker: Chris Jansing Signs Off From MS NOW, Skydance 60 Minutes Report Leaked",
-   "url": "https://www.adweek.com/tvnewser/ticker-chris-jansing-signs-off-from-ms-now-skydance-60-minutes-report-leaked/",
-   "source": "Adweek",
-   "published": "2026-12-18T16:22:49Z",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/Chris-Jansing-Last-Day-MS-NOW-e1797625777517.jpeg?w=600&h=315&crop=1",
-   "also": [],
-   "sub": "Campaigns"
-  },
-  {
-   "id": "6d4ec298c1c3",
-   "title": "Our Favorite Minimalist Furniture Designs Spotted in 2026",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWmhEZlF2OXdBTzgwU0tpSndfVHZYSWJ3cUdqNzNtREdER0NlRzlMRzFLbVlwLUw4WkU2TEVXZ043U2V6akhsc2w1NkFnOXhnLUN6eUxUakdkZmpORUhqUGRTNlBENlU5YVFBYkl2ZUZvRWJhdlY3c1h2ODctbXBjTDZaRF9KTFdlU2c3TXQ2UlE1eHEwWkJBMA?oc=5",
-   "source": "Core77",
-   "published": "2026-12-18T15:26:20Z",
-   "image": "",
-   "also": [],
-   "sub": "Japan"
-  },
-  {
-   "id": "a5b2cd180142",
-   "title": "Sprite Bets On Hydration With New Electrolyte Beverage",
-   "url": "https://thedieline.com/sprite-bets-on-hydration-with-new-electrolyte-beverage/",
-   "source": "Dieline",
-   "published": "2026-12-18T14:36:55Z",
-   "image": "https://thedieline.com/wp-content/uploads/2026/12/4.png",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "2e6007e8c9a7",
-   "title": "Dunkin’ Donuts Beams Its Menu Into Space",
-   "url": "https://musebyclios.com/advertising/dunkin-beams-its-menu-into-space/?utm_source=rss&utm_medium=rss&utm_campaign=dunkin-beams-its-menu-into-space",
-   "source": "Muse by Clios",
-   "published": "2026-12-18T14:30:00Z",
-   "image": "https://cdn.musebyclios.com/wp-content/uploads/2026/12/18093353/DUNK2.jpg",
-   "also": [],
-   "sub": "Campaigns"
-  },
-  {
-   "id": "003f87d76479",
-   "title": "Harry Potter’s Hedwig Flies Across Uber’s Map in a New Ad Feature",
-   "url": "https://www.adweek.com/commerce/harry-potters-hedwig-flies-across-ubers-map-in-a-new-ad-feature/",
-   "source": "Adweek",
-   "published": "2026-12-18T14:23:23Z",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/Uber-Harry-Potter.jpg?w=600&h=315&crop=1",
-   "also": [],
-   "sub": "Campaigns"
-  },
-  {
-   "id": "bfe92ca23d73",
-   "title": "What If a Wine Label Let You See the Sediment on Purpose?",
-   "url": "https://thedieline.com/what-if-a-wine-label-let-you-see-the-sediment-on-purpose/",
-   "source": "Dieline",
-   "published": "2026-12-18T14:19:30Z",
-   "image": "https://thedieline.com/wp-content/uploads/2026/12/5-bc85aae533ec2339e326a6058e2a0397.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "196f03479799",
-   "title": "In Red Antler’s Small Wonder Redesign, the Powder Becomes the Brand",
-   "url": "https://thedieline.com/in-red-antlers-small-wonder-redesign-the-powder-becomes-the-brand/",
-   "source": "Dieline",
-   "published": "2026-12-18T14:15:44Z",
-   "image": "https://thedieline.com/wp-content/uploads/2026/12/260825_SmallWonder_S03_GroupShot_COMP-V1-scaled.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "3c3d199b2079",
-   "title": "Today: The DIELINE Awards 2027 Winter Rate Ends at 11:59 PM PT",
-   "url": "https://thedieline.com/today-dieline-awards-2027-winter-rate-ends/",
-   "source": "Dieline",
-   "published": "2026-12-18T14:00:00Z",
-   "image": "https://thedieline.com/wp-content/uploads/2026/12/DA27-WIN-WP-W5-featured-3840x2160-1-scaled.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "2737892c6866",
-   "title": "30,000 Papa John’s Customers Sent In Pizza Pics. Here’s What the Brand Learned.",
-   "url": "https://www.adweek.com/brand-marketing/30000-papa-johns-customers-sent-in-pizza-pics-heres-what-the-brand-learned/",
-   "source": "Adweek",
-   "published": "2026-12-18T13:14:05Z",
-   "image": "",
-   "also": [],
-   "sub": "Campaigns"
-  },
-  {
-   "id": "76fdfb585ca1",
-   "title": "With ChatGPT for Marketing, OpenAI Makes a Direct Play for the Marketing Department",
-   "url": "https://www.adweek.com/media/with-chatgpt-for-marketing-openai-makes-a-direct-play-for-the-marketing-department/",
-   "source": "Adweek",
-   "published": "2026-12-18T12:00:11Z",
-   "image": "",
-   "also": [],
-   "sub": "Campaigns"
-  },
-  {
-   "id": "51a8de9dc964",
-   "title": "Callen Supergroup Bands Together to Perform a ‘Holding Company Christmas’",
-   "url": "https://musebyclios.com/music/callen-supergroup-bands-together-to-perform-a-holding-company-christmas/?utm_source=rss&utm_medium=rss&utm_campaign=callen-supergroup-bands-together-to-perform-a-holding-company-christmas",
-   "source": "Muse by Clios",
-   "published": "2026-12-18T12:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": "Campaigns"
-  },
-  {
-   "id": "9ebe277a3948",
-   "title": "The Daily Heller: Not Nothing to Speak Of",
-   "url": "https://www.printmag.com/daily-heller/the-daily-heller-nothing-to-speak-of/",
-   "source": "PRINT",
-   "published": "2026-12-18T12:00:00Z",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-17-at-2.46.28-PM.png?resize=1000%2C495&quality=80&ssl=1",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "2dfad38e1228",
-   "title": "from recyclable aluminum to architectural ceramics, spanish design sheds the idea of materials as neutral surfaces",
-   "url": "https://www.designboom.com/design/recyclable-aluminum-architectural-ceramics-spanish-design-surfaces/",
-   "source": "designboom",
-   "published": "2026-12-18T11:20:04Z",
-   "image": "https://www.designboom.com/wp-content/uploads/2026/12/icex_designboom-700-2-500x400-22b08q85r692.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "fe3f34847c65",
-   "title": "What the Bitcoin symbol looks like in nearly 100 fonts",
-   "url": "https://www.fastcompany.com/91657788/bitcoin-symbol-for-97-fonts?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-   "source": "Fast Company",
-   "published": "2026-12-18T11:00:00Z",
-   "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91657788-bitcoin-symbol.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "d327e311f73b",
-   "title": "An Ikea bag that doubles as a jacket that doubles as suitcase. Sure, why not?",
-   "url": "https://www.fastcompany.com/91659982/ikea-bag-storage-coat?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-   "source": "Fast Company",
-   "published": "2026-12-18T11:00:00Z",
-   "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/01-91659982-ikea-jacket.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "c1ae29044d24",
-   "title": "designboom readers mark 2026: meet the art winners voted by our community",
-   "url": "https://www.designboom.com/art/designboom-readers-mark-2026-art-winners/",
-   "source": "designboom",
-   "published": "2026-12-18T10:55:16Z",
-   "image": "https://www.designboom.com/wp-content/uploads/2026/12/art_thumb_700x560-500x400-22b08q85r299.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "679a0b05de3d",
-   "title": "at zeitz MOCAA, six artists reflect on the past and future of african cinema",
-   "url": "https://www.designboom.com/art/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw/",
-   "source": "designboom",
-   "published": "2026-12-18T10:25:34Z",
-   "image": "https://www.designboom.com/wp-content/uploads/2026/12/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw-designboom-700-500x400-22b08q85r512.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "53274c6dfa18",
-   "title": "How GLP‑1 drugs are making it harder to return clothes",
-   "url": "https://www.fastcompany.com/91659327/glp1-drugs-retailers-overhaul-return-policies-clothes?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-   "source": "Fast Company",
-   "published": "2026-12-18T09:30:00Z",
-   "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91659327-glp-and-retail.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "dcf16203f556",
-   "title": "Inside the artist's sketchbook: Matteo Piana reveals his black-and-white drawings",
-   "url": "https://www.creativebloq.com/features/inside-the-artists-sketchbook-matteo-piana-reveals-his-black-and-white-drawings",
-   "source": "Creative Bloq",
-   "published": "2026-12-18T08:00:00Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/TXsRntz3LB2C5FJYcRkQDF-1920-80.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "dc097c1c3a7c",
-   "title": "AI時代、プロはどう作る？アドビと広がる表現の最前線 | AI時代、プロはどう作る？アドビと広がる表現の最前線：第2回soda design・柴田ユウスケ",
-   "url": "https://www.japandesign.ne.jp/column/adobe-202611/",
-   "source": "JDN",
-   "published": "2026-12-18T06:25:44Z",
-   "image": "https://www.japandesign.ne.jp/wp/wp-content/uploads/2026/12/media_189aee6db344b6ddb95e10c7d7722c534bdff93f1-840x490.webp",
-   "also": [],
-   "sub": "Japan"
-  },
-  {
-   "id": "20b55a8298a1",
-   "title": "Starbucks Japan gives away free drink customisations…if you wear the colours of a Japanese mascot character",
-   "url": "https://soranews24.com/2026/12/18/starbucks-japan-gives-away-free-drink-customisations-if-you-wear-the-colours-of-a-japanese-mascot-character/",
-   "source": "SoraNews24",
-   "published": "2026-12-18T03:00:41Z",
-   "image": "https://soranews24.com/wp-content/uploads/sites/3/2026/12/Starbucks-Japan-Gachapin-Mukku-Japanese-mascots-Christmas-2026-matcha-drinks-customisation-limited-edition-menu-news-1.jpg",
-   "also": [],
-   "sub": "Japan"
-  },
-  {
-   "id": "5bbff5e2e72a",
-   "title": "Google Refreshes Its Logo After Over A Decade In Blink-And-You’ll-Miss-It Change",
-   "url": "http://www.designtaxi.com/news/427489/Google-Refreshes-Its-Logo-After-Over-A-Decade-In-Blink-And-You-ll-Miss-It-Change/",
-   "source": "DesignTAXI",
-   "published": "2026-12-18T01:20:17Z",
-   "image": "https://designtaxi.com/userfiles/news/thumbnail/427489.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "ffd013e6fc44",
-   "title": "‘Art of the New York Subway’ Brims with Hundreds of Underground Installations",
-   "url": "https://www.thisiscolossal.com/2026/12/art-of-the-new-york-subway-book-adrian-brune/",
-   "source": "Colossal",
-   "published": "2026-12-17T22:03:59Z",
-   "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/subway-10.jpeg",
-   "also": [],
-   "sub": "Art"
-  },
-  {
-   "id": "0be8584d448e",
-   "title": "Guadalupe Maravilla Transforms a New York Hall into a Glowing Sanctuary for Healing",
-   "url": "https://www.thisiscolossal.com/2026/12/guadalupe-maravilla-consejos-de-las-estrellas/",
-   "source": "Colossal",
-   "published": "2026-12-17T20:09:10Z",
-   "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/maravilla-2.jpg",
-   "also": [],
-   "sub": "Art"
-  },
-  {
-   "id": "9c19cfd8a667",
-   "title": "BTS Bears: Here’s how Nick Ball & Untold Studios Made Christmas Just Right for Morrisons",
-   "url": "https://www.stashmedia.tv/bts-bears-heres-how-nick-ball-untold-studios-made-christmas-just-right-for-morrisons/",
-   "source": "Stash",
-   "published": "2026-12-17T18:00:26Z",
-   "image": "https://www.stashmedia.tv/wp-content/uploads/Morrisons-holiday-ad-2026-Christmas-Made-Just-Right-by-MJZ-Nick-Ball-Untold-Studios-STASH-MAGAZINE2-1920x958.jpg",
-   "also": [],
-   "sub": "Motion"
-  },
-  {
-   "id": "cc959ae3e513",
-   "title": "Nexus Studios Signs Mixed-Medium Director Kapi Kurtaran",
-   "url": "https://www.stashmedia.tv/nexus-studios-signs-mixed-medium-director-kapi-kurtaran/",
-   "source": "Stash",
-   "published": "2026-12-17T16:12:59Z",
-   "image": "",
-   "also": [],
-   "sub": "Motion"
-  },
-  {
-   "id": "f7bf0db46333",
-   "title": "Who is the Future Adobe User?",
-   "url": "https://www.printmag.com/featured-design-inspiration/who-is-the-future-adobe-user/",
-   "source": "PRINT",
-   "published": "2026-12-17T16:00:00Z",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Resh-Sidhu_Headshot.png?resize=682%2C1024&quality=80&ssl=1",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "5ac21f87856a",
-   "title": "Unholy Night: Kieran Culkin Rants His Way to Ad of the Week Honors for Netflix",
-   "url": "https://musebyclios.com/advertising/unholy-night-kieran-culkin-rants-his-way-to-ad-of-the-week-honors-for-netflix/?utm_source=rss&utm_medium=rss&utm_campaign=unholy-night-kieran-culkin-rants-his-way-to-ad-of-the-week-honors-for-netflix",
-   "source": "Muse by Clios",
-   "published": "2026-12-17T15:15:00Z",
-   "image": "",
-   "also": [],
-   "sub": "Campaigns"
-  },
-  {
-   "id": "9abd945e8442",
-   "title": "Studio Ghibli releases new Heartwarming Totoro plushie collection",
-   "url": "https://soranews24.com/2026/12/18/studio-ghibli-releases-new-heartwarming-totoro-plushie-collection/",
-   "source": "SoraNews24",
-   "published": "2026-12-17T15:00:53Z",
-   "image": "https://soranews24.com/wp-content/uploads/sites/3/2026/12/Studio-Ghibli-anime-shop-My-Neighbour-Totoro-plushie-soft-plush-toy-Hayao-Miyazaki-merchandise-goods-news-6-1.jpg",
-   "also": [],
-   "sub": "Japan"
-  },
-  {
-   "id": "374220c30f50",
-   "title": "Sunlit Reads and Relaxing Beverages Glow in Leah Gardner’s Luminous Paintings",
-   "url": "https://www.thisiscolossal.com/2026/12/leah-gardner-sunlit-still-life-paintings-books/",
-   "source": "Colossal",
-   "published": "2026-12-17T14:22:33Z",
-   "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/gardner-8.jpeg",
-   "also": [],
-   "sub": "Art"
-  },
-  {
-   "id": "bdff9185ee31",
-   "title": "2 Santas in a Rented Car Get Existential for Xmas",
-   "url": "https://musebyclios.com/advertising/2-santas-in-a-rented-car-get-existential-for-xmas/?utm_source=rss&utm_medium=rss&utm_campaign=2-santas-in-a-rented-car-get-existential-for-xmas",
-   "source": "Muse by Clios",
-   "published": "2026-12-17T14:15:00Z",
-   "image": "",
-   "also": [],
-   "sub": "Campaigns"
-  },
-  {
-   "id": "823edeef27ec",
-   "title": "Everyone's hating on the new OREO logo – but I kind of love it",
-   "url": "https://www.creativebloq.com/news/everyones-hating-on-the-new-oreo-logo-but-i-kind-of-love-it",
-   "source": "Creative Bloq",
-   "published": "2026-12-17T13:13:57Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/vr8KtMjNdMyTChPbfKS9Ye-1920-80.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "f0a363f36b6a",
-   "title": "Oreo Seems To Be Rolling Out A Kooky New Logo In 2027",
-   "url": "https://community.designtaxi.com/topic/53499-oreo-seems-to-be-rolling-out-a-kooky-new-logo-in-2027/",
-   "source": "DesignTAXI",
-   "published": "2026-12-17T12:03:34Z",
-   "image": "https://designtaxi.com/userfiles/forum-topic-news/thumbnail/7320/7320-w450.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "163ae83654fc",
-   "title": "Your Name director Makoto Shinkai reveals new anime movie, Window Between Us [Video]",
-   "url": "https://soranews24.com/2026/12/17/your-name-director-makoto-shinkai-reveals-new-anime-movie-window-between-us-video/",
-   "source": "SoraNews24",
-   "published": "2026-12-17T12:00:19Z",
-   "image": "https://soranews24.com/wp-content/uploads/sites/3/2026/12/0_be1319.jpg",
-   "also": [],
-   "sub": "Japan"
-  },
-  {
-   "id": "09f6aec7caf8",
-   "title": "The Daily Heller: The Milton Glaser Show …",
-   "url": "https://www.printmag.com/daily-heller/the-daily-heller-the-milton-glaser-show/",
-   "source": "PRINT",
-   "published": "2026-12-17T12:00:00Z",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/012.jpg?resize=1000%2C666&quality=89&ssl=1",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "9a2767b3076b",
-   "title": "Unique Japanese museum engages senses, inspires creativity",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM05ZX21fYmVCVlFCQzhiSTBGUFhOY0hsNzU0eFAtVzZHMW1iOUV3dlQxSFFEdjNEb0Jzb3RlU2ZMNF9ZamRZQXlHSTdmYlVBS25aUVM0THdzOWtSanhuN0dHTnBmc1dRS2xpWTlLbFdLelJOVFBrRXZZVnEzdnpUNnh0ajk2U2RUWXMyS2E3eHFYLUppSk0wSA?oc=5",
-   "source": "Azərtac",
-   "published": "2026-12-17T10:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": "Japan"
-  },
-  {
-   "id": "84ab43efd94e",
-   "title": "YOSHIROTTEN joins forces with Pokémon and unveils his largest solo exhibition to date",
-   "url": "https://pen-online.com/arts/yoshirotten-joins-forces-with-pokemon-and-unveils-his-largest-solo-exhibition-to-date/",
-   "source": "Pen Online",
-   "published": "2026-12-17T09:00:52Z",
-   "image": "",
-   "also": [],
-   "sub": "Japan"
-  },
-  {
-   "id": "48874b07cd0b",
-   "title": "How to create engaging fantasy artwork: 10 tips from a pro",
-   "url": "https://www.creativebloq.com/how-to/how-to-create-engaging-fantasy-artwork-10-tips-from-a-pro",
-   "source": "Creative Bloq",
-   "published": "2026-12-17T08:00:00Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/create-engaging-fantasy-artwork-DZVQxbefsY3vPxWxniTTSi-1920-80.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "a42b896d1d70",
-   "title": "How illustrator Jake Foreman swapped agency life for 4am sketching sessions and a global client list",
-   "url": "https://www.creativeboom.com/inspiration/how-illustrator-jake-foreman-swapped-agency-life-for-4am-sketching-sessions-and-a-global-client-list/",
-   "source": "Creative Boom",
-   "published": "2026-12-17T07:30:00Z",
-   "image": "https://media.creativeboom.com/aa83aa52-0a0d-48bc-80ff-27bbdd143995/conversions/dbd04feeb164cc8867202bcf9b64840f853542e1-medium.webp",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "b2c950f819be",
-   "title": "Following an ‘Alien philosophy’, Evi O believes that every book needs its own language",
-   "url": "https://www.creativeboom.com/inspiration/following-an-alien-philosophy-evi-o-believes-that-every-book-needs-its-own-language/",
-   "source": "Creative Boom",
-   "published": "2026-12-17T07:15:00Z",
-   "image": "https://media.creativeboom.com/a1bbb0ce-042b-442d-9531-1a7a64fc0b9a/conversions/7fd996c78e49b29effd4072066a7f9428e09a465-medium.webp",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "83c5e8c09510",
-   "title": "How Valeria Duque turns photographs into embroidered works of art",
-   "url": "https://www.creativeboom.com/inspiration/how-valeria-duque-turns-photographs-into-embroidered-works-of-art/",
-   "source": "Creative Boom",
-   "published": "2026-12-17T06:30:00Z",
-   "image": "https://media.creativeboom.com/cdc1d9eb-f387-47a8-98f8-a6f9f209b682/conversions/87f59a79366368866cb1456cd69c54c6ea7ea3fa-medium.webp",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "a15d2db8932d",
-   "title": "2026年度グッドデザイン・ニューホープ賞は、「虫秘茶｜昆虫の消化から、新しい食の可能性を拓く」に決定",
-   "url": "https://www.japandesign.ne.jp/news/2026/12/91515/",
-   "source": "JDN",
-   "published": "2026-12-17T04:40:20Z",
-   "image": "https://www.japandesign.ne.jp/wp/wp-content/uploads/2026/12/26NHA040001-792x560.jpg",
-   "also": [],
-   "sub": "Japan"
-  },
-  {
-   "id": "6096208566f1",
-   "title": "宮殿や修道院など世界の「歴史建築ホテル」を紹介、書籍『タイムトラベル・ホテル』が発売",
-   "url": "https://www.japandesign.ne.jp/news/2026/12/91529/",
-   "source": "JDN",
-   "published": "2026-12-17T03:00:38Z",
-   "image": "https://www.japandesign.ne.jp/wp/wp-content/uploads/2026/12/12505-1308-7e0e765030dc66e053e40848839530d7-1600x2270-1-395x560.webp",
-   "also": [],
-   "sub": "Japan"
-  },
-  {
-   "id": "5c479b77b152",
-   "title": "Say hello to the founding partners backing independent journalism",
-   "url": "https://www.creativeboom.com/news/founding-partners-launch/",
-   "source": "Creative Boom",
-   "published": "2026-12-16T15:00:00Z",
-   "image": "https://media.creativeboom.com/0ba399e7-c377-48ae-81ab-e4d8c99a21b7/conversions/42b725bedff66568aa412efcf476ce4af0394bf3-medium.webp",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "8949c8511168",
-   "title": "What the Screen Remembers: Volvox Labs at OFFF Barcelona 2026",
-   "url": "https://motionographer.com/2026/12/16/what-the-screen-remembers-volvox-labs-at-offf-barcelona-2026/",
-   "source": "Motionographer",
-   "published": "2026-12-16T14:52:09Z",
-   "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/volvox-labs-astral-twin-offf-barcelona-2026.webp?fit=700%2C525&quality=80&ssl=1",
-   "also": [],
-   "sub": "Motion"
-  },
-  {
-   "id": "f909ef94fb78",
-   "title": "Keny Chan | Time",
-   "url": "https://motionographer.com/quickie/keny-chan-time/",
-   "source": "Motionographer",
-   "published": "2026-12-16T14:50:14Z",
-   "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/keny-chan-time-01-scaled.jpg?fit=700%2C369&quality=89&ssl=1",
-   "also": [],
-   "sub": "Motion"
-  },
-  {
-   "id": "e3f381f84205",
-   "title": "Dentsu, Nissin Use Anime To Promote New Noodle Line 11/05/2026",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQy1QckM4Yk9mSEdpbXZYM2hmc2VlSUtLR0dlUmY1cEg1dEJUZ2VTTTZfSUtLSFphSEdYUjZNY1JRbmkzdEVmNjhKenc4TzhtSGxYMy1ITzhENmZQS3dHQ0VuNTZGWjkxR0h2dnh3aWFsaWhFMTZDcHNYQmpORF8xVkQtT0t5SEFKYXF1VjNhRm92UGZQLUtCZnFSbllrN3JzT3dIamdicE5YM1ktRTIxLWlicl9vdGxw?oc=5",
-   "source": "MediaPost",
-   "published": "2026-12-16T14:06:07Z",
-   "image": "",
-   "also": [],
-   "sub": "Japan"
-  },
-  {
-   "id": "f3369bf43c25",
-   "title": "sabukaru meets: Japan's Cult Underground Deity, Daisuke Ichiba",
-   "url": "https://sabukaru.online/articles/sabukaru-meets-japans-cult-underground-deity-daisuke-ichiba",
-   "source": "sabukaru",
-   "published": "2026-12-16T12:30:00Z",
-   "image": "https://images.squarespace-cdn.com/content/v1/57825361440243db4a4b7830/1796828189703-XI9QCB5T1S9QL3KCI9QK/2.jpg?format=1500w",
-   "also": [],
-   "sub": "Japan"
-  },
-  {
-   "id": "8d576c0f9579",
-   "title": "The Daily Heller: Comics With and Without Malice Toward All",
-   "url": "https://www.printmag.com/daily-heller/the-daily-heller-7/",
-   "source": "PRINT",
-   "published": "2026-12-16T12:00:00Z",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-15-at-6.14.15-PM.png?resize=488%2C595&quality=80&ssl=1",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "a6f42bae8f67",
-   "title": "AIは表現の幅を広げるツール。キャラクターデザイナー北沢直樹さんに聞く、AIと自分の作業の線引き",
-   "url": "https://www.japandesign.ne.jp/interview/creating-with-ai-kitazawa/",
-   "source": "JDN",
-   "published": "2026-12-16T09:20:40Z",
-   "image": "https://www.japandesign.ne.jp/wp/wp-content/uploads/2026/11/261019_JDN-0233-1-840x560.jpg",
-   "also": [],
-   "sub": "Japan"
-  },
-  {
-   "id": "955e61f21094",
-   "title": "The 45 best billboards of 2026",
-   "url": "https://www.famouscampaigns.com/2026/12/the-45-best-billboards-of-2026/",
-   "source": "Famous Campaigns",
-   "published": "2026-12-16T00:01:51Z",
-   "image": "",
-   "also": [],
-   "sub": "Campaigns"
   }
  ],
  "sources": 22,
- "sources_failed": []
+ "sources_failed": [
+  "PRINT"
+ ]
 }

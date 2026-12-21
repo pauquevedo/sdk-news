@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-21T05:22:04Z",
+ "generated": "2026-12-21T08:15:28Z",
  "memory": [
   {
    "label": "RAM · DDR5 16Gb chip",
-   "price": 51.0,
+   "price": 50.833,
    "unit": "USD",
-   "chg": -0.65,
+   "chg": -0.97,
    "period": "1D",
-   "asof": "Dec.21 2026    11:00 (GMT+8)",
+   "asof": "Dec.21 2026    14:40 (GMT+8)",
    "src": "DRAMeXchange spot"
   },
   {
    "label": "RAM · DDR4 16Gb chip",
-   "price": 66.5,
+   "price": 66.25,
    "unit": "USD",
-   "chg": -0.75,
+   "chg": -1.12,
    "period": "1D",
-   "asof": "Dec.21 2026    11:00 (GMT+8)",
+   "asof": "Dec.21 2026    14:40 (GMT+8)",
    "src": "DRAMeXchange spot"
   },
   {
@@ -25,34 +25,34 @@
    "unit": "USD",
    "chg": 0.0,
    "period": "1D",
-   "asof": "Dec.21 2026    11:00 (GMT+8)",
+   "asof": "Dec.21 2026    14:40 (GMT+8)",
    "src": "DRAMeXchange spot"
   },
   {
    "label": "RAM · DDR5 16GB stick",
-   "price": 243.667,
+   "price": 243.6,
    "unit": "USD",
-   "chg": -0.14,
+   "chg": -0.03,
    "period": "1W",
-   "asof": "Dec.7 2026    14:40 (GMT+8)",
+   "asof": "Dec.14 2026    14:40 (GMT+8)",
    "src": "DRAMeXchange spot"
   },
   {
    "label": "Server RAM · DDR5 32GB RDIMM",
-   "price": 1365.0,
+   "price": 1320.0,
    "unit": "USD",
-   "chg": -12.78,
+   "chg": -3.3,
    "period": "1W",
-   "asof": "Dec.7 2026    14:40 (GMT+8)",
+   "asof": "Dec.14 2026    14:40 (GMT+8)",
    "src": "DRAMeXchange spot"
   },
   {
    "label": "GPU memory · GDDR6 8Gb",
-   "price": 12.585,
+   "price": 12.683,
    "unit": "USD",
-   "chg": 0.18,
+   "chg": 0.78,
    "period": "1W",
-   "asof": "Dec.7 2026    14:40 (GMT+8)",
+   "asof": "Dec.14 2026    14:40 (GMT+8)",
    "src": "DRAMeXchange spot"
   },
   {

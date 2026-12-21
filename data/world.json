@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T05:22:08Z",
+ "generated": "2026-12-21T08:15:31Z",
  "cities": [
   {
    "id": "madrid",
@@ -10,11 +10,11 @@
    "lon": -3.7038,
    "tz": "Europe/Madrid",
    "weather": {
-    "temp": 5,
-    "feels": 1,
+    "temp": 6,
+    "feels": 2,
     "code": 3,
     "wind": 12,
-    "is_day": 0,
+    "is_day": 1,
     "days": [
      {
       "date": "2026-12-21",
@@ -50,10 +50,10 @@
    "tz": "Europe/Madrid",
    "weather": {
     "temp": 10,
-    "feels": 8,
+    "feels": 7,
     "code": 0,
-    "wind": 6,
-    "is_day": 0,
+    "wind": 8,
+    "is_day": 1,
     "days": [
      {
       "date": "2026-12-21",
@@ -64,7 +64,7 @@
      },
      {
       "date": "2026-12-22",
-      "code": 80,
+      "code": 3,
       "max": 16,
       "min": 9,
       "rain": 35
@@ -88,16 +88,16 @@
    "lon": 13.405,
    "tz": "Europe/Berlin",
    "weather": {
-    "temp": 5,
+    "temp": 4,
     "feels": 2,
-    "code": 3,
+    "code": 2,
     "wind": 7,
-    "is_day": 0,
+    "is_day": 1,
     "days": [
      {
       "date": "2026-12-21",
       "code": 3,
-      "max": 7,
+      "max": 6,
       "min": 3,
       "rain": 0
      },
@@ -105,14 +105,14 @@
       "date": "2026-12-22",
       "code": 3,
       "max": 5,
-      "min": 2,
+      "min": 1,
       "rain": 3
      },
      {
       "date": "2026-12-23",
       "code": 61,
       "max": 5,
-      "min": 1,
+      "min": 2,
       "rain": 49
      }
     ]
@@ -127,29 +127,29 @@
    "lon": 116.4074,
    "tz": "Asia/Shanghai",
    "weather": {
-    "temp": 1,
-    "feels": -3,
+    "temp": 0,
+    "feels": -4,
     "code": 0,
-    "wind": 4,
+    "wind": 6,
     "is_day": 1,
     "days": [
      {
       "date": "2026-12-21",
-      "code": 1,
-      "max": 1,
+      "code": 2,
+      "max": 2,
       "min": -8,
       "rain": 0
      },
      {
       "date": "2026-12-22",
       "code": 2,
-      "max": 1,
+      "max": 2,
       "min": -9,
       "rain": 0
      },
      {
       "date": "2026-12-23",
-      "code": 3,
+      "code": 2,
       "max": 3,
       "min": -7,
       "rain": 0

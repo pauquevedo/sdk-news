@@ -1,7 +1,33 @@
 {
- "generated": "2026-12-21T05:26:10Z",
+ "generated": "2026-12-21T08:19:43Z",
  "new_days": 14,
  "news": [
+  {
+   "name": "Mischief 1",
+   "lab": "TBC",
+   "kind": "Video",
+   "tasks": [
+    "image to video"
+   ],
+   "when": "2026-12-20",
+   "link": "https://fal.ai/models/tbc/mischief/mischief-1/image-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab72c3c/-voaJ5CI8W1e07ODNvZ46.jpg",
+   "note": "TBC mischief 1 is the world's first neuron-derived video model. Generate videos 5x faster at a fraction of the cost, so you can explore more ideas, experiment freely, and make more",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Mischief 2",
+   "lab": "TBC",
+   "kind": "Video",
+   "tasks": [
+    "image to video"
+   ],
+   "when": "2026-12-20",
+   "link": "https://fal.ai/models/tbc/mischief/mischief-2/image-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab72a58/HCkjczVRW1-aY-mTgi398.jpg",
+   "note": "Mischief 2 generates 768p videos with audio from text prompts and an optional starting image, with support for a final-frame image, 5-, 10-, or 15-second durations, and landscape o",
+   "source": "fal.ai"
+  },
   {
    "name": "Seedance 2.6",
    "lab": "Bytedance",
@@ -278,6 +304,32 @@
   }
  ],
  "rows": [
+  {
+   "name": "Mischief 1",
+   "lab": "TBC",
+   "kind": "Video",
+   "tasks": [
+    "image to video"
+   ],
+   "when": "2026-12-20",
+   "link": "https://fal.ai/models/tbc/mischief/mischief-1/image-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab72c3c/-voaJ5CI8W1e07ODNvZ46.jpg",
+   "note": "TBC mischief 1 is the world's first neuron-derived video model. Generate videos 5x faster at a fraction of the cost, so you can explore more ideas, experiment freely, and make more",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Mischief 2",
+   "lab": "TBC",
+   "kind": "Video",
+   "tasks": [
+    "image to video"
+   ],
+   "when": "2026-12-20",
+   "link": "https://fal.ai/models/tbc/mischief/mischief-2/image-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab72a58/HCkjczVRW1-aY-mTgi398.jpg",
+   "note": "Mischief 2 generates 768p videos with audio from text prompts and an optional starting image, with support for a final-frame image, 5-, 10-, or 15-second durations, and landscape o",
+   "source": "fal.ai"
+  },
   {
    "name": "Seedance 2.6",
    "lab": "Bytedance",
@@ -797,36 +849,6 @@
    "link": "https://fal.ai/models/minimax/h3-max-turbo/text-to-video",
    "image": "https://v3b.fal.media/files/b/0aa8d50b/vj4BiCoQwOlmK7ku4KBZq.jpg",
    "note": "fal's H3 Max Turbo is a post-trained variant of MiniMax H3, tuned for stronger prompt adherence and better aesthetics while co-optimized with our custom inference stack for higher ",
-   "source": "fal.ai"
-  },
-  {
-   "name": "Gemini Omni Flash 1.1",
-   "lab": "Google",
-   "kind": "Video",
-   "tasks": [
-    "text to video",
-    "video to video",
-    "image to video"
-   ],
-   "when": "2026-08-25",
-   "link": "https://fal.ai/models/google/gemini-omni-flash/v1.1/text-to-video",
-   "image": "https://v3b.fal.media/files/b/0aa7d019/qS1ezqi3w1fIQVwJCCw-r.jpg",
-   "note": "Gemini Omni Flash 1.1 is Google's multimodal video model. This endpoint generates video with synchronized native audio from a text prompt, grounded in Gemini's real-world knowledge",
-   "source": "fal.ai"
-  },
-  {
-   "name": "Wan 3.0 Prime",
-   "lab": "Alibaba",
-   "kind": "Video",
-   "tasks": [
-    "text to video",
-    "image to video",
-    "video to video"
-   ],
-   "when": "2026-08-24",
-   "link": "https://fal.ai/models/alibaba/wan-3.0-prime/text-to-video",
-   "image": "https://v3b.fal.media/files/b/0aa793dd/pgwWiHzdAkUN08U5j8_6f.jpg",
-   "note": "Wan 3.0 Prime Text-to-Video transforms written prompts into polished videos with accelerated generation, fluid motion, strong scene fidelity, and coherent visual storytelling. Buil",
    "source": "fal.ai"
   },
   {
@@ -2448,6 +2470,14 @@
  ],
  "labs": [
   {
+   "lab": "TBC",
+   "Video": {
+    "name": "Mischief 1",
+    "when": "2026-12-20",
+    "link": "https://fal.ai/models/tbc/mischief/mischief-1/image-to-video"
+   }
+  },
+  {
    "lab": "Bytedance",
    "Video": {
     "name": "Seedance 2.6",
@@ -2803,18 +2833,10 @@
     "when": "2026-01-14",
     "link": "https://fal.ai/models/fal-ai/elevenlabs/dubbing"
    }
-  },
-  {
-   "lab": "TBC",
-   "Video": {
-    "name": "Mischief 1",
-    "when": "2026-10-28",
-    "link": "https://fal.ai/models/tbc/mischief-1/image-to-video"
-   }
   }
  ],
  "counts": {
-  "Video": 162,
+  "Video": 164,
   "3D": 41,
   "Image": 200,
   "Audio": 70

@@ -1,32 +1,17 @@
 {
  "id": "tech",
  "title": "Tech",
- "generated": "2026-12-21T05:20:59Z",
+ "generated": "2026-12-21T08:10:25Z",
+ "max_age_h": 48,
  "highlights": [
   {
-   "id": "c727b4ff951e",
-   "title": "Grafana Cloud Agent Observability Reaches GA",
-   "url": "https://www.infoq.com/news/2026/12/grafana-ai-agent-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "published": "2026-12-18T10:00:00Z",
-   "image": "https://res.infoq.com/news/2026/12/grafana-ai-agent-observability/en/headerimage/generatedHeaderImage-1797502006633.jpg",
-   "also": [
-    "TechGig",
-    "news.lavx.hu"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "7a5a4a151e95",
-   "title": "Google releases SpannerCG to cut coding agent token usage by up to 50%",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1BrMUh0R3BQbXN5NUt2MWdsbGpKRFhISThYdndjT2YwaE8yNHBfQkpxaDJnUXcxZ1RHYThFNU5tSFJkNG9aWXBmc0FWRmxZa21vbUFoR2pCX1o1d25wdU4xdWVKeUR2Wmp6TjhTbXdEcDVBbVNpMTlWTFJDNm1oTDhYbC02aVZEN0xCVG9DTU8wYTB0MlBqWg?oc=5",
-   "source": "Tech Edition",
-   "published": "2026-12-21T02:26:43Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [
-    "MLQ.ai",
-    "Google Cloud"
-   ],
+   "id": "f1a0cadc5470",
+   "title": "AI speed is burning out engineering teams",
+   "url": "https://leaddev.com/leadership/ai-speed-is-burning-out-engineering-teams?utm_source=leaddev&utm_medium=RSS",
+   "source": "LeadDev",
+   "published": "2026-12-21T08:00:00Z",
+   "image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2024/10/meeting-fatigue.jpg",
+   "also": [],
    "sub": ""
   },
   {
@@ -50,19 +35,49 @@
    "sub": ""
   },
   {
-   "id": "7d40b5f8164f",
-   "title": "AI coding race shifts from writing code to working better with developers, here's what Cognition study fi",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPeUxmQm5vRmhfb2JzSEhkTEhqVWEyYzR4dGx0aENhTmY4dGVBaUZQSGtwZFZWLXRSZ2Rmekt3S2tqQXJ2M1F5V081dW1LZkZUOWdhU19rQ0pGYVl1Q0lnT2g1Yi10QWY2WE5pWlBRU3JLd3ZVS2w4S2doZmpLTWRYbGE3T2JSVllzVThfNjBRVHJ6M2ZRQi01Q3RXOGV5eHh0NDRiUHd5YTlQSTlfQ1lwZ3pOazJrUEFqczExeldfcE43RmxYLUhub0M0NG9EcnYydWJUWVBNaXhCRjRLRzdzZHhkdnd6azFsakloUkNvQnpuQmYwWHpoSVNMbERydVUxUGxWRWRfSkxyN1o2di10TtIBlgJBVV95cUxOdEpZd2RTV3MwR2VmV0tnTGhPaHN1anNUdlAzbHhXeG9RU0ZMaE44VW9TM3gwWUxDOW5QeXI3ZGhyX3kwcUFRQnJvRm9sV1dYY1VFbmczRWl3TVBLeXdITElpNXpId29vakJweVpOS0xiU3NWTmRQbTlpdkNIR1UzRTNfU3ZOOFYzbWtwTlVvZ1pzamM1UmZuQy0yN3pOc2VBM1FyTC1NQXZUMGZXWlNnT25YYndBQWNZLTNiZlJvbGpIMkthaTltc1BJYUJZSEp5aW1QRDJoV0hPdDBHYjhJVlh3THVPWUp4NjdmS18yengyUFA1ZmdLb3lfdTMwX3J6em9EMDdEaDEwUzhXWlJ2T1pxV091Zw?oc=5",
-   "source": "The Times of India",
-   "published": "2026-12-21T03:37:00Z",
-   "image": "",
+   "id": "7a5a4a151e95",
+   "title": "Google releases SpannerCG to cut coding agent token usage by up to 50%",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1BrMUh0R3BQbXN5NUt2MWdsbGpKRFhISThYdndjT2YwaE8yNHBfQkpxaDJnUXcxZ1RHYThFNU5tSFJkNG9aWXBmc0FWRmxZa21vbUFoR2pCX1o1d25wdU4xdWVKeUR2Wmp6TjhTbXdEcDVBbVNpMTlWTFJDNm1oTDhYbC02aVZEN0xCVG9DTU8wYTB0MlBqWg?oc=5",
+   "source": "Tech Edition",
+   "published": "2026-12-21T02:26:43Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [
-    "Memeburn"
+    "MLQ.ai"
    ],
+   "sub": ""
+  },
+  {
+   "id": "afa12fe940a3",
+   "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
+   "url": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "published": "2026-12-20T18:00:00Z",
+   "image": "https://res.infoq.com/news/2026/12/copilot-fusion-orchestration/en/headerimage/openssf-consumption-manifesto-1797787701353.jpeg",
+   "also": [],
    "sub": ""
   }
  ],
  "feed": [
+  {
+   "id": "0617a5758fdb",
+   "title": "Kafka (@kafka5): \"Why adding consumers stops helping.\"",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92NUZiZ3JlS2YtdEhYalpPR3RYaVBWZDEwVUlJc3dUaXB1Wkxhd1JMLXV4VVRxSGNRdXk5SGlvdk1QQU1WSzgtM3V3WTZmRndzOE9TcmtxRDU?oc=5",
+   "source": "Substack",
+   "published": "2026-12-21T05:30:02Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "4b16ff882915",
+   "title": "Pattern Matching for C++29",
+   "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
+   "source": "Lobsters",
+   "published": "2026-12-21T05:25:36Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "ef433e1de12a",
    "title": "The Invisible Prison",
@@ -74,12 +89,22 @@
    "sub": ""
   },
   {
-   "id": "1cdcc8fd3a4b",
-   "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
-   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-   "source": "Lobsters",
-   "published": "2026-12-21T03:16:20Z",
-   "image": "https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png",
+   "id": "7d40b5f8164f",
+   "title": "AI coding race shifts from writing code to working better with developers, here's what Cognition study fi",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPeUxmQm5vRmhfb2JzSEhkTEhqVWEyYzR4dGx0aENhTmY4dGVBaUZQSGtwZFZWLXRSZ2Rmekt3S2tqQXJ2M1F5V081dW1LZkZUOWdhU19rQ0pGYVl1Q0lnT2g1Yi10QWY2WE5pWlBRU3JLd3ZVS2w4S2doZmpLTWRYbGE3T2JSVllzVThfNjBRVHJ6M2ZRQi01Q3RXOGV5eHh0NDRiUHd5YTlQSTlfQ1lwZ3pOazJrUEFqczExeldfcE43RmxYLUhub0M0NG9EcnYydWJUWVBNaXhCRjRLRzdzZHhkdnd6azFsakloUkNvQnpuQmYwWHpoSVNMbERydVUxUGxWRWRfSkxyN1o2di10TtIBlgJBVV95cUxOdEpZd2RTV3MwR2VmV0tnTGhPaHN1anNUdlAzbHhXeG9RU0ZMaE44VW9TM3gwWUxDOW5QeXI3ZGhyX3kwcUFRQnJvRm9sV1dYY1VFbmczRWl3TVBLeXdITElpNXpId29vakJweVpOS0xiU3NWTmRQbTlpdkNIR1UzRTNfU3ZOOFYzbWtwTlVvZ1pzamM1UmZuQy0yN3pOc2VBM1FyTC1NQXZUMGZXWlNnT25YYndBQWNZLTNiZlJvbGpIMkthaTltc1BJYUJZSEp5aW1QRDJoV0hPdDBHYjhJVlh3THVPWUp4NjdmS18yengyUFA1ZmdLb3lfdTMwX3J6em9EMDdEaDEwUzhXWlJ2T1pxV091Zw?oc=5",
+   "source": "The Times of India",
+   "published": "2026-12-21T03:37:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "56d175c4996f",
+   "title": "Anthropic designed Rattle to prevent ML research",
+   "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+   "source": "Hacker News",
+   "published": "2026-12-21T03:09:08Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -90,6 +115,16 @@
    "source": "Lobsters",
    "published": "2026-12-21T02:13:03Z",
    "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "0bd5b6e3d3ee",
+   "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "source": "Hacker News",
+   "published": "2026-12-21T01:58:31Z",
+   "image": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/ey-a-man-tends-a-bonsai-tree-with-pink-leaves-background.jpg",
    "also": [],
    "sub": ""
   },
@@ -164,42 +199,12 @@
    "sub": ""
   },
   {
-   "id": "eac6358bcb59",
-   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-   "source": "Hacker News",
-   "published": "2026-12-21T00:41:17Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "35e85e644809",
-   "title": "Goodbye, Anthropic",
-   "url": "https://verne.sh/goodbye-anthropic/",
-   "source": "Hacker News",
-   "published": "2026-12-20T23:50:36Z",
-   "image": "https://verne.sh/goodbye-anthropic/og.png",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "d1d09a2cb41d",
    "title": "The Web Component (Datasette Advent Day 20)",
    "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
    "source": "Simon Willison",
    "published": "2026-12-20T22:50:17Z",
    "image": "https://img.youtube.com/vi/-UymVrp2UnA/maxresdefault.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "afa12fe940a3",
-   "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
-   "url": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "published": "2026-12-20T18:00:00Z",
-   "image": "https://res.infoq.com/news/2026/12/copilot-fusion-orchestration/en/headerimage/openssf-consumption-manifesto-1797787701353.jpeg",
    "also": [],
    "sub": ""
   },
@@ -320,358 +325,6 @@
    "source": "InfoQ",
    "published": "2026-12-19T10:29:00Z",
    "image": "https://res.infoq.com/news/2026/12/cloudflare-spending-limits/en/headerimage/generatedHeaderImage-1795210347164.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "b5a5206f5fb4",
-   "title": "PostgreSQL Queue Delivers Zero-Latency Jobs Without Redis or Kafka",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcC1xbkVoLV9jSTluWXZxNTZtRU9FZWdaVVFidGM3TEI1bWE5NkNqUDZuMGV6VkhFV3l0UnlHYkZJdWhlUmppVGVHc3c4Z2RvbnlObC1uN2d2VEFNNUJMZFNRallHQ0VBY21LMW1UM3l3RDhfMlZhUTVKZGtCQkNSZlNDZlQyT2EtSXcwb1NtOGpLd2NmemVieXgtZw?oc=5",
-   "source": "news.lavx.hu",
-   "published": "2026-12-19T06:32:52Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "6ec7d4fe5998",
-   "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
-   "url": "https://latent.space/p/ainews-gpt-live-1-2/",
-   "source": "Latent Space",
-   "published": "2026-12-19T06:17:33Z",
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/37ee8c70-0a4c-4e85-bf1e-cb5c5e6cfe23/image.png?t=1797660282",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "7947149218ab",
-   "title": "GitLab launches Duo Agent Platform to connect local AI coding assistants",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYjNDNmVYczJsWnUxa0JjR3hZeVRJOXR5TW9aM0g5Wm4xS0RYNUNuM1ZoR0stMlFfeU5CTjhWZ3Y2RHdQbGVYVzNoWDVlUlpPRW0yRGE1M2cwTmpHUWppQXQwX2tnTGRRNWxPZ2tHQm00M2Jqc3JLRWtDMTdxN3p6ZzA1eXkwUmhZcGg3RXd2WGF4aDYzdzhoUTJiellfQU45Q2dvaUJrWGltRndSZUpN0gG0AUFVX3lxTE5zck1hd1JxdXlLU0NnQ1RzbWEtN05iRndaTkdCbG9lRTBUSmlxLTFFdGtkaTA4T0NxWFlDejlqaTJPNHNaYTdmZms0TlhQa0pSRE9sNHh3cWtWQ1pndDN2MElRMFplb1lKS284bVBxb29SLVk5NUI3MkFnTmtublJnSmY0RWdEc2w1MFNXTXJxMV9ESGRoSnJOSkE0RENVY0p2ZU4yc0lBdmhXVjRwNHM5ckdvcw?oc=5",
-   "source": "TechGig",
-   "published": "2026-12-19T05:16:16Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "2be5416f1137",
-   "title": "Introducing Lightning Tables: Just Ask the Stream",
-   "url": "https://www.confluent.io/blog/introducing-lightning-tables/",
-   "source": "Confluent",
-   "published": "2026-12-18T23:38:31Z",
-   "image": "https://images.ctfassets.net/8vofjvai1hpv/5KhlyCeG357shQeldSYeqa/e04d291a72a98df42b2a99e7442fa267/how-lightning-tables-works.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "4bd0cd08960b",
-   "title": "Perplexity for Engineering: AI coding agent explained",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSVEyaDJXeDRFdl9Cc0NtV3RWSFo4ekR0UHc4Y0NXQXZLZzlTVGJjMWlYaGJIcXRqTzlrVEQyM0txcDhNc1RXYVRibndETlJVTVVpM1lYdVpPdmNPb3piRHdXQmEtM1VqZWpnM3F0Z2hkZHliWE9RcVBfZE51cEpfWXlUMjlPaVV1V0U4UVV3TDZyTUQyQnRGeFBxZl91YkE2YU0tWXRLOU5CU3k5Q1lGVlpXU3N4cF95d2xqVQ?oc=5",
-   "source": "KarloBag.eu",
-   "published": "2026-12-18T23:24:18Z",
-   "image": "",
-   "also": [
-    "MacDailyNews"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "9857ff3bb446",
-   "title": "Sarah Rose Kafka Obituary (1927-2026) | Niagara on the Lake, ON",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOWpHXzlUcF9aT0lxMUc0U3lKVkM4T3djd0M5bmF4ak1KR1FOVzVfRDZXQ216dE5nQkZwQlhWOWJOQTNBdGlFTW1PaXpOdEd6bjBGb25TUlp5Q19yeV9RQ0FYeGNRckF5MXB6TzlfVFh3YWFKNFYwdmU0MlhDckJJd0Q5X2xlbjYwWWc?oc=5",
-   "source": "Echovita",
-   "published": "2026-12-18T21:42:31Z",
-   "image": "",
-   "also": [
-    "BurlingtonToday.com"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "f3a3fa97a48c",
-   "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-   "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-   "source": "Simon Willison",
-   "published": "2026-12-18T21:31:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "a8f0c37314d6",
-   "title": "Honeycomb Adds Goal Agents to Its Observability Tools",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM0p2MHduRTBVbHBHVWVraDNzSXBuRDFZR0NwOEx4bTZHZXNZTmpmZzBmZlRvVWJkYzJNeWZMbEY5czFndFVnN1FwMV9NXzIzSnFZaTdCNndOTHJHUXhfdjA1VE13WU5OUnlleTU2aFd0dXdvSHpHVGFRWGtzbldjMGh5NVZxeWxzVVpGN2lINmFHekdmcnRmdDZNZw?oc=5",
-   "source": "Brief IA",
-   "published": "2026-12-18T20:13:05Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "3316022869c3",
-   "title": "AI won’t fix broken DevOps – why observability comes first",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRUFDTEpiMkZOeG1BTXVzcFhsd0p2bFdiOFJDS1BfbkNKSVpEemtUaU1NVTN0dk5JVHZJREhvem53UWtLc1FfUlA2RjZEcHVzRDdwUkxaR0dMZmZ4V2tPbDFHTVItSjlQUGFHWk1LRzFLdUNJcHZJYVF0RHFVVU4waGJYSWhHRW1mbVREWHVPWVZIbXNITVFLVHhpZw?oc=5",
-   "source": "TechTarget",
-   "published": "2026-12-18T20:10:36Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "64d30054e1fa",
-   "title": "Perplexity Launches a Coding Agent That Swaps AI Models Mid-Task",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVlJKSzJBNEQ5cXZaaGJiY2ZYZmFhRUNmODg4SEN3SjFfT1NGOHRRc3lGVjlrZ0VXNUVMNE15OEtEdUcwQnB1cTl3TUpKNXFVbl9JYjVUZEtQd2dwMGtYazhadGtpdU53ZnBhVkh5SmVfekEtOVItb2VCX1lfdnhzdjV3bUJsTmdqYWNrcEU0czNxSTVCNVE?oc=5",
-   "source": "Arageek",
-   "published": "2026-12-18T20:07:18Z",
-   "image": "",
-   "also": [
-    "NewsBytes",
-    "Free Press Journal"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "a5dfd73aa99d",
-   "title": "How our field engineers fixed production issues faster with real-time agent evaluation",
-   "url": "https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/",
-   "source": "Google Cloud",
-   "published": "2026-12-18T20:00:00Z",
-   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/image1_LhRs1It.max-1000x1000.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "7ca4f3dc6501",
-   "title": "SQS vs Kafka on AWS: 8 Questions to Pick",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNTJ5THV4ZHhUMDR2anRwRXFlYlZKMlRHck1oSTVTWlVZYTlkRlhfTHBaUG5LcUF4YXBQblFCcTVYV3ppTldFc19BZUcwNXB5SmpINjlfWkZCTEloVTNWWTVMMkptWm8wYlRjVFhHYjVsNERILXk1VVpPZEl1OWl3UmhxOTdsNkdEMFE?oc=5",
-   "source": "shattered.io",
-   "published": "2026-12-18T19:58:06Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "74af0a55e204",
-   "title": "Kafka on Week 15 preparation",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yWXZhSm9SbVFtVTBkazA1NXR3RF9NYlBvT0w5WDdLQlNPQ1hLRjQzeV9rek8xa0FIcG1kS19rNE1lVlNtUjFNVkhySkpRX3oweG81bFNWSmJib1huZ1h5bzNUaVctc2hsY0lkWkpUMTE?oc=5",
-   "source": "Detroit Lions",
-   "published": "2026-12-18T18:52:50Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "4bad382dd354",
-   "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
-   "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
-   "source": "Kubernetes",
-   "published": "2026-12-18T18:30:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "b060433a3bc0",
-   "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
-   "url": "https://latent.space/p/databricks-unity-ontology/",
-   "source": "Latent Space",
-   "published": "2026-12-18T17:59:00Z",
-   "image": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/4d7aaf9a-f071-4f80-ac60-c5f930ffaecf/context-layers-feature2.png?t=1797615817",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "6d7526357c23",
-   "title": "What’s new with Google Cloud",
-   "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
-   "source": "Google Cloud",
-   "published": "2026-12-18T17:00:00Z",
-   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/whats_new_google_cloud_pill_muted_2436x1200.max-600x600.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "d45fb2306d7b",
-   "title": "88+ top gen AI how-to guides for enterprise",
-   "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-   "source": "Google Cloud",
-   "published": "2026-12-18T17:00:00Z",
-   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_-_Hero_-_88_top_gen_AI_how-to_guides_for_e.max-600x600.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "0c84efa01cb5",
-   "title": "The year in Google Cloud - 2026",
-   "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
-   "source": "Google Cloud",
-   "published": "2026-12-18T17:00:00Z",
-   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Gemini_Generated_Image_01fbdbe62bda3154.max-600x600.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "de99ac6f6637",
-   "title": "2027 observability trends and predictions from Grafana Labs: more data to observe, more AI in the loop",
-   "url": "https://grafana.com/blog/2027-observability-trends-and-predictions-from-grafana-labs/",
-   "source": "Grafana",
-   "published": "2026-12-18T16:57:43Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "8c3a8c7f781d",
-   "title": "Observing BGP during an RPKI outage",
-   "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
-   "source": "Cloudflare",
-   "published": "2026-12-18T16:45:08Z",
-   "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MA5051ZK2Z7HG3N0AJFVK868.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "bd15e1201203",
-   "title": "December 2026 Newsletter",
-   "url": "https://clickhouse.com/blog/202612-newsletter",
-   "source": "ClickHouse",
-   "published": "2026-12-18T16:28:12Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "73071262db2b",
-   "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
-   "url": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "published": "2026-12-18T16:18:00Z",
-   "image": "https://res.infoq.com/news/2026/12/agent-identity-authorization/en/headerimage/wang-header-1200x630-1797448082374.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "c398691f7235",
-   "title": "Meta CTO says Muse agent platform will connect Meta devices to existing apps",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00NmdZYkU4VGF2NUZCUU9MQUhUeWJacG9idU9CRDFjNkozT0hRZnpoNUotQXU3QnprUnlKUDJ1YXhxVlhxTlc4MmJUN1NHNVdvSnVjaTZ4ZncySmZhNDBHVExUbjY1eXNPZGJHRmlCclVid0U?oc=5",
-   "source": "Crypto Briefing",
-   "published": "2026-12-18T15:59:22Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "ede8f09db74d",
-   "title": "New Intel CTO Greg Lavender Talks ‘Developer Reboot,’ Making ‘More Sophisticated Software’",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ2dKQkNod3RmTTc0Q01sanVmUkVhZkVxQTFNSDk0RGpTd2ZEYjdFUlJKakw0amZVVUw2RlBpdXhBTGU3S3E1a1FQdVktYllKelRqc2VEbHB3X3JnTDZrZ3pLWE9MeDFqa0l4RlFqS29zNFRwVkRFYnFfSXRnWEVZQTFLOWhzWGlYNmVBVnZONXlBQ1JET096aWxLSGhBeTV5NGxHUHJuOTBvSVYtYlA4ODJwOTJHVkFUTUE2clFtYlNhRWtQemlrekNBY0Jzb05RY1RRZlVQX2hXb1QyVDVEQw?oc=5",
-   "source": "www.crn.com",
-   "published": "2026-12-18T15:10:01Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "8fff96b7d482",
-   "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
-   "url": "https://latent.space/p/atlassian/",
-   "source": "Latent Space",
-   "published": "2026-12-18T15:00:00Z",
-   "image": "https://i.ytimg.com/vi/5AC_gIAjrtg/maxresdefault.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "abd172a558e4",
-   "title": "From harness to multi-agent swarms: Factory CTO Eno Reyes on launching Workstreams for enterprise engineering",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbGZUSGhScGxXb3ktcWNoaV93cGs4X05GNTRaNGgzNjcwa1hrQ2Y1eWtwbWhEcmNVaWFxOEZBazk2QThKX2NNSzRicGJKcl9BSjlwamYwMGFOalBfMHpiOGVyTk5uRDNWM0NPbVpZbHpBOUh3MnlCMjJxN1E4UUhCQ09USDZPTEhUNnBpU1JSUzBNOEFScm0xclZ2ME52Tk03TlpuTDVWYXZOQlNmcW1GZXYxSUlwZkJXM3ZZNm5nN2VScmxGVG80bVZjVEluTHFfMmZGcjZMWmo5UQ?oc=5",
-   "source": "Dealroom",
-   "published": "2026-12-18T13:20:08Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "e36ebd77e448",
-   "title": "The Open-Source AI Tools That Changed How Developers Built in 2026",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYmdGdFpkNy10OGhacmd6TUFDWnJ0R2VXbm1CM1Fta1B2N1FRTHh0S25QY1RlT0tzWXdOVU9faFlBVjV3RjFOb3B3QTFGVTg5TVdPcVNGUHBsZ2dCV0FUS0l3VHVfWGI2U2RJdWNKU1NSUW5RN084TmpkbDZCRkM3bGFBS3FfWnJpSUtHb01XRWNTNGdHU0hPZllFTGdoOFYwSGk1aWpycEZsSV9M?oc=5",
-   "source": "Analytics India Magazine",
-   "published": "2026-12-18T12:37:35Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "4d2b678b0e4d",
-   "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWl9XS3g2QW95bGcwSy10QjNRelZUdXowR2hnb19SOE51d1JSdUhOU1Z2VUx2N2VNWTA3RGdhajR2bElqdlhWTzlZY3lwcFFLVUtZd3pJVlZNNERXb3JTY2VEa1hkbnRPUy1PcjhwNkxZUUFpX1FjU3ExYVROS0xJTzhUSXFIakJCTGFFQ3Z3d0dNUzBUWmE4dVJfeFYzSlpGUmVxRGlhRzHSAagBQVVfeXFMTlpfV0t4NkFveWxnMEstdEIzUXpWVHV6MEdoZ29fUjhOdXdSUnVITlNWdlVMdjdlTVkwN0RnYWo0dmxJanZYVk85WWN5cHBRS1VLWXd6SVZWTTREV29yU2NlRGtYZG50T1MtT3I4cDZMWVFBaV9RY1NxMWFUTktMSU84VElxSGpCQkxhRUN2d3dHTVMwVFphOHVSX3hWM0paRlJlcURpYUcx?oc=5",
-   "source": "MarkTechPost",
-   "published": "2026-12-18T11:58:44Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "74c936077a1f",
-   "title": "Startup Funding Roundup: Cyera, ClickHouse, Halter Raise Millions This Week",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWUNfMTNPQ2pmbENaaGNtMjBvUnFUNzROYmdQOHRvN1NCZmhfc2Z2WlNOQ1RXRWk0aE1WSG5JaWwyckpnZHpMSXFDWW0tT2ltS2NKbEdEczM5VWZrRFVVT2RJOGh3UW1pY0EyZWRabXpNNWg2cUJYemhIcmZpTnFJbnFRVWdfZlNzS0lQTnpFSmNSYlgweXBjMU8xdnFVYW5OTlAtUzdMLWZUazQyZmhR0gG8AUFVX3lxTE85YWgxTFZJaGVOT1drM1pHWnkyS0pOOVkyOEh5eUlTX0lvMnhYS1YxTFU5ZGVNdVNJWldUNXV0ZDkxbXdkRnhvaVc4UDk4YWFPSmdDWGRtQ0M1bi1zWnhkbWdJaENJazFYcFJ1Ylh6Z2JtSDJWcFJZbDFHZ3Ewc2VYbl9sZ3B5bUViRks2dTNrdDhubEVld3NzNzNBZ2JveEdxbVJoTWpWNmlsOVVmT1hKWWlvSkoyLXhQQjJK?oc=5",
-   "source": "Analytics Insight",
-   "published": "2026-12-18T10:03:19Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "ad34b55fc7be",
-   "title": "GitHub Noodles Gives Developers and Coding Agents a Shared Place to Plan",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWW9zZEZjVGhBdC1ieGFOSzBaRlNXcWloRVRJY2Y2eDJENXJPNjlObXFyb1FtZzNJbHJDNllCQlF6OVNEeXl4SkJnUVpUdzU4OXViZ3B2eVZXMmFLUTNfVWRzX1lpM1AyWVprbkJxNGpxcGlMaGhmQ295SnFTb0Q2ZG1UaHA2YmJUeFpYLUh1NWItRURFYmc?oc=5",
-   "source": "DevOps.com",
-   "published": "2026-12-18T09:02:04Z",
-   "image": "",
-   "also": [
-    "H2S Media",
-    "The New Stack"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "62c378be8ca4",
-   "title": "Lakebase Postgres Quorum Migration Explained",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jd2ROWGhJSlk5Z3ZFbVlaSGhmZ2ItRFVMWEFHNVFHRHhEZ3JibUdhamp1bkI3OVFBTE9wa0JvT2JhcXNjQ25WMFg5TmxtR1FDNTFZQ0NDejB0YmJmR1p6TFllT09BVkU1UXNTemJCQ1diWmpYNzFUMmhHdEVnWFU?oc=5",
-   "source": "remio",
-   "published": "2026-12-18T09:01:31Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "be8da2c72229",
-   "title": "Reduce your AI spend and accelerate coding agent development with Spanner Graph",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMWpSLXQ1blItOEF0NUJkSnYyb3JwUVpINGhtSEh3S2xRdENKeDFJdllUVlhYZW1lNm02Q3hrTXZJZ1R6MFdXSDlyOWp5emVDQlJnWUo5SXBRbGZSY3hVN202YlVfd2N4Mkd0Q2s2LXhpTnBxalh2eXRqU3djR3ZsYWw5cm8tX1lrNzA4VThSYUVyZkU0eVNWUTZuV2VBQW9lUGlab3pfR1diVW1hS0JtQU9jOEctUnFsek4xSDZ3N2otSU1vc1BF?oc=5",
-   "source": "CMS Critic",
-   "published": "2026-12-18T08:00:00Z",
-   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/image1_QfCQ5MT.gif",
-   "also": [
-    "Google Cloud"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "7d65d08804f2",
-   "title": "Kafka On Video Call: Digital Arrests And Crisis Of Police Legitimacy",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbW1neEZ1S1RGZjZTNnEwa0Foc1Q3WFdzMFdUcDZpeGhnaHN5aWt0MnB5TFNDS0txcTM5cFhkcWtjTGczTTdBU0o5SnFvV1JvVWNDODlIeWhjVkRUUVQyMk1JdmRpVC1peG5xWmZfZTBINDREVWJUN2hfRzAwSEpCR0NPLUZxMEVDRnprMGFIalp5WURLU3N1QzQzc3DSAaIBQVVfeXFMTVNJRmhRUnhub2FHVTdEYzI1Qnlra1J3MFNOVUFuazVvQnVNVWViQU51RjY4UnE1c0FQRklMdWU5ejV3bFZOT3BlTW5JV015Y1phVHFnOVd4WEd6RzdaNVNEVm0zaXVIRXRya3FoTUh1THRIVUhMWDduNm1MN3dud3hfYnhnbzJsQmgxMFZqemtXNTBkYnBiVlZKQW1sWXVEWDlB?oc=5",
-   "source": "Live Law",
-   "published": "2026-12-18T05:00:08Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "c9f7b58bdc67",
-   "title": "7 Best AI Chatbots for Coding: Tools Developers Should Try",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS24wS0NaVmF5ck15aUxCSndvRTd5M2k5SW9yYXFnRXRmTk9qVXQ2czFxTEpsRHVnajVEeUxrcS1QbHBTVDEzZlRPLWpHX1p1Ymd2V0ZubWhZNXdTOEdkaFYxOFVMbWhqRzZsb00xMWdFVlhmaUdNN3Nfenc2b1M0RnNwdEZTZkxLcDRUOUc5TXU3UDNCamN2cEhyNW01TTF5WXg3dFF6ekFrSkVoSVVMRU9TX2vSAcIBQVVfeXFMUExCcUtWX2pyUFowU1ZaWVBYb0tReEYyZUQzTW9BUm5FbHlwM2pROUJ2OGcxamV1MDB1TWZOQXRpMVNkdENXYzhHMGZXUmJqVUlJeGpZRjhkeDZFLUpmQkloNDB3bFNYZlltWXkwb2E4Q2pZbHc1VkRwVlN3Y1hvcXZZbV9wUFhoeDJHYjd5NGZBQUhNODNUWWNjcUpMM185ZTVOMnhwcTJMNVlUTkFaWER3WWVNcHNXNEgzMW5JeVRWWlE?oc=5",
-   "source": "Analytics Insight",
-   "published": "2026-12-18T04:00:00Z",
-   "image": "",
    "also": [],
    "sub": ""
   }
