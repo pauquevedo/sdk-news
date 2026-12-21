@@ -1,7 +1,7 @@
 {
  "id": "pub-us",
  "title": "Publishers · US",
- "generated": "2026-12-21T08:10:25Z",
+ "generated": "2026-12-21T08:43:51Z",
  "max_age_h": 48,
  "highlights": [
   {
@@ -12,9 +12,9 @@
    "published": "2026-12-21T01:00:00Z",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800",
    "also": [
-    "Startup Fortune",
-    "Free Press Journal",
-    "TechCrunch on MSN"
+    "TechCrunch on MSN",
+    "superpowerdaily",
+    "globaldatinginsights.com"
    ],
    "sub": ""
   },
@@ -29,12 +29,12 @@
    "sub": ""
   },
   {
-   "id": "3d397d51e37a",
-   "title": "V Hunt Media launches AI video studio for brands, entertainment platforms",
-   "url": "https://www.indianbroadcastingworld.com/v-hunt-media-launches-ai-video/",
-   "source": "indianbroadcastingworld",
-   "published": "2026-12-20T16:00:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.Nk475sapHRxoxShbOjcPxA&w=640&h=360&c=14",
+   "id": "8bd511e7b2e7",
+   "title": "India's astrology app downloads more than double to 190 million in 2026; Astrotalk leads",
+   "url": "https://economictimes.indiatimes.com/tech/technology/indias-astrology-app-downloads-more-than-double-to-190-million-in-2026-astrotalk-leads/articleshow/136913164.cms",
+   "source": "The Economic Times",
+   "published": "2026-12-20T22:35:00Z",
+   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-157842,resizemode-75,msid-136913164/tech/technology/indias-astrology-app-downloads-more-than-double-to-190-million-in-2026-astrotalk-leads.jpg",
    "also": [],
    "sub": ""
   },
@@ -67,16 +67,6 @@
    "source": "AdExchanger",
    "published": "2026-12-21T05:03:16Z",
    "image": "https://www.adexchanger.com/wp-content/uploads/2024/09/programmatic-io-2024-multiverse-media-mix-modeling-gambit-deadpool-wolverine-marvel-kevvo-comic-detail.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "c8ac68877c8e",
-   "title": "From Kundli Readings to AI Astrologers: India's Astrology App Market Heats Up",
-   "url": "https://www.analyticsinsight.net/news/from-kundli-readings-to-ai-astrologers-indias-astrology-app-market-heats-up",
-   "source": "Analytics Insight",
-   "published": "2026-12-20T23:06:00Z",
-   "image": "https://media.assettype.com/analyticsinsight%2F2026-12-21%2F0rlymypg%2FIn-India-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-AI.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "also": [],
    "sub": ""
   },
@@ -141,12 +131,12 @@
    "sub": ""
   },
   {
-   "id": "529112d34f7a",
-   "title": "What game engines are used to make modern games? Unreal Engine, Unity, Godot, and more",
-   "url": "https://tech.news.am/en/news/8372",
-   "source": "tech",
-   "published": "2026-12-20T03:20:00Z",
-   "image": "https://tech.news.am/storage/media/26/12/16/Px7KW08c56gXcyD4.webp",
+   "id": "9bc0fbf2c086",
+   "title": "The 10 best hookup apps of 2026: I swiped until my thumb hurt",
+   "url": "https://mashable.com/roundup/best-hookup-apps-2026",
+   "source": "Mashable",
+   "published": "2026-12-20T02:00:00Z",
+   "image": "https://helios-i.mashable.com/imagery/roundups/03sRx1yuBDqh99mwiCwW8zu/hero-image.fill.size_1200x675.v1772574887.jpg",
    "also": [],
    "sub": ""
   },
@@ -224,6 +214,7 @@
  "sources": 56,
  "sources_failed": [
   "Gamigion",
-  "Lancaric"
+  "Naavik",
+  "VideoWeek"
  ]
 }

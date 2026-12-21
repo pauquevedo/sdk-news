@@ -1,7 +1,7 @@
 {
  "id": "playables",
  "title": "Playables",
- "generated": "2026-12-21T08:19:08Z",
+ "generated": "2026-12-21T08:48:49Z",
  "max_age_h": 48,
  "highlights": [
   {
@@ -10,7 +10,17 @@
    "url": "https://android.gadgethacks.com/news/6-new-youtube-playables-games-add-khan-academy-ted-ed/",
    "source": "hacks",
    "published": "2026-12-19T20:00:00Z",
-   "image": "",
+   "image": "https://assets.content.technologyadvice.com/szabo_viktor_4_Qm_Sd_CP_4bh_M_unsplash_b02223a1ab.webp",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "6eec682d8eeb",
+   "title": "Naavik counted the creatives. I counted the money.",
+   "url": "https://lancaric.substack.com/p/naavik-counted-the-creatives-i-counted",
+   "source": "Lancaric",
+   "published": "2026-12-20T19:06:30Z",
+   "image": "https://substack-post-media.s3.amazonaws.com/public/images/dc272d21-6777-4ab2-82a4-ecd6548ceeed_2400x1600.png",
    "also": [],
    "sub": ""
   },
@@ -29,7 +39,8 @@
  "sources": 58,
  "sources_failed": [
   "Gamigion",
-  "Lancaric",
-  "Luna"
+  "Luna",
+  "Naavik",
+  "VideoWeek"
  ]
 }

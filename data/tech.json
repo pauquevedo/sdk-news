@@ -1,7 +1,7 @@
 {
  "id": "tech",
  "title": "Tech",
- "generated": "2026-12-21T08:10:25Z",
+ "generated": "2026-12-21T08:43:51Z",
  "max_age_h": 48,
  "highlights": [
   {
@@ -99,16 +99,6 @@
    "sub": ""
   },
   {
-   "id": "56d175c4996f",
-   "title": "Anthropic designed Rattle to prevent ML research",
-   "url": "https://twitter.com/macintogdev/status/2134722652149358923",
-   "source": "Hacker News",
-   "published": "2026-12-21T03:09:08Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "81992ab89843",
    "title": "We're probably looking at the end of running \"stable versions\"",
    "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
@@ -195,6 +185,16 @@
    "source": "Hacker News",
    "published": "2026-12-21T00:50:08Z",
    "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "35e85e644809",
+   "title": "Goodbye, Anthropic",
+   "url": "https://verne.sh/goodbye-anthropic/",
+   "source": "Hacker News",
+   "published": "2026-12-20T23:50:36Z",
+   "image": "https://verne.sh/goodbye-anthropic/og.png",
    "also": [],
    "sub": ""
   },
