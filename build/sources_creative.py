@@ -12,7 +12,7 @@ STOCK_NOISE = ["stock price", "share price", "price target", "stock forecast", "
                "nasdaq:", "nyse:", "earnings call transcript", "buy or sell", "13f", "insider selling", "short interest",
                "stock:", "stock is", "stock has", "stock to", "stocks to", "investor lawsuit", "dividend", "should you buy",
                "class a common", "free cash flow", "bull case", "bear case", "stock", "stocks", "target price",
-               "return on equity", "tokenized", "market cap", "earnings per share", "eps", "quordle", "wordle",
+               "return on equity", "tokenized", "market cap", "shares hit", "52-week", "cuts rating", "earnings per share", "eps", "quordle", "wordle",
                "answers and hints", "hints and answers", "crossword", "spacex", "falcon 9", "nasa", "hbo max", "aktie",
                "basketball", "football", "soccer", "horoscope", "black friday deal", "deals:", "% off", "coupon",
                # not for a morning paper, and homonyms (rockets, cars, "playable on Switch")
@@ -219,7 +219,7 @@ BLOCKS = {
     },
     "genai": {
         "title": "Gen AI", "half_life": 24,
-        "keywords": GENAI_KW, "subs": GENAI_SUBS,
+        "keywords": GENAI_KW, "subs": GENAI_SUBS, "title_first": True,
         "boost": ["image", "video", "design", "creative", "model", "launches", "midjourney", "adobe", "figma", "canva"],
         "sources": press(AI_PRESS, False) + press(AI_LABS, False)
                    + [("hf", "Hugging Face", "https://huggingface.co/blog/feed.xml", 0.5, True),
@@ -228,12 +228,15 @@ BLOCKS = {
                       ("petapixel", "PetaPixel", "https://petapixel.com/feed/", 0.5, True),
                       ("80lv", "80 Level", "https://80.lv/feed/", 0.5, True)]
                    + press(DESIGN_PRESS[-2:])
-                   + topics("ai-models", ['"new AI model"', '"image model" AI', '"open-source" AI model',
-                                          '"Midjourney"', '"FLUX" Black Forest Labs', '"Nano Banana" OR "Imagen"'],
+                   + topics("ai-models", ['"new AI model"', '"image model" AI', '"open-source" AI model'],
                             0.75, "Models", with_bing=False)
-                   + topics("ai-apps", ['"Adobe Firefly"', '"Photoshop" AI', '"Figma" AI', '"Canva" AI',
-                                        '"ChatGPT" images OR design', '"AI tools" designers', '"Krea" OR "Freepik" AI',
-                                        '"ComfyUI"'], 0.75, "Apps & tools", with_bing=False)
+                   # no label here: the title decides, so an image story lands in Image & design
+                   + topics("ai-image", ['"Midjourney"', '"FLUX" Black Forest Labs', '"Nano Banana" OR "Imagen"',
+                                         '"AI image generator"', '"AI image" editing', '"text-to-image"', '"AI design" tool',
+                                         '"generative AI" designers', '"Adobe Firefly"', '"Photoshop" AI', '"Illustrator" Adobe AI',
+                                         '"Figma" AI', '"Canva" AI', '"ChatGPT" images', '"Krea" OR "Freepik" OR "Magnific" AI',
+                                         '"Ideogram" OR "Recraft" OR "Seedream"', '"Stable Diffusion"'], 0.8)
+                   + topics("ai-apps", ['"AI tools" designers', '"AI tools" creatives', '"ComfyUI"'], 0.75, "Apps & tools", with_bing=False)
                    + topics("ai-audio", ['"ElevenLabs"', '"Suno" OR "Udio" AI music', '"AI voice" generator'],
                             0.7, "Audio & voice", with_bing=False)
                    + topics("ai-law", ['"AI" copyright lawsuit', '"generative AI" copyright', '"AI Act" generative'],

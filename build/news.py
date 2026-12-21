@@ -32,6 +32,7 @@ MAX_AGE_H = 48  # house rule (Pau, 21 Dec 2026): no headline older than 2 days, 
 HIGHLIGHTS = 5
 FEED_MAX = 60
 PER_SOURCE_FEED = 4
+SUB_MIN = 12  # places in the feed kept for each sub-tab (blocks with title_first)
 WORD = re.compile(r"[^\W_]+")
 STOP = {"the", "and", "for", "with", "from", "that", "this", "into", "its", "are", "was", "will", "has", "have", "how",
         "why", "what", "new", "now", "after", "over", "more", "than", "you", "your", "our", "out", "about", "says"}
@@ -178,8 +179,9 @@ def block_items(bid: str, cfg: dict, pool: dict) -> list[dict]:
                 continue
             if not cfg.get("allow_cjk") and not latin(it["title"]):
                 continue
-            if not it["sub"] and cfg.get("subs"):  # sub-tab by the words in the title, first match wins
-                it["sub"] = next((name for name, kws in cfg["subs"].items() if hits(it["title"].lower(), kws)), "")
+            if cfg.get("subs") and (not it["sub"] or cfg.get("title_first")):  # sub-tab by the words in the title, first match wins
+                # title_first: the title beats the label of the search it came from, which is only the fallback
+                it["sub"] = next((name for name, kws in cfg["subs"].items() if hits(it["title"].lower(), kws)), it["sub"])
             items.append(it)
     return items
 
@@ -289,18 +291,26 @@ def main() -> int:
             if len(top) < HIGHLIGHTS and it not in top and not any(same_story(it, t) for t in top):
                 top.append(it)
         feed_pool = [i for i in items if i not in top]
-        feed, cnt = [], {}
-        for it in sorted(feed_pool, key=lambda i: i["published"], reverse=True):
+        feed, cnt, per_sub = [], {}, {}
+        newest = sorted(feed_pool, key=lambda i: i["published"], reverse=True)
+        first = []
+        for it in newest if cfg.get("title_first") else []:  # every sub-tab keeps its newest ones when the feed is full
+            if it["sub"] and per_sub.get(it["sub"], 0) < SUB_MIN:
+                per_sub[it["sub"]] = per_sub.get(it["sub"], 0) + 1
+                first.append(it)
+        for it in first + [i for i in newest if i not in first]:
             if cnt.get(it["source"], 0) >= PER_SOURCE_FEED or any(same(it["_w"], w) for w in claimed_words):
                 continue
             cnt[it["source"]] = cnt.get(it["source"], 0) + 1
             feed.append(it)
             if len(feed) >= FEED_MAX:
                 break
+        feed.sort(key=lambda i: i["published"], reverse=True)
         for it in top + feed:
             claimed.add(it["_n"])
             claimed_words.append(it["_w"])
-        add_photos(top + feed[:15])
+        leads = [i for s in cfg.get("subs", {}) for i in [x for x in feed if x["sub"] == s][:3]]  # a sub-tab may open with these
+        add_photos(top + feed[:15] + [i for i in leads if i not in feed[:15]])
         fails = sorted({s[1] for s in cfg["sources"] if s[2] in failed})
         result[bid] = {"id": bid, "title": cfg["title"], "generated": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"), "max_age_h": MAX_AGE_H,
                        "highlights": [public(i) for i in top], "feed": [public(i) for i in feed],
