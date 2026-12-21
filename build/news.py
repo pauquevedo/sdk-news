@@ -211,6 +211,8 @@ def dedupe(items: list[dict]) -> list[dict]:
 
 
 def og_image(url: str) -> str:
+    if urlsplit(url).netloc == "news.google.com":  # its page only offers the Google News logo
+        return ""
     try:
         page = get(url, timeout=12)[:600_000].decode("utf-8", "replace")
     except Exception:
