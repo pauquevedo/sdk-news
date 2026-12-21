@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-20T09:10:39Z",
+ "generated": "2026-12-21T05:22:04Z",
  "memory": [
   {
    "label": "RAM · DDR5 16Gb chip",
-   "price": 51.333,
+   "price": 51.0,
    "unit": "USD",
-   "chg": -1.28,
+   "chg": -0.65,
    "period": "1D",
-   "asof": "Dec.18 2026    18:10 (GMT+8)",
+   "asof": "Dec.21 2026    11:00 (GMT+8)",
    "src": "DRAMeXchange spot"
   },
   {
    "label": "RAM · DDR4 16Gb chip",
-   "price": 67.0,
+   "price": 66.5,
    "unit": "USD",
-   "chg": -0.74,
+   "chg": -0.75,
    "period": "1D",
-   "asof": "Dec.18 2026    18:10 (GMT+8)",
+   "asof": "Dec.21 2026    11:00 (GMT+8)",
    "src": "DRAMeXchange spot"
   },
   {
    "label": "RAM · DDR3 4Gb chip (vintage)",
    "price": 13.849,
    "unit": "USD",
-   "chg": -0.3,
+   "chg": 0.0,
    "period": "1D",
-   "asof": "Dec.18 2026    18:10 (GMT+8)",
+   "asof": "Dec.21 2026    11:00 (GMT+8)",
    "src": "DRAMeXchange spot"
   },
   {
@@ -57,11 +57,11 @@
   },
   {
    "label": "SSD · 512Gb TLC wafer",
-   "price": 10.069,
+   "price": 9.375,
    "unit": "USD",
-   "chg": -20.46,
+   "chg": -6.89,
    "period": "1W",
-   "asof": "Dec.7 2026    14:40 (GMT+8)",
+   "asof": "Dec.14 2026    14:40 (GMT+8)",
    "src": "DRAMeXchange spot"
   }
  ],

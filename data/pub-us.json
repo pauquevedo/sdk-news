@@ -1,64 +1,114 @@
 {
  "id": "pub-us",
  "title": "Publishers · US",
- "generated": "2026-12-20T09:09:19Z",
+ "generated": "2026-12-21T05:20:59Z",
  "highlights": [
   {
-   "id": "48e9d336ed96",
-   "title": "Only 6% of IAA Mini-Games Reach Break-Even",
-   "url": "https://www.gamigion.com/only-6-of-iaa-mini-games-reach-break-even/",
+   "id": "b5bc40303c4e",
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T01:00:00Z",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800",
+   "also": [
+    "Free Press Journal",
+    "Startup Fortune",
+    "TechCrunch on MSN"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "44994b1f2521",
+   "title": "Google Is The Doctor Doom Of The MCP; The People Behind OpenAI Ads",
+   "url": "https://www.adexchanger.com/daily-news-roundup/monday-21122026/",
+   "source": "AdExchanger",
+   "published": "2026-12-21T05:03:16Z",
+   "image": "https://www.adexchanger.com/wp-content/uploads/2024/09/programmatic-io-2024-multiverse-media-mix-modeling-gambit-deadpool-wolverine-marvel-kevvo-comic-detail.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "be3c4e96db22",
+   "title": "10 HOT Mobile Games from 20 December, 2026!",
+   "url": "https://www.gamigion.com/10-hot-mobile-games-from-20-december-2026/",
    "source": "Gamigion",
-   "published": "2026-12-19T21:28:34Z",
-   "image": "https://media.licdn.com/dms/image/v2/D5612AQEoetgtwR0u-w/article-inline_image-shrink_1000_1488/B56aKPIM0pJsAM-/0/1797697621522?e=1799280000&v=beta&t=l9w9sIwxbT7epvYUePKmEXFk5dPpRPqtnRHl37KxenM",
+   "published": "2026-12-20T11:01:51Z",
+   "image": "https://www.gamigion.com/wp-content/uploads/2026/12/GMDX9543-1240x930.png",
    "also": [],
    "sub": ""
   },
   {
-   "id": "c55c4e33f057",
-   "title": "The top mobile games industry trends of the year | Week in Mobile Games podcast",
-   "url": "https://www.pocketgamer.biz/the-top-mobile-games-industry-trends-of-the-year-week-in-mobile-games-podcast/",
-   "source": "PocketGamer.biz",
-   "published": "2026-12-19T13:11:00Z",
-   "image": "https://media.pocketgamer.biz/images/142799/90541/mobile-gaming-trends-2026_l660.jpg",
-   "also": [
-    "Pocket Gamer.biz"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "a06a2ed4ddc3",
-   "title": "Chainsaw Man Devil Crush Opens Pre-Registration on Android and iOS",
-   "url": "https://www.enduins.com/news/chainsaw-man-devil-crush-opens-pre-registration-on-android-and-ios",
-   "source": "enduins",
-   "published": "2026-12-19T16:00:00Z",
-   "image": "https://www.enduins.com/wp-content/uploads/2026/12/01-chainsaw-man-devil-crush.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "fc43cad9832a",
-   "title": "New game digest: Minecraft Dungeons, Ananta, Suikoden, Demon Hunter and more",
-   "url": "https://mobilegamer.biz/new-game-digest-minecraft-dungeons-ananta-suikoden-demon-hunter-and-more/",
-   "source": "MobileGamer.biz",
-   "published": "2026-12-18T12:09:25Z",
-   "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/12/new-game-digest-2.jpg?fit=1200%2C552&ssl=1",
-   "also": [
-    "Mobilegamer.biz"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "ef60c760cebb",
-   "title": "Skeleton Grow: a solo-made idle RPG with zero ads and no pay-to-win, out now on Android, web and itch.io",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdDVUM1BsSEJUdnJNSTFFUDdMVGFjTXJjSm91endKVnZ0NWFULVlaS0ZYSzI4VUM2QWRzcUhKeVE2VWliR1hueVZ2c29SdmlDc2tkenFVdEpkZGVIeGZCc0U4S2xEUmR1M1k1dmNEWWJ2YUpRcmRHeWFBd0JkZVhNQlpueVFQcmhKSmtJZzZpbFlJTGV6eks1ejBEUGFjUQ?oc=5",
-   "source": "Games Press",
-   "published": "2026-12-19T11:02:55Z",
+   "id": "0275bc192a3e",
+   "title": "Astrology apps overtook dating apps on Indian downloads for the first time",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX3hGNllqQVRxODNZRmktcllLMFlXcGZ6c3RKM3JCTTQtNW1aMVNVdWJjX1dJb3JPR1JKLWo4cWdfR3A3Yi1xWUI1ZHlLZHRxWm52NGRITzBFeDEtSFlFNHlQRVZ3YXJOMkRBSDI3MnFQTXhTNHVTQWp1dlZOcmVPeExFRGtESTh3am01WXZqbmh3YjQ1ZTJkTFZqOURMZVpJb25KajhNSjlQbDRObmxFd25Tdw?oc=5",
+   "source": "Business Upturn",
+   "published": "2026-12-21T04:10:34Z",
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "529112d34f7a",
+   "title": "What game engines are used to make modern games? Unreal Engine, Unity, Godot, and more",
+   "url": "https://tech.news.am/en/news/8372",
+   "source": "tech",
+   "published": "2026-12-20T03:20:00Z",
+   "image": "https://tech.news.am/storage/media/26/12/16/Px7KW08c56gXcyD4.webp",
    "also": [],
    "sub": ""
   }
  ],
  "feed": [
+  {
+   "id": "385ae32f3f48",
+   "title": "Moroccan online board game ZahriGo explores historical connections between Jewish and Muslim communities",
+   "url": "https://gamesbeat.com/moroccan-online-board-game-zahrigo-explores-historical-connections-between-jewish-and-muslim-communities/",
+   "source": "GamesBeat",
+   "published": "2026-12-20T11:11:47Z",
+   "image": "https://gamesbeat.com/wp-content/uploads/2026/12/Project.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "61fd15e156b2",
+   "title": "ABCmouse Adds Blippi Games, Play Park Coming in 2027",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBocDhweUc2bkJkVURIc01jTWhWNWpFWnNnWnB1dVZWUERxUlNXRm1zaGFoLVRwMzFDSEdLNmRFT0wza1U1ZjFLdXgtUU9vc1Q5S015TGZvV1BDVGxEc011WEZCbU9hZTdibmc?oc=5",
+   "source": "TechnoSports Media Group",
+   "published": "2026-12-20T10:54:26Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "39ecb911f0f4",
+   "title": "Spyke Games CEO: How a $55M Seed Built Two Mobile Hits",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xTFpYVk14Zy1jRVQtMHNkcDFYZHZ4MU5RMmF3OXpRdlZabTRwN3RFdUNQZFg4am9DVEg0U2lnQ3ItZHkzTzAzT09KX3VWQndFOVFVU2FaZ3JZTS1zV24yLWd5M3JSUU9yY1E?oc=5",
+   "source": "TechnoSports Media Group",
+   "published": "2026-12-20T08:28:44Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "8c43bc2d314c",
+   "title": "Indians Downloaded Astrology Apps 190 Million Times In 2026, And Many Are Job Seekers And Exam Aspirants",
+   "url": "https://www.gizbot.com/apps/astrology-apps-190-million-downloads-india-2026-job-seekers-exam-aspirants-130511.html",
+   "source": "Gizbot",
+   "published": "2026-12-20T05:55:00Z",
+   "image": "https://images.gizbot.com/img/2026/12/astrology-apps-190-million-downloads-india-2026-98551797737197.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a42840e88b01",
+   "title": "The 10 best video games of 2026",
+   "url": "https://time.com/newsletter/the-brief/2026/12/20/the-10-best-video-games-of-2026/",
+   "source": "TIME",
+   "published": "2026-12-20T05:49:00Z",
+   "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltde093bcdab65f2d0/6988d9b9bc6cfc69913e2a3c/time-logo.jpg?branch=production",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "89e69759c91c",
    "title": "1047 Games clarifies it is focused on indie games with no live services",
@@ -66,6 +116,16 @@
    "source": "GamesBeat",
    "published": "2026-12-20T00:28:00Z",
    "image": "https://gamesbeat.com/wp-content/uploads/2026/06/Empulse_Keyart_Horizontal-1024x576.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "48e9d336ed96",
+   "title": "Only 6% of IAA Mini-Games Reach Break-Even",
+   "url": "https://www.gamigion.com/only-6-of-iaa-mini-games-reach-break-even/",
+   "source": "Gamigion",
+   "published": "2026-12-19T21:28:34Z",
+   "image": "https://media.licdn.com/dms/image/v2/D5612AQEoetgtwR0u-w/article-inline_image-shrink_1000_1488/B56aKPIM0pJsAM-/0/1797697621522?e=1799280000&v=beta&t=l9w9sIwxbT7epvYUePKmEXFk5dPpRPqtnRHl37KxenM",
    "also": [],
    "sub": ""
   },
@@ -90,16 +150,6 @@
    "sub": ""
   },
   {
-   "id": "bd089f029f1b",
-   "title": "Dragon Quest RPG: The Cursed Tree and the Chosen Isle capitalizes on the narrative strength of the studio that developed Another Eden and Heaven Burns Red",
-   "url": "https://www.rpgsite.net/preview/21986-dq-rpg-closed-beta-impressions",
-   "source": "RPG Site",
-   "published": "2026-12-19T13:29:00Z",
-   "image": "https://images.rpgsite.net/articles/thumbnail/a3ecf1c/21986/original/dqrpg-thumb.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "0aa4a7cd52b3",
    "title": "South Africa Gaming Industry: Mobile Is 91% of Spend",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNME91bDVfZTc0ZE9JdUE4eVVjamtZeHlfVHNjYjVEend5alRWTG5sX1ZsYnRwanIyYlJJUHhVMzF0WkpsOWp6NndQV2I4R3NjU1hNSkpRcF9ETXRjNDdMUlV0MUNNSlRHekRiRHYwcmpqNENjdHBLLWRySVMzLThUUDVadjI5UmJGanhJVlVBTFlJYzQ?oc=5",
@@ -120,12 +170,12 @@
    "sub": ""
   },
   {
-   "id": "4b3a5ff34fa5",
-   "title": "Eastrock Games has released Pyxis: AFK Idle Dungeon RPG, a pixel-art idle dungeon RPG for iOS and Android.",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaTdLWlJsTHdFNXF3eDJSQVlGLTdsZi1yWDhVaEVoOVZZWExRZ2RDNGRlZzZ4MHNDV0tCcngwcHZJTy1PT0xyQjc3VG1HcXZvLVd6ei1Sdm1MY0VyY2J4bFlNMXAtVzBrSVloM3ViMjN5eHFreDBYdElhZVVVVlRoSVVCNnJqTzU2RnNRSEdObS1lT0NucFJBcXM4eDdmQQ?oc=5",
-   "source": "Games Press",
-   "published": "2026-12-19T05:37:30Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "id": "9727c79d2538",
+   "title": "Genshin Impact Player Count Statistics 2026: Players, Revenue and Downloads",
+   "url": "https://www.techlila.com/genshin-impact-player-count/",
+   "source": "TechLila",
+   "published": "2026-12-19T04:42:00Z",
+   "image": "https://www.techlila.com/wp-content/uploads/2026/12/genshin-impact-player-count-statistics-players-revenue-downloads.webp",
    "also": [],
    "sub": ""
   },
@@ -167,7 +217,7 @@
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fRXNmcmVXX2VvYkxhZTlGVXlIRjg5cmx0eDUzWHluRFNWdEp4NzZTQWtlQy1QSHNaX2tyR0tmUnYxLTFGV18yMzJnN29ILWI1UXR3dmpsZk1lbkhFVzBSMjF1WHBJdlpsLUdSYzN3ZG0xei1Ga0hwdEFpY2hpUQ?oc=5",
    "source": "Business of Apps",
    "published": "2026-12-18T23:52:54Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -207,7 +257,7 @@
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSmR1ME45VDA5SXpaUTlnWFJWRmFHblJJcGpSSV9EcDlGcEtaempBTEVHSnpKYVlLZkFySzQyVlNmcHRlYnRNWEo3ZHBiX3J0VVZBTGY4SHNnM29HMEduVFFfZUV6bXpvVlhScjg5X0c0dF9JZWpNaWEzNXpMYUgtaU1XbU1wa3lVOGpJbGpmNUtOZw?oc=5",
    "source": "PPC Land",
    "published": "2026-12-18T21:10:57Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -238,16 +288,6 @@
    "source": "GamesBeat",
    "published": "2026-12-18T18:29:00Z",
    "image": "https://gamesbeat.com/wp-content/uploads/2026/12/261218-ASGC-AI-Steam-Games-Analysis-1024x772.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "9d78997d7921",
-   "title": "The Game Awards wishlist race: The Witcher IV tops 2M, BioShock remake hits 1M",
-   "url": "https://gamesbeat.com/the-game-awards-wishlist-race-the-witcher-iv-tops-2m-bioshock-remake-hits-1m/",
-   "source": "GamesBeat",
-   "published": "2026-12-18T18:03:00Z",
-   "image": "",
    "also": [],
    "sub": ""
   },
@@ -342,13 +382,15 @@
    "sub": ""
   },
   {
-   "id": "9cc27dae7b98",
-   "title": "NCSoft Buys 70% of Rewarded UA Platform Scrambly for $126M!",
-   "url": "https://www.gamigion.com/ncsoft-buys-70-of-rewarded-ua-platform-scrambly-for-126m/",
-   "source": "Gamigion",
-   "published": "2026-12-18T11:15:38Z",
-   "image": "https://www.gamigion.com/wp-content/uploads/2026/11/anel.jpeg",
-   "also": [],
+   "id": "fc43cad9832a",
+   "title": "New game digest: Minecraft Dungeons, Ananta, Suikoden, Demon Hunter and more",
+   "url": "https://mobilegamer.biz/new-game-digest-minecraft-dungeons-ananta-suikoden-demon-hunter-and-more/",
+   "source": "MobileGamer.biz",
+   "published": "2026-12-18T12:09:25Z",
+   "image": "",
+   "also": [
+    "Mobilegamer.biz"
+   ],
    "sub": ""
   },
   {
@@ -377,6 +419,26 @@
    "url": "https://www.mobilemarketingreads.com/roblox-videoamp-video-ad-measurement-partnership/?utm_source=rss&utm_medium=rss&utm_campaign=roblox-videoamp-video-ad-measurement-partnership",
    "source": "Mobile Marketing Reads",
    "published": "2026-12-18T07:45:40Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "3c1239e99f67",
+   "title": "Denver Broncos at Las Vegas Raiders: How to watch, listen and live stream the Broncos' Week 15 game",
+   "url": "https://www.denverbroncos.com/news/denver-broncos-at-las-vegas-raiders-how-to-watch-listen-and-live-stream-the-broncos-week-15-game",
+   "source": "Denver Broncos",
+   "published": "2026-12-18T07:22:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.IOb9Blg70Gg5eVh8SVrDJA&pid=News",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "d7e6dc13c542",
+   "title": "Astrology app boom in India reveals links with job search, exam preparation",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcXhuWjBxMmg3ODJTTHY0ZXpFMkp1WW1WZEZ6V1Rha3hRc1V4V0h5S1FaUjlfeXZmR0w0Tjh1X1cwbFUxSHF6T0lsbzk4Wm1vZ2lESU1zdmFtVThfQ29ZWEROWVlSb1ZvZlUyQmhpZ1lITHFvX0pNaHJac3U0QVdwbTBIYk5uWmhrMnJHQVNzU3BZTzM1VHk2WWJXQVltRklkMHFHcUdHVDY3Rk14VWhhcGI4emlVdUdsR3N3WVZmZEpSdFN5X1pQTy1YR3RmSGpBV3Nmc1FSVUZKclR6TkZMank4SdIB6AFBVV95cUxNRGR2VnFPXzRDME9RX1hpbVJUMGZDandHV1pRX2ZTbHl2OXBRRXgzdVBod1FjeC0zSmQwTXM5eG0za2VhYjNSMldERlFGTm5yR083YTJvbmtEd0d3ZFQ1WU91eU4tNGI0RDhLY0Q0WmFkNzhyc0NwRzh4WFpPYlRKOGV0bFZXVFAtUnF5bUVQR0pnaWM5Y2RlUHRWU3RUOC1CNDBWWkxNTWxnd3RwOHhTTTUtaG80dDlsV0hNcWtmSjdpS3FtVHNqU2tDenhwSkM3cWVzcTdHcVo2d1NXRWxPTmNrN01TTVlp?oc=5",
+   "source": "Business Standard",
+   "published": "2026-12-18T06:45:51Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -452,33 +514,15 @@
    "sub": ""
   },
   {
-   "id": "7cd6f5abad60",
-   "title": "Google Ad Manager gives codeless ad units AdSense's name: Auto ads",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObkN4UTdMMUY1dVNWdDROb3doTWxxaHZHOW45Y2pUNEJ0WGljT1Y2RUtBZkgwOF9SNExoVjhQUC1fLVFZQWxPbWh1RDdjNVRXWHRTdDZMcFpEU2ZlTmIySzZuUTgyRmdXQ1VHeXR4WkdEZFhpQUNaaXpuUVV4d292UmEyQ1RzNngxUWc?oc=5",
-   "source": "PPC Land",
-   "published": "2026-12-17T23:35:41Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "efbd72bd0a75",
-   "title": "NCsoft acquires Italian reward platform Scrambly to expand casual gaming service",
-   "url": "https://biz.heraldcorp.com/article/10973402",
-   "source": "Herald Business",
-   "published": "2026-12-17T23:31:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "5a403761dea6",
-   "title": "Astrology app boom in India reveals links with job search, exam preparation",
-   "url": "https://www.business-standard.com/technology/tech-news/astrology-app-boom-in-india-reveals-links-with-job-search-exam-preparation-126121800353_1.html",
-   "source": "Business Standard",
-   "published": "2026-12-17T22:45:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.fqStnSwdE2Kf1EBs4emKug&pid=News",
-   "also": [],
+   "id": "8a48389ee059",
+   "title": "Weather-linked Game Freak new title Clear After Rain Girl officially launches",
+   "url": "https://www.gamemeca.com/en/view.php?gid=1785916",
+   "source": "GameMeca",
+   "published": "2026-12-17T23:23:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.-By7B1rytXKaY7lGkO-yLw&pid=News",
+   "also": [
+    "게임메카"
+   ],
    "sub": ""
   },
   {
@@ -592,16 +636,6 @@
    "sub": ""
   },
   {
-   "id": "c1bcc4a74f98",
-   "title": "From a $1.8bn exit to a second hit: Spyke Games CEO Rina Onur Şirinoğlu on starting again",
-   "url": "https://www.pocketgamer.biz/spyke-games-rina-onur-sirinoglu-peak-exit-second-hit/",
-   "source": "PocketGamer.biz",
-   "published": "2026-12-17T15:50:00Z",
-   "image": "https://media.pocketgamer.biz/images/142746/90499/rinaarticle_l660.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "f5fea5030920",
    "title": "UK filings reveal VC payday from $2.4bn Dream Games stake sale",
    "url": "https://mobilegamer.biz/uk-filings-reveal-vc-payday-from-2-4bn-dream-games-stake-sale/",
@@ -630,46 +664,10 @@
    "image": "https://media.pocketgamer.biz/images/142734/90512/roblox-partners-with-videoamp-to-measure-reach-of-video-ads_l660.jpg",
    "also": [],
    "sub": ""
-  },
-  {
-   "id": "73699de19f6a",
-   "title": "GTA 6 and Ocarina of Time boost US video game spending 31% to $7.14bn in November 2026",
-   "url": "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026",
-   "source": "GamesIndustry.biz",
-   "published": "2026-12-17T14:00:00Z",
-   "image": "https://assetsio.gnwcdn.com/gta6-zelda.png?width=690&quality=85&format=jpg&auto=webp",
-   "also": [
-    "Digg",
-    "Game World Observer"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "483b3372d789",
-   "title": "The 11 biggest games industry stories of 2026 | Year in Review",
-   "url": "https://www.gamesindustry.biz/the-11-biggest-games-industry-stories-of-2026-year-in-review",
-   "source": "GamesIndustry.biz",
-   "published": "2026-12-17T11:54:00Z",
-   "image": "https://assetsio.gnwcdn.com/collage_1ZV5UQH.png?width=690&quality=85&format=jpg&auto=webp",
-   "also": [
-    "Mezha"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "84ea3958a81b",
-   "title": "The developers of Homeworld 3 have formed a union",
-   "url": "https://app2top.com/news/the-developers-of-homeworld-3-have-formed-a-union-300240.html",
-   "source": "App2Top",
-   "published": "2026-12-17T11:39:02Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/Homeworld-3-768x432.jpg",
-   "also": [],
-   "sub": ""
   }
  ],
  "sources": 56,
  "sources_failed": [
-  "Lancaric",
-  "VideoWeek"
+  "Lancaric"
  ]
 }

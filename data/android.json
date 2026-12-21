@@ -1,7 +1,7 @@
 {
  "id": "android",
  "title": "Android",
- "generated": "2026-12-20T09:09:19Z",
+ "generated": "2026-12-21T05:20:59Z",
  "highlights": [
   {
    "id": "7895c24de0fd",
@@ -15,6 +15,16 @@
     "Android Central",
     "The Eastern Herald"
    ],
+   "sub": ""
+  },
+  {
+   "id": "717190b8f7f1",
+   "title": "Android Weekly Issue #758",
+   "url": "https://androidweekly.net/issues/issue-758/rss.xml",
+   "source": "Android Weekly",
+   "published": "2026-12-20T14:59:43Z",
+   "image": "https://androidweekly.net/system/images/6b27ed/0d3c93bc0d4c0017c2/square_aw.png",
+   "also": [],
    "sub": ""
   },
   {
@@ -33,7 +43,7 @@
    "url": "https://androidstudio.googleblog.com/2026/12/android-studio-stingray-2-canary-1-now.html",
    "source": "Android Studio",
    "published": "2026-12-17T17:50:54Z",
-   "image": "",
+   "image": "https://4.bp.blogspot.com/-mCmVQQTHNyY/WvXzt24fYAI/AAAAAAAAJIc/HPOvJli3pV4gemKxdMsHbzQ4x8x7TXriwCLcBGAs/s1600/studio-icon-canary-home_2x.png",
    "also": [],
    "sub": ""
   },
@@ -46,19 +56,61 @@
    "image": "https://blog.jetbrains.com/wp-content/uploads/2026/12/Gemini_Generated_Image_dea957a59de02b4a.jpeg",
    "also": [],
    "sub": ""
-  },
-  {
-   "id": "e53cf76d54f9",
-   "title": "Meet the developers shaping the next wave of Android XR apps",
-   "url": "https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026",
-   "source": "Android Developers",
-   "published": "2026-12-17T00:00:00Z",
-   "image": "https://developer.android.com/static/blog/assets/1216_ABL_187_Aura_feature_drop_moment_x_Catalyst_Program_03_b07bcbc389_VwNoY.webp",
-   "also": [],
-   "sub": ""
   }
  ],
  "feed": [
+  {
+   "id": "0662de349236",
+   "title": "build-2.5.20-dev-9039",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9039",
+   "source": "Kotlin releases",
+   "published": "2026-12-21T01:07:13Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "0170939f7a76",
+   "title": "Samsung reportedly aims to launch Android XR glasses with a display in October 2027",
+   "url": "https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/",
+   "source": "9to5Google",
+   "published": "2026-12-20T23:45:00Z",
+   "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/android-xr-intelligent-eyewear-warby-parker-1.jpg?quality=82&strip=all&w=1600",
+   "also": [
+    "Android Authority"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "c1a6bb030477",
+   "title": "build-2.5.20-dev-9038",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9038",
+   "source": "Kotlin releases",
+   "published": "2026-12-20T23:32:29Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "7f2353a36bd0",
+   "title": "My Guardrails for AI-Generated Java and Kotlin Code",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzeXVZN0pBWFQ1Z2lrM0lMTnV0Y2hsdnZkRDJva2Jrb09vLXk5aEV1MnRoTE1JYzMxV040ZGxiQnU3cF8zMVh6bVNuNDZtTWFMNllzOUY3YWozc2xmekFQTm9uRHlDRDlyemNieXppcUlqd0s4MnptTG5GbU81TEk?oc=5",
+   "source": "HackerNoon",
+   "published": "2026-12-20T17:15:52Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "efaed05e1b1b",
+   "title": "Android 18 May Let You Block a Single Device From Your Hotspot",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeDBOS3hFY1pMMWtxNGtyQzgycHBmWWc1NldjeklPTXVHMGptVkhkRWt1NnZETkxnYzRVV3BRcDJqSVNUTlFReGNXaGVwVVptTmZBVF90eFNIbjFjZnhxMWxtRkdRaHZ2eGloTDNHR1I2RTByeG9JNy1Ed2dsRUZLT0UycEJxaWI1cW5r?oc=5",
+   "source": "ShiftDelete.Net",
+   "published": "2026-12-20T11:58:25Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "17b78debaff6",
    "title": "build-2.5.20-dev-9029",
@@ -100,16 +152,6 @@
    "sub": ""
   },
   {
-   "id": "b1de6ef544b3",
-   "title": "Google Play developer account in Nigeria: $25 fee, 15% cut",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOejhTMFo1VGh4RHRsdHRPZmtzdUZ4NkxROWt2OGg4bDRoRXlVLWVaQjFmenExNmphcmxweC1UeTE4emFaWlBZcW9KSE5vTkVaTFN0WUstNzZQOWVIdlNFRUZSTmpodXFKQXlMTlVmY2gyZXJWVFQxOWU0SXc2VVVVdEZPRHZWRVR2TTRfeENTZ0ZHVVQ1V2RvdWZ2cWpHOU1hVVNMR2pCNDc?oc=5",
-   "source": "TheRadar",
-   "published": "2026-12-19T19:10:01Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "4c8222d0fce2",
    "title": "build-2.5.20-dev-9025",
    "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9025",
@@ -120,13 +162,15 @@
    "sub": ""
   },
   {
-   "id": "b0f8f47ade4d",
-   "title": "build-2.5.20-dev-9024",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9024",
-   "source": "Kotlin releases",
-   "published": "2026-12-19T15:40:04Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
-   "also": [],
+   "id": "68995c198148",
+   "title": "Google rolls out Android 18 Beta 2 with new features and improvements",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVlFpbVJKUmJHQjk4djFxS1FDa3JablNQdkQ0M3ViQVVVNUY0UXZUajhqbVc2TkdoeGtkSHhuTDBlM085T3FIZEJiTGo3YlRNY2kyTUFveExZT0Z6dWFYTjZGRXhSME9mXzZaZWMyUXBSVlJHa2Z1UTM0TkRfeGItLXpMNWgzY1JNVjc3ZUJGdzYwU2Y2enJF?oc=5",
+   "source": "24 News HD",
+   "published": "2026-12-19T12:07:00Z",
+   "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/Android-Auto-interface-2.jpg?quality=82&strip=all&w=1600",
+   "also": [
+    "9to5Google"
+   ],
    "sub": ""
   },
   {
@@ -164,16 +208,6 @@
    "sub": ""
   },
   {
-   "id": "12687d226de0",
-   "title": "build-2.5.20-dev-9017",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9017",
-   "source": "Kotlin releases",
-   "published": "2026-12-19T01:05:25Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "a46daada9fce",
    "title": "Write like me, without the typos",
    "url": "https://chrisbanes.me/posts/write-like-me/",
@@ -189,7 +223,7 @@
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOakd1Zmw0RndCT01WWGhTaS1aZndtRHl1b2pyTGh4Y0ZGNWFnSFRxY3pySi1ZTl9vU0ExdnctbW4zdTJ0czJwcUsyNFE2ZFpNMldVamxBTW5KZnZOb3NYNm01RUxSdE9ITExEZEZ1WlR1UkpMVGg1N21lTkZjV0JfTzkxTnZZZ2x1RFBvMzVHSkhpaDcyV3J6S3k1alJKa05NOTBJcFFaWXpwWkhFQzZN?oc=5",
    "source": "Foro3D",
    "published": "2026-12-18T22:40:36Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -199,8 +233,9 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQzBEV0J3Mm1ZeXV0bXllWTVvVXB3c1VvSUZzdFJtZ3ozVGFlVFZKLThjc3VKS1dQeG9kTVEzT3QwWm9SbUt3NnYwTVBMbWlYY04ydUd4NjJsdHRJQzRVaENINHFXaEZiV3hyN2pFTEpocTNiQjBzMnJIUGhhLVEta2ZKbG5LblY0aDFobE5FVW50RFVXUUdVRg?oc=5",
    "source": "Droid Life",
    "published": "2026-12-18T21:17:09Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "also": [
+    "PhoneWorld",
     "KarloBag.eu"
    ],
    "sub": ""
@@ -211,7 +246,7 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMHFYdnJjMEFoTzF5Zmc2c01RZ2ZzVFVkRTdWQi1XeVZxbjZueFFzc2lVd1dPVml5akk0YkxIMElGUml5ZlQzaHNzU1YwNmdOX21HTVVnNWx1M0FTUmVFVElkVHltZXVQM3dkMkZrU29vOE1JMFJCbmcyc3BSWFI1SUNnRUF0MjVHOGtueDN2Qkk?oc=5",
    "source": "Droid Life",
    "published": "2026-12-18T21:03:30Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -286,7 +321,6 @@
    "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/06/Android-17-launch-logo-5.jpg?quality=82&strip=all&w=1600",
    "also": [
     "jetstream.blog",
-    "YugaTech",
     "9to5Google"
    ],
    "sub": ""
@@ -304,12 +338,12 @@
    "sub": ""
   },
   {
-   "id": "b4229f909667",
-   "title": "Samsung’s Android XR glasses with a display could launch in October 2027",
-   "url": "https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/",
+   "id": "f49dac2898b9",
+   "title": "Android 18 reveals how it will let you use your controller as a mouse cursor",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPajFkRmJBc2d0UkxDc01nUXJKNmR4UUdWX01ZLWoxRUJ5MC1uRFFNZTU3ZjQ3QnJ0UDhZem5ZczFiSjVrNmFyX3FJU3ZXZnRWUk5hSUE1dW9hSGhUaUpRRXprT21KaTk2RHhrMnZsb01hV2xkMjVuZTY2aEpLQlZpcnprd2ZrUmg0LUlndnZSLXNBNmZvNmc?oc=5",
    "source": "Android Authority",
-   "published": "2026-12-18T11:48:33Z",
-   "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/Google-Intelligent-Eyewear-21.jpg",
+   "published": "2026-12-18T11:22:00Z",
+   "image": "https://www.androidauthority.com/wp-content/uploads/2024/07/Playstation-controller.jpg",
    "also": [],
    "sub": ""
   },
@@ -372,16 +406,6 @@
    "sub": ""
   },
   {
-   "id": "a3455469ea79",
-   "title": "Android 18 Beta 2 Finally Arrives with Fixes for Several Issues",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU2V0Q3pCalFoYnZ5cUY5SlVLQXI1SmE2VFY1LVN0OV93UHBxUmpOTUpXTWRGNkstNU9oOEU0dVMteE02VnZaTFF0NERFNTQ5NDhYWlFSS1YxSVRqOXAtX2NzWmNxNG9tbm5tcXBNd0JzVzF1ZlRHb3lkdWx0d3JEQzlYeThrMkktT20yd2c1RTZfZ3ZpMHZVWEFCZERid9IBowFBVV95cUxNOHZ6SWpkMmFuaTA3M1NUbmswMlZNNHh5QXJibGNrM1E2RXJYUUxIV2VTTDRaSnZKY2IzRDk4X3g3MzBHMUhBdG9QVjNRSmV2TTBaOFI3SlREWHdjOW1Nczd5dHl3Vm1KZEUxamZNc2YxTmdEUEs4Q2hJbldBVktqUzF0SnNjeE9md2dxcDFtTGJLNWZuT1Z0d1lONmhwLXZldFBJ?oc=5",
-   "source": "Phandroid",
-   "published": "2026-12-18T06:21:11Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "253dafa9a80b",
    "title": "You'll want to be careful if you're thinking about the Android 18 Beta 2 update",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lZEl5WWxhRjgxYWpWMGx2Q1U0QmpSS2k5aVN2enlsamExYXh0TFpCSDVXRGpFWnRGd3NQck5oX0lxejhkUFRiOUp4ODR0MEVZemtfQXBkSldxb2plV29WdUtWblZ1aF9X?oc=5",
@@ -412,6 +436,16 @@
    "sub": ""
   },
   {
+   "id": "0390bb103473",
+   "title": "Android 18 could boost older Bluetooth audio without new hardware",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQVYwc1FuSXdTV1pjNVVXZ2llRkZVQ0RSZlp6c0FtREc1NkdTT3VTTERxZlJ3YWxyMVhDV1pGRHZ2c3ZDWWVVaDBMdnJ2RVIwdHJMNDNud0E4MllxS1RJZG5jUnFhT3ptTllScEczR1FFYm5QTWZIV3pweExzUFE4aEJpTHMtVGMzUHdYWVQyYTY1Qm4yNDEyWGRyVzRtS25yanFoSy1jSnBMazlPWGpFZ0hB?oc=5",
+   "source": "NewsBytes",
+   "published": "2026-12-17T14:42:28Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "2411f65b0b14",
    "title": "Google is preparing Android 18 for the AV2 video codec",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM1dQLXBjQm0tVVdlVkdCUHQwYWozdFFUQWU4ZTZtdzlpZVBzcVBQZlZkMFhyajA5QWJGRzFsOG5jbUdYd3ZzNlZncVAwcTdzd1YtdXNIQ0lxb1RqSndLMWtDcVNvUFFKY2hzcUFaZ1A4TkFqdUd4cmF2X1dLM1NVb19hNG9OcGRKb1dmNkJ6cWRMeVdkamc?oc=5",
@@ -429,6 +463,7 @@
    "published": "2026-12-17T06:00:07Z",
    "image": "",
    "also": [
+    "NewsBytes",
     "Gadgets 360"
    ],
    "sub": ""
@@ -458,6 +493,16 @@
    "sub": ""
   },
   {
+   "id": "e53cf76d54f9",
+   "title": "Meet the developers shaping the next wave of Android XR apps",
+   "url": "https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026",
+   "source": "Android Developers",
+   "published": "2026-12-17T00:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "ba8f43e0fa8f",
    "title": "How it works: time-based garbage collection triggering",
    "url": "https://developer.android.com/blog/posts/time-based-garbage-collection-triggering",
@@ -484,16 +529,6 @@
    "source": "9to5Google",
    "published": "2026-12-16T21:13:29Z",
    "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/06/Android-17-launch-logo-3.jpg?quality=82&strip=all&w=1600",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "14b573d4829b",
-   "title": "Android 18 Could Open Circle to Search and App Control to Rival AI Assistants",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeGk3R05scndjeFRDeUFFRkVPblkzUW5TVVpjSk9tVkxYNjV6RXpjTm8ydFZfTVJDSnphVlNfV1dXcndLSUtYQ19pbkZaUXRwTU1GMXhrSjZ5cWxlYkR3Q2lJZ3ctYV9Sb0VLRVAydUd0Ykp6b2RoZ2ZibVU0N3R0d0xKU3NIRk1qWXJ3WlY0Q0czSVhMRlpQMTZpdF9CaWNkU2c?oc=5",
-   "source": "Android Headlines",
-   "published": "2026-12-16T14:43:49Z",
-   "image": "",
    "also": [],
    "sub": ""
   },
@@ -595,16 +630,6 @@
    "sub": ""
   },
   {
-   "id": "4d40ebdf17ef",
-   "title": "Android Canary 2612 rolling out with new Color filter",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGR3ZOZUg0aTZvQWUyOEtyMnR0V1d5MHpoenVNMktGdFc3UzdRWUhYRjltanBBdEdoWTRiUTA3ZXlRQnZmWUNfMnVQRWJFbm9qaXRlck9fbHVOVTBpRW1RNFRZajY?oc=5",
-   "source": "9to5Google",
-   "published": "2026-12-15T20:58:00Z",
-   "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/android-figures-mwc-2026-11.jpg?quality=82&strip=all&w=1600",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "ad43009943d6",
    "title": "How Kotlin developers are using AI today",
    "url": "https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/",
@@ -620,10 +645,8 @@
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMlBHeWt5ZHdZaWZnR2xaM3BoSHl3NVBSNkxsZFpaT2IzX0FKUkVXdVpET0pVWTFTTmxuX2lDTXlIY2Vjb3YwLUN2NTc1QVU1VkFEalhESHd3dHkzTVlZcGxLcFlNZ2dRbzgzLTEtWHJ6ZHZRNDBMc2wtRVViVXByczZDNDNUTXhIbGM3WlpZZXRkYVR4SU9RRXRR?oc=5",
    "source": "TechRepublic",
    "published": "2026-12-15T15:39:51Z",
-   "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/Android-Auto-interface-2.jpg?quality=82&strip=all&w=1600",
-   "also": [
-    "9to5Google"
-   ],
+   "image": "",
+   "also": [],
    "sub": ""
   },
   {
@@ -650,6 +673,16 @@
    "sub": ""
   },
   {
+   "id": "5be8ae0ca101",
+   "title": "Xiaomi 17 Ultra Gets Android 17-Based HyperOS 4 Update in India",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqellGdFVDU0pfRnh2NTdwaXR1YUlDdVp1SFJnZDJ0aWpxQXhhMlBqTC1CeGIzTkd4NjU1bHdsQnFoUEJYTk5idGJXLXFRNFJnM0h2N2pxVFczUGszckV3U05FUk5ZcWZhd2JYZlY0Um1KMG5xRm9QQWxn?oc=5",
+   "source": "Beebom Gadgets",
+   "published": "2026-12-15T12:35:53Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "694dc25e1198",
    "title": "Daily Android 18 (@Daily_Android18) on X",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9DYW9Sd0hGSVRTZVdxcFl0ZW5TSXU0eDFOT29EZ1VBdmpOeWhoV3FSVk9WQXRubzU0MVVN?oc=5",
@@ -660,41 +693,11 @@
    "sub": ""
   },
   {
-   "id": "bcf58f804234",
-   "title": "What Gradle 9.x Did for the Kotlin DSL",
-   "url": "https://blog.gradle.org/what-gradle-9x-did-for-the-kotlin-dsl",
-   "source": "Gradle",
-   "published": "2026-12-15T05:00:00Z",
-   "image": "https://blog.gradle.org/images/2026/kotlin-dsl-9x/performance-tests.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "d4b113ce4c46",
-   "title": "Compose Previews, Crashlytics signals, profiling, and 40+ skills — what's new in Android CLI and skills",
-   "url": "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling",
-   "source": "Android Developers",
-   "published": "2026-12-15T00:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "1b3f44df559a",
-   "title": "Catching Jetpack Compose performance gotchas with your AI coding agent",
-   "url": "https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent",
-   "source": "Android Developers",
-   "published": "2026-12-15T00:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "637037290571",
-   "title": "Android 18 Could Make Location Permissions a Little More Transparent",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONDIyQWdveGNFdkduZk8wS0lnMTdUOEZNeEQ1RFFtZDNVRDd5c3RneHZCQldJZ2RvX2N5akhKRHlZSXNySkI1QXZKQ2hyQlhxdGdFcWtBdnZISHRLeWpPb0ltdVVXaU44QjdGcVJpX0dtaVhneW8tVmlTeC12MlZEdWJ6TFYwbDVpWVhLLWN5S1U5eE9aYzhUdnJBN01lZzduTGVpNFk1RkxCV3NfWTNIOUxXeC0?oc=5",
-   "source": "Android Headlines",
-   "published": "2026-12-14T20:19:05Z",
+   "id": "bf65e57110eb",
+   "title": "Kotlin Multiplatform apps: Companies using KMP in production and what they share",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoUERyRlVXRVFzVmMzSks1dEgtdmZwbTFBeXM1QThIYmhieGVvcGVraXRWMjV3UnRJd2hTVGZuRkw5U1ZaYk1hclZyTXlxVEpCbUV5eHJ2TWsyT2FRT2ppRDVGbGYzMUkxM1NCN2VKYm55UmNabW1jeQ?oc=5",
+   "source": "Netguru",
+   "published": "2026-12-15T08:04:21Z",
    "image": "",
    "also": [],
    "sub": ""

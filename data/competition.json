@@ -1,7 +1,7 @@
 {
  "id": "competition",
  "title": "Competition",
- "generated": "2026-12-20T09:09:19Z",
+ "generated": "2026-12-21T05:20:59Z",
  "highlights": [
   {
    "id": "70dfe9a0ae5f",
@@ -15,16 +15,6 @@
     "Digiday",
     "Adweek"
    ],
-   "sub": ""
-  },
-  {
-   "id": "f3809c2055dc",
-   "title": "Running on fumes: SpiceJet advises cabin crew to take other jobs as airline awaits liftoff power",
-   "url": "https://www.msn.com/en-in/money/general/running-on-fumes-spicejet-advises-cabin-crew-to-take-other-jobs-as-airline-awaits-liftoff-power/ar-AA2jUC5g",
-   "source": "Business Today on MSN",
-   "published": "2026-12-19T01:00:54Z",
-   "image": "https://www.bing.com/th?id=ONUT.DsVI5TGtsTY6L4r8G954cA&w=640&h=360&c=14",
-   "also": [],
    "sub": ""
   },
   {
@@ -62,9 +52,7 @@
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": ""
-  }
- ],
- "feed": [
+  },
   {
    "id": "d942e151d645",
    "title": "Preparing first Ariane 6 with four boosters and liftoff",
@@ -74,13 +62,15 @@
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": ""
-  },
+  }
+ ],
+ "feed": [
   {
-   "id": "547707b1aabe",
-   "title": "Research Note english – Verve Group Media SE - 17.12.2026",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbGxER04wS2U5b0tmU2czel82SHJQY1dVdEtyRmw5b3lDckZyMUh3a0pCaUhDMjJXb2hRN0xQUkVCZEpnYlRMdkpiTDdIU0pMeTE3TG1CY2tySWdvcUVLLUtEaldoMXNTa0RXcldvQUV4SndCSkUyRkJEWVZSRm1FekxYZmZoci12M01zbXNzY25QZGhsZXBSQU5ibi1hWGNqeGZSS1VYc3E2RnBGRGRON1A1NDNld19FT2I0eA?oc=5",
-   "source": "Smartkarma",
-   "published": "2026-12-18T00:29:36Z",
+   "id": "78762176ac5e",
+   "title": "Apollo lunar liftoff recorded by Lunar Roving Vehicle",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcHNsdzI2ckVvdlRQX3hkUTBNNDFvVExMd19zRGtnaWJ2aWkxZHY3QU5nWDQzbU5VNFM5UXo0Qks3cE5wRnBIaG1xWUI1TGFZNWVaa29Od1JQdTdBenEyRkVxeFhtMkpjWWJCZEE4bXRITUZEU1hmZTFEa1NCRjVFWV9rMTBnV1BTeHRCWUdCQQ?oc=5",
+   "source": "Britannica",
+   "published": "2026-12-18T08:00:00Z",
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": ""
@@ -182,6 +172,16 @@
    "sub": ""
   },
   {
+   "id": "c1b4195c5598",
+   "title": "Verve Group Media SE",
+   "url": "https://markets.ft.com/data/equities/tearsheet/summary?s=VRVX:GER",
+   "source": "Financial Times",
+   "published": "2026-12-17T04:16:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "ff12ca704284",
    "title": "Daily Research News Online no. 40746 - AppLovin Announces Criteo Bid",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kZ3hlZG54cjNiYUpWS3VzLTJ0Sy1vb0hlYTRyTU1GZE5BTWJQMElPSnRfUkFrZy03OTFkQTNsckEwZ2xIT2hzV3RwMFFHa2JPenc?oc=5",
@@ -202,6 +202,16 @@
    "sub": ""
   },
   {
+   "id": "dbf154395754",
+   "title": "Moloco scales data pipelines with borderless Lakehouse",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdGhFN2N5U0VWVXNCOW1Udzk1QnNobHpLVVd5cjNNT1RXVDE3enRVdlAxbmF0X242TWN0cTVvSkJDbHRaSVdYY3JFUUVLUHkyVUpoRjZ2dVc0TExYWlpibzZTallBNy1UYVA4Q1lxN3ZPMV9taTMzaUhGTDBhV29rb05LWUlHcHNjbThJRms5TjhaclpjOTFWVWhYNkZtMl9xTGFocklPQmZEZ0s5?oc=5",
+   "source": "Google Cloud",
+   "published": "2026-12-16T18:14:02Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "cf6a69f9816d",
    "title": "ECB Recap Setting the Stage to Push Back Interest Rate Liftoff",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNVQtWkVsYmtOQ2tYdUhCc1d2eTY3MVMtTUJ4ZVF1R1gyVWRlU0kteVVTOUdhMjB1UTNSTGJFcmNxNk9DeEJscTJVaURSS3p0cmhCWUlIdE0wOVhvQjNHNGNrZnRLOV85ekR3cl9MQWwyWWl0cXh3QjhGOVBUSTlHd0d0clhtM1hETUtlLUlFVkdISmRDNTlvRTVSTU5rQ1V6cXh6eFI5cmEzZw?oc=5",
@@ -217,7 +227,7 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORVc4RDhQVjZ1U1NWVHowN0tEMktMcWl5eHphODFLclUteWlvZVZNXzZfNjBvY21ldE9lbFVUb1V5VUItWnZseWl2ZkRjcUl2MTJlRXBLdTQyVzBZVEFVSmp0N0pkbElPQ1VHdUhNVVhvU083bGRiWFdGNTlzb0pDbnAtRG5BQ0F3aG15a0NhZXozb0g5eTNPU3JZVTF0M2Z4YktUanRodXZ1a0NpSHpfR3Jn?oc=5",
    "source": "goldendalesentinel.com",
    "published": "2026-12-16T16:00:00Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -227,26 +237,6 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUlpYWFYtS0NaOGphQjEyNUZ1ZzdmS3ZKUGVCbXRXdS1RX2dQbVpHc0l0d3R6Z2EzaVpTTXZPMGtjdnpzMm5ZWnIwbGV4QkhCdVRBZEVCNW1kelpKekJfR2dLLUNBelJWbEphS0czYUJ6bjF0THVjUXVKOGNXcjRWQVN4Ny1WMkNVRkczNjdn?oc=5",
    "source": "PPC Land",
    "published": "2026-12-16T14:40:04Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "918a65ec5948",
-   "title": "AppLovin and Trade Desk Diverge in Adtech Battle",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN2R4bTFvbnlCSkhCdDZLWjJGcmdVbHI3YnhxdFBiWUtjY3BSZ3ozVW1HYXRwR3FFZE9ndHBOam05YWkzbjRVdFpoZ2EwQnp5RDAxS2gwb2R6TGtNclVYYktrUkxnenkxQkd2bi1EbUYydTc3MThIc0RjYVJDZUVmZnFXenZYdElkVV9GaGV2bmd6Sm8?oc=5",
-   "source": "TradingPedia",
-   "published": "2026-12-16T14:15:42Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "3c89146be5c1",
-   "title": "AppLovin vs. Microsoft: Ray Dalio Cut Big Tech by 69% to Chase a 4.7x Ad-Tech Surge",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcDJqeHBhQ2FIb29QZGdBdWVmcDctTlpBYnYxa3JUZlZOZDJTTGQxWkJnN0RxaDJCMjBHWTN5YnRncmVfbHJoNFRUc1plQjdXa0lXeXloRW5XY3FzWU1GaTJ1UDBKMmFUVTY3dURvS21nWHRZd0FzSV9iWFFKQjdvNmxlZ2NZbXBrRnJRT0l0SDVMT2dUX1FBWmFqNHBpQkJ2S0VmY1JfS1ZuZ0xVRm5pcjZBVDNCLUpmMmpmM2hwV2hGQQ?oc=5",
-   "source": "24/7 Wall St.",
-   "published": "2026-12-16T13:45:00Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -269,10 +259,20 @@
    "published": "2026-12-16T13:03:53Z",
    "image": "https://www.bing.com/th?id=ONUT.m-u-RYcfI7phpJ6RtnPHHA&pid=News",
    "also": [
+    "Adweek",
     "Reuters on MSN",
-    "marketech apac",
-    "FlipItMoney"
+    "marketech apac"
    ],
+   "sub": ""
+  },
+  {
+   "id": "80c4a9271054",
+   "title": "VideoWeek Podcast: #62 Rajeev Goel, PubMatic",
+   "url": "https://videoweek.com/2026/12/16/videoweek-podcast-62-rajeev-goel-pubmatic/",
+   "source": "VideoWeek",
+   "published": "2026-12-16T10:35:05Z",
+   "image": "https://videoweek.com/wp-content/uploads/2026/12/62-Podcast-Rajeev-Goel-1200x600-1-1024x512.jpg",
+   "also": [],
    "sub": ""
   },
   {
@@ -282,6 +282,16 @@
    "source": "Ogury",
    "published": "2026-12-16T08:00:00Z",
    "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "7269df6fe7aa",
+   "title": "AppLovin vs. Microsoft: Ray Dalio Cut Big Tech by 69% to Chase a 4.7x Ad-Tech Surge",
+   "url": "https://247wallst.com/investing/2026/12/16/applovin-vs-microsoft-ray-dalio-cut-big-tech-by-69-to-chase-a-4-7x-ad-tech-surge/",
+   "source": "24/7 Wall St.",
+   "published": "2026-12-16T05:45:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.OMCf2PIY1Kq2LQlNLhhaqg&pid=News",
    "also": [],
    "sub": ""
   },
@@ -339,16 +349,6 @@
    "sub": ""
   },
   {
-   "id": "c8c383a74f95",
-   "title": "Beast Industries Builds an Ad Network Beyond MrBeast",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wRF91WkRjcFB5bmJHb2JoUW9lMncwSzVGeWlrbWNkaDFHNVNNZEM1Z3B5cEU3ZGN5OG95Qm1YN19oRXhMSjhPOHplNXBHSU9hNFFFczZvN042Z0huMndCR0NGSzc?oc=5",
-   "source": "K-EnterTech Hub",
-   "published": "2026-12-15T07:01:45Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "13df5fc94d14",
    "title": "Pangle Foods (opc) Private Limited",
    "url": "https://economictimes.indiatimes.com/company/pangle-foods-opc-private-limited/U15400MH2016OPC287102",
@@ -367,41 +367,10 @@
    "image": "",
    "also": [],
    "sub": ""
-  },
-  {
-   "id": "69be3786a70e",
-   "title": "Australia remembers Bondi shooting victims as calls for unity grow",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzJyaEFtbGZEb3NsUEVIajBKSThhQTRNaXNSamZBNVB6YlAtd1M3SHF6ekZpd1ZtSHRlcG4tTm1BanVyMjR1UnJKTUZfcjhOVlBZX1dWNXV0dWowcGVyZGFoQlBpLTh6MGR4TkhkU09uSzFnU0pCUnF5N0R4bDB0NTZpMnVRTTdvVnYycXlvUFk?oc=5",
-   "source": "Latest news from Azerbaijan",
-   "published": "2026-12-14T04:30:51Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "b14a611e0312",
-   "title": "Moloco takes its ‘Grow Beyond’ brand campaign to OOH across global markets",
-   "url": "https://www.media4growth.com/showcase/campaigns/moloco-takes-its-grow-beyond-brand-campaign-to-ooh-across-global-markets-87950",
-   "source": "Media4Growth",
-   "published": "2026-12-13T23:20:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.J6C8OcPPY2efAnwKt1PKFw&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "3374521a1c58",
-   "title": "Arizona is ready for liftoff with a 5-year space plan",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbFBZU0w4czJFZmFQZHFzZ1p2ZlFpRE85bnhidDNNQjhYM0Z6MnA5aE40ckF1V0xDRGpsc2dqQnZNZDg0MHVkTTFVeExya0E0c2FLZFhkVllpaklRLWl0MmVzLU1KaW5ZNjZoTXJ1VTJmR0NITVhGdGktdXh0b1FZLTVaOVYxaFVGT2Y5UNIBoAFBVV95cUxPN0hBMXFObTJPQW05NVBGV19aUmpkSU5TM09oTHFBOG85c1dyQm9UNHFWYm53NjFHVktaV2NQcHR1czlFbkRENmdTczVxeVpqN3I5WHE1NUxZeV8tc09CcktCNVl1VEV0VkF6TDBNRmFSblNVclZOV2xWMl8wTXl2WHNzOUpVczFqUUV4TTlBSjFxNDBkMGRMR0t4dHRPZEZI?oc=5",
-   "source": "AZ Family",
-   "published": "2026-12-13T21:16:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
   }
  ],
  "sources": 62,
  "sources_failed": [
-  "Lancaric",
-  "VideoWeek"
+  "Lancaric"
  ]
 }
