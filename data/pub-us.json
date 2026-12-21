@@ -1,7 +1,7 @@
 {
  "id": "pub-us",
  "title": "Publishers · US",
- "generated": "2026-12-21T08:43:51Z",
+ "generated": "2026-12-21T08:54:27Z",
  "max_age_h": 48,
  "highlights": [
   {
@@ -12,9 +12,9 @@
    "published": "2026-12-21T01:00:00Z",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800",
    "also": [
+    "Free Press Journal",
     "TechCrunch on MSN",
-    "superpowerdaily",
-    "globaldatinginsights.com"
+    "TechTimes Vietnam"
    ],
    "sub": ""
   },
@@ -29,32 +29,32 @@
    "sub": ""
   },
   {
+   "id": "026cada600e8",
+   "title": "V Hunt Media launches AI video studio for brands, entertainment platforms",
+   "url": "https://www.indianbroadcastingworld.com/v-hunt-media-launches-ai-vi/",
+   "source": "indianbroadcastingworld",
+   "published": "2026-12-20T22:56:00Z",
+   "image": "https://www.indianbroadcastingworld.com/wp-content/uploads/2026/12/V-Hunt.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "2306ce2f41b3",
+   "title": "Legal Mistakes That Kill Game Studios",
+   "url": "https://www.deconstructoroffun.com/blog/game-law-101-ai-trademarks-and-selling-your-studio",
+   "source": "Deconstructor of Fun",
+   "published": "2026-12-21T08:46:55Z",
+   "image": "https://images.squarespace-cdn.com/content/v1/6983d2b9cde8d50f1d1674c7/1797602677348-PZ3V50466JJ2AIC6YL3R/header-game-law-101.jpg?format=1500w",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "8bd511e7b2e7",
    "title": "India's astrology app downloads more than double to 190 million in 2026; Astrotalk leads",
    "url": "https://economictimes.indiatimes.com/tech/technology/indias-astrology-app-downloads-more-than-double-to-190-million-in-2026-astrotalk-leads/articleshow/136913164.cms",
    "source": "The Economic Times",
    "published": "2026-12-20T22:35:00Z",
    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-157842,resizemode-75,msid-136913164/tech/technology/indias-astrology-app-downloads-more-than-double-to-190-million-in-2026-astrotalk-leads.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "0275bc192a3e",
-   "title": "Astrology apps overtook dating apps on Indian downloads for the first time",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX3hGNllqQVRxODNZRmktcllLMFlXcGZ6c3RKM3JCTTQtNW1aMVNVdWJjX1dJb3JPR1JKLWo4cWdfR3A3Yi1xWUI1ZHlLZHRxWm52NGRITzBFeDEtSFlFNHlQRVZ3YXJOMkRBSDI3MnFQTXhTNHVTQWp1dlZOcmVPeExFRGtESTh3am01WXZqbmh3YjQ1ZTJkTFZqOURMZVpJb25KajhNSjlQbDRObmxFd25Tdw?oc=5",
-   "source": "Business Upturn",
-   "published": "2026-12-21T04:10:34Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "d46a3fcce912",
-   "title": "MBC Game Studio wants 1001 to become more than a game, but first it has to be great | GamesBeat Hollywood & Games",
-   "url": "https://gamesbeat.com/mbc-game-studio-wants-1001-to-become-more-than-a-game-but-first-it-has-to-be-great-gamesbeat-hollywood-games/",
-   "source": "GamesBeat",
-   "published": "2026-12-20T16:00:00Z",
-   "image": "https://gamesbeat.com/wp-content/uploads/2026/12/daniel-1024x683.jpg",
    "also": [],
    "sub": ""
   }
@@ -71,12 +71,32 @@
    "sub": ""
   },
   {
+   "id": "0275bc192a3e",
+   "title": "Astrology apps overtook dating apps on Indian downloads for the first time",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX3hGNllqQVRxODNZRmktcllLMFlXcGZ6c3RKM3JCTTQtNW1aMVNVdWJjX1dJb3JPR1JKLWo4cWdfR3A3Yi1xWUI1ZHlLZHRxWm52NGRITzBFeDEtSFlFNHlQRVZ3YXJOMkRBSDI3MnFQTXhTNHVTQWp1dlZOcmVPeExFRGtESTh3am01WXZqbmh3YjQ1ZTJkTFZqOURMZVpJb25KajhNSjlQbDRObmxFd25Tdw?oc=5",
+   "source": "Business Upturn",
+   "published": "2026-12-21T04:10:34Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "056a69221506",
    "title": "Trey Murphy’s best game as a Net comes as chemistry with Julius Randle starts to grow",
    "url": "https://nypost.com/2026/12/21/sports/trey-murphys-best-game-as-a-net-has-them-craving-more/",
    "source": "New York Post",
    "published": "2026-12-20T21:26:00Z",
    "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42748535.jpg?quality=75&strip=all&w=1200",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "d46a3fcce912",
+   "title": "MBC Game Studio wants 1001 to become more than a game, but first it has to be great | GamesBeat Hollywood & Games",
+   "url": "https://gamesbeat.com/mbc-game-studio-wants-1001-to-become-more-than-a-game-but-first-it-has-to-be-great-gamesbeat-hollywood-games/",
+   "source": "GamesBeat",
+   "published": "2026-12-20T16:00:00Z",
+   "image": "https://gamesbeat.com/wp-content/uploads/2026/12/daniel-1024x683.jpg",
    "also": [],
    "sub": ""
   },
@@ -131,12 +151,12 @@
    "sub": ""
   },
   {
-   "id": "9bc0fbf2c086",
-   "title": "The 10 best hookup apps of 2026: I swiped until my thumb hurt",
-   "url": "https://mashable.com/roundup/best-hookup-apps-2026",
-   "source": "Mashable",
-   "published": "2026-12-20T02:00:00Z",
-   "image": "https://helios-i.mashable.com/imagery/roundups/03sRx1yuBDqh99mwiCwW8zu/hero-image.fill.size_1200x675.v1772574887.jpg",
+   "id": "529112d34f7a",
+   "title": "What game engines are used to make modern games? Unreal Engine, Unity, Godot, and more",
+   "url": "https://tech.news.am/en/news/8372",
+   "source": "tech",
+   "published": "2026-12-20T03:20:00Z",
+   "image": "https://tech.news.am/storage/media/26/12/16/Px7KW08c56gXcyD4.webp",
    "also": [],
    "sub": ""
   },
@@ -196,7 +216,7 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNME91bDVfZTc0ZE9JdUE4eVVjamtZeHlfVHNjYjVEend5alRWTG5sX1ZsYnRwanIyYlJJUHhVMzF0WkpsOWp6NndQV2I4R3NjU1hNSkpRcF9ETXRjNDdMUlV0MUNNSlRHekRiRHYwcmpqNENjdHBLLWRySVMzLThUUDVadjI5UmJGanhJVlVBTFlJYzQ?oc=5",
    "source": "shattered.io",
    "published": "2026-12-19T12:38:13Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -214,7 +234,6 @@
  "sources": 56,
  "sources_failed": [
   "Gamigion",
-  "Naavik",
-  "VideoWeek"
+  "Lancaric"
  ]
 }

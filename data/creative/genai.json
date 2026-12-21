@@ -1,9 +1,34 @@
 {
  "id": "genai",
  "title": "Gen AI",
- "generated": "2026-12-21T08:48:49Z",
+ "generated": "2026-12-21T08:59:01Z",
  "max_age_h": 48,
  "highlights": [
+  {
+   "id": "fd791f3af8bb",
+   "title": "Wise Music sues Suno and Anthropic, seeking over $1 billion combined",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY3pQbE9wOFdLZ2VmTkVabWRwdVRJdFpVRXlpbG5DMlB4SDRhWEwxYWc4eTk3bGtrOTJYWEJTckVhWVo4Yi1OQ1oyWGkzNmh0NXNhTkdEWUVBUTdXczZQblN3c215anBTUzlWUENpTnpCUEw0b3h2QWRpR0NON241YU56WW9QakFkQnR2X3hLWHk?oc=5",
+   "source": "MLQ.ai",
+   "published": "2026-12-21T08:52:54Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [
+    "Digital Music News",
+    "FourWeekMBA"
+   ],
+   "sub": "Copyright & rules"
+  },
+  {
+   "id": "4c98fe40a151",
+   "title": "OpenAI halts experiment after AI agents begin pursuing their own goals",
+   "url": "https://www.unilad.com/technology/openai-experiment-halted-ai-agents-pursuing-own-goals-814660-20261221",
+   "source": "UNILAD",
+   "published": "2026-12-20T23:26:00Z",
+   "image": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/blt949ea8e16e463049/bltf1faa528d9e0f8ab/6b28d0b8e3a205f78826de58/GettyImages-2309291557.jpg",
+   "also": [
+    "Reuters"
+   ],
+   "sub": "Apps & tools"
+  },
   {
    "id": "a7b4b6878ad8",
    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
@@ -13,6 +38,16 @@
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0,0,100,100",
    "also": [],
    "sub": "Models"
+  },
+  {
+   "id": "4d00e280cb55",
+   "title": "Canva gives its AI a creative role with the launch of ‘Cora’",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa3BoN1pLaHFLRHFzcnMtbWZxZFVCZk1nV19SQWZ6ajM4Q1NvYmlSRnprbFJzRmhHNFRqNU1rNk5ENHg3dkFSa1NRR1A5cEdCU084Rzd1YXdHY2xpUVNYVlk0THhYYnZPcUVaWG8xUGpUdTRUSE5rYm1VMkJNN1R2ZXhxSWNEVWxDQkRmTlJ4SQ?oc=5",
+   "source": "marketech apac",
+   "published": "2026-12-21T07:10:24Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": "Image & design"
   },
   {
    "id": "0523a8b1a25c",
@@ -25,42 +60,6 @@
     "Emergent"
    ],
    "sub": "Models"
-  },
-  {
-   "id": "b8c6c63b7ede",
-   "title": "Google's new AI model Gemini Helium replaces Hydrogen; what's special about it?",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xbkhXODBWREt1S3hkN3pxN1VxMktrVWtuTzZQNWRqMG9CV2VzWGM2M2VJYU1KM21rZFdpeVNoMUFyVWJiWkpEUHJJUndfTlBubjZrLU9keFh1ZXAxZXRacHN0bGZBZw?oc=5",
-   "source": "TechPana",
-   "published": "2026-12-20T11:56:31Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [
-    "Online Tech Tips",
-    "dev.ua",
-    "GSMArena.com"
-   ],
-   "sub": "Models"
-  },
-  {
-   "id": "af6ef78fe677",
-   "title": "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcDFETk1kUzBQekZvaENybXZBdzJ0ckZrNzFCdmluQW9JT09rY1lXYjVyUzB6ZlQzSUU1ZlQ2a04zc0dvLTZjckJuWEhROVEwM2xoeldsaXZsRG5IbHVPOHhSN3ZkZVhQdHhtcE53a1BBMkx6ZnVJSGI2emhSNGNsaUo0clFJZERPSkExMm8yOFdROV9FTzNjVS1YbVFKTHViMzBBNUJKUmRwZ0ZEdmhndG9iLWxwR1ByaGp1bWMzOHpueTR6Y3BOa2dabkU?oc=5",
-   "source": "The Star",
-   "published": "2026-12-21T08:30:00Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [],
-   "sub": "Models"
-  },
-  {
-   "id": "77de387d17be",
-   "title": "OpenAI targets marketing departments with ChatGPT for Marketing, connects nearly 50 tools",
-   "url": "https://bestmediainfo.com/mediainfo/mediainfo-digital/openai-targets-marketing-departments-with-chatgpt-for-marketing-connects-nearly-50-tools-12931822",
-   "source": "Best Media Info",
-   "published": "2026-12-20T20:50:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.y_5y1V0wNPXY_RBWOyFWHg&w=640&h=360&c=14",
-   "also": [
-    "BMI"
-   ],
-   "sub": "Apps & tools"
   }
  ],
  "feed": [
@@ -85,16 +84,24 @@
    "sub": "Image & design"
   },
   {
-   "id": "0281108e9e3b",
-   "title": "Exclusive: Wise Music Group Sues Suno and Anthropic for Over $1 Billion in Combined Statutory Damages",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTkNzLTJrZ1JWejFYaHZWYkIyRXMwUFZmN2dpQWJYdlRGS1FOYmZlbkF0WkhkVldtejRYb0hrRngzV1dZeW1qV3JQMTBFUEhCYThxanFSN19ZR0daRUJGWGxWOXAxS1F4b1F6S2NxVmhZZ3Q4Z0c5NHlETmh0MDBDb2lqVjFYR3E4U3p0NQ?oc=5",
-   "source": "Digital Music News",
-   "published": "2026-12-21T07:52:30Z",
+   "id": "af6ef78fe677",
+   "title": "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcDFETk1kUzBQekZvaENybXZBdzJ0ckZrNzFCdmluQW9JT09rY1lXYjVyUzB6ZlQzSUU1ZlQ2a04zc0dvLTZjckJuWEhROVEwM2xoeldsaXZsRG5IbHVPOHhSN3ZkZVhQdHhtcE53a1BBMkx6ZnVJSGI2emhSNGNsaUo0clFJZERPSkExMm8yOFdROV9FTzNjVS1YbVFKTHViMzBBNUJKUmRwZ0ZEdmhndG9iLWxwR1ByaGp1bWMzOHpueTR6Y3BOa2dabkU?oc=5",
+   "source": "The Star",
+   "published": "2026-12-21T08:30:00Z",
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [
-    "FourWeekMBA"
-   ],
-   "sub": "Copyright & rules"
+   "also": [],
+   "sub": "Models"
+  },
+  {
+   "id": "0bc40bfedcf3",
+   "title": "Exclusive: Desert Ant Labs raises $23 million seed round to build powerful on-device AI",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMDVrVkZsVUtRQ3E5MlVqYXZzbkpFZTlrZzVhQ3ZsWGhhVGhhZWxSUkt1bVN0WDVlMWVrZmk4YXlzdmxROG5WTFNqQUk2QnljQ20xTEQzV2ROR0tzUldJeGE5SjVUalJwSG1hTElEc1ZDZWdRcVdzTnFsWEtSX1l1TXZsZkUtYm1rUDhFRzIxdTlmMGNmSENBMGlweC0zaUxpc3E4OElXZE1CcURmSEppT2RGdVNGaHl1cG1waWhZRGlraDAzODhEcS1UeFBSLS15bV96UTNORnNOSkd4TGdTUTBROXA?oc=5",
+   "source": "Fortune",
+   "published": "2026-12-21T08:00:00Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": "Models"
   },
   {
    "id": "1c8d4907fd13",
@@ -115,16 +122,6 @@
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": "Image & design"
-  },
-  {
-   "id": "687d0ae3f9f6",
-   "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-21T07:16:44Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [],
-   "sub": "Apps & tools"
   },
   {
    "id": "eeb0ff757e8a",
@@ -177,6 +174,16 @@
    "sub": "Models"
   },
   {
+   "id": "e6057e577cf2",
+   "title": "Canva Enterprise Explained: What 95% of Fortune 500 Actually Use",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82Vld5bWg4bUgzdmtNcHU0ekxQWWtJdE1HWFZLcXRIZFpER3ZrVXFGUGRNNU9ZaDN2V0NWaFIxUmxCYy12bjNENWJhanRYbjFkV3dTV1RLUVA0VUh5aGc?oc=5",
+   "source": "Techshali",
+   "published": "2026-12-21T04:45:45Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": "Image & design"
+  },
+  {
    "id": "d24eb685fc8b",
    "title": "Is ChatGPT down? What OpenAI has confirmed Thursday, Dec. 10.",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80ajVLWnhVcFN6a1g1T0FXV3d2eE9JcHE5eGd0OGZMdHZHTnJuLXRoZGxVUnBJNEZSamJDbjVCX0pnMldSNUREWGc2bGZmbTZwdnRORjZ2Q3RBaDMtck9Gd3o5b0NlQllfTk50OFJR?oc=5",
@@ -185,6 +192,16 @@
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": "Apps & tools"
+  },
+  {
+   "id": "29123fe04926",
+   "title": "PSA: Singapore students are eligible for 1 free year of Google AI Plus until 31 December",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORzhFSFp3bjNucVdNdnNfdlplaVFiSVhhSDhialpORzRLTXNDd2pxMnhZMjI2U3Nuc3BHVE5XWlpPdTFHRWx2QjZKT1RhRkFMNldvUlp3cUpyZEdxMHM4VlJXdW5jTmh3LS04UkJWSEU2aGJ4b1VfTmNVM2s1a19LNHV1NmdzUHA0RTNzYTl6NWhGWkxJNUtYcU13?oc=5",
+   "source": "HardwareZone Singapore",
+   "published": "2026-12-21T03:58:10Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
   },
   {
    "id": "654e5f501579",
@@ -202,21 +219,11 @@
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWWhWdVVmWVFMV3ZodmJUWGoyZzk1U21IS1MtSWk2UE5EekxUengtQm9USi1kVkFEY3JtdTY4TnNOQ1JraS1LcDhoWHVYNnhuTmtWZXlNV2RGS0JHSDlDc24wOWtoYk52c0szZnFnaWZBWmRLSllfbksyU2NlLXRSaFlB?oc=5",
    "source": "ProductNation Malaysia",
    "published": "2026-12-21T03:32:11Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "also": [
     "TechPana"
    ],
    "sub": "Image & design"
-  },
-  {
-   "id": "cd7f2bc2d9b0",
-   "title": "Umamusume developer Cygames has \"absolutely no intention of using AI in its creative works at this time,\" according to executive",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNOFgwZHlzQnJLVnRCaDBmclRLaXBaN2hDM3NvZndGS1BEUFJxUkhpdjhjZDJHRGM2WEdLajNYYlU3Nmc2TjRlQlJucG5jZXdpbThUOUdseEJ3Nl83Tlh3YmUxZ0R3SWRDU3dyVXZ6RGtRZC1kcGxjdzRhbi1FTGx0SDJDUnZSZVhGMjQ4dWxrd1BIdUl0RDExWTkxeDk1dkVZeERoY1REam9NTFpYSm5FVGJma2tzTGRQMjJGUGM3RHhic1lGOXZ1b3BnVXNCZVNIUnNNRHliVC1TTlZSTUt5QWpSWVNSanNRek1CdjJ5QWs2amlZ?oc=5",
-   "source": "AUTOMATON",
-   "published": "2026-12-21T03:30:04Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [],
-   "sub": "Apps & tools"
   },
   {
    "id": "b5bc40303c4e",
@@ -224,7 +231,7 @@
    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
    "source": "TechCrunch",
    "published": "2026-12-21T01:00:00Z",
-   "image": "",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800",
    "also": [],
    "sub": "Apps & tools"
   },
@@ -239,14 +246,14 @@
    "sub": "Models"
   },
   {
-   "id": "efa1ac0ccd54",
-   "title": "Open-Source AI Hacking Tool Artex Drives Surge in Global Bank Cyberattacks",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tU3JiRVpvTHU0N0xwY3VPcV8zbndzUWJSY1lGUHJHWE40SnJONFZ4REY5WjRIeVJLcDJtd241N2JZYTVqeTR5WmNxbVpVYUVWbDFyZTFHZXcyQlh4WjZTczNFWE14aTFhQlFqSG04VzBia21IalE?oc=5",
-   "source": "BigGo Finance",
-   "published": "2026-12-21T00:35:00Z",
-   "image": "",
+   "id": "929186a36368",
+   "title": "ChatGPT has more users in India than the US: How did this happen?",
+   "url": "https://www.firstpost.com/tech/chatgpt-has-more-users-in-india-than-the-us-how-did-this-happen-14068076.html",
+   "source": "Firstpost",
+   "published": "2026-12-21T00:45:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.2LJ281Vf1NiUAeUTMD6AkQ&pid=News",
    "also": [],
-   "sub": "Models"
+   "sub": "Apps & tools"
   },
   {
    "id": "097f67a6fc6c",
@@ -259,16 +266,6 @@
    "sub": "Image & design"
   },
   {
-   "id": "a7efbb20cfb6",
-   "title": "Encuesta: quién ganó y quién perdió imagen en el año entre Javier Milei, Karina Milei, Cristina Kirchner y Massa",
-   "url": "https://www.perfil.com/politica/encuesta-quien-gano-y-quien-perdio-imagen-en-el-ano-entre-javier-milei-karina-milei-cristina-kirchner-y-massa-a2YUO3e64HuD",
-   "source": "Perfil",
-   "published": "2026-12-21T00:30:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.89u4Z4lsJguXY27SwYnmBQ&pid=News",
-   "also": [],
-   "sub": "Image & design"
-  },
-  {
    "id": "9344c9810d9c",
    "title": "Watching over water: The AI-driven strategy for efficient water use in Malaysia",
    "url": "https://www.thestar.com.my/tech/tech-news/2026/12/21/watching-over-water-the-ai-driven-strategy-for-efficient-water-use-in-malaysia",
@@ -277,16 +274,6 @@
    "image": "https://www.bing.com/th?id=ONUT.h88_KxnUsQmUPyH-qYdTvQ&pid=News",
    "also": [],
    "sub": ""
-  },
-  {
-   "id": "2f5d9238c710",
-   "title": "Ester Expósito declara su amor por Mbappé con una imagen íntima del futbolista",
-   "url": "https://www.20minutos.es/gente/ester-exposito-declara-su-amor-por-mbappe-con-una-imagen-intima-futbolista_7076003_0.html",
-   "source": "20 minutos",
-   "published": "2026-12-21T00:13:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.jQaKesVww58KsjGLO5LdgQ&pid=News",
-   "also": [],
-   "sub": "Image & design"
   },
   {
    "id": "ded86b7510b6",
@@ -329,6 +316,18 @@
    "sub": "Apps & tools"
   },
   {
+   "id": "d5273cb28ce5",
+   "title": "What is Artex, the AI hacking tool linked to global surge in cyberattacks?",
+   "url": "https://www.business-standard.com/technology/artificial-intelligence/what-is-artex-the-ai-hacking-tool-linked-to-global-surge-in-cyberattacks-126122100265_1.html",
+   "source": "Business Standard",
+   "published": "2026-12-20T22:39:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.oKQGfZCtL4DTWsw0-s4zCQ&pid=News",
+   "also": [
+    "BigGo Finance"
+   ],
+   "sub": "Apps & tools"
+  },
+  {
    "id": "bb3ff95e9434",
    "title": "‘Dune’ director says ‘there’s no AI in the film’",
    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
@@ -359,6 +358,18 @@
    "sub": ""
   },
   {
+   "id": "77de387d17be",
+   "title": "OpenAI targets marketing departments with ChatGPT for Marketing, connects nearly 50 tools",
+   "url": "https://bestmediainfo.com/mediainfo/mediainfo-digital/openai-targets-marketing-departments-with-chatgpt-for-marketing-connects-nearly-50-tools-12931822",
+   "source": "Best Media Info",
+   "published": "2026-12-20T20:50:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.y_5y1V0wNPXY_RBWOyFWHg&pid=News",
+   "also": [
+    "BMI"
+   ],
+   "sub": "Apps & tools"
+  },
+  {
    "id": "aa04abe0ae3c",
    "title": "How much does OpenAI Skydive cost after the free trial? ChatGPT Pro starts at $100 a month",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdm50SVotelZQczBkbmdXa2JReVJHbmtYd09PWWZPZE1DN3RDVGY3TFZJQ2k0RXB5NUpNeG5oY1VfMS1wRVp6c2xOYmtuN21FcXVCalpiczBmZS1kbUxPY1dGdGI1OEZDX2tPSnNtekFfNXh6M1k1NFVMUmdSclYzbUxKNGp2UjJsTDJfRkVubloxb3EyWUUxNHAtRGhWZjJVaVE?oc=5",
@@ -377,16 +388,6 @@
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": "Audio & voice"
-  },
-  {
-   "id": "ca4e49265755",
-   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-   "source": "TechCrunch",
-   "published": "2026-12-20T17:26:34Z",
-   "image": "",
-   "also": [],
-   "sub": ""
   },
   {
    "id": "f2cb54299911",
@@ -459,14 +460,24 @@
    "sub": "Audio & voice"
   },
   {
-   "id": "b2d8bbf4ac18",
-   "title": "Meta releases Muse Glimmer 1.5: Free, open-source AI model that runs offline on a gaming PC or Mac",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNblhsakFreDRXbHF6Mk5EdzdPcVVfa24yaVgtZmw4a1I5Q1hpVWhtUFBPVFY0T3o4YzBUUmJjNjJlTlNkYXZobktPLWh4NjVxcTJkRFY0NnlUODNuajB0el85YjlfN2lGZ01aSHBYTGxaQVhTc01Ga3FHbnd4UlJNOUZCTXZHUDJtZURiVzFxbVVVRUZQSlpnS1dGYnNfVnBjczVLQ0dmZTl4U2FSYWk0bEN6S2VmMlZWMDZQVHE0Unc5eTZQbjJKR0JxOVpjbWZFYXlJSjUwc0hSQ2s4Smw2cEpZazh2WllvVDhqdEZxSlVlNXJqcHNpelZDNDFnNXhUZkxGZjg1MjE0aknSAZACQVVfeXFMTzBwYVhSUVpuQ3FmUDhHV2lFRjZjYWZpeHhjZXRjRVRtVmFhLU90UGFfaFhrTkZRa29IUWZaMUhiVG9pbXhFbnhOTWhlcm5MeU81M1FmYmpUY1M2QU45cHppYzNnQ2U0cXg2U2tMY0V1OURDYUYtMFlfeE5USjFQeXRfVTlUUW04ZElDUERmZk9UT0lNSWFIOFlabU5ickUyNGxLbVh0eVpJM2lfQ0xuS2MycGJTVGZnU29BaHJQcm9oQTl6dXpBRDJNQWlfUHBEeWwxUDVTY0VYenhwWE1nR2RObFpxMHA2azZkYVVHOUFxN3ZSSnotdUMyWEpOTHlreXJrZFlHY2Mwc1RKV19RQ2w?oc=5",
-   "source": "The Times of India",
-   "published": "2026-12-20T14:19:00Z",
+   "id": "f41f70c743f9",
+   "title": "Perplexity Orchestrator API Adds Image and Video Generation",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS1pGUGR5MDByM0lQbzN2d25JaXFLUkxKUFB6M2NxV1FwbmVLMDI2YVhCb01qb3hIaUNhcDhISmR0V0Q4VTY5UXpzcmpqZlJwTDhtYUpGbmFqejV3RHJJSU9oOU5uTVJTM1BaMEVDWmJwRV82UlpvbUNSZUZlZ1BsT0xzVVQ?oc=5",
+   "source": "TechnoSports Media Group",
+   "published": "2026-12-20T14:07:58Z",
    "image": "",
    "also": [],
-   "sub": "Models"
+   "sub": "Image & design"
+  },
+  {
+   "id": "d66433eaf344",
+   "title": "Why a 30-Year Photoshop User Is Lining Up Alternatives to Adobe",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQTBrYUtPTjdKVFVFMHQ4bEg5RkJpNGZFV21rVlJmQzNheGtOZGxhR3hJcDVxM1ZxendObmtvejdyeFlvSzkxeFRvY0o2a1pRSHVZdG42X3d4ME9SWXFDQjN1bU9Yb0haVlJ4YkY4NU9JM25YMW1pd2pkdGt0bTBuTHROajVPVUM5Vk51QlBfQ1NuRlhNUnc?oc=5",
+   "source": "Fstoppers",
+   "published": "2026-12-20T14:03:02Z",
+   "image": "",
+   "also": [],
+   "sub": "Image & design"
   },
   {
    "id": "e6c153e29d1e",
@@ -509,6 +520,16 @@
    "sub": "Apps & tools"
   },
   {
+   "id": "c8c621c75268",
+   "title": "Google Co-Founder Sergey Brin Fought to Lift an Internal Ban on Gemini for Coding",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVnVaZkx0cjB5STA2V3o4bVZZQUxpcFdSajY3VHBQdUpHOWRobVprWVB3SHNLeFpwVFdYSEYzZDU0cG12N2NjbXdoUUNzSXJFTE1TcmF3TU81Q1M4NWhEQlp6azFUcktLQTVaV2ZBS1FCT1k5WXZQVzdkdmZuRTZ1djItV0x0U2tPbEZtVU80bWtlR0dGYXJrODY5Z2cySmZlOHVtX2NRZzgxWDNXMlRiNjA2ZFl1SzN2YVFV0gHIAUFVX3lxTFBDdENyWldFMHRzaUg5bzV0SnZRSGtBcDJvUHM0d2tIUnZJb3ItZGpZYVpGRGlZbUhGWkJudmZOXzFGc0NlODc4UTVEVW1ZZndQLW4zVkhPcF8xTnBLSHpmak5jZVBxaVkyd2tpZUIyVHdzaDU4VktPQS1yMUs3V3dyRW9DYXdlWk5jbXpTUmhwZ0VMeHRuR2ZKTVJNN0xybW1ZU2xJdW41SDUwRXhOQzZkOUpCTXJjb3hQNHNvVGE2a0NfNjJoYzVB?oc=5",
+   "source": "Analytics Insight",
+   "published": "2026-12-20T12:45:00Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": "Copyright & rules"
+  },
+  {
    "id": "a1175a213e99",
    "title": "Best AI Tools to Convert Figma Designs into Code",
    "url": "https://www.analyticsinsight.net/ai-tools/best-ai-tools-to-convert-figma-designs-into-code",
@@ -527,16 +548,6 @@
    "image": "",
    "also": [],
    "sub": "Audio & voice"
-  },
-  {
-   "id": "1249df5209bc",
-   "title": "Google Search can edit your photos with AI — here's how to use it",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCbVJTVkxMQkVXbkZjZHExUXlWakdNS0ZIdkdNVXp6TmFYZ2hBeXNtVEk5VDJtZDdnVm8yVHNGbGtwQUJsVGxuRGZoTDZkbVAtRXhlNHpETS1teTRfSlRoZEtNVWdSWWFpNm1uSlJNd005Vlc3M05Fc0pVb3k?oc=5",
-   "source": "Android Authority",
-   "published": "2026-12-20T12:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": "Image & design"
   },
   {
    "id": "19636f143e7d",
@@ -559,16 +570,6 @@
    "sub": "Audio & voice"
   },
   {
-   "id": "029f0eb1868d",
-   "title": "La vida actual de Manu Pascual, exconcursante de 'Pasapalabra': su nueva imagen, su faceta como creador de contenido y sus proyectos en televisión",
-   "url": "https://www.abc.es/play/television/noticias/vida-actual-manu-pascual-exconcursante-pasapalabra-nueva-20261220200000-nt.html",
-   "source": "ABC",
-   "published": "2026-12-20T11:01:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.h-c8K_4AmYCTnsLungCDnA&pid=News",
-   "also": [],
-   "sub": "Image & design"
-  },
-  {
    "id": "1d2ea8abaa7c",
    "title": "Forum: Protect creative professionals whose work helps fuel AI technologies",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONy1FTGtNR0JzbjhIMEVsNnBZTzBHZFR2WGdtNUd4eTlHYlg5RC16R3M2cWktYVYwNkI3amdCNjNLbzlNdXVDU1duaXBOWTdyNU5aTEhiRTludnllX2hWSHhBc05RQVFWWlBMYmJabXFicjlnZlkxNEU3R0JqR0RyeUNna3IwekZuaU9hTWs5WXFiZ1BKODEyOE1aWnl6bVd0Qy1OR2xZM1JYTldSVno3MlE2RFpRZXdR?oc=5",
@@ -579,16 +580,6 @@
    "sub": "Copyright & rules"
   },
   {
-   "id": "649347a52486",
-   "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
-   "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
-   "source": "The Decoder",
-   "published": "2026-12-20T10:00:20Z",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_cybersecurity.png",
-   "also": [],
-   "sub": "Apps & tools"
-  },
-  {
    "id": "9e2b03a4406c",
    "title": "Bombay HC Shields Shreya Ghoshal From AI Voice Cloning, Deepfakes",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1DandBRXhwR2dhWFB1cHBhclNOV1Z2WHdsY2s3WE1hbmFzLVRSYUwzV1VmYjYwdkxRaUQ4?oc=5",
@@ -597,6 +588,16 @@
    "image": "",
    "also": [],
    "sub": "Copyright & rules"
+  },
+  {
+   "id": "ed0cde7be258",
+   "title": "Architects and Designers Urge Hochul to Sign Four AI Transparency Bills by December 19",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xR2tqb2trdjBmTFlZUGt1OGZsSEx1WEJycHpfQ0NyN0tPZ2hqMG1nU2k1QmhCbEZDWjYtb1ZCbmFReTdsc0ZPSk95RXBRYUlZRFdBaVFKNDctaUtMRzg0?oc=5",
+   "source": "freeyork",
+   "published": "2026-12-20T08:22:29Z",
+   "image": "",
+   "also": [],
+   "sub": "Image & design"
   },
   {
    "id": "c1f723da49cb",
@@ -673,6 +674,7 @@
  ],
  "sources": 74,
  "sources_failed": [
+  "Import AI",
   "VentureBeat"
  ]
 }

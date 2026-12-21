@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T08:50:09Z",
+ "generated": "2026-12-21T09:00:22Z",
  "cities": [
   {
    "id": "sanfrancisco",
@@ -11,9 +11,9 @@
    "tz": "America/Los_Angeles",
    "weather": {
     "temp": 9,
-    "feels": 5,
-    "code": 51,
-    "wind": 20,
+    "feels": 4,
+    "code": 2,
+    "wind": 24,
     "is_day": 0,
     "days": [
      {
@@ -21,7 +21,7 @@
       "code": 73,
       "max": 10,
       "min": 6,
-      "rain": 58
+      "rain": 55
      },
      {
       "date": "2026-12-22",
@@ -35,7 +35,7 @@
       "code": 3,
       "max": 12,
       "min": 8,
-      "rain": 2
+      "rain": 1
      }
     ]
    }
@@ -89,9 +89,9 @@
    "tz": "Europe/Berlin",
    "weather": {
     "temp": 4,
-    "feels": 2,
+    "feels": 1,
     "code": 61,
-    "wind": 6,
+    "wind": 5,
     "is_day": 1,
     "days": [
      {
@@ -129,7 +129,7 @@
    "weather": {
     "temp": 4,
     "feels": 2,
-    "code": 2,
+    "code": 3,
     "wind": 7,
     "is_day": 1,
     "days": [
@@ -167,10 +167,10 @@
    "tz": "Asia/Shanghai",
    "weather": {
     "temp": -1,
-    "feels": -5,
+    "feels": -6,
     "code": 0,
     "wind": 6,
-    "is_day": 1,
+    "is_day": 0,
     "days": [
      {
       "date": "2026-12-21",
@@ -206,7 +206,7 @@
    "tz": "Asia/Manila",
    "weather": {
     "temp": 28,
-    "feels": 32,
+    "feels": 31,
     "code": 51,
     "wind": 10,
     "is_day": 1,

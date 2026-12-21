@@ -1,7 +1,7 @@
 {
  "id": "adtech",
  "title": "Ad tech",
- "generated": "2026-12-21T08:48:49Z",
+ "generated": "2026-12-21T08:59:01Z",
  "max_age_h": 48,
  "highlights": [
   {
@@ -13,18 +13,6 @@
    "image": "https://www.bing.com/th?id=ONUT.BeGfIgmYnXRWKPA-mHHzcw&w=640&h=360&c=14",
    "also": [
     "MediaNews4U"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "fb92b9b744ea",
-   "title": "The Trade Desk, Inc. (TTD) Options Chain - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTFBsRVJUSzJGZHFyODFxQ1BFTG5YWjdQcVNRUVl5bXl4d2NNLUxiWlB3RGUzVkNfLVZVWmd1NkZmM0RWRWl3T2RMWHdnNGRocW1YbXA5ZWZsZjBrV0huTWg4WWJTMUNKYmFZR2NyMkQ2TUZsNUpoeFlsa0dQNWdxdnlSczZfUjJ4SmJ5cDh6MVE?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-21T03:27:39Z",
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "also": [
-    "Crypto.com"
    ],
    "sub": ""
   },
@@ -49,11 +37,21 @@
    "sub": ""
   },
   {
-   "id": "29d3e5ab3cf0",
-   "title": "LinkedIn Recasts CTV Ads as a First Step Toward B2B Pipeline",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PellmTU1wVVVIeDhfTkYtcmhvUDRweFFteTFhMllOM2ZHVXQ0RFhJTTU3cDR5TnJIMkVic21JY1N5cjk4SmZQN1BRSFZEOU1rYllwa05RS2QzTWVRMDQ4TENRMkl4YnN3UVlGRA?oc=5",
-   "source": "https://www.thekeyword.co/",
-   "published": "2026-12-19T10:36:00Z",
+   "id": "59861054f0a3",
+   "title": "The Trade Desk’s $847 million in four-quarter f...",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdGhJU2dld0xLdlRIVElvM254LTVLc1U2RGYyazRaQTFBN2hlTURqbGZITXRfY3NHc016UDZobTN3bHk2LUZjb0hjZ0ZwNHVUQXFsOWIyVndFTnFnX2hodER1Tll6T0FwaU9nY3JsTWJUNnVqMXZmanlxWmd4QVBSdDg2OUpUZFdTclo5M2xNVjkydw?oc=5",
+   "source": "Pluang",
+   "published": "2026-12-21T03:37:15Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "82b9bc04483a",
+   "title": "Analysts Have Conflicting Sentiments on These Communication Services Companies: AppLovin (APP) and Charter Communications (CHTR)",
+   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOMGhsQkxqcUZqbjJRejBGMHZpV2YxTDRfNGxJQm5ybHM4SWw4bXhhWUR5aHR0ZFZCOVZURGt2TndIQTNnUlVrRkdTTnBWRWpWNUFrdWVOWVctMkZZS2xwbGJmX1V2dWJLRlRBUnM0ZmlONlFNUm50cDc5aDNKUEF6alZYaWNQbGR0SkFRdnlaUGFOLUdCejJjWHV5R3V6MUtVTWVMS3VIMkdGMmpHc1NmSE93TzhGNmQ1dXRMazJYYmp5amQta3hrTDR2bGJ1Zm5aUzJ1VFdqejB2SVpmV2llZjByVFg1ajJadWk2SE9xUnVGcVh0dmNGd0xVZlZLSXNpMG1rcmxnakpISG50aW4tdVlDeHJXWTF2WnlaX3JTellGd3VQV25tQzhRaGxHa3Z1dHR4WQ?oc=5",
+   "source": "The Globe and Mail",
+   "published": "2026-12-19T11:03:29Z",
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": ""
@@ -61,11 +59,11 @@
  ],
  "feed": [
   {
-   "id": "59861054f0a3",
-   "title": "The Trade Desk’s $847 million in four-quarter f...",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdGhJU2dld0xLdlRIVElvM254LTVLc1U2RGYyazRaQTFBN2hlTURqbGZITXRfY3NHc016UDZobTN3bHk2LUZjb0hjZ0ZwNHVUQXFsOWIyVndFTnFnX2hodER1Tll6T0FwaU9nY3JsTWJUNnVqMXZmanlxWmd4QVBSdDg2OUpUZFdTclo5M2xNVjkydw?oc=5",
-   "source": "Pluang",
-   "published": "2026-12-21T03:37:15Z",
+   "id": "f3570f9a505e",
+   "title": "Convert The Trade Desk, Inc. (TTD) to Australian Dollar (AUD)",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XZG9RbWtVeVJ6NmZKckJhaW52cG5oby03LWJnVkZrN1ZIaXBpWnVrVG80Z2NsOTJHakt4VWh3X1VGcWNQc09CTGpSUDZlMnlEZG9WZHZWZV9mbEZLTFN6VzNCLURNLUIxdFE?oc=5",
+   "source": "Crypto.com",
+   "published": "2026-12-19T12:07:10Z",
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": ""
@@ -79,13 +77,21 @@
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "also": [],
    "sub": ""
+  },
+  {
+   "id": "29d3e5ab3cf0",
+   "title": "LinkedIn Recasts CTV Ads as a First Step Toward B2B Pipeline",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PellmTU1wVVVIeDhfTkYtcmhvUDRweFFteTFhMllOM2ZHVXQ0RFhJTTU3cDR5TnJIMkVic21JY1N5cjk4SmZQN1BRSFZEOU1rYllwa05RS2QzTWVRMDQ4TENRMkl4YnN3UVlGRA?oc=5",
+   "source": "https://www.thekeyword.co/",
+   "published": "2026-12-19T10:36:00Z",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "also": [],
+   "sub": ""
   }
  ],
  "sources": 62,
  "sources_failed": [
   "Gamigion",
-  "Naavik",
-  "Tenjin",
-  "VideoWeek"
+  "Lancaric"
  ]
 }

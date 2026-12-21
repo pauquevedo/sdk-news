@@ -1,7 +1,7 @@
 {
  "id": "creative",
  "title": "Creative",
- "generated": "2026-12-21T08:48:49Z",
+ "generated": "2026-12-21T08:59:01Z",
  "max_age_h": 48,
  "highlights": [
   {
@@ -88,7 +88,5 @@
   }
  ],
  "sources": 44,
- "sources_failed": [
-  "VideoWeek"
- ]
+ "sources_failed": []
 }
