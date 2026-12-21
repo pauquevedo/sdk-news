@@ -201,7 +201,7 @@ ADTECH_KW = sorted(set(DSP + COMPETITORS + [c.lower() for c in COMPANIES + DSPS]
 
 BLOCKS = {
     "creative": {
-        "title": "Creative", "window_h": 48, "fallback_h": 240, "half_life": 36,
+        "title": "Creative", "half_life": 36,
         "keywords": CREATIVE_KW, "strict": CREATIVE_STRICT,
         "boost": ["creative", "creatives", "ugc", "ai", "generative", "playable", "mobile", "app", "game"],
         "sources": [("adweek-creativity", "Adweek", "https://www.adweek.com/category/creativity/feed/", 1.0, True),
@@ -218,7 +218,7 @@ BLOCKS = {
                                     '"creative studio" advertising', '"video ads" creative mobile']),
     },
     "genai": {
-        "title": "Gen AI", "window_h": 36, "fallback_h": 168, "half_life": 24,
+        "title": "Gen AI", "half_life": 24,
         "keywords": GENAI_KW, "subs": GENAI_SUBS,
         "boost": ["image", "video", "design", "creative", "model", "launches", "midjourney", "adobe", "figma", "canva"],
         "sources": press(AI_PRESS, False) + press(AI_LABS, False)
@@ -240,7 +240,7 @@ BLOCKS = {
                             0.7, "Copyright & rules", with_bing=False),
     },
     "strategy": {
-        "title": "Strategy", "window_h": 168, "fallback_h": 720, "half_life": 96,
+        "title": "Strategy", "half_life": 96,
         "keywords": STRATEGY_KW, "strict": STRATEGY_STRICT,
         "boost": ["creative strategy", "creative testing", "hook", "hooks", "ugc", "playable", "mobile", "game", "app"],
         "sources": press(CREATIVE_TOOLS, False) + press(MMPS) + press(GAME_PRESS) + press(AD_PRESS)
@@ -255,7 +255,7 @@ BLOCKS = {
                                     '"mobile game" creatives "user acquisition"']),
     },
     "video": {
-        "title": "Video", "window_h": 72, "fallback_h": 336, "half_life": 48,
+        "title": "Video", "half_life": 48,
         "keywords": VIDEO_KW, "strict": VIDEO_STRICT, "subs": VIDEO_SUBS,
         "boost": ["tutorial", "workflow", "how to", "ads", "ad", "ugc", "veo", "sora", "kling", "runway", "seedance"],
         "sources": [yt("curiousrefuge", "Curious Refuge", "UClnFtyUEaxQOCd1s5NKYGFA", 0.9),
@@ -283,7 +283,7 @@ BLOCKS = {
                                     '"lip sync" AI video', '"AI-generated" commercial OR advert']),
     },
     "playables": {
-        "title": "Playables", "window_h": 168, "fallback_h": 1440, "half_life": 120,
+        "title": "Playables", "half_life": 120,
         "keywords": PLAYABLE_KW, "strict": PLAYABLE_STRICT,
         "boost": ["playable", "playables", "playable ads", "html5", "interactive"],
         "sources": [("playablemaker", "PlayableMaker", "https://playablemaker.com/feed/", 0.9, False),
@@ -302,7 +302,7 @@ BLOCKS = {
                                      '"web games" Poki OR CrazyGames', '"playable" "end card"']),
     },
     "adtech": {
-        "title": "Ad tech", "window_h": 48, "fallback_h": 240, "half_life": 36,
+        "title": "Ad tech", "half_life": 36,
         "keywords": ADTECH_KW, "boost": ["dsp", "mobile", "app", "in-app", "creative", "launches", "acquires", "earnings"],
         "sources": press(PRESS)
                    + [(f"bing-{c}", "Bing News", bing(q(c)), 0.9, True) for c in COMPANIES + DSPS]
@@ -316,7 +316,7 @@ BLOCKS = {
                                     '"in-app advertising"', '"Unity Ads" OR "Unity Vector"'], 0.75, with_bing=False),
     },
     "inspiration": {
-        "title": "Inspiration", "window_h": 72, "fallback_h": 336, "half_life": 60, "allow_cjk": True,
+        "title": "Inspiration", "half_life": 60, "allow_cjk": True,
         "keywords": DESIGN_KW, "boost": ["japan", "japanese", "tokyo", "campaign", "motion", "identity", "poster"],
         "sources": press(DESIGN_PRESS[:6], False, "Design") + press(DESIGN_PRESS[6:], True, "Design")
                    + [("colossal", "Colossal", "https://www.thisiscolossal.com/feed/", 0.7, False, "Art"),

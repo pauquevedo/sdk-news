@@ -132,7 +132,7 @@ def q(name):
 
 BLOCKS = {
     "competition": {
-        "title": "Competition", "window_h": 48, "fallback_h": 240, "half_life": 36,
+        "title": "Competition", "half_life": 36,
         "keywords": COMPETITORS, "boost": ["sdk", "launch", "launches", "partnership", "acquires", "earnings"],
         "sources": [(f"press-{s[0]}", s[1], s[2], s[3], True) for s in PRESS]
                    + [(f"bing-{c}", "Bing News", bing(q(c)), 0.9, True) for c in COMPANIES]
@@ -144,7 +144,7 @@ BLOCKS = {
                       ("meta-biz", "Meta", "https://www.facebook.com/business/news/rss", 0.5, True)] + topic("comp", ['"AppLovin"', '"Moloco"', '"Liftoff" mobile', '"Mintegral"', '"InMobi"', '"Digital Turbine"', '"Unity Ads" OR "Unity Grow"', '"Pangle"', '"Chartboost"', '"Verve Group"', '"Ogury"', '"ad network" mobile', '"mobile advertising" SDK', '"ads SDK"'], 0.8, with_bing=False),
     },
     "mediation": {
-        "title": "Mediation", "window_h": 168, "fallback_h": 720, "half_life": 96,
+        "title": "Mediation", "half_life": 96,
         "keywords": MEDIATION + ["app monetization", "ad monetization", "monetization platform", "ad revenue", "ecpm", "fill rate"],
         "boost": ["bidding", "adapter", "sdk", "mediation"],
         "sources": [(f"press-{s[0]}", s[1], s[2], s[3], True) for s in PRESS]
@@ -153,7 +153,7 @@ BLOCKS = {
                       ("gads-dev-old", "Google Ads Developer Blog", "https://ads-developers.googleblog.com/feeds/posts/default", 0.9, True)] + topic("med", ['"ad mediation"', '"in-app bidding"', '"AppLovin MAX"', '"LevelPlay"', '"AdMob"', '"TopOn"', '"TradPlus"', '"Appodeal"', '"header bidding" app', '"app monetization"', '"ad monetization" app', '"monetization platform" mobile'], 0.8),
     },
     "pub-us": {
-        "title": "Publishers · US", "window_h": 48, "fallback_h": 168, "half_life": 36,
+        "title": "Publishers · US", "half_life": 36,
         "keywords": MONETIZATION, "boost": ["mobile", "in-app", "ads", "monetization"] + BUSINESS,
         "sources": [(f"press-{s[0]}", s[1], s[2], s[3], True) for s in PRESS]
                    + [("niemanlab", "Nieman Lab", "https://www.niemanlab.org/feed/", 0.4, True),
@@ -162,7 +162,7 @@ BLOCKS = {
                       ("bing-us", "Bing News", bing("%22mobile+game%22+OR+%22app+publisher%22+revenue"), 0.7, True)] + topic("us", ['"mobile game" revenue', '"mobile games" studio', '"mobile game" acquires OR acquisition', '"mobile game" layoffs', '"app monetization"', '"in-app advertising"', '"in-app ads"', '"Sensor Tower"', '"Appfigures"', '"subscription app"', '"rewarded ads"', '"hybrid-casual" OR hybridcasual', '"app publisher"']),
     },
     "pub-emea": {
-        "title": "Publishers · EMEA", "window_h": 72, "fallback_h": 240, "half_life": 48,
+        "title": "Publishers · EMEA", "half_life": 48,
         "keywords": MONETIZATION, "boost": ["mobile", "in-app", "ads", "monetization"] + BUSINESS,
         "sources": [("mobidictum", "Mobidictum", "https://mobidictum.com/feed/", 0.9, False),
                     ("gameswirtschaft", "GamesWirtschaft", "https://www.gameswirtschaft.de/feed/", 0.6, True),
@@ -186,7 +186,7 @@ BLOCKS = {
                     + topic("tr", ['Turkish "mobile game" studio'], 0.6),
     },
     "pub-apac": {
-        "title": "Publishers · APAC", "window_h": 72, "fallback_h": 336, "half_life": 60, "allow_cjk": True, "strict": ["india", "indian", "korea", "korean", "japan", "japanese", "vietnam", "indonesia", "philippines", "singapore", "thailand", "malaysia", "australia", "australian", "southeast asia", "sea limited", "kakao", "netmarble", "nexon", "krafton", "ncsoft", "com2us", "devsisters", "cygames", "garena", "bandai", "square enix", "sega", "konami", "dena", "gree", "mixi", "line", "naver", "shift up", "pearl abyss", "smilegate", "dream11", "nazara", "mpl", "winzo", "jio", "realme", "asia"],
+        "title": "Publishers · APAC", "half_life": 60, "allow_cjk": True, "strict": ["india", "indian", "korea", "korean", "japan", "japanese", "vietnam", "indonesia", "philippines", "singapore", "thailand", "malaysia", "australia", "australian", "southeast asia", "sea limited", "kakao", "netmarble", "nexon", "krafton", "ncsoft", "com2us", "devsisters", "cygames", "garena", "bandai", "square enix", "sega", "konami", "dena", "gree", "mixi", "line", "naver", "shift up", "pearl abyss", "smilegate", "dream11", "nazara", "mpl", "winzo", "jio", "realme", "asia"],
         "keywords": MONETIZATION, "boost": ["mobile", "in-app", "ads", "monetization"] + BUSINESS,
         "sources": [("techinasia", "Tech in Asia", "https://www.techinasia.com/feed", 0.7, True),
                     ("krasia", "KrASIA", "https://console.kr-asia.com/feed", 0.6, True),
@@ -208,7 +208,7 @@ BLOCKS = {
                     + topic("apac", ['Netmarble OR Nexon OR Krafton OR NCSoft', '"Kakao Games" OR Com2uS OR Devsisters', '"Bandai Namco" OR "Square Enix" OR Cygames mobile', 'Garena OR "Sea Limited" games']),
     },
     "pub-china": {
-        "title": "Publishers · China", "window_h": 72, "fallback_h": 336, "half_life": 60, "strict": ["tencent", "netease", "mihoyo", "hoyoverse", "cognosphere", "lilith", "funplus", "century games", "habby", "kuaishou", "douyin", "bytedance", "china", "chinese", "37 interactive", "perfect world", "papergames", "bilibili", "xd inc", "taptap", "hong kong", "taiwan", "shanghai", "beijing", "shenzhen", "guangzhou"],
+        "title": "Publishers · China", "half_life": 60, "strict": ["tencent", "netease", "mihoyo", "hoyoverse", "cognosphere", "lilith", "funplus", "century games", "habby", "kuaishou", "douyin", "bytedance", "china", "chinese", "37 interactive", "perfect world", "papergames", "bilibili", "xd inc", "taptap", "hong kong", "taiwan", "shanghai", "beijing", "shenzhen", "guangzhou"],
         "keywords": MONETIZATION + ["tencent", "netease", "mihoyo", "hoyoverse", "lilith", "funplus", "century games",
                                     "habby", "kuaishou", "temu", "shein",
                                     "腾讯", "网易", "米哈游", "出海", "买量", "变现", "广告", "休闲", "小游戏", "发行", "游戏"],
@@ -224,7 +224,7 @@ BLOCKS = {
                     + topic("tw", ['手遊', '遊戲 廣告'], 0.6, hl="zh-TW", gl="TW", mkt="zh-tw"),
     },
     "android": {
-        "title": "Android", "window_h": 168, "fallback_h": 720, "half_life": 96,
+        "title": "Android", "half_life": 96,
         "keywords": ANDROID_KW, "strict": ["developer", "developers", "sdk", "api", "beta", "canary", "android 17", "android 18", "kotlin", "gradle", "compose", "jetpack", "play console", "play store policy", "android studio", "16 kb", "target sdk", "privacy sandbox", "android xr", "gemini nano", "webview"], "boost": ["sdk", "kotlin", "compose", "gradle", "agp", "r8", "play", "privacy", "beta", "release"],
         "sources": [("android-dev", "Android Developers", "https://android-developers.googleblog.com/feeds/posts/default", 1.0, False),
                     ("androidx", "AndroidX releases", "https://developer.android.com/feeds/androidx-release-notes.xml", 0.8, False),
@@ -246,7 +246,7 @@ BLOCKS = {
                     ("androidauthority", "Android Authority", "https://www.androidauthority.com/feed/", 0.4, True)] + topic("android", ['"Android developers"', '"Jetpack Compose"', 'Kotlin Multiplatform', '"Android 18"', '"Google Play" developers policy', '"Android Studio"'], 0.6, with_bing=False),
     },
     "ios": {
-        "title": "iOS", "window_h": 168, "fallback_h": 720, "half_life": 96,
+        "title": "iOS", "half_life": 96,
         "keywords": IOS_KW, "strict": ["developer", "developers", "sdk", "api", "beta", "xcode", "swift 6", "swift language", "swift package", "swiftui", "ios 27", "ios 28", "ipados", "macos", "testflight", "storekit", "app store", "app review", "rc", "release candidate", "foundation models", "webkit", "skadnetwork", "adattributionkit"], "boost": ["sdk", "swift", "swiftui", "xcode", "storekit", "privacy", "beta", "release", "app store"],
         "sources": [("apple-dev", "Apple Developer", "https://developer.apple.com/news/rss/news.rss", 1.0, False),
                     ("apple-rel", "Apple Developer releases", "https://developer.apple.com/news/releases/rss/releases.rss", 0.7, False),
@@ -269,7 +269,7 @@ BLOCKS = {
                     ("apple-newsroom", "Apple Newsroom", "https://www.apple.com/newsroom/rss-feed.rss", 0.4, True)] + topic("ios", ['"iOS developers"', 'Xcode', 'SwiftUI', '"App Store" developers', '"iOS 27"', 'Swift language Apple'], 0.6, with_bing=False),
     },
     "tech": {
-        "title": "Tech", "window_h": 120, "fallback_h": 720, "half_life": 72,
+        "title": "Tech", "half_life": 72,
         "keywords": TECH, "boost": ["testing", "qa", "latency", "scale", "incident", "postmortem", "kafka", "clickhouse", "llm", "agents", "leadership"],
         "sources": [("pragmatic", "The Pragmatic Engineer", "https://newsletter.pragmaticengineer.com/feed", 1.0, False),
                     ("leaddev", "LeadDev", "https://leaddev.com/feed", 0.9, False),
@@ -316,7 +316,7 @@ BLOCKS = {
                     ("ars-it", "Ars Technica", "https://feeds.arstechnica.com/arstechnica/technology-lab", 0.4, True)] + topic("tech", ['"software engineering" teams', '"platform engineering"', '"site reliability" OR SRE outage', '"test automation" OR "QA automation"', '"engineering managers" OR CTO', '"AI coding" agents developers', 'observability OpenTelemetry', 'Kafka OR ClickHouse OR Postgres'], 0.55, with_bing=False),
     },
     "dsps": {
-        "title": "DSPs & networks", "window_h": 48, "fallback_h": 240, "half_life": 36,
+        "title": "DSPs & networks", "half_life": 36,
         "keywords": DSP, "boost": ["mobile", "app", "in-app", "ctv"],
         "sources": [(f"press-{s[0]}", s[1], s[2], s[3], True) for s in PRESS]
                    + [(f"bing-{c}", "Bing News", bing(q(c)), 0.8, True) for c in DSPS]

@@ -28,6 +28,7 @@ NAMED = set(edition.src.COMPANIES + edition.src.MEDIATORS + edition.src.DSPS)
 UA = "Mozilla/5.0 (compatible; sdk-news/1.0; daily feed reader; +https://github.com/pauquevedo/sdk-news)"
 OUT = edition.DATA
 NOW = datetime.now(timezone.utc)
+MAX_AGE_H = 48  # house rule (Pau, 21 Dec 2026): no headline older than 2 days, in any section of either paper
 HIGHLIGHTS = 5
 FEED_MAX = 60
 PER_SOURCE_FEED = 4
@@ -147,6 +148,11 @@ def same_story(a: dict, b: dict) -> bool:
     ca = {w.lower() for w in CAPS.findall(a["title"])} | {a["title"].split()[0].lower()}
     cb = {w.lower() for w in CAPS.findall(b["title"])} | {b["title"].split()[0].lower()}
     return bool((ca & cb) - STOP) and len(a["_w"] & b["_w"]) >= 2
+
+
+def recent(items: list[dict]) -> list[dict]:
+    """The 2-day rule. Applied before duplicates are merged, so an old copy never replaces a fresh one."""
+    return [i for i in items if (NOW - i["published"]).total_seconds() <= MAX_AGE_H * 3600]
 
 
 def block_items(bid: str, cfg: dict, pool: dict) -> list[dict]:
@@ -272,13 +278,9 @@ def main() -> int:
     result = {}
     for bid in CLAIM_ORDER:
         cfg = BLOCKS[bid]
-        items = dedupe(block_items(bid, cfg, pool))
+        items = dedupe(recent(block_items(bid, cfg, pool)))
         items = [i for i in items if i["_n"] not in claimed and not any(same(i["_w"], w) for w in claimed_words)]
-        for win in (cfg["window_h"], cfg["fallback_h"]):
-            recent = [i for i in items if (NOW - i["published"]).total_seconds() <= win * 3600]
-            if len(recent) >= HIGHLIGHTS + 10:
-                break
-        ranked = sorted(recent, key=lambda i: score(i, cfg), reverse=True)
+        ranked = sorted(items, key=lambda i: score(i, cfg), reverse=True)
         top, per = [], {}
         for it in ranked:  # highlights: one per medium and one per story
             if len(top) < HIGHLIGHTS and it["source"] not in per and not any(same_story(it, t) for t in top):
@@ -286,9 +288,7 @@ def main() -> int:
         for it in ranked:
             if len(top) < HIGHLIGHTS and it not in top and not any(same_story(it, t) for t in top):
                 top.append(it)
-        feed_pool = [i for i in items if i not in top and (NOW - i["published"]).total_seconds() <= max(168, cfg["window_h"]) * 3600]
-        if len(feed_pool) < 20:
-            feed_pool = [i for i in items if i not in top and (NOW - i["published"]).total_seconds() <= cfg["fallback_h"] * 3600]
+        feed_pool = [i for i in items if i not in top]
         feed, cnt = [], {}
         for it in sorted(feed_pool, key=lambda i: i["published"], reverse=True):
             if cnt.get(it["source"], 0) >= PER_SOURCE_FEED or any(same(it["_w"], w) for w in claimed_words):
@@ -302,7 +302,7 @@ def main() -> int:
             claimed_words.append(it["_w"])
         add_photos(top + feed[:15])
         fails = sorted({s[1] for s in cfg["sources"] if s[2] in failed})
-        result[bid] = {"id": bid, "title": cfg["title"], "generated": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        result[bid] = {"id": bid, "title": cfg["title"], "generated": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"), "max_age_h": MAX_AGE_H,
                        "highlights": [public(i) for i in top], "feed": [public(i) for i in feed],
                        "sources": len(cfg["sources"]), "sources_failed": fails}
         print(f"{bid:12} top={len(top)} feed={len(feed)} photos_top={sum(1 for i in top if i['image'])}/{len(top)} failed={len(fails)}", flush=True)

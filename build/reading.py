@@ -64,6 +64,8 @@ def facts(block):
     if block == "radar":
         return {"new_versions_last_7_days": [{"sdk": r["name"], "platform": r["platform"], "version": r["version"],
                                              "date": r["when"]} for r in d.get("news", [])][:20]}
+    if not d["highlights"]:  # quiet section under the 2-day rule: nothing to read, so no call
+        return None
     return {"highlights": [{"id": i["id"], "title": i["title"], "source": i["source"], "date": i["published"][:10]}
                            for i in d["highlights"]],
             "more": [{"title": i["title"], "source": i["source"]} for i in d["feed"][:15]]}
