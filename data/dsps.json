@@ -1,16 +1,253 @@
 {
  "id": "dsps",
  "title": "DSPs & networks",
- "generated": "2026-12-21T08:54:27Z",
+ "generated": "2026-12-22T05:21:24Z",
  "max_age_h": 48,
  "highlights": [
+  {
+   "id": "228a9150495b",
+   "title": "Gopuff and BevMo! Select Surfside as Offsite Retail Media Partner",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQalZUbGstV2s4VFo4bTlkVmRacEJ2elJaRG11aXlvUkpTUzRmMndLTTBoQ2k3UEx6VFh3STMtOExjRDJKY0Y5Wm9Gbzl2NkdmWnlaYkZuUkwzNGxYLTdWekZ3SURDUUZnZkVzUTJOeVlHUXNoc2lMZEw5NTJsQ0xGSkZDYXNldHhReGFtMjZJeE04RTdaRGVVY3JJT3VLbTI4SVN1QVpwbW1mVElKTVZzeG1GQW80TmFES1VtWE9n?oc=5",
+   "source": "Florida Today",
+   "published": "2026-12-21T15:43:31Z",
+   "image": "",
+   "also": [
+    "EIN News",
+    "Progressive Grocer"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "6ee3bf08447c",
+   "title": "CTV’s premium pitch meets the Rs 700-a-day advertising reality",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSEpjenhUdEhsY2NHb19JZW1naGQ0c2xuUUVOLXhoclpyTnAzYzllOG9LdXl0WjVyWk5tTTFES2liaWJyOS1OYkhCaGdpbUZsQ1VKWk1ULWYxYjN0dm9DNUg1c004eEh3THRMMWd4VXBuVjRmZHhfbE4xREROazFqa1A1aHNTX0J1ZVBzdUVqUWl3bTlfSVlRQ0VRRDB4bjBXWi1GYlRlekVHX2NFVVMzQkFLWUl4X2Q5U3ZubXFGaTE5Z9IBwgFBVV95cUxOSEpjenhUdEhsY2NHb19JZW1naGQ0c2xuUUVOLXhoclpyTnAzYzllOG9LdXl0WjVyWk5tTTFES2liaWJyOS1OYkhCaGdpbUZsQ1VKWk1ULWYxYjN0dm9DNUg1c004eEh3THRMMWd4VXBuVjRmZHhfbE4xREROazFqa1A1aHNTX0J1ZVBzdUVqUWl3bTlfSVlRQ0VRRDB4bjBXWi1GYlRlekVHX2NFVVMzQkFLWUl4X2Q5U3ZubXFGaTE5Zw?oc=5",
+   "source": "BMI",
+   "published": "2026-12-22T05:17:17Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "70795c1ae7f7",
+   "title": "Read All of ADWEEK's Coverage on The Trade Desk This Year",
+   "url": "https://www.adweek.com/programmatic/read-all-of-adweeks-coverage-on-the-trade-desk-this-year/",
+   "source": "Adweek",
+   "published": "2026-12-21T03:00:00Z",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/jeff-green-iab-alm-2025.webp?w=600&h=315&crop=1",
+   "also": [
+    "ADWEEK"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "3e6694dd09ef",
+   "title": "LatinX CTV Opens a Proprietary Agent-Ready Lane for Hispanic Connected TV on AdCP 3.1",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbXlXRFZJeEJ4enAycEFvUmRxYTFuSmJob0QzUldpdXBONFlWczJlam8tQ2pXZGUyWlQwWjBselZ1OHFGeXFRS3FlYldNRGEwQUhlMFBTMWxCcTltc3JQMmxxMzdqRGFfMkVVdnlibmh3eFBIdlRNYWxyU2ZuYk9sdkdlOFNfczJvb3Q4Um1wVURpT2ZzQk1NSFpsclBEa3lTTDVhX2YyTkhPdFdOU01teFAyUXFPSF9VLXl4dzFqTWwyQzVzdDZuZnRJbmtCSGxCVWpRZlhZZGdEN2UtREE?oc=5",
+   "source": "The Courier-Journal",
+   "published": "2026-12-21T18:49:03Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "67e8442c3a7c",
+   "title": "Rochester shelters adjust hours, capacity ahead of winter storm",
+   "url": "https://www.kaaltv.com/news/local-news/rochester-shelters-adjust-hours-capacity-ahead-of-winter-storm/",
+   "source": "KAAL TV",
+   "published": "2026-12-21T16:59:00Z",
+   "image": "https://www.kaaltv.com/wp-content/uploads/2026/12/overnight-shelter.jpg",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "50f20ef220d0",
+   "title": "What Changed in App Attribution in 2026, and What to Check Before 2027",
+   "url": "https://www.airbridge.io/en/blog/app-attribution-2026-changes",
+   "source": "Airbridge",
+   "published": "2026-12-22T05:14:07Z",
+   "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/app-attribution-2026-changes-banner-1796288893509.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "08d6bbdac323",
+   "title": "What Still Works When Users Deny ATT? SKAdNetwork, AdAttributionKit and AdServices Explained",
+   "url": "https://www.airbridge.io/en/blog/what-works-without-att-consent",
+   "source": "Airbridge",
+   "published": "2026-12-22T05:14:07Z",
+   "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/what-works-without-att-consent-banner-1796289025048.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "fa107e9ad5d0",
+   "title": "Do Any Mobile Attribution Platforms Offer a Real Free Trial?",
+   "url": "https://www.airbridge.io/en/blog/mmp-free-trial",
+   "source": "Airbridge",
+   "published": "2026-12-22T05:14:07Z",
+   "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/mmp-free-trial-blog-banner2x-1793860261329.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "ce1c9ce856a7",
+   "title": "CTV And Social Video Are Better Together For Gen Z And Gen Alpha",
+   "url": "https://www.tvrev.com/ctv-and-social-video-are-better-together-for-gen-z-and-gen-alpha/",
+   "source": "TVREV",
+   "published": "2026-12-21T22:32:55Z",
+   "image": "https://storage.ghost.io/c/18/4b/184bce7f-90ef-4333-95df-ad6ebcbdad98/content/images/2026/12/Taylor-Stewart_TripleLift.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "482dc7952fee",
+   "title": "Appsflyer India Private Limited",
+   "url": "https://economictimes.indiatimes.com/company/appsflyer-india-private-limited/U74999KA2018FTC113076",
+   "source": "Indiatimes",
+   "published": "2026-12-21T17:01:00Z",
+   "image": "https://economictimes.indiatimes.com/photo/83206419.cms",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "20c8fe844bd1",
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T17:00:00Z",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "fca5c7ab60fb",
+   "title": "Amazon Lets Instinct Surface Its Products in Step Forward for Agentic Shopping",
+   "url": "https://www.theinformation.com/briefings/amazon-lets-instinct-surface-products-step-forward-agentic-shopping",
+   "source": "The Information",
+   "published": "2026-12-21T14:01:44Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "990c6de5eb59",
+   "title": "DV+ Publishers and Buyers Win With Variable Take Rate",
+   "url": "https://www.magnite.com/blog/dv-publishers-and-buyers-win-with-variable-take-rate/",
+   "source": "Magnite",
+   "published": "2026-12-21T14:00:00Z",
+   "image": "https://www.magnite.com/wp-content/uploads/2026/12/20261124_DV-VariableTakeRate3-BlogImage_01-5.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "60bb92eacbbd",
+   "title": "How to prepare your stack before deploying agentic AI",
+   "url": "https://martech.org/how-to-prepare-your-stack-before-deploying-agentic-ai/",
+   "source": "MarTech",
+   "published": "2026-12-21T13:47:00Z",
+   "image": "https://martech.org/wp-content/uploads/2026/10/New-MarTechBot-Explains-it-all-800x450.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "0db5991ba19e",
+   "title": "No Time to Adjust: Why the Cubs Need Teruaki Sato to Conquer the National League",
+   "url": "https://sports.yahoo.com/mlb/articles/no-time-adjust-why-cubs-212439152.html",
+   "source": "Yahoo Sports",
+   "published": "2026-12-21T13:24:00Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/f0f1e6a286fa63a030eb18db3c2d9b970fddc22f073fedaa0108d6b5d19946af/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2F74743e0e170ce73fd5b67637d21affe0.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "d999491f113e",
+   "title": "Vertoz launches Smart TV ad service across CTV and streaming platforms",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSVhZamVaRkkyQjBpY0R3OUtrYjZxc1RPZWRvcGFyN2ViSHZVQlZIcmp5ZUxlTy1OVDZwNHpjZ01wVE5oRVRvdGg3THFSU0N3OGVXNG8zdXJWTVZSSGhianAzZ2RqVk1LRG9ISUJ2ZWcwcjhiQm1SVzlxcDhMUnVYYm43T0IwZUdicE02NS1ETVNtNzRDeWt0Z0UweENOQWptclFfS2JsLWbSAagBQVVfeXFMTklYWWplWkZJMkIwaWNEdzlLa2I2cXNUT2Vkb3BhcjdlYkh2VUJWSHJqeWVMZU8tTlQ2cDR6Y2dNcFROaEVUb3RoN0xxUlNDdzhlVzRvM3VyVk1WUkhoYmpwM2dkalZNS0RvSElCdmVnMHI4YkJtUlc5cXA4TFJ1WGJuN09CMGVHYnBNNjUtRE1TbTc0Q3lrdGdFMHhDTkFqbXJRX0tibC1m?oc=5",
+   "source": "Social Samosa",
+   "published": "2026-12-21T12:36:40Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "814de0d005e0",
+   "title": "Data, Trust & the Next Wave of Growth in Retail Media",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLW1CMkpHUUZ1SC1kRndyUm9Ja0pvRWlpSmN5ejdWX3VpM3d1ZjZEbEZiM1NZS3ZDaF9udW5wbXliYUN3MVBhTmJVaU00MGNPRkwwSEZoaFFkcE1veDBlU25TRm8wMWk2RXBoNGZJZ1BjTkc3dkJScUtVN3huTlhDRzJSX2x6eE5oMS1QN05IT2JyYWJ5MjhqWA?oc=5",
+   "source": "ExchangeWire",
+   "published": "2026-12-21T12:03:41Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b5e8d6cf067d",
+   "title": "Why AI discovery is forcing brands to rethink search and retail media",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeFp1Y0RXbnBlejgwaHMyOWprbWZ4bzRrc2RoNmQxa3VsYm9JMEFYVVhrVXJvUUktUFFyQTliRUE0a2dxUENVU1JfNEFYRUdXcHJJeGZQbGtJNDltV0E4eEFjeGJ2V19rSTR5b1kzbXBPY1pqVHQ5b1NmV1VjNGgyVHk5ZmVXLVQ3cmFpOVhzZmtSVnc4NExaYlFRcGpWVGR1OS13ckNqdFAtWFJDXzBLSDNmS3IwckZZ?oc=5",
+   "source": "Retail Customer Experience",
+   "published": "2026-12-21T11:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e1a24005b302",
+   "title": "IndiGo backs NuPlay AI as agentic AI enters frontline operations",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc0FjMERjelQ4S1c0ZlllRVFGZ1hBOHU4OTFlcVlxZ3FXcmxsdTlwX0p3NFpCSFYwWWJsTkk5dGNORlRCcnVyd2JieTBMbld0a3ZGWXNFOEE0ZUZ0YTZIUjFXYXc2SE9hQjlyNlJkdFdNeVhWMkFJWWNnaFdGVzNYSzVuQWUtU0trYjVpT2NKX2lHSWNfdWQzNm04elBBRVBxRUR3QmRCN3hGRk9aSi1Fbk1fb1hGZnJSdU11SlRDY0JRS2xF0gHEAUFVX3lxTE9zQWMwRGN6VDhLVzRmWWVFUUZnWEE4dTg5MWVxWXFncVdybGx1OXBfSnc0WkJIVjBZYmxOSTl0Y05GVEJydXJ3YmJ5MExuV3RrdkZZc0U4QTRlRnRhNkhSMVdhdzZIT2FCOXI2UmR0V015WFYyQUlZY2doV0ZXM1hLNW5BZS1TS2tiNWlPY0pfaUdJY191ZDM2bTh6UEFFUHFFRHdCZEI3eEZGT1pKLUVuTV9vWEZmclJ1TXVKVENjQlFLbEU?oc=5",
+   "source": "Storyboard18",
+   "published": "2026-12-21T09:41:02Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "ecaa542cfa50",
+   "title": "The buy side is retaking the reins of the programmatic marketplace",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVmlCN1J3bW5XOVRUU1ZDX3FqNld2SFI1bF9YU2c3S0J4dDE5U3A1d1FuZVoyQkx6dS1BTThsZVFoczd3WURuMGVfYm9HbzhoUEVFRVRNV1drYlBWOFBlMzNpa1dGd204Umc1eTJyd21UQm9KVTRFX3hzWVo3Mkt1QU9VemU0c21lZ2Y4NUFXcDNNaWFYdGVSTHg1RzlabWJURXY1dEFXWHVzWWZQMmZsRkU0dElGa3lXRTVMemlKdDBNUUJ6R280blRwZ1BEVC1MTTFaTlBNNk5XY2FQN0VV?oc=5",
+   "source": "Digiday",
+   "published": "2026-12-21T09:38:40Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a6b0497489d4",
+   "title": "OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly — shaves time-to-RCE down even further",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further",
+   "source": "Tom's Hardware",
+   "published": "2026-12-21T09:03:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.kI2bOIu2tKGFUZHf8eNeXg&pid=News",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c9af399c3d5c",
+   "title": "Digest: TikTok Faces €1.9bn EU Fine; Kokai Replaces Solimar Across The Trade Desk",
+   "url": "https://www.exchangewire.com/blog/2026/12/21/digest-tiktok-faces-e1-9bn-eu-fine-kokai-replaces-solimar-across-the-trade-desk/",
+   "source": "ExchangeWire",
+   "published": "2026-12-21T09:00:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.chtsEmQ54Q7zrosk_6-wWg&pid=News",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "444d74f50191",
    "title": "Top 10 Stories of 2026: Agentic Buys, Acquisitions And Apple’s Blocklist",
    "url": "https://www.adexchanger.com/platforms/top-10-stories-of-2026-agentic-buys-acquisitions-and-apples-blocklist/",
    "source": "AdExchanger",
    "published": "2026-12-21T06:00:13Z",
-   "image": "https://www.adexchanger.com/wp-content/uploads/2026/12/gravity-of-the-situation_edited_cropped.jpg",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c14d51d510b4",
+   "title": "Marco Rubio says Cuba’s communist regime must change, then warns freedom will take time: 'It’s going to be a process, not a singular event'",
+   "url": "https://www.msn.com/en-us/news/other/marco-rubio-says-cuba-s-communist-regime-must-change-then-warns-freedom-will-take-time-it-s-going-to-be-a-process-not-a-singular-event/ar-AA2k37Tu",
+   "source": "The Mary Sue on MSN",
+   "published": "2026-12-21T06:00:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.dhntoGkMWCaOGjSQkOTGhw&pid=News",
    "also": [],
    "sub": ""
   },
@@ -20,16 +257,6 @@
    "url": "https://digiday.com/media-buying/digiday-programmatic-marketing-summit-december-2026-recap-as-ai-reshapes-programmatic-the-buy-side-wants-control/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
    "source": "Digiday",
    "published": "2026-12-21T05:01:00Z",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/05/agentic-buy-digiday.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "59861054f0a3",
-   "title": "The Trade Desk’s $847 million in four-quarter f...",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdGhJU2dld0xLdlRIVElvM254LTVLc1U2RGYyazRaQTFBN2hlTURqbGZITXRfY3NHc016UDZobTN3bHk2LUZjb0hjZ0ZwNHVUQXFsOWIyVndFTnFnX2hodER1Tll6T0FwaU9nY3JsTWJUNnVqMXZmanlxWmd4QVBSdDg2OUpUZFdTclo5M2xNVjkydw?oc=5",
-   "source": "Pluang",
-   "published": "2026-12-21T03:37:15Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -45,53 +272,31 @@
    "sub": ""
   },
   {
-   "id": "fe2581f4a698",
-   "title": "How Miami Can Adjust Without A Dynamic Game Changer Against No. 2 Utah",
-   "url": "https://www.msn.com/en-us/news/other/how-miami-can-adjust-without-a-dynamic-game-changer-against-no-2-utah/ar-AA2jZqdN",
-   "source": "Miami Hurricanes On SI on MSN",
-   "published": "2026-12-20T09:16:36Z",
-   "image": "https://www.bing.com/th?id=ONUT.YrRZQUptfx-jDQRHfxeCag&w=640&h=360&c=14",
-   "also": [],
-   "sub": ""
-  }
- ],
- "feed": [
-  {
-   "id": "50f20ef220d0",
-   "title": "What Changed in App Attribution in 2026, and What to Check Before 2027",
-   "url": "https://www.airbridge.io/en/blog/app-attribution-2026-changes",
-   "source": "Airbridge",
-   "published": "2026-12-21T08:41:20Z",
-   "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/app-attribution-2026-changes-banner-1796288893509.png",
+   "id": "0e19f9cc8e4a",
+   "title": "GOP strategist on how Trump might adjust as Democrats take control of Congress",
+   "url": "https://www.npr.org/2026/12/21/nx-s1-6085238/gop-strategist-on-how-trump-might-adjust-as-democrats-take-control-of-congress",
+   "source": "NPR",
+   "published": "2026-12-21T04:10:00Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
   {
-   "id": "08d6bbdac323",
-   "title": "What Still Works When Users Deny ATT? SKAdNetwork, AdAttributionKit and AdServices Explained",
-   "url": "https://www.airbridge.io/en/blog/what-works-without-att-consent",
-   "source": "Airbridge",
-   "published": "2026-12-21T08:41:20Z",
-   "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/what-works-without-att-consent-banner-1796289025048.png",
+   "id": "59861054f0a3",
+   "title": "The Trade Desk’s $847 million in four-quarter f...",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdGhJU2dld0xLdlRIVElvM254LTVLc1U2RGYyazRaQTFBN2hlTURqbGZITXRfY3NHc016UDZobTN3bHk2LUZjb0hjZ0ZwNHVUQXFsOWIyVndFTnFnX2hodER1Tll6T0FwaU9nY3JsTWJUNnVqMXZmanlxWmd4QVBSdDg2OUpUZFdTclo5M2xNVjkydw?oc=5",
+   "source": "Pluang",
+   "published": "2026-12-21T03:37:15Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
   {
-   "id": "fa107e9ad5d0",
-   "title": "Do Any Mobile Attribution Platforms Offer a Real Free Trial?",
-   "url": "https://www.airbridge.io/en/blog/mmp-free-trial",
-   "source": "Airbridge",
-   "published": "2026-12-21T08:41:20Z",
-   "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/mmp-free-trial-blog-banner2x-1793860261329.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "ecaa542cfa50",
-   "title": "The buy side is retaking the reins of the programmatic marketplace",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVmlCN1J3bW5XOVRUU1ZDX3FqNld2SFI1bF9YU2c3S0J4dDE5U3A1d1FuZVoyQkx6dS1BTThsZVFoczd3WURuMGVfYm9HbzhoUEVFRVRNV1drYlBWOFBlMzNpa1dGd204Umc1eTJyd21UQm9KVTRFX3hzWVo3Mkt1QU9VemU0c21lZ2Y4NUFXcDNNaWFYdGVSTHg1RzlabWJURXY1dEFXWHVzWWZQMmZsRkU0dElGa3lXRTVMemlKdDBNUUJ6R280blRwZ1BEVC1MTTFaTlBNNk5XY2FQN0VV?oc=5",
-   "source": "Digiday",
-   "published": "2026-12-21T05:02:24Z",
+   "id": "fb92b9b744ea",
+   "title": "The Trade Desk, Inc. (TTD) Options Chain - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTFBsRVJUSzJGZHFyODFxQ1BFTG5YWjdQcVNRUVl5bXl4d2NNLUxiWlB3RGUzVkNfLVZVWmd1NkZmM0RWRWl3T2RMWHdnNGRocW1YbXA5ZWZsZjBrV0huTWg4WWJTMUNKYmFZR2NyMkQ2TUZsNUpoeFlsa0dQNWdxdnlSczZfUjJ4SmJ5cDh6MVE?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-21T03:27:39Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -102,7 +307,27 @@
    "url": "https://www.airbridge.io/en/blog/tenjin-alternatives",
    "source": "Airbridge",
    "published": "2026-12-21T01:21:36Z",
-   "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/tenjin-alternatives-cover-1797815735448.webp",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "758ae21a8882",
+   "title": "Retail media is reshaping digital ads: What brands need to know before 2027",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNEZuSzRJc2g1NUtDTFVwT0FLSDNKVFR4bjBma2pZSHBxWVBVZVlsZjhPbFR3OUMyVVpJVDhxU0pxMlZZUmNQZ0Z6NVZKT3BvU1h6ZnctR0NVTWttbllZalgtTkIybjNFX0dSanFLVm1ZTXBjaDQ3amhqemp3MW81UlRsMWpXVnlWd1MxVWtOUTdpZlBnY2t6VzlhSnpWZkprT2FsQ0pEcUpZMVNmNEE?oc=5",
+   "source": "Adgully",
+   "published": "2026-12-20T13:02:08Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c090e0783de0",
+   "title": "Camera Lens Changes Shape To Adjust Focus",
+   "url": "https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/",
+   "source": "Hackaday",
+   "published": "2026-12-20T13:00:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.itqMGjM4eKlhvGqP47NZMw&pid=News",
    "also": [],
    "sub": ""
   },
@@ -117,32 +342,12 @@
    "sub": ""
   },
   {
-   "id": "f3570f9a505e",
-   "title": "Convert The Trade Desk, Inc. (TTD) to Australian Dollar (AUD)",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XZG9RbWtVeVJ6NmZKckJhaW52cG5oby03LWJnVkZrN1ZIaXBpWnVrVG80Z2NsOTJHakt4VWh3X1VGcWNQc09CTGpSUDZlMnlEZG9WZHZWZV9mbEZLTFN6VzNCLURNLUIxdFE?oc=5",
-   "source": "Crypto.com",
-   "published": "2026-12-19T12:07:10Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "dd35f6bd1d58",
-   "title": "Scarlett Jiang Elevated to Director, International Technical Recruiting – EMEA & APAC at The Trade Desk",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ1hKZlpSRGstZGdGXzFJT3JjLVliczI4UGhjb2l0eTN2QXJZek16TzJfUmtlVDJfcWRDMGJMTFNOVW1lV3A3emVGVVpMN1lZZWhPMG02UWJCVUFVZFY0VUFVUmhUeDR0b2NjeW1tQTJqUmtNYUZKLTlHSWdpQUZsdjBXd2xEU2pvRGlIZHdTSTJfd3plVDBEVlZjOEd2R25JM1dFMmVaYTluM2xjT2lKYVlobmhSV1JfY2c?oc=5",
-   "source": "https://hrtoday.in/",
-   "published": "2026-12-19T11:07:51Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "29d3e5ab3cf0",
-   "title": "LinkedIn Recasts CTV Ads as a First Step Toward B2B Pipeline",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PellmTU1wVVVIeDhfTkYtcmhvUDRweFFteTFhMllOM2ZHVXQ0RFhJTTU3cDR5TnJIMkVic21JY1N5cjk4SmZQN1BRSFZEOU1rYllwa05RS2QzTWVRMDQ4TENRMkl4YnN3UVlGRA?oc=5",
-   "source": "https://www.thekeyword.co/",
-   "published": "2026-12-19T10:36:00Z",
-   "image": "",
+   "id": "fe2581f4a698",
+   "title": "How Miami can adjust without a dynamic game changer against No. 2 Utah",
+   "url": "https://www.msn.com/en-us/news/other/how-miami-can-adjust-without-a-dynamic-game-changer-against-no-2-utah/ar-AA2jZqdN",
+   "source": "Sports Illustrated on MSN",
+   "published": "2026-12-20T09:16:36Z",
+   "image": "https://www.bing.com/th?id=ONUT.YrRZQUptfx-jDQRHfxeCag&pid=News",
    "also": [],
    "sub": ""
   }
@@ -150,6 +355,8 @@
  "sources": 54,
  "sources_failed": [
   "Gamigion",
-  "Lancaric"
+  "Naavik",
+  "Tenjin",
+  "VideoWeek"
  ]
 }

@@ -1,9 +1,19 @@
 {
  "id": "android",
  "title": "Android",
- "generated": "2026-12-21T08:54:27Z",
+ "generated": "2026-12-22T05:21:24Z",
  "max_age_h": 48,
  "highlights": [
+  {
+   "id": "a572f601084c",
+   "title": "What to Expect From a Baseline Profile in a Small App",
+   "url": "https://proandroiddev.com/what-to-expect-from-a-baseline-profile-in-a-small-app-dad2fa8898be?source=rss----c72404660798---4",
+   "source": "ProAndroidDev",
+   "published": "2026-12-21T15:05:57Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*VboDrP24If4XkrllN8b-hA.png",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "717190b8f7f1",
    "title": "Android Weekly Issue #758",
@@ -15,12 +25,154 @@
    "sub": ""
   },
   {
-   "id": "f424988c6810",
-   "title": "Debugging Android performance with Perfetto and Coroutines: Start with the trace",
-   "url": "https://proandroiddev.com/debugging-android-performance-with-perfetto-and-coroutines-start-with-the-trace-9f56194c7289?source=rss----c72404660798---4",
+   "id": "d88ad30cf8b4",
+   "title": "build-2.5.20-dev-9149",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9149",
+   "source": "Kotlin releases",
+   "published": "2026-12-22T01:06:03Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "4e3268874e93",
+   "title": "December 21, 2026",
+   "url": "https://developer.android.com/jetpack/androidx/versions/all-channel#december_21_2026",
+   "source": "AndroidX releases",
+   "published": "2026-12-21T00:00:00Z",
+   "image": "https://developer.android.com/static/images/social/android-developers.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "2f6554634c85",
+   "title": "Bitcoin developers target January 2027 for draf...",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUFB2N2JsN3V3emxGbWpHSEx0OC1KdkRqLWVka3h6U1FvaS1RV19PSWtDcWY3OEhiSGxXTktjbk52U1U3WjBlczI0LW1EWUtQSUVpNE9Zc2RSMnpFTHhPZ0FQV1VwVTFSbTJJR0RhZ0pxRzhULUFyRUFUdHJHdlpVU2R0ZElsa0VHXzcyYnQ4aUp1Q0RDVnhQZ3lNZw?oc=5",
+   "source": "Pluang",
+   "published": "2026-12-21T18:55:34Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "960aaad3b310",
+   "title": "A2UI in Production: Custom Compose Components, Security, and Architecture",
+   "url": "https://proandroiddev.com/a2ui-in-production-custom-compose-components-security-and-architecture-5be0115fcddc?source=rss----c72404660798---4",
    "source": "ProAndroidDev",
-   "published": "2026-12-19T20:19:23Z",
-   "image": "https://cdn-images-1.medium.com/max/1024/1*i1eeAW6WwBmzqL_ZEUrGXQ.png",
+   "published": "2026-12-22T03:17:57Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*tAMT_N8TWUhhL8ClVP69bQ.jpeg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "9339d973a480",
+   "title": "Clean Architecture for Jetpack Compose: Scaling Beyond Simple Screens",
+   "url": "https://proandroiddev.com/clean-architecture-for-jetpack-compose-scaling-beyond-simple-screens-97e883d9437d?source=rss----c72404660798---4",
+   "source": "ProAndroidDev",
+   "published": "2026-12-22T03:16:36Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*1zrthemoNI-jZ5G8X6FDRw.jpeg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b76d21151d06",
+   "title": "I Just Wanted to Improve MVI. I Ended Up with a State Machine and a Time Machine.",
+   "url": "https://proandroiddev.com/i-just-wanted-to-improve-mvi-i-ended-up-with-a-state-machine-and-a-time-machine-73aa1d514993?source=rss----c72404660798---4",
+   "source": "ProAndroidDev",
+   "published": "2026-12-22T03:15:18Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*5HKc77CVWdauxyCH7xaftA.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "0650b11b158c",
+   "title": "build-2.5.20-dev-9146",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9146",
+   "source": "Kotlin releases",
+   "published": "2026-12-21T23:52:01Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "7d1b79fab6b9",
+   "title": "build-2.5.20-dev-9144",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9144",
+   "source": "Kotlin releases",
+   "published": "2026-12-21T22:31:08Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c49d5786f27d",
+   "title": "build-2.5.20-dev-9132",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9132",
+   "source": "Kotlin releases",
+   "published": "2026-12-21T19:20:46Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "0a438770ebdf",
+   "title": "build-2.5.20-dev-9131",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9131",
+   "source": "Kotlin releases",
+   "published": "2026-12-21T19:10:20Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "0966f3a29402",
+   "title": "Android 18 May Introduce Advanced Controller Customization for Gaming Handhelds",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeWlYRV9ETVNTU0FaVm9uY0hndmpzVlNNUzBpOUc5OW9tZEN0aV9oVGxWMUsxYVZXSWR2c1g3VXEwaEtuOEY0Y2RyRUNmMk9Ld09KVHNKajZFaFQ2VkJrN3NSd1Y5NHNoRjB5V0dtaEUza29fR01IVVpvdDlFSHBjSDZGYnpqWmJmelEtcjFlbGExRVFhNTgtZ1lOV0ZaRTdCSFQwZnh0MA?oc=5",
+   "source": "XiaomiToday",
+   "published": "2026-12-21T16:10:08Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "14e69721ec28",
+   "title": "From 12 Seconds to Under 1: Rewriting Our React Native App in Kotlin Multiplatform",
+   "url": "https://proandroiddev.com/from-12-seconds-to-under-1-rewriting-our-react-native-app-in-kotlin-multiplatform-2f45f1e6c8f3?source=rss----c72404660798---4",
+   "source": "ProAndroidDev",
+   "published": "2026-12-21T15:09:34Z",
+   "image": "https://cdn-images-1.medium.com/max/480/1*YlBfcJBpFEEH_C8KTQewZQ.gif",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "18bc2b18af23",
+   "title": "Leak: Android 18 gets upgrades for handhelds and gaming smartphones",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOakdKNzhjX2o0VjZ2blJSZUZCNFRGczRWM0lHeThsVExjbHpTQV9FalVhUXJhYW94NlcyOGp0ckdtSlhRTTNUdVdlTV9CaTZ4aTNkTmo5ZFF5anhxRFZDbnAxOVNoU0wwbEx1X1RDNEZ0eGhZVHdoSWpmZGY1RWoxdVRCU0RRU1FveHl5UlFFSjRhYVQ1YU5KaXo4V014alBWUG1SVkNZOWlQNll6UGJ5Sg?oc=5",
+   "source": "Notebookcheck",
+   "published": "2026-12-21T14:04:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "97b41d932e2e",
+   "title": "Android 18 Could Bring Advanced Thumbstick Sensitivity and Deadzone Controls",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWmtYaGNfaG1BMG5yYWNiMVJfODJicUVEdVZZRHBITFF3ckdRT1J3RXBwTGt5NFNBQmFEc0pGT3ZLVnF0cmlOUEhuTDZyRGRCZk1HZUhOSTZUVHNGYk16Y3Qyd1FGdWx4aVRLSXg1bVl0OHhUTzNjak5lRHo1bXVxZmlLcGVNS2J6VmhN?oc=5",
+   "source": "SammyGuru",
+   "published": "2026-12-21T11:13:03Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "0170939f7a76",
+   "title": "Samsung reportedly aims to launch Android XR glasses with a display in October 2027",
+   "url": "https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/",
+   "source": "9to5Google",
+   "published": "2026-12-20T23:45:00Z",
+   "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/android-xr-intelligent-eyewear-warby-parker-1.jpg?quality=82&strip=all&w=1600",
    "also": [],
    "sub": ""
   },
@@ -35,133 +187,11 @@
    "sub": ""
   },
   {
-   "id": "4250b40e7b6e",
-   "title": "Android 18 System Apps: Beta 2 Code Hints at Grouping Related Packages Under One Service",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWVVoSUVXN0h1R05RbDQ2WWRZa05ySm5VMmNUSnRTREtGQmtBb21EOHdrOEE1Nkl5M1o2UjRKRm1NdUlTSmpUcFhWZlVDWVZVTEJ2dmFqeVRMbm5aQnhHZGJGbDdfYnMyZTlkTmd4MjdGVTlidFM2aHpVZ2JKSkVmQjA4WjU0MWZ5MDhfZUJEcWZUUm1NODBwa3VJN0lVdGJhOU5wVExJbWE3U0JsN3kzX0dBUlJrYndaTlctY2FTRlJuYnRnUTQ5ZWY2QnMwUV9pTDlvUmZn?oc=5",
-   "source": "Tech Times",
-   "published": "2026-12-19T22:16:59Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "0662de349236",
-   "title": "build-2.5.20-dev-9039",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9039",
-   "source": "Kotlin releases",
-   "published": "2026-12-21T07:30:45Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
-   "also": [],
-   "sub": ""
-  }
- ],
- "feed": [
-  {
-   "id": "0170939f7a76",
-   "title": "Samsung reportedly aims to launch Android XR glasses with a display in October 2027",
-   "url": "https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/",
-   "source": "9to5Google",
-   "published": "2026-12-20T23:45:00Z",
-   "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/android-xr-intelligent-eyewear-warby-parker-1.jpg?quality=82&strip=all&w=1600",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "c1a6bb030477",
-   "title": "build-2.5.20-dev-9038",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9038",
-   "source": "Kotlin releases",
-   "published": "2026-12-20T23:32:29Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "efaed05e1b1b",
    "title": "Android 18 May Let You Block a Single Device From Your Hotspot",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeDBOS3hFY1pMMWtxNGtyQzgycHBmWWc1NldjeklPTXVHMGptVkhkRWt1NnZETkxnYzRVV3BRcDJqSVNUTlFReGNXaGVwVVptTmZBVF90eFNIbjFjZnhxMWxtRkdRaHZ2eGloTDNHR1I2RTByeG9JNy1Ed2dsRUZLT0UycEJxaWI1cW5r?oc=5",
    "source": "ShiftDelete.Net",
    "published": "2026-12-20T11:58:25Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "17b78debaff6",
-   "title": "build-2.5.20-dev-9029",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9029",
-   "source": "Kotlin releases",
-   "published": "2026-12-20T01:06:32Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "ff93da808090",
-   "title": "Developer Revenue Sharing Expands on Y8",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRTW5yLXdVUjhSeGJDU2pNeVB4MC1HRVVVVk5DaWtZQmRGdnJTTlptRUk5bkl1X2NiQ3BRRDhtTUJnbkFaMTd5RlZKUW50cHo3aXFaYjNrc3EtdDdGYlZFLWtTekdMbTZCWU9nWUlNM180VkhMTjRyanktdmFhZw?oc=5",
-   "source": "App Developer Magazine",
-   "published": "2026-12-19T22:00:24Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "d1d31f4a9143",
-   "title": "Jetpack Compose Lifecycle: Enter, Recompose, Leave",
-   "url": "https://proandroiddev.com/jetpack-compose-lifecycle-enter-recompose-leave-91f40d49fe08?source=rss----c72404660798---4",
-   "source": "ProAndroidDev",
-   "published": "2026-12-19T20:26:23Z",
-   "image": "https://cdn-images-1.medium.com/max/1024/1*G_eQZ_ezISfL6PPgEW12oQ.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "4c8222d0fce2",
-   "title": "build-2.5.20-dev-9025",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9025",
-   "source": "Kotlin releases",
-   "published": "2026-12-19T17:00:33Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "5bae319c637c",
-   "title": "Android 18 May Finally Explain What Your Phone’s Hidden System Apps Do",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUzNoVHN1S2xkYmNYZHpqcFkzamdXLWZia0lkNGJQQVVsaGxxMjR2NXZFaGd4QTlRakRCV1VINTlBQzd3OWozQTh0VG5EX0R5NTRzZl9JaWNvS3ZfSHpKVEJOWkVFbUwtN2N4SWs5dHBPS3RnR2FpemtRNkJ5Y2Z5a196RVpOTV9GUTg5dS1scDFqbnRDYkhHZ0lHWUUtc1pmbC1mMmF3MWjSAa4BQVVfeXFMT3I1NVAtVUxZNDlGUFpaN1F5V3hKV3lPWkdEY3piUkd3Wk8wTUlsY1VxX1NxdWZaTTA0SDFndE5fNWVtSjlqaElIcVBwQTJHQVN1QXFycS1TNjlTZnhBOTRTMm5qQWtGWXJMclpVcDVCTnhraXM1c0traE9PYkcwaHZzUzBROGMxRzFKMy1KbzN5UTBHcmFBU2g3ZG1pVGdvazB5NERndGpNX1NFTzln?oc=5",
-   "source": "ProPakistani",
-   "published": "2026-12-19T16:22:44Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "b0f8f47ade4d",
-   "title": "build-2.5.20-dev-9024",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9024",
-   "source": "Kotlin releases",
-   "published": "2026-12-19T15:40:04Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "68995c198148",
-   "title": "Google rolls out Android 18 Beta 2 with new features and improvements",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVlFpbVJKUmJHQjk4djFxS1FDa3JablNQdkQ0M3ViQVVVNUY0UXZUajhqbVc2TkdoeGtkSHhuTDBlM085T3FIZEJiTGo3YlRNY2kyTUFveExZT0Z6dWFYTjZGRXhSME9mXzZaZWMyUXBSVlJHa2Z1UTM0TkRfeGItLXpMNWgzY1JNVjc3ZUJGdzYwU2Y2enJF?oc=5",
-   "source": "24 News HD",
-   "published": "2026-12-19T12:07:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "7895c24de0fd",
-   "title": "Google releases Android 18 Beta 2 as biweekly update cycle speeds up",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQnVwM0x5WXI2MlQwdzVUa28wZ2NVcTkwV2Vrd3N0ZWRGcFZIbWFOU3Zfc1lJZlpmUTVaLUhZU2t5QnhYZXMzV09uZWtQX1lqUXhDLTdkelhfVndvNEwxR2FTMjdyVnVkM21MTVQtcV9Fc1pHaV95VmJUei14WVZSZmJiaFhrWkxVaXFBY1F1X2Y?oc=5",
-   "source": "ARYnews.tv",
-   "published": "2026-12-19T09:32:00Z",
    "image": "",
    "also": [],
    "sub": ""

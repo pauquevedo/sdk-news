@@ -1,16 +1,26 @@
 {
  "id": "strategy",
  "title": "Strategy",
- "generated": "2026-12-21T08:59:01Z",
+ "generated": "2026-12-22T05:28:30Z",
  "max_age_h": 48,
  "highlights": [
   {
-   "id": "ca5b82d15cf9",
-   "title": "Drop Magic's Loic Berthelot: A TikTok UGC Farm Took Software Sales From $40K to $150K a Month",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tdEdJOEZjQV9vaFZjbHlKTGpfWEhfYkpoQVFsWlpaeWMtdThSRzFFT3V6QXJvYkxOLXk4STJoZkI5ZnhwRGZnMk0ySnc4V2RIekpUaUdyTHd0UGM?oc=5",
-   "source": "BigGo Finance",
-   "published": "2026-12-20T14:35:54Z",
+   "id": "7ff333afa78e",
+   "title": "UGC Marketing 101: A Guide for Brands (Revised)",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5cFkxa0VDQXNQRmZIZ3h4U0dRZmZpX013bXJyNVlEMFpKX2pUWTM2QTRYVTJfaEZDbU9RS2g0RlBySWNXenJDWmRBLTd6S2JBSzg4QlJZZnA4bGdvaTh2YTB2TGJ1OTFSaXFGV0hVTWJqb1RzcWc?oc=5",
+   "source": "Backstage",
+   "published": "2026-12-21T22:12:57Z",
    "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "bdbc2e5be845",
+   "title": "Top 10 Best Meta Ads Agencies in India in 2027",
+   "url": "https://www.inventiva.co.in/trends/top-10-best-meta-ads-agencies-in-india-in-2027/",
+   "source": "Inventiva",
+   "published": "2026-12-21T16:00:00Z",
+   "image": "https://www.inventiva.co.in/wp-content/uploads/2025/01/OIP-3.jpg",
    "also": [],
    "sub": ""
   },
@@ -25,10 +35,43 @@
    "sub": ""
   }
  ],
- "feed": [],
+ "feed": [
+  {
+   "id": "833cdc8cabd1",
+   "title": "Miami Agency Raging Agency Helps Red Light Bed Maker Trifecta Light Close Its First High-Ticket Bed Sale from Meta Ads in Two and a Half Weeks",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPd3c1MU9CWTc3b1A4V1ltQ2hqUkl3RXpVMlpLQm9kSGpOOGlmMXVubDJLLXhzNEhpY3AteTNRdXJuUjIybHlxVmQ4UEhyeUFvVUVNZmtyTHo5NUc5ZFB6WnM1LVV0VHF1N1V6dEhPaHpOZzBySUNQbnk4TmdOZnZRV25TM3lwbXVuNnRRUTJKc0lRWnRxUVpLS1g5VGtMZEFnRjB3QlZDZ1pmNmRwZlRBcm5ybmVSTkh2ODRNZ0tuelhsZUlFcGdaZG55cHNCM3c0VVc4YjFNUnJxS2FPb0pFWHRTR1ktOVM4c0JMcDJSVnE2b255Zko0bnpIdFV4bjBpdDVZS19MM1VTd2lYUnMzQUhuXzY2MVh4bU85Z0hwQS03M0hTOWc?oc=5",
+   "source": "Business Insider",
+   "published": "2026-12-21T14:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "455bf9be7680",
+   "title": "VSCRM Introduces Meta Ads Analytics to Help Businesses Track Advertising Performance from Leads to Sales",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbGhzNEU3MWtrV2JpOWszWG9rVVh2eEJxUGJuY3l0VXIwbGludndqZ1h5QmJncW83azVtajhPaEdGXzVlSG40UFJOQUdiT0ZVUTJ2VHBjU2kzTy1oSkRRTVlHNlBmbmhDek44YVV1NFZzTmlJVXpWa3c0YmxkNHB6cjBhclN5aTR5UW1TS3ItRGkwRkVxMENSNGZpRE9PdXhnay1DMkJiVVZzVUVFMWlYYlR5STE4WXotZGp6bXBTSEFXQjdTamc?oc=5",
+   "source": "IT Voice Media",
+   "published": "2026-12-21T09:51:56Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "883b6ac708ea",
+   "title": "Meta plans to use your AI chats for Instagram and Facebook ads",
+   "url": "https://www.pcworld.com/article/3318938/meta-wants-to-use-your-ai-conversations-for-targeted-advertising.html",
+   "source": "PCWorld",
+   "published": "2026-12-21T08:38:00Z",
+   "image": "https://www.pcworld.com/wp-content/uploads/2026/12/3318938-0-31292200-1797871125-Meta-AI-pa-smartphone.png?w=1024",
+   "also": [],
+   "sub": ""
+  }
+ ],
  "sources": 57,
  "sources_failed": [
-  "Gamigion",
-  "Lancaric"
+  "Jon Loomer",
+  "Naavik",
+  "PPC Hero",
+  "VideoWeek"
  ]
 }

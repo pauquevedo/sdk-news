@@ -1,6 +1,16 @@
 {
- "generated": "2026-12-21T08:55:41Z",
+ "generated": "2026-12-22T05:22:34Z",
  "news": [
+  {
+   "name": "Google Mobile Ads",
+   "platform": "Unity",
+   "version": "11.8.0",
+   "date": "",
+   "source": "git",
+   "link": "https://github.com/googleads/googleads-mobile-unity/tags",
+   "seen": "2026-12-22",
+   "when": "2026-12-22"
+  },
   {
    "name": "Google Mobile Ads",
    "platform": "React Native",
@@ -10,74 +20,18 @@
    "link": "https://www.npmjs.com/package/react-native-google-mobile-ads",
    "seen": "2026-12-17",
    "when": "2026-12-17"
-  },
-  {
-   "name": "Adjust",
-   "platform": "Android",
-   "version": "5.9.0",
-   "date": "2026-12-16",
-   "source": "Maven",
-   "mediation": false,
-   "link": "https://repo1.maven.org/maven2/com/adjust/sdk/adjust-android/",
-   "seen": "2026-12-16",
-   "when": "2026-12-16"
-  },
-  {
-   "name": "Prebid Mobile",
-   "platform": "Android",
-   "version": "3.5.0",
-   "date": "2026-12-15",
-   "source": "Maven",
-   "mediation": false,
-   "link": "https://repo1.maven.org/maven2/org/prebid/prebid-mobile-sdk/",
-   "seen": "2026-12-15",
-   "when": "2026-12-15"
-  },
-  {
-   "name": "Google Mobile Ads",
-   "platform": "Android",
-   "version": "25.6.0",
-   "date": "2026-12-14",
-   "source": "Maven",
-   "mediation": true,
-   "link": "https://dl.google.com/android/maven2/com/google/android/gms/play-services-ads/",
-   "seen": "2026-12-14",
-   "when": "2026-12-14"
-  },
-  {
-   "name": "DT Exchange",
-   "platform": "Android",
-   "version": "8.5.2",
-   "date": "2026-12-14",
-   "source": "Maven",
-   "mediation": false,
-   "link": "https://repo1.maven.org/maven2/com/fyber/marketplace-sdk/",
-   "seen": "2026-12-14",
-   "when": "2026-12-14"
   }
  ],
  "rows": [
   {
    "name": "AppLovin MAX",
    "platform": "Android",
-   "version": "13.7.1",
-   "date": "2026-11-27",
-   "source": "Maven",
-   "mediation": true,
-   "link": "https://repo1.maven.org/maven2/com/applovin/applovin-sdk/",
-   "seen": "2026-11-27",
-   "when": "2026-11-27"
+   "error": "HTTPError"
   },
   {
    "name": "Unity LevelPlay",
    "platform": "Android",
-   "version": "9.8.0",
-   "date": "2026-11-11",
-   "source": "Maven",
-   "mediation": true,
-   "link": "https://repo1.maven.org/maven2/com/unity3d/ads-mediation/mediation-sdk/",
-   "seen": "2026-11-11",
-   "when": "2026-11-11"
+   "error": "HTTPError"
   },
   {
    "name": "Google Mobile Ads",
@@ -104,13 +58,7 @@
   {
    "name": "DT FairBid",
    "platform": "Android",
-   "version": "3.68.3",
-   "date": "2026-11-25",
-   "source": "Maven",
-   "mediation": true,
-   "link": "https://repo1.maven.org/maven2/com/fyber/fairbid-sdk/",
-   "seen": "2026-11-25",
-   "when": "2026-11-25"
+   "error": "HTTPError"
   },
   {
    "name": "Appodeal",
@@ -126,35 +74,17 @@
   {
    "name": "Moloco",
    "platform": "Android",
-   "version": "4.15.0",
-   "date": "2026-11-23",
-   "source": "Maven",
-   "mediation": false,
-   "link": "https://repo1.maven.org/maven2/com/moloco/sdk/moloco-sdk/",
-   "seen": "2026-11-23",
-   "when": "2026-11-23"
+   "error": "HTTPError"
   },
   {
    "name": "Unity Ads",
    "platform": "Android",
-   "version": "4.22.0",
-   "date": "2026-11-13",
-   "source": "Maven",
-   "mediation": false,
-   "link": "https://repo1.maven.org/maven2/com/unity3d/ads/unity-ads/",
-   "seen": "2026-11-13",
-   "when": "2026-11-13"
+   "error": "HTTPError"
   },
   {
    "name": "Liftoff (Vungle)",
    "platform": "Android",
-   "version": "7.8.1",
-   "date": "2026-11-30",
-   "source": "Maven",
-   "mediation": false,
-   "link": "https://repo1.maven.org/maven2/com/vungle/vungle-ads/",
-   "seen": "2026-11-30",
-   "when": "2026-11-30"
+   "error": "HTTPError"
   },
   {
    "name": "Mintegral",
@@ -181,79 +111,37 @@
   {
    "name": "InMobi",
    "platform": "Android",
-   "version": "11.6.0",
-   "date": "2026-12-06",
-   "source": "Maven",
-   "mediation": false,
-   "link": "https://repo1.maven.org/maven2/com/inmobi/monetization/inmobi-ads-kotlin/",
-   "seen": "2026-12-06",
-   "when": "2026-12-06"
+   "error": "HTTPError"
   },
   {
    "name": "DT Exchange",
    "platform": "Android",
-   "version": "8.5.2",
-   "date": "2026-12-14",
-   "source": "Maven",
-   "mediation": false,
-   "link": "https://repo1.maven.org/maven2/com/fyber/marketplace-sdk/",
-   "seen": "2026-12-14",
-   "when": "2026-12-14"
+   "error": "HTTPError"
   },
   {
    "name": "Meta Audience Network",
    "platform": "Android",
-   "version": "6.22.1",
-   "date": "2026-11-18",
-   "source": "Maven",
-   "mediation": false,
-   "link": "https://repo1.maven.org/maven2/com/facebook/android/audience-network-sdk/",
-   "seen": "2026-11-18",
-   "when": "2026-11-18"
+   "error": "HTTPError"
   },
   {
    "name": "BIGO Ads",
    "platform": "Android",
-   "version": "6.3.0",
-   "date": "2026-12-09",
-   "source": "Maven",
-   "mediation": false,
-   "link": "https://repo1.maven.org/maven2/com/bigossp/bigo-ads/",
-   "seen": "2026-12-09",
-   "when": "2026-12-09"
+   "error": "HTTPError"
   },
   {
    "name": "Yandex Ads",
    "platform": "Android",
-   "version": "8.6.0",
-   "date": "2026-10-16",
-   "source": "Maven",
-   "mediation": false,
-   "link": "https://repo1.maven.org/maven2/com/yandex/android/mobileads/",
-   "seen": "2026-10-16",
-   "when": "2026-10-16"
+   "error": "HTTPError"
   },
   {
    "name": "Amazon APS",
    "platform": "Android",
-   "version": "12.0.5",
-   "date": "2026-11-06",
-   "source": "Maven",
-   "mediation": false,
-   "link": "https://repo1.maven.org/maven2/com/amazon/android/aps-sdk/",
-   "seen": "2026-11-06",
-   "when": "2026-11-06"
+   "error": "HTTPError"
   },
   {
    "name": "BidMachine",
    "platform": "Android",
-   "version": "4.0.0",
-   "date": "2026-11-20",
-   "source": "Maven",
-   "mediation": false,
-   "link": "https://repo1.maven.org/maven2/io/bidmachine/ads/",
-   "seen": "2026-11-20",
-   "when": "2026-11-20"
+   "error": "HTTPError"
   },
   {
    "name": "Smaato",
@@ -280,35 +168,17 @@
   {
    "name": "Start.io",
    "platform": "Android",
-   "version": "5.5.2",
-   "date": "2026-11-24",
-   "source": "Maven",
-   "mediation": false,
-   "link": "https://repo1.maven.org/maven2/com/startapp/inapp-sdk/",
-   "seen": "2026-11-24",
-   "when": "2026-11-24"
+   "error": "HTTPError"
   },
   {
    "name": "HyprMX",
    "platform": "Android",
-   "version": "6.4.7",
-   "date": "2026-09-21",
-   "source": "Maven",
-   "mediation": false,
-   "link": "https://repo1.maven.org/maven2/com/hyprmx/android/HyprMX-SDK/",
-   "seen": "2026-09-21",
-   "when": "2026-09-21"
+   "error": "HTTPError"
   },
   {
    "name": "Prebid Mobile",
    "platform": "Android",
-   "version": "3.5.0",
-   "date": "2026-12-15",
-   "source": "Maven",
-   "mediation": false,
-   "link": "https://repo1.maven.org/maven2/org/prebid/prebid-mobile-sdk/",
-   "seen": "2026-12-15",
-   "when": "2026-12-15"
+   "error": "HTTPError"
   },
   {
    "name": "Google IMA",
@@ -324,24 +194,12 @@
   {
    "name": "AppsFlyer",
    "platform": "Android",
-   "version": "7.0.4",
-   "date": "2026-10-28",
-   "source": "Maven",
-   "mediation": false,
-   "link": "https://repo1.maven.org/maven2/com/appsflyer/af-android-sdk/",
-   "seen": "2026-10-28",
-   "when": "2026-10-28"
+   "error": "HTTPError"
   },
   {
    "name": "Adjust",
    "platform": "Android",
-   "version": "5.9.0",
-   "date": "2026-12-16",
-   "source": "Maven",
-   "mediation": false,
-   "link": "https://repo1.maven.org/maven2/com/adjust/sdk/adjust-android/",
-   "seen": "2026-12-16",
-   "when": "2026-12-16"
+   "error": "HTTPError"
   },
   {
    "name": "AppLovin MAX",
@@ -486,12 +344,12 @@
   {
    "name": "Google Mobile Ads",
    "platform": "Unity",
-   "version": "11.7.0",
+   "version": "11.8.0",
    "date": "",
    "source": "git",
    "link": "https://github.com/googleads/googleads-mobile-unity/tags",
-   "seen": "",
-   "when": ""
+   "seen": "2026-12-22",
+   "when": "2026-12-22"
   },
   {
    "name": "Google Mobile Ads",

@@ -1,9 +1,454 @@
 {
  "id": "tech",
  "title": "Tech",
- "generated": "2026-12-21T08:54:27Z",
+ "generated": "2026-12-22T05:21:24Z",
  "max_age_h": 48,
  "highlights": [
+  {
+   "id": "7f261ffd7950",
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "source": "Simon Willison",
+   "published": "2026-12-21T23:47:39Z",
+   "image": "https://static.simonwillison.net/static/2026/claude-audio.webp",
+   "also": [
+    "The New Stack",
+    "Hacker News"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "4ecf34f60b4d",
+   "title": "Pinterest Rebuilds Guardian Abuse Platform, Reducing Indexed Data Scale from 20K to 1K Columns",
+   "url": "https://www.infoq.com/news/2026/12/pinterest-guardian-v2-abuse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "published": "2026-12-21T14:36:00Z",
+   "image": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c8cf8ac84229",
+   "title": "Every major cloud now has an MCP server, and each one logs agent actions differently",
+   "url": "https://thenewstack.io/mcp-server-security-checks/",
+   "source": "The New Stack",
+   "published": "2026-12-21T16:16:13Z",
+   "image": "https://cdn.thenewstack.io/media/2026/12/32c3c6dd-jonakoh-abstract-wave-1024x576.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "7f503dd3b772",
+   "title": "ClickHouse lands $500 million for its pitch to tame AI agents’ database bills",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA0VWVSV3RrYzlJZEpWZlA2bHRTSlp2dVFMMkdPNThCcmNLdGV1LTlMc3dsR042R3RWQkxsYnBtZlZ4TTNV?oc=5",
+   "source": "Digg",
+   "published": "2026-12-21T18:14:15Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "5c06cd6e3627",
+   "title": "Banks are shipping AI code faster than they can test it",
+   "url": "https://leaddev.com/ai/banks-are-shipping-ai-code-faster-than-they-can-test-it?utm_source=leaddev&utm_medium=RSS",
+   "source": "LeadDev",
+   "published": "2026-12-21T11:01:00Z",
+   "image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2025/02/tech-vs-bank-04.jpg",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "329afc567a33",
+   "title": "rammux: Why We Wrote Our Own TCP Multiplexer",
+   "url": "https://metalbear.com/blog/rammux/",
+   "source": "Lobsters",
+   "published": "2026-12-22T04:54:52Z",
+   "image": "https://metalbear.com/blog/rammux/blog-thumbnail.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c834af03531b",
+   "title": "Curl 2026 unwrapped with graphs",
+   "url": "https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/",
+   "source": "Lobsters",
+   "published": "2026-12-22T04:35:02Z",
+   "image": "https://daniel.haxx.se/blog/wp-content/uploads/2026/12/curl-as-doom.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "54e59e78cd45",
+   "title": "Piloting a speed limit on AI self-improvement",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "source": "Lobsters",
+   "published": "2026-12-22T03:54:11Z",
+   "image": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "47ee5c7a801b",
+   "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+   "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+   "source": "Latent Space",
+   "published": "2026-12-22T03:18:21Z",
+   "image": "https://latent.space/og/card/post/ainews-claude-opus-sonnet-5-6/58a9d1e2ea18e2fa20f8746309acf633261bc0b518287e43f3e78b465c5f9bac.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "d7a6767498a2",
+   "title": "C Appreciation: curl",
+   "url": "https://aartaka.me/curl.html",
+   "source": "Lobsters",
+   "published": "2026-12-22T02:51:18Z",
+   "image": "https://aartaka.me/assets/curl.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "73ecc1a3f729",
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "source": "Hacker News",
+   "published": "2026-12-22T02:18:16Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "cbf4bdeb4754",
+   "title": "Kimi K3.2 Flash",
+   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "source": "Hacker News",
+   "published": "2026-12-22T02:10:43Z",
+   "image": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/3ef3e780-1564-4652-bc42-698e775fc476.webp?x-tos-process=image%2Fresize%2Cm_fill%2Cw_1200%2Ch_630",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "cc61d6e21455",
+   "title": "Quoting Artificial Analysis",
+   "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+   "source": "Simon Willison",
+   "published": "2026-12-21T23:59:32Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "89df51f99ff6",
+   "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+   "url": "https://twitter.com/littmath/status/2135122318204526837",
+   "source": "Hacker News",
+   "published": "2026-12-21T23:59:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "93b81fb35a5e",
+   "title": "\"I can't give you that tokenizer\"",
+   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+   "source": "Hacker News",
+   "published": "2026-12-21T23:34:20Z",
+   "image": "https://claude.ai/images/claude_ogimage.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a664271ce095",
+   "title": "groundcover Launches Investigations for On-Call Engineers and AI Agents",
+   "url": "https://www.infoq.com/news/2026/12/groundcover-investigations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "published": "2026-12-21T22:12:00Z",
+   "image": "https://res.infoq.com/news/2026/12/groundcover-investigations/en/headerimage/header-1797718731815.jpeg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "83de79c27156",
+   "title": "Fragments: December 21",
+   "url": "https://martinfowler.com/fragments/2026-12-21.html",
+   "source": "Martin Fowler",
+   "published": "2026-12-21T20:38:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "36f9c5d3a1ce",
+   "title": "Datasette Files (Datasette Advent Day 21)",
+   "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+   "source": "Simon Willison",
+   "published": "2026-12-21T20:27:51Z",
+   "image": "https://img.youtube.com/vi/m_CXDoCtn1Q/maxresdefault.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "ef150eca77a1",
+   "title": "Deploying durable Kubernetes in the AI era",
+   "url": "https://thenewstack.io/kubernetes-cluster-maintenance-nutanix/",
+   "source": "The New Stack",
+   "published": "2026-12-21T20:22:23Z",
+   "image": "https://cdn.thenewstack.io/media/2026/12/396f9085-paul-zerdilas-herrera_-cloud-native-ai-architect-1024x576.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "1ab2485d2a97",
+   "title": "Oliver AI Reports OliverDB Outpaced Datadog and ClickHouse in Billion-Record Log Search Benchmark",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTkkwZUJ1UGdPdjVmeHRsVndfWncxVHFNbzVUd0pvYlk0MW5wZXJHdEZXbEt6ZWViYmxTeXo4VUtUaXk4Tk1RbHh0NmJFMWlmZm5oSnotR3BQZjlvam9iSXlyek81SGpWam9nLV9CSGVxN3pyU0x0WVFjYURuVmo3ZTU1Z0xtVGtGMTVKeVRwN2tVZVpDaWhBSWc2XzdGTnhqWF96UXQ1d28yMTNHeVJLemJwU3JoaWR5cHQwOEg0UXhYcm10T2NCM2xhVzE2NVlETFhIdEJjRGFscmduTmpISA?oc=5",
+   "source": "HPCwire",
+   "published": "2026-12-21T20:00:32Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "0d575e3dae51",
+   "title": "Malicious Qwen4 model on Hugging Face targets coding agents",
+   "url": "https://thenewstack.io/qwen4-hugging-face-malware/",
+   "source": "The New Stack",
+   "published": "2026-12-21T20:00:00Z",
+   "image": "https://cdn.thenewstack.io/media/2026/12/e4f1d35c-screenshot-tool-20261221145829-1024x576.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "4d6465fcf69d",
+   "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+   "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+   "source": "Latent Space",
+   "published": "2026-12-21T19:58:55Z",
+   "image": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/e7609ba5-adef-4f81-b7d7-b37209bea551/Jared-Friedman-YC.jpg?t=1797880969",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "7b3c68c8932e",
+   "title": "Anthropic’s Claude can now design 3D objects and simulate how they work",
+   "url": "https://thenewstack.io/claude-3d-builds-cad/",
+   "source": "The New Stack",
+   "published": "2026-12-21T19:30:00Z",
+   "image": "https://cdn.thenewstack.io/media/2026/12/92012183-hj-project-nju4ruxx_rm-unsplash-1024x640.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "7affbb276cc6",
+   "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+   "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+   "source": "Kubernetes",
+   "published": "2026-12-21T18:30:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "042784d805bf",
+   "title": "micro1 agrees to buy OpenHands to turn coding-agent activity into AI training data",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZGRSRHhVRGVIeDJLQVAzeEJOZG9DUW9ZTTdadklWOHA3RE5FdFUtX3BjQlFtOUNhWlNzX1NRSGx0RnNqWjBndzdkeFJjOGl2bzR3MmtPc1BVMFlXR1FzNFc2MGxCcmptTWpPZlhqTUtVRnVLYW5kOTBGQVQySzV1OEpRSG1YTkNUTk9tTEF3U212RkhuaG5JZUZlYVFTdGM4LW9fMjJoSVdPUzlFOE9ucjZ3Y2h0TVk?oc=5",
+   "source": "Superpower Daily",
+   "published": "2026-12-21T18:24:04Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "1f11647ec4fa",
+   "title": "Building a Real-Time Ads Entity Graph",
+   "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+   "source": "Netflix Tech Blog",
+   "published": "2026-12-21T18:20:37Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*nYYOGO6f_et4tF7_Q3IQ4g.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "86ed7bf0f368",
+   "title": "Java News Roundup: Oracle CSPUs, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia",
+   "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "published": "2026-12-21T18:20:00Z",
+   "image": "https://res.infoq.com/news/2026/12/java-news-roundup-dec14-2026/en/headerimage/java-news-roundup-1797877176157.jpeg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c186d7aec18f",
+   "title": "ClickHouse Just Raised at a $25 Billion Valuation. Is Nebius’s Stake Now Worth a Fifth of Nebius?",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaERtcDNsUkdYcnA2ZF81T0FJWWRYZ29tWkkwMXNnUDlOVEtoTk1aemhHRlhwemhyWTJPOTM5RnAwcWZfMnV1Y2RGeWRSaWkzV3JXMlpQbzJpODdrNzZYWGVPbk9VUmZoZW5BTS1iV1QtcWdkamZNOWsxd3Vyckt0dDRXbFU2eEJSOVQyeEZONkVwbjU5ZWthSktDQTZScmJWZm9iVG1VTWV4WGY1LUIzMnFhVVlRcjExX1pZ?oc=5",
+   "source": "TIKR.com",
+   "published": "2026-12-21T17:48:45Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "2bc3ccd6cb65",
+   "title": "Kafka (@kafka5): \"Uber-Lite: Architecting High-Scale Geo-Spatial Matchmaking Systems\"",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8ydXowTEZfYXRuS2IzT2U0a2xtcy05NHBpQk1YMTVURUVHd3Vta3dVZmVMTks4V21xMHE2WEh3cTM0ZkNTMExCaW5CSFhPYm9iRUp5ZFJtY20?oc=5",
+   "source": "Substack",
+   "published": "2026-12-21T17:32:23Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "d2eebd652eb2",
+   "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+   "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+   "source": "Meta Engineering",
+   "published": "2026-12-21T17:00:08Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "ba722fd91068",
+   "title": "What’s new in AI infrastructure and orchestration in December",
+   "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
+   "source": "Google Cloud",
+   "published": "2026-12-21T17:00:00Z",
+   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Whats_new_in_AI_infrastructure.max-600x600.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "626e19218a68",
+   "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+   "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+   "source": "Google Cloud",
+   "published": "2026-12-21T17:00:00Z",
+   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Cloud_CISO_Perspectives_header_4_Blue.max-600x600.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "58b6c5d49508",
+   "title": "Your traces look fine. Your context propagation is broken.",
+   "url": "https://thenewstack.io/context-propagation-silent-failures/",
+   "source": "The New Stack",
+   "published": "2026-12-21T16:30:00Z",
+   "image": "https://cdn.thenewstack.io/media/2026/12/d9083f3d-abdillah-studio-1-lm2ipkt9i-unsplash-1024x640.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a2cfcbbeea8a",
+   "title": "chmig: Migrating the unmigrateable",
+   "url": "https://clickhouse.com/blog/chmig-migrating-the-unmigrateable",
+   "source": "ClickHouse",
+   "published": "2026-12-21T16:10:56Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "51512359b3d7",
+   "title": "Coding Agent Security for Developers: Secure the Environment Around the Agent",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04bEZRZjE5RWpXWW1pSy04ZjVkcEhCTUxHZlZJM1FTYWZoR1BnZllKNXRodnY1bXd5MFdPR2VUVmJZZllUWXdjTnBmYnlzRVFBazhsZk1yR1hkUnBVMzNjMzBFOW9WQWZoTGRYRjBIWQ?oc=5",
+   "source": "GitGuardian Blog",
+   "published": "2026-12-21T16:03:59Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "0912debbb5bf",
+   "title": "Storybook Releases Version 11 with Agent Skills, CSF 4 Factories and a Headless CLI",
+   "url": "https://www.infoq.com/news/2026/12/storybook-11-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "published": "2026-12-21T15:39:00Z",
+   "image": "https://res.infoq.com/news/2026/12/storybook-11-agent-skills/en/headerimage/generatedHeaderImage-1797856844919.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "3e632d7a0f3d",
+   "title": "Prime Intellect releases INTELLECT-4, a 284B open-weight agent model trained as a recursive language model: how it works, benchmarks, license, hardware and where it trails rivals",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ1hvQmY1UUl6RmE4emRZOGxiZlJUZWVRQmJrNjZ6bTVDTEZ6UkVNenQ5dUpuQVlvejMxQ3lxUTVOMEluZnUwWnB3M2RYR0JjYzhfa3BWQmJEMW9PcHdubEZMMnRaUkdWQzB1bUtIdEE1dV8zMm80cHJaRFRjdGNSRS1OQVRqMGVXUkV2MU4xUDVvZ09ySnhvVlRyYnNoS2ZVMWdoNmlVajNCWTUzQXZKTw?oc=5",
+   "source": "OpenTools",
+   "published": "2026-12-21T14:12:05Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "1ad1d7163ec8",
+   "title": "Introducing global rate limiting",
+   "url": "https://blog.cloudflare.com/global-rate-limiting/",
+   "source": "Cloudflare",
+   "published": "2026-12-21T14:00:00Z",
+   "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MA5RPWYA9WAV7ZK7EX43MSGN.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a458344aaf0d",
+   "title": "Google opens Antigravity Remote Agents to free, AI Plus and Pro trial users: what cloud coding agents can do, which quotas apply, and the settings to check first",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOURNSHRSNlo1dTZOSFJxTzVlOHF5ZGdGd3F4RUtBdHZ1OWRMdGEyMl91WkZ2X0xxNWYtOFJNeUxtaU1WRmFWU0lLZENONThNOUh4R3ZTTzlQaDJ0Q1Nuck5vZlFJUjRPSnN1TXhwbmtNQjFidVF0dHdKQ1lZZERnQmVkZW5CS3JhV1BnbTM2R0ZObmVydE5zMWVxeVBIdldZUFNpUHM3cFktaGc?oc=5",
+   "source": "OpenTools",
+   "published": "2026-12-21T13:57:56Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "693f4d3d6e48",
+   "title": "Nebius Books ClickHouse at $1.5B; New Round Points to $2.5B",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUWlpZm1pcnI2ZHlXVEZoZlRRVXllMEprSzdwdVZsMEdYVVRncm5fcU80SFo1RUtrRWR2ZS1lakJlZ29tbUwxb2gxRlNTUV93TTV4ODlCNThkU0RUZDRyRW5DSWgyam50Y0s2TlJUdFBfeHhZMWUxQjlnZTZ0TzRWNm40Q2pMeE83VXFoRg?oc=5",
+   "source": "FourWeekMBA",
+   "published": "2026-12-21T13:17:08Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "2edf03f6aa98",
+   "title": "Opvizor APMfrog Monitors Agent Apps",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45OTJBQzlSYTcyeEZDZElrV0tGZ2xYWkJpaFhQOHJaaWJ2ZUJPT3ljWHJKOGN3aVRJcW1xX2RYcW9PTVJfUkVQb2FzUWNQTzM5Q0lLM3FhYjRickNYbFJPREd2UGNVOFNOYkxtT3dkbmhlZXdKWkxLVg?oc=5",
+   "source": "App Developer Magazine",
+   "published": "2026-12-21T12:00:21Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "dcf1825e78b1",
+   "title": "AWS Simplifies Hive-to-Iceberg Migration with Managed S3 Tables Capability",
+   "url": "https://www.infoq.com/news/2026/12/aws-hive-iceberg-s3/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "published": "2026-12-21T12:00:00Z",
+   "image": "https://res.infoq.com/news/2026/12/aws-hive-iceberg-s3/en/headerimage/generatedHeaderImage-1797333263149.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b6991b68c82f",
+   "title": "Eclipse Foundation gives developers vendor-neutral AI agent registry",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZmVUY3VxeHRFeDREellBOHIxYU9FUU1BNF9GdXoyNHpwUXVmbzhLdVAtTC1ia0dPWGVtWTNoY0pYRmFMQU4xQ1JqUlFlcUFoeElQRUE5VGVMN1VWTng1Y1F1YkdobFFCc3R3LWJUVDZ4S2kwbWhtQjYyTjQ0Tnk4TFZ3c21uTHpXRXJmdg?oc=5",
+   "source": "Techzine Global",
+   "published": "2026-12-21T11:44:57Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "ba2f25a66408",
+   "title": "Over 65% of travel chats resolved end-to-end by AI: Navan CTO Ilan Twig on Ava, custom models, and airline API limits",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNTZpc28zOGl6NWc2WVhfeHpiTzRwekRmbHZhQ1V6amNWbWJta0pTYVo4WjA5WDItLUVFZFZ4QzdyQ1pGNmNZV3VtendXay1KaXVDN0F1Sm9GNkk4N1Zqbk1SMTRmYVpyWjVDQmw5VnVyWUFIWHdid0o1Njk4LS1OWkdBZTk2Z3d0R01aQmJOMzBfZk1pdWNvb3paeVhaMDhYSU4wNGZoS1ZrSXR0UGtvclJ0SVhJb3pqbW9uVVdEcV9MV3ZrUkhhVDZ5ZWNJeGU4Nl96TndGcl9uam83RmI5dQ?oc=5",
+   "source": "Dealroom",
+   "published": "2026-12-21T10:40:01Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "f1a0cadc5470",
    "title": "AI speed is burning out engineering teams",
@@ -15,75 +460,11 @@
    "sub": ""
   },
   {
-   "id": "54c8498b7887",
-   "title": "Why Lyft lets domain experts, not just engineers, build its AI agents",
-   "url": "https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6?source=rss----25cd379abb8---4",
-   "source": "Lyft Engineering",
-   "published": "2026-12-21T01:18:59Z",
-   "image": "https://cdn-images-1.medium.com/max/1024/1*Uxz5acBnOlASpPJsZE7UyA.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "d7a4698cd9d7",
-   "title": "Developers hand agents a human’s credentials. Then the logs say the human did it.",
-   "url": "https://thenewstack.io/ory-ai-agent-permissions/",
-   "source": "The New Stack",
-   "published": "2026-12-20T19:30:00Z",
-   "image": "https://cdn.thenewstack.io/media/2026/12/d4a543d8-pawel-czerwinski-_vktnbqirou-unsplash-1024x683.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "7a5a4a151e95",
-   "title": "Google releases SpannerCG to cut coding agent token usage by up to 50%",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1BrMUh0R3BQbXN5NUt2MWdsbGpKRFhISThYdndjT2YwaE8yNHBfQkpxaDJnUXcxZ1RHYThFNU5tSFJkNG9aWXBmc0FWRmxZa21vbUFoR2pCX1o1d25wdU4xdWVKeUR2Wmp6TjhTbXdEcDVBbVNpMTlWTFJDNm1oTDhYbC02aVZEN0xCVG9DTU8wYTB0MlBqWg?oc=5",
-   "source": "Tech Edition",
-   "published": "2026-12-21T02:26:43Z",
-   "image": "",
-   "also": [
-    "MLQ.ai"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "afa12fe940a3",
-   "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
-   "url": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "published": "2026-12-20T18:00:00Z",
-   "image": "https://res.infoq.com/news/2026/12/copilot-fusion-orchestration/en/headerimage/openssf-consumption-manifesto-1797787701353.jpeg",
-   "also": [],
-   "sub": ""
-  }
- ],
- "feed": [
-  {
-   "id": "0617a5758fdb",
-   "title": "Kafka (@kafka5): \"Why adding consumers stops helping.\"",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92NUZiZ3JlS2YtdEhYalpPR3RYaVBWZDEwVUlJc3dUaXB1Wkxhd1JMLXV4VVRxSGNRdXk5SGlvdk1QQU1WSzgtM3V3WTZmRndzOE9TcmtxRDU?oc=5",
-   "source": "Substack",
-   "published": "2026-12-21T05:30:02Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "4b16ff882915",
-   "title": "Pattern Matching for C++29",
-   "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
-   "source": "Lobsters",
-   "published": "2026-12-21T05:25:36Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "ef433e1de12a",
-   "title": "The Invisible Prison",
-   "url": "https://www.youtube.com/watch?v=8v0lqe8j58Y",
-   "source": "Lobsters",
-   "published": "2026-12-21T04:19:21Z",
+   "id": "1a4083944ba7",
+   "title": "Jason Lemkin and Rory O'Driscoll on agent-first investing, platform lockdowns and the 2027 cyber crunch",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMjU4U19IaDdGb1BUcVVOc09JN1dyY1RKV3d6cTRBMTFPY3FRY01KcWtHYmhxN3JZNzFyWkNsOEFXTFNxQ2NNY1UzdlQ5WlV2S1ZncGFpdEZFQzhlRGUyLWxmV3Vwd0dQdmlCVGlrMXN3SjZ4dERvVmJSYVkxUjhYM1h4SGUxeDdfXy1YcWZoc2liNDk5RHhfMEFHc3NyeS1aTHc4emR2VzFESXpUaG1oX0NuOVJqX2dfS1k5OUFqOGx1eU5FUUNodHpaT21YT0NaZ0E?oc=5",
+   "source": "Dealroom",
+   "published": "2026-12-21T07:35:54Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -99,42 +480,12 @@
    "sub": ""
   },
   {
-   "id": "81992ab89843",
-   "title": "We're probably looking at the end of running \"stable versions\"",
-   "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
-   "source": "Lobsters",
-   "published": "2026-12-21T02:13:03Z",
+   "id": "7a5a4a151e95",
+   "title": "Google releases SpannerCG to cut coding agent token usage by up to 50%",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1BrMUh0R3BQbXN5NUt2MWdsbGpKRFhISThYdndjT2YwaE8yNHBfQkpxaDJnUXcxZ1RHYThFNU5tSFJkNG9aWXBmc0FWRmxZa21vbUFoR2pCX1o1d25wdU4xdWVKeUR2Wmp6TjhTbXdEcDVBbVNpMTlWTFJDNm1oTDhYbC02aVZEN0xCVG9DTU8wYTB0MlBqWg?oc=5",
+   "source": "Tech Edition",
+   "published": "2026-12-21T02:26:43Z",
    "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "0bd5b6e3d3ee",
-   "title": "EY study finds AI value is lost where work hasn’t been redesigned",
-   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-   "source": "Hacker News",
-   "published": "2026-12-21T01:58:31Z",
-   "image": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/ey-a-man-tends-a-bonsai-tree-with-pink-leaves-background.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "6c93c0b9960c",
-   "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
-   "url": "https://words.filippo.io/yubikey-agent-pqc/",
-   "source": "Lobsters",
-   "published": "2026-12-21T01:56:05Z",
-   "image": "https://assets.buttondown.email/images/bd3f105e-042b-43c9-9737-3faf5f9b99ee.JPG?w=960&fit=max",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "583964678885",
-   "title": "Anthropic to block Claude from being used to pretrain new AI models",
-   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-   "source": "Hacker News",
-   "published": "2026-12-21T01:30:52Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
    "also": [],
    "sub": ""
   },
@@ -169,62 +520,42 @@
    "sub": ""
   },
   {
-   "id": "de843f23092c",
-   "title": "How Lyft turns sparse data into accurate pricing for every ride",
-   "url": "https://eng.lyft.com/sparse-data-doesnt-mean-sparse-value-lyft-pricing-on-the-analytics-power-hour-930724add57a?source=rss----25cd379abb8---4",
+   "id": "54c8498b7887",
+   "title": "Why Lyft lets domain experts, not just engineers, build its AI agents",
+   "url": "https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6?source=rss----25cd379abb8---4",
    "source": "Lyft Engineering",
-   "published": "2026-12-21T01:00:19Z",
-   "image": "https://cdn-images-1.medium.com/max/1024/1*-2r4QG5WyXF5rRLXjqos_g.png",
+   "published": "2026-12-21T01:18:59Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*Uxz5acBnOlASpPJsZE7UyA.png",
    "also": [],
    "sub": ""
   },
   {
-   "id": "708d1046f034",
-   "title": "Anthropic's developer backlash has officially broken a GitHub record",
-   "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-   "source": "Hacker News",
-   "published": "2026-12-21T00:50:08Z",
+   "id": "b301f5c4c7c6",
+   "title": "Bun 1.5 compile cuts Esus API idle memory 68% and startup 61%",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaTE3dVZKMXRmaks0RjlLZnZwMXlXczEtczJQN2Rvd253RzRZS1FhUEdFNnJwSzZKNjkwUXR1SDhlVTFqakVMcThHWlV0aFMxN3FmLXl6cUJRZDlZWEZTb2M1dllTQm9Ycy01VURrUHE0RDRYZGFXb3cxQkZISy13NGY4QTZVUEZTWXNzaVdnUllwUQ?oc=5",
+   "source": "news.lavx.hu",
+   "published": "2026-12-20T21:46:03Z",
    "image": "",
    "also": [],
    "sub": ""
   },
   {
-   "id": "35e85e644809",
-   "title": "Goodbye, Anthropic",
-   "url": "https://verne.sh/goodbye-anthropic/",
-   "source": "Hacker News",
-   "published": "2026-12-20T23:50:36Z",
-   "image": "https://verne.sh/goodbye-anthropic/og.png",
+   "id": "121ae9be5c86",
+   "title": "Awesome Cursor Coding Plugins: A Growing Resource for Cursor AI Developers - UNDERCODE NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9GWnhCLXBUOFpNTmp3MmZGbjlTZ3JvcGRtV1M5R0VhR3FEdlFucGNVN09peUhYUVQydFpv?oc=5",
+   "source": "Howl.link",
+   "published": "2026-12-20T20:28:59Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
   {
-   "id": "d1d09a2cb41d",
-   "title": "The Web Component (Datasette Advent Day 20)",
-   "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
-   "source": "Simon Willison",
-   "published": "2026-12-20T22:50:17Z",
-   "image": "https://img.youtube.com/vi/-UymVrp2UnA/maxresdefault.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "2353f164962c",
-   "title": "Your AI agent finished the job. Why does it still have access?",
-   "url": "https://thenewstack.io/1password-agents-standing-access/",
-   "source": "The New Stack",
-   "published": "2026-12-20T18:00:00Z",
-   "image": "https://cdn.thenewstack.io/media/2026/12/1ca2a0fe-eva-wahyuni-jq1f2wl_lxa-unsplash-1024x768.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "297e76e557ec",
-   "title": "Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone",
-   "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
-   "source": "The New Stack",
-   "published": "2026-12-20T14:58:30Z",
-   "image": "https://cdn.thenewstack.io/media/2026/12/4cc797ae-bekeen-co-sfaxnu0hjz0-unsplash-1024x768.png",
+   "id": "56799bdf4fc6",
+   "title": "Agnieszka Holland’s Franz Kafka Metamorphosis",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85REVBRXhweExxazJNSXpHQWNKVVYzTDFndG5wUHV6dWFhN2pvOWsxODB4X0Rqbmt3elc0bTVkV29pU2JVaTJpdmFzdmFyd2MwbVFYeFAtUm1WemV4WG9rNjRCS2hKSDJHczNDbE5HTDZMaTJLZlN5OFF1aFg?oc=5",
+   "source": "FilmInk",
+   "published": "2026-12-20T15:48:22Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -235,96 +566,6 @@
    "source": "MarkTechPost",
    "published": "2026-12-20T06:17:58Z",
    "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "b34e890b7dde",
-   "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-   "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-   "source": "Simon Willison",
-   "published": "2026-12-19T23:56:01Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "4f6bc478807e",
-   "title": "Quoting Maciej Cegłowski",
-   "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-   "source": "Simon Willison",
-   "published": "2026-12-19T21:53:24Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "f9145845fe6e",
-   "title": "Cypress.io - Browser Testing With Replay",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBnUHE3Y1U2YnM5V2J3WWJJaEMzUEtvdDQ1QVdkQkkzTkNzWU9EREJxMnpfTE9VT3pwMUdYYm1EbXR4NTBw?oc=5",
-   "source": "yespress.io",
-   "published": "2026-12-19T19:47:24Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "71268658245a",
-   "title": "EP237: Top AI Lab Model Families",
-   "url": "https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families",
-   "source": "ByteByteGo",
-   "published": "2026-12-19T16:31:17Z",
-   "image": "https://substackcdn.com/image/fetch/$s_!9V7f!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23d067f7-c459-4425-9604-94c19b699991_1198x1536.jpeg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "6dbea79f7bda",
-   "title": "One engineer just rebuilt code review around his AI outages. Here’s why it matters for reviewers.",
-   "url": "https://thenewstack.io/ai-code-review-rubric-2/",
-   "source": "The New Stack",
-   "published": "2026-12-19T16:30:00Z",
-   "image": "https://cdn.thenewstack.io/media/2026/12/554a6974-planet-volumes-hs9aapz0qpa-unsplash-1024x658.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "1bbd0841588a",
-   "title": "Your agent’s answer was wrong. Every dashboard showed green.",
-   "url": "https://thenewstack.io/ai-agent-observability-decisions/",
-   "source": "The New Stack",
-   "published": "2026-12-19T15:30:00Z",
-   "image": "https://cdn.thenewstack.io/media/2026/12/6ee39636-a-c-f3wxk6p9ue8-unsplash-1024x476.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "aa9608e08654",
-   "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
-   "url": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "published": "2026-12-19T14:17:00Z",
-   "image": "https://res.infoq.com/news/2026/12/openai-software-factory/en/headerimage/zhou-header-1200x630-1797448164974.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "27e08b379d34",
-   "title": "Generative Recommendation at Netflix with Semantic IDs",
-   "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
-   "source": "Netflix Tech Blog",
-   "published": "2026-12-19T11:16:31Z",
-   "image": "https://cdn-images-1.medium.com/max/1024/1*1M8jOLbOfP4tG3IfWwV1GQ.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "98903128f36d",
-   "title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
-   "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "published": "2026-12-19T10:29:00Z",
-   "image": "https://res.infoq.com/news/2026/12/cloudflare-spending-limits/en/headerimage/generatedHeaderImage-1795210347164.jpg",
    "also": [],
    "sub": ""
   }

@@ -1,20 +1,41 @@
 {
  "id": "competition",
  "title": "Competition",
- "generated": "2026-12-21T08:54:27Z",
+ "generated": "2026-12-22T05:21:24Z",
  "max_age_h": 48,
  "highlights": [
   {
-   "id": "1bd89a17f12e",
-   "title": "Former Google executive Aditya Sharma joins InMobi as Director, Global Revenue Operations",
-   "url": "https://bestmediainfo.com/mediainfo/mediainfo-digital/former-google-executive-aditya-sharma-joins-inmobi-as-director-global-revenue-operations-12932149",
-   "source": "Best Media Info",
-   "published": "2026-12-20T22:23:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.BeGfIgmYnXRWKPA-mHHzcw&w=640&h=360&c=14",
+   "id": "e0cd67109705",
+   "title": "Aditya Sharma joins InMobi as Director, Global Revenue Operations",
+   "url": "https://mediabrief.com/aditya-sharma-joins-inmobi-from-google/",
+   "source": "Mediabrief",
+   "published": "2026-12-21T02:47:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.2nY_I5dlLTZrdLb0ZCV8ww&w=640&h=360&c=14",
    "also": [
-    "MediaNews4U",
-    "BMI"
+    "Best Media Info",
+    "Campaign India",
+    "MediaBrief"
    ],
+   "sub": ""
+  },
+  {
+   "id": "ede839a60a49",
+   "title": "Ad Tech Briefing: As AppLovin prepares to buy Criteo, will it want to sell off some of its assets?",
+   "url": "https://digiday.com/media-buying/ad-tech-briefing-as-applovin-prepares-to-buy-criteo-will-it-want-to-sell-off-some-of-its-assets/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Digiday",
+   "published": "2026-12-22T05:01:00Z",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2027/01/revenue-diversification.jpg?w=230&h=130&crop=1",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "db1a73b91eed",
+   "title": "Tanmay Swarup Named Director – New Business (India) at Moloco",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb0xfVVVQaU9ZNnVrVU9OczkyOXBhWmFWdnNhSzh1VUJEc3JBY2d4cXlRS25VOWZ0SlNoRnBMMlk4RjZaRkRkbndHSUduY1gyRWdaQ3Z1Vlc5dmdvWHAzZVg5TkhOZnlRNWJGY3E2bmdvTWVzNkpOVnhHZkxTRlFtcHVsdw?oc=5",
+   "source": "https://hrtoday.in/",
+   "published": "2026-12-21T22:10:33Z",
+   "image": "",
+   "also": [],
    "sub": ""
   }
  ],
@@ -22,6 +43,7 @@
  "sources": 62,
  "sources_failed": [
   "Gamigion",
-  "Lancaric"
+  "Naavik",
+  "VideoWeek"
  ]
 }

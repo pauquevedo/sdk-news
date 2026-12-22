@@ -1,19 +1,113 @@
 {
  "id": "adtech",
  "title": "Ad tech",
- "generated": "2026-12-21T08:59:01Z",
+ "generated": "2026-12-22T05:28:30Z",
  "max_age_h": 48,
  "highlights": [
   {
-   "id": "1bd89a17f12e",
-   "title": "Former Google executive Aditya Sharma joins InMobi as Director, Global Revenue Operations",
-   "url": "https://bestmediainfo.com/mediainfo/mediainfo-digital/former-google-executive-aditya-sharma-joins-inmobi-as-director-global-revenue-operations-12932149",
-   "source": "Best Media Info",
-   "published": "2026-12-20T22:23:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.BeGfIgmYnXRWKPA-mHHzcw&w=640&h=360&c=14",
+   "id": "ede839a60a49",
+   "title": "Ad Tech Briefing: As AppLovin prepares to buy Criteo, will it want to sell off some of its assets?",
+   "url": "https://digiday.com/media-buying/ad-tech-briefing-as-applovin-prepares-to-buy-criteo-will-it-want-to-sell-off-some-of-its-assets/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Digiday",
+   "published": "2026-12-22T05:01:00Z",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2027/01/revenue-diversification.jpg?w=230&h=130&crop=1",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "70795c1ae7f7",
+   "title": "Read All of ADWEEK's Coverage on The Trade Desk This Year",
+   "url": "https://www.adweek.com/programmatic/read-all-of-adweeks-coverage-on-the-trade-desk-this-year/",
+   "source": "Adweek",
+   "published": "2026-12-21T03:00:00Z",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/jeff-green-iab-alm-2025.webp?w=600&h=315&crop=1",
    "also": [
-    "MediaNews4U"
+    "ADWEEK"
    ],
+   "sub": ""
+  },
+  {
+   "id": "e0cd67109705",
+   "title": "Aditya Sharma joins InMobi as Director, Global Revenue Operations",
+   "url": "https://mediabrief.com/aditya-sharma-joins-inmobi-from-google/",
+   "source": "Mediabrief",
+   "published": "2026-12-21T02:47:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.2nY_I5dlLTZrdLb0ZCV8ww&w=640&h=360&c=14",
+   "also": [
+    "Best Media Info"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "482dc7952fee",
+   "title": "Appsflyer India Private Limited",
+   "url": "https://economictimes.indiatimes.com/company/appsflyer-india-private-limited/U74999KA2018FTC113076",
+   "source": "Indiatimes",
+   "published": "2026-12-21T17:01:00Z",
+   "image": "https://economictimes.indiatimes.com/photo/83206419.cms",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "db1a73b91eed",
+   "title": "Tanmay Swarup Named Director – New Business (India) at Moloco",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb0xfVVVQaU9ZNnVrVU9OczkyOXBhWmFWdnNhSzh1VUJEc3JBY2d4cXlRS25VOWZ0SlNoRnBMMlk4RjZaRkRkbndHSUduY1gyRWdaQ3Z1Vlc5dmdvWHAzZVg5TkhOZnlRNWJGY3E2bmdvTWVzNkpOVnhHZkxTRlFtcHVsdw?oc=5",
+   "source": "https://hrtoday.in/",
+   "published": "2026-12-21T22:10:33Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "607282505afe",
+   "title": "AppLovin exits Delaware for Nevada on the say of 10% of its shares",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOenRfNzBtX3VWbFR1SDFESkc0M09aZFJHZGk0NWszZ2E2OUtDTlJ1ZWlkUkkzR2xkVVZmQVBkQ2o1RENtZ2RLdnBtVk1QNmRoRkF6WkFJNndIZTJndzZkRjg5WGt5a0FTelZsZU8zaTl3VkxwdG04UFlKYktXMlNlcGxOWU5yTm5TUnRz?oc=5",
+   "source": "PPC Land",
+   "published": "2026-12-21T20:11:25Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "20c8fe844bd1",
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T17:00:00Z",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "fca5c7ab60fb",
+   "title": "Amazon Lets Instinct Surface Its Products in Step Forward for Agentic Shopping",
+   "url": "https://www.theinformation.com/briefings/amazon-lets-instinct-surface-products-step-forward-agentic-shopping",
+   "source": "The Information",
+   "published": "2026-12-21T14:01:44Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "990c6de5eb59",
+   "title": "DV+ Publishers and Buyers Win With Variable Take Rate",
+   "url": "https://www.magnite.com/blog/dv-publishers-and-buyers-win-with-variable-take-rate/",
+   "source": "Magnite",
+   "published": "2026-12-21T14:00:00Z",
+   "image": "https://www.magnite.com/wp-content/uploads/2026/12/20261124_DV-VariableTakeRate3-BlogImage_01-5.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "60bb92eacbbd",
+   "title": "How to prepare your stack before deploying agentic AI",
+   "url": "https://martech.org/how-to-prepare-your-stack-before-deploying-agentic-ai/",
+   "source": "MarTech",
+   "published": "2026-12-21T13:47:00Z",
+   "image": "https://martech.org/wp-content/uploads/2026/10/New-MarTechBot-Explains-it-all-800x450.jpg",
+   "also": [],
    "sub": ""
   },
   {
@@ -23,6 +117,16 @@
    "source": "AdExchanger",
    "published": "2026-12-21T06:00:13Z",
    "image": "https://www.adexchanger.com/wp-content/uploads/2026/12/gravity-of-the-situation_edited_cropped.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "9b8f2dde84c4",
+   "title": "AppLovin Suffered a 29% Downturn in 2026: Two Wall Street Analysts Predict 22% Returns for Investors Who Buy in Today",
+   "url": "https://247wallst.com/investing/2026/12/21/applovin-suffered-a-29-downturn-in-2026-two-wall-street-analysts-predict-22-returns-for-investors-who-buy-in-today/",
+   "source": "24/7 Wall St.",
+   "published": "2026-12-21T05:36:00Z",
+   "image": "https://247wallst.com/wp-content/uploads/2026/12/applovin-suffered-a-29-downturn-in-2026-two-wall-s-featured-1797825230570.webp",
    "also": [],
    "sub": ""
   },
@@ -47,51 +151,30 @@
    "sub": ""
   },
   {
-   "id": "82b9bc04483a",
-   "title": "Analysts Have Conflicting Sentiments on These Communication Services Companies: AppLovin (APP) and Charter Communications (CHTR)",
-   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOMGhsQkxqcUZqbjJRejBGMHZpV2YxTDRfNGxJQm5ybHM4SWw4bXhhWUR5aHR0ZFZCOVZURGt2TndIQTNnUlVrRkdTTnBWRWpWNUFrdWVOWVctMkZZS2xwbGJmX1V2dWJLRlRBUnM0ZmlONlFNUm50cDc5aDNKUEF6alZYaWNQbGR0SkFRdnlaUGFOLUdCejJjWHV5R3V6MUtVTWVMS3VIMkdGMmpHc1NmSE93TzhGNmQ1dXRMazJYYmp5amQta3hrTDR2bGJ1Zm5aUzJ1VFdqejB2SVpmV2llZjByVFg1ajJadWk2SE9xUnVGcVh0dmNGd0xVZlZLSXNpMG1rcmxnakpISG50aW4tdVlDeHJXWTF2WnlaX3JTellGd3VQV25tQzhRaGxHa3Z1dHR4WQ?oc=5",
-   "source": "The Globe and Mail",
-   "published": "2026-12-19T11:03:29Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  }
- ],
- "feed": [
-  {
-   "id": "f3570f9a505e",
-   "title": "Convert The Trade Desk, Inc. (TTD) to Australian Dollar (AUD)",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XZG9RbWtVeVJ6NmZKckJhaW52cG5oby03LWJnVkZrN1ZIaXBpWnVrVG80Z2NsOTJHakt4VWh3X1VGcWNQc09CTGpSUDZlMnlEZG9WZHZWZV9mbEZLTFN6VzNCLURNLUIxdFE?oc=5",
-   "source": "Crypto.com",
-   "published": "2026-12-19T12:07:10Z",
+   "id": "fb92b9b744ea",
+   "title": "The Trade Desk, Inc. (TTD) Options Chain - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTFBsRVJUSzJGZHFyODFxQ1BFTG5YWjdQcVNRUVl5bXl4d2NNLUxiWlB3RGUzVkNfLVZVWmd1NkZmM0RWRWl3T2RMWHdnNGRocW1YbXA5ZWZsZjBrV0huTWg4WWJTMUNKYmFZR2NyMkQ2TUZsNUpoeFlsa0dQNWdxdnlSczZfUjJ4SmJ5cDh6MVE?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-21T03:27:39Z",
    "image": "",
    "also": [],
    "sub": ""
   },
   {
-   "id": "dd35f6bd1d58",
-   "title": "Scarlett Jiang Elevated to Director, International Technical Recruiting – EMEA & APAC at The Trade Desk",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ1hKZlpSRGstZGdGXzFJT3JjLVliczI4UGhjb2l0eTN2QXJZek16TzJfUmtlVDJfcWRDMGJMTFNOVW1lV3A3emVGVVpMN1lZZWhPMG02UWJCVUFVZFY0VUFVUmhUeDR0b2NjeW1tQTJqUmtNYUZKLTlHSWdpQUZsdjBXd2xEU2pvRGlIZHdTSTJfd3plVDBEVlZjOEd2R25JM1dFMmVaYTluM2xjT2lKYVlobmhSV1JfY2c?oc=5",
-   "source": "https://hrtoday.in/",
-   "published": "2026-12-19T11:07:51Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "29d3e5ab3cf0",
-   "title": "LinkedIn Recasts CTV Ads as a First Step Toward B2B Pipeline",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PellmTU1wVVVIeDhfTkYtcmhvUDRweFFteTFhMllOM2ZHVXQ0RFhJTTU3cDR5TnJIMkVic21JY1N5cjk4SmZQN1BRSFZEOU1rYllwa05RS2QzTWVRMDQ4TENRMkl4YnN3UVlGRA?oc=5",
-   "source": "https://www.thekeyword.co/",
-   "published": "2026-12-19T10:36:00Z",
-   "image": "",
+   "id": "c9af399c3d5c",
+   "title": "Digest: TikTok Faces €1.9bn EU Fine; Kokai Replaces Solimar Across The Trade Desk",
+   "url": "https://www.exchangewire.com/blog/2026/12/21/digest-tiktok-faces-e1-9bn-eu-fine-kokai-replaces-solimar-across-the-trade-desk/",
+   "source": "ExchangeWire",
+   "published": "2026-12-21T01:00:00Z",
+   "image": "https://cdn.exchangewire.com/wp-content/uploads/2026/12/Gemini_Generated_Image_bhtw9kbhtw9kbhtw.jpeg",
    "also": [],
    "sub": ""
   }
  ],
  "sources": 62,
  "sources_failed": [
-  "Gamigion",
-  "Lancaric"
+  "Naavik",
+  "Tenjin",
+  "VideoWeek"
  ]
 }
