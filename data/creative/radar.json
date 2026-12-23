@@ -1,7 +1,72 @@
 {
- "generated": "2026-12-22T05:29:43Z",
+ "generated": "2026-12-23T05:29:02Z",
  "new_days": 14,
  "news": [
+  {
+   "name": "Comfy Tatami Image-to-Material",
+   "lab": "Comfy Org",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-12-23",
+   "link": "https://fal.ai/models/comfy-org/tatami/image-to-material",
+   "image": "https://v3b.fal.media/files/b/0ab783fc/WKyvN7NSIKk9lTLuIo_mi.jpg",
+   "note": "Predict PBR materials from images using Comfy's Tatami",
+   "source": "fal.ai"
+  },
+  {
+   "name": "ACE Music V1 Flash",
+   "lab": "ACE Music",
+   "kind": "Audio",
+   "tasks": [
+    "text to audio"
+   ],
+   "when": "2026-12-23",
+   "link": "https://fal.ai/models/ace-music/v1/flash/text-to-music",
+   "image": "https://v3b.fal.media/files/b/0ab780d9/Xx0iMHXUhIiDAgtgwZ54u.jpg",
+   "note": "Generate music with optional lyrics from text using ACE Music's V1 Flash",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Happy Oyster 1.5",
+   "lab": "Alibaba",
+   "kind": "3D",
+   "tasks": [
+    "worlds"
+   ],
+   "when": "2026-12-22",
+   "link": "https://fal.ai/models/alibaba/happy-oyster-1-5",
+   "image": "https://v3b.fal.media/files/b/0aa33438/j5v5zz7RhmKbCv-JZZPqj.jpg",
+   "note": "Creates an interactive world from a prompt and a first-frame image. Supports real-time exploration in first or third person, live text instructions, and 480p or 720p video.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "VEED Fabric 2.0",
+   "lab": "Veed",
+   "kind": "Video",
+   "tasks": [
+    "image to video"
+   ],
+   "when": "2026-12-22",
+   "link": "https://fal.ai/models/veed/fabric-2.0",
+   "image": "https://v3b.fal.media/files/b/0ab77942/qbxmOV0tCoDZI91qIkDRj.jpg",
+   "note": "VEED Fabric 2.0 is an image-to-video API that turns any image into a talking video, up to 5 minutes long.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Ideogram 4.6 Layerize",
+   "lab": "Ideogram",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-12-22",
+   "link": "https://fal.ai/models/ideogram/v4.6/layerize",
+   "image": "https://v3b.fal.media/files/b/0ab76c86/KbOEMOT5RmbIKT5ISpEre.jpg",
+   "note": "Ideogram 4.6 Layerize separates a flat image into a background and individual object layers at 1K or 2K, with optional text guidance and positioning data for recompositing the laye",
+   "source": "fal.ai"
+  },
   {
    "name": "Iris360",
    "lab": "Sperid Labs",
@@ -16,19 +81,6 @@
    "source": "fal.ai"
   },
   {
-   "name": "Mischief 1",
-   "lab": "TBC",
-   "kind": "Video",
-   "tasks": [
-    "image to video"
-   ],
-   "when": "2026-12-20",
-   "link": "https://fal.ai/models/tbc/mischief/mischief-1/image-to-video",
-   "image": "https://v3b.fal.media/files/b/0ab72c3c/-voaJ5CI8W1e07ODNvZ46.jpg",
-   "note": "TBC mischief 1 is the world's first neuron-derived video model. Generate videos 5x faster at a fraction of the cost, so you can explore more ideas, experiment freely, and make more",
-   "source": "fal.ai"
-  },
-  {
    "name": "Mischief 2",
    "lab": "TBC",
    "kind": "Video",
@@ -39,6 +91,19 @@
    "link": "https://fal.ai/models/tbc/mischief/mischief-2/image-to-video",
    "image": "https://v3b.fal.media/files/b/0ab72a58/HCkjczVRW1-aY-mTgi398.jpg",
    "note": "Mischief 2 generates 768p videos with audio from text prompts and an optional starting image, with support for a final-frame image, 5-, 10-, or 15-second durations, and landscape o",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Mischief 1",
+   "lab": "TBC",
+   "kind": "Video",
+   "tasks": [
+    "image to video"
+   ],
+   "when": "2026-12-20",
+   "link": "https://fal.ai/models/tbc/mischief/mischief-1/image-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab72c3c/-voaJ5CI8W1e07ODNvZ46.jpg",
+   "note": "TBC mischief 1 is the world's first neuron-derived video model. Generate videos 5x faster at a fraction of the cost, so you can explore more ideas, experiment freely, and make more",
    "source": "fal.ai"
   },
   {
@@ -84,19 +149,6 @@
    "source": "fal.ai"
   },
   {
-   "name": "Pixelcut Expand",
-   "lab": "Pixelcut",
-   "kind": "Image",
-   "tasks": [
-    "image editing"
-   ],
-   "when": "2026-12-17",
-   "link": "https://fal.ai/models/pixelcut/expand",
-   "image": "https://v3b.fal.media/files/b/0ab6d07a/JcYzB-crSF8uBBlcZkSEP.jpg",
-   "note": "Pixelcut Expand extends images beyond their original borders, generating surrounding content that continues the scene’s lighting, surfaces, and perspective. It supports independent",
-   "source": "fal.ai"
-  },
-  {
    "name": "MAI-Voice-2.1-Flash",
    "lab": "Microsoft",
    "kind": "Audio",
@@ -107,6 +159,19 @@
    "link": "https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech",
    "image": "https://v3b.fal.media/files/b/0ab6d7d4/xMbNbDlemx_L1ArTn8HwX_mai-thumb-6.jpg",
    "note": "MAI-Voice-2.1-Flash is Microsoft's low-latency expressive text-to-speech model for voice agents, with prebuilt voices and speaking styles across 28 locales.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Pixelcut Expand",
+   "lab": "Pixelcut",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-12-17",
+   "link": "https://fal.ai/models/pixelcut/expand",
+   "image": "https://v3b.fal.media/files/b/0ab6d07a/JcYzB-crSF8uBBlcZkSEP.jpg",
+   "note": "Pixelcut Expand extends images beyond their original borders, generating surrounding content that continues the scene’s lighting, surfaces, and perspective. It supports independent",
    "source": "fal.ai"
   },
   {
@@ -219,6 +284,21 @@
    "source": "fal.ai"
   },
   {
+   "name": "Mirelo SFX 2.1",
+   "lab": "Mirelo AI",
+   "kind": "Audio",
+   "tasks": [
+    "text to audio",
+    "video to audio",
+    "video to video"
+   ],
+   "when": "2026-12-11",
+   "link": "https://fal.ai/models/mirelo-ai/sfx2.1/text-to-audio",
+   "image": "https://v3b.fal.media/files/b/0ab5fd03/6PjbgSrSEoFDobtYdGl1S.jpg",
+   "note": "Generates stereo sound effects and ambience from a text description, up to 600 seconds long, with up to 4 variations per request. Mono at /mono.",
+   "source": "fal.ai"
+  },
+  {
    "name": "Flux 3.1 Video",
    "lab": "Black Forest Labs",
    "kind": "Video",
@@ -244,75 +324,20 @@
    "image": "https://v3b.fal.media/files/b/0ab5c8d2/W7ZT-fnHH3XAtjOgWUTno.jpg",
    "note": "Remove the background from photos, illustrations and SVG vectors with Recraft, returning a transparent image or a clean SVG.",
    "source": "fal.ai"
-  },
-  {
-   "name": "Nano Banana 3",
-   "lab": "Google",
-   "kind": "Image",
-   "tasks": [
-    "text to image",
-    "image editing"
-   ],
-   "when": "2026-12-08",
-   "link": "https://fal.ai/models/google/nano-banana-3",
-   "image": "https://v3b.fal.media/files/b/0ab5c250/0daqyOp_nuw3Zh1IVFQeU_fal-brown-drift-2000x1125.png",
-   "note": "Nano Banana 3 by Google generates images from text prompts, with editable SVG layers, transparent backgrounds, color and font control, and output up to 8K.",
-   "source": "fal.ai"
-  },
-  {
-   "name": "HappyWan Prime US",
-   "lab": "Alibaba",
-   "kind": "Video",
-   "tasks": [
-    "text to video",
-    "video to video",
-    "image to video"
-   ],
-   "when": "2026-12-08",
-   "link": "https://fal.ai/models/alibaba/happy-wan/us/prime/text-to-video",
-   "image": "https://v3b.fal.media/files/b/0ab56139/mjGxziCCfZ7qzslZayFgD.jpg",
-   "note": "HappyWan Prime US generates video from text prompts with optional audio, configurable resolution, duration, and aspect ratio. Inference runs in the US region.",
-   "source": "fal.ai"
-  },
-  {
-   "name": "Qwen Audio 3.1 TTS",
-   "lab": "Alibaba",
-   "kind": "Audio",
-   "tasks": [
-    "text to speech"
-   ],
-   "when": "2026-12-08",
-   "link": "https://fal.ai/models/alibaba/qwen-audio-3.1-tts/flash",
-   "image": "https://v3b.fal.media/files/b/0ab587f1/kfYvKluZvw3Xy8W05sycD.jpg",
-   "note": "Generate natural multilingual speech from text with fast voice and language control using Qwen Audio 3.1 TTS Flash.",
-   "source": "fal.ai"
-  },
-  {
-   "name": "Descript Lip Sync v2.5",
-   "lab": "Descript",
-   "kind": "Video",
-   "tasks": [
-    "video to video"
-   ],
-   "when": "2026-12-08",
-   "link": "https://fal.ai/models/descript/lipsync/v2.5",
-   "image": "https://v3b.fal.media/files/b/0ab5a62a/3F6KZDAMrLnXQGlIHrcSh.jpg",
-   "note": "Synchronizes the mouth movements of a single visible speaker in a video to replacement speech audio, with configurable handling for mismatched audio and video lengths.",
-   "source": "fal.ai"
   }
  ],
  "rows": [
   {
-   "name": "Mischief 1",
-   "lab": "TBC",
+   "name": "VEED Fabric 2.0",
+   "lab": "Veed",
    "kind": "Video",
    "tasks": [
     "image to video"
    ],
-   "when": "2026-12-20",
-   "link": "https://fal.ai/models/tbc/mischief/mischief-1/image-to-video",
-   "image": "https://v3b.fal.media/files/b/0ab72c3c/-voaJ5CI8W1e07ODNvZ46.jpg",
-   "note": "TBC mischief 1 is the world's first neuron-derived video model. Generate videos 5x faster at a fraction of the cost, so you can explore more ideas, experiment freely, and make more",
+   "when": "2026-12-22",
+   "link": "https://fal.ai/models/veed/fabric-2.0",
+   "image": "https://v3b.fal.media/files/b/0ab77942/qbxmOV0tCoDZI91qIkDRj.jpg",
+   "note": "VEED Fabric 2.0 is an image-to-video API that turns any image into a talking video, up to 5 minutes long.",
    "source": "fal.ai"
   },
   {
@@ -326,6 +351,19 @@
    "link": "https://fal.ai/models/tbc/mischief/mischief-2/image-to-video",
    "image": "https://v3b.fal.media/files/b/0ab72a58/HCkjczVRW1-aY-mTgi398.jpg",
    "note": "Mischief 2 generates 768p videos with audio from text prompts and an optional starting image, with support for a final-frame image, 5-, 10-, or 15-second durations, and landscape o",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Mischief 1",
+   "lab": "TBC",
+   "kind": "Video",
+   "tasks": [
+    "image to video"
+   ],
+   "when": "2026-12-20",
+   "link": "https://fal.ai/models/tbc/mischief/mischief-1/image-to-video",
+   "image": "https://v3b.fal.media/files/b/0ab72c3c/-voaJ5CI8W1e07ODNvZ46.jpg",
+   "note": "TBC mischief 1 is the world's first neuron-derived video model. Generate videos 5x faster at a fraction of the cost, so you can explore more ideas, experiment freely, and make more",
    "source": "fal.ai"
   },
   {
@@ -835,17 +873,29 @@
    "source": "fal.ai"
   },
   {
-   "name": "Seedance 2.0 US",
-   "lab": "Bytedance",
-   "kind": "Video",
+   "name": "Comfy Tatami Image-to-Material",
+   "lab": "Comfy Org",
+   "kind": "Image",
    "tasks": [
-    "text to video",
-    "image to video"
+    "image editing"
    ],
-   "when": "2026-09-15",
-   "link": "https://fal.ai/models/bytedance/seedance-2.0/us/text-to-video",
-   "image": "https://v3b.fal.media/files/b/0aaa8c18/G-pLPV2kcuJH5WkGAe6od.jpg",
-   "note": "US hosted version of ByteDance's most advanced text-to-video model. Cinematic output with native audio, multi-shot editing, real-world physics, and director-level camera control.",
+   "when": "2026-12-23",
+   "link": "https://fal.ai/models/comfy-org/tatami/image-to-material",
+   "image": "https://v3b.fal.media/files/b/0ab783fc/WKyvN7NSIKk9lTLuIo_mi.jpg",
+   "note": "Predict PBR materials from images using Comfy's Tatami",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Ideogram 4.6 Layerize",
+   "lab": "Ideogram",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-12-22",
+   "link": "https://fal.ai/models/ideogram/v4.6/layerize",
+   "image": "https://v3b.fal.media/files/b/0ab76c86/KbOEMOT5RmbIKT5ISpEre.jpg",
+   "note": "Ideogram 4.6 Layerize separates a flat image into a background and individual object layers at 1K or 2K, with optional text guidance and positioning data for recompositing the laye",
    "source": "fal.ai"
   },
   {
@@ -1364,29 +1414,16 @@
    "source": "fal.ai"
   },
   {
-   "name": "Topaz Restore Image",
-   "lab": "Topaz Labs",
-   "kind": "Image",
+   "name": "ACE Music V1 Flash",
+   "lab": "ACE Music",
+   "kind": "Audio",
    "tasks": [
-    "image editing"
+    "text to audio"
    ],
-   "when": "2026-08-11",
-   "link": "https://fal.ai/models/topaz/restore/image",
-   "image": "https://v3b.fal.media/files/b/0aa5f56d/AO00SFyUGgOvI-_5fqYj6.jpg",
-   "note": "Professional image restoration powered by Topaz Labs. Recover 3 generatively rebuilds natural detail; Dust-Scratch V2 cleans film dust and scratches. Best for old, damaged or degra",
-   "source": "fal.ai"
-  },
-  {
-   "name": "Topaz Adjust Image",
-   "lab": "Topaz Labs",
-   "kind": "Image",
-   "tasks": [
-    "image editing"
-   ],
-   "when": "2026-08-11",
-   "link": "https://fal.ai/models/topaz/adjust/image",
-   "image": "https://v3b.fal.media/files/b/0aa5f1aa/0TsaU1OuI1eS9y5XcGV5G.jpg",
-   "note": "Professional color and lighting correction powered by Topaz Labs. Adjust V2 fixes exposure, White Balance corrects color casts, Colorize adds color to black-and-white photos. Best ",
+   "when": "2026-12-23",
+   "link": "https://fal.ai/models/ace-music/v1/flash/text-to-music",
+   "image": "https://v3b.fal.media/files/b/0ab780d9/Xx0iMHXUhIiDAgtgwZ54u.jpg",
+   "note": "Generate music with optional lyrics from text using ACE Music's V1 Flash",
    "source": "fal.ai"
   },
   {
@@ -1412,6 +1449,21 @@
    "image": "",
    "note": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) i",
    "source": "OpenRouter"
+  },
+  {
+   "name": "Mirelo SFX 2.1",
+   "lab": "Mirelo AI",
+   "kind": "Audio",
+   "tasks": [
+    "text to audio",
+    "video to audio",
+    "video to video"
+   ],
+   "when": "2026-12-11",
+   "link": "https://fal.ai/models/mirelo-ai/sfx2.1/text-to-audio",
+   "image": "https://v3b.fal.media/files/b/0ab5fd03/6PjbgSrSEoFDobtYdGl1S.jpg",
+   "note": "Generates stereo sound effects and ambience from a text description, up to 600 seconds long, with up to 4 variations per request. Mono at /mono.",
+   "source": "fal.ai"
   },
   {
    "name": "Qwen Audio 3.1 TTS",
@@ -1897,27 +1949,16 @@
    "source": "fal.ai"
   },
   {
-   "name": "GPT Audio",
-   "lab": "OpenAI",
-   "kind": "Audio",
-   "tasks": [],
-   "when": "2026-01-19",
-   "link": "https://openrouter.ai/openai/gpt-audio",
-   "image": "",
-   "note": "The gpt-audio model is OpenAI's first generally available audio model. The new snapshot features an upgraded decoder for more natural sounding voices and maintains better voice con",
-   "source": "OpenRouter"
-  },
-  {
-   "name": "ElevenLabs Voice Changer",
-   "lab": "ElevenLabs",
-   "kind": "Audio",
+   "name": "Happy Oyster 1.5",
+   "lab": "Alibaba",
+   "kind": "3D",
    "tasks": [
-    "audio to audio"
+    "worlds"
    ],
-   "when": "2026-01-14",
-   "link": "https://fal.ai/models/fal-ai/elevenlabs/voice-changer",
-   "image": "https://v3b.fal.media/files/b/0a8a5e18/wKI4AAR-ugj6qdI9HH2P5_7696a622ff46451bb8fa7f0a4e54be13.jpg",
-   "note": "Change the voices in your audios with voices in ElevenLabs!",
+   "when": "2026-12-22",
+   "link": "https://fal.ai/models/alibaba/happy-oyster-1-5",
+   "image": "https://v3b.fal.media/files/b/0aa33438/j5v5zz7RhmKbCv-JZZPqj.jpg",
+   "note": "Creates an interactive world from a prompt and a first-frame image. Supports real-time exploration in first or third person, live text instructions, and 480p or 720p video.",
    "source": "fal.ai"
   },
   {
@@ -2450,22 +2491,69 @@
    "image": "https://storage.googleapis.com/falserverless/model_tests/video_models/Hunyuan3D.webp",
    "note": "Generate 3D models from your images using Hunyuan 3D. A native 3D generative model enabling versatile and high-quality 3D asset creation.",
    "source": "fal.ai"
-  },
-  {
-   "name": "Hyper3D Rodin",
-   "lab": "Hyper3D",
-   "kind": "3D",
-   "tasks": [
-    "image to 3D"
-   ],
-   "when": "2024-12-16",
-   "link": "https://fal.ai/models/fal-ai/hyper3d/rodin",
-   "image": "https://storage.googleapis.com/falserverless/gallery/hyper3d-rodin.webp",
-   "note": "Rodin by Hyper3D generates realistic and production ready 3D models from text or images.",
-   "source": "fal.ai"
   }
  ],
  "labs": [
+  {
+   "lab": "Comfy Org",
+   "Image": {
+    "name": "Comfy Tatami Image-to-Material",
+    "when": "2026-12-23",
+    "link": "https://fal.ai/models/comfy-org/tatami/image-to-material"
+   }
+  },
+  {
+   "lab": "ACE Music",
+   "Audio": {
+    "name": "ACE Music V1 Flash",
+    "when": "2026-12-23",
+    "link": "https://fal.ai/models/ace-music/v1/flash/text-to-music"
+   }
+  },
+  {
+   "lab": "Alibaba",
+   "3D": {
+    "name": "Happy Oyster 1.5",
+    "when": "2026-12-22",
+    "link": "https://fal.ai/models/alibaba/happy-oyster-1-5"
+   },
+   "Video": {
+    "name": "HappyWan Prime US",
+    "when": "2026-12-08",
+    "link": "https://fal.ai/models/alibaba/happy-wan/us/prime/text-to-video"
+   },
+   "Audio": {
+    "name": "Qwen Audio 3.1 TTS",
+    "when": "2026-12-08",
+    "link": "https://fal.ai/models/alibaba/qwen-audio-3.1-tts/flash"
+   },
+   "Image": {
+    "name": "Qwen Image 3",
+    "when": "2026-07-21",
+    "link": "https://fal.ai/models/alibaba/qwen-image-3/text-to-image"
+   }
+  },
+  {
+   "lab": "Veed",
+   "Video": {
+    "name": "VEED Fabric 2.0",
+    "when": "2026-12-22",
+    "link": "https://fal.ai/models/veed/fabric-2.0"
+   },
+   "Audio": {
+    "name": "VEED Clean Audio",
+    "when": "2026-09-21",
+    "link": "https://fal.ai/models/veed/clean-audio"
+   }
+  },
+  {
+   "lab": "Ideogram",
+   "Image": {
+    "name": "Ideogram 4.6 Layerize",
+    "when": "2026-12-22",
+    "link": "https://fal.ai/models/ideogram/v4.6/layerize"
+   }
+  },
   {
    "lab": "Sperid Labs",
    "Image": {
@@ -2482,9 +2570,9 @@
   {
    "lab": "TBC",
    "Video": {
-    "name": "Mischief 1",
+    "name": "Mischief 2",
     "when": "2026-12-20",
-    "link": "https://fal.ai/models/tbc/mischief/mischief-1/image-to-video"
+    "link": "https://fal.ai/models/tbc/mischief/mischief-2/image-to-video"
    }
   },
   {
@@ -2519,19 +2607,6 @@
    }
   },
   {
-   "lab": "Pixelcut",
-   "Image": {
-    "name": "Pixelcut Expand",
-    "when": "2026-12-17",
-    "link": "https://fal.ai/models/pixelcut/expand"
-   },
-   "Video": {
-    "name": "Pixelcut Looping Video",
-    "when": "2026-09-29",
-    "link": "https://fal.ai/models/pixelcut/looping-video"
-   }
-  },
-  {
    "lab": "Microsoft",
    "Audio": {
     "name": "MAI-Voice-2.1-Flash",
@@ -2547,6 +2622,19 @@
     "name": "MoGe-3",
     "when": "2026-11-05",
     "link": "https://fal.ai/models/microsoft/moge-3"
+   }
+  },
+  {
+   "lab": "Pixelcut",
+   "Image": {
+    "name": "Pixelcut Expand",
+    "when": "2026-12-17",
+    "link": "https://fal.ai/models/pixelcut/expand"
+   },
+   "Video": {
+    "name": "Pixelcut Looping Video",
+    "when": "2026-09-29",
+    "link": "https://fal.ai/models/pixelcut/looping-video"
    }
   },
   {
@@ -2620,6 +2708,14 @@
    }
   },
   {
+   "lab": "Mirelo AI",
+   "Audio": {
+    "name": "Mirelo SFX 2.1",
+    "when": "2026-12-11",
+    "link": "https://fal.ai/models/mirelo-ai/sfx2.1/text-to-audio"
+   }
+  },
+  {
    "lab": "Black Forest Labs",
    "Video": {
     "name": "Flux 3.1 Video",
@@ -2638,29 +2734,6 @@
     "name": "Recraft Remove Background",
     "when": "2026-12-09",
     "link": "https://fal.ai/models/recraft/remove-background"
-   }
-  },
-  {
-   "lab": "Alibaba",
-   "Video": {
-    "name": "HappyWan Prime US",
-    "when": "2026-12-08",
-    "link": "https://fal.ai/models/alibaba/happy-wan/us/prime/text-to-video"
-   },
-   "Audio": {
-    "name": "Qwen Audio 3.1 TTS",
-    "when": "2026-12-08",
-    "link": "https://fal.ai/models/alibaba/qwen-audio-3.1-tts/flash"
-   },
-   "3D": {
-    "name": "Abot World 0",
-    "when": "2026-10-15",
-    "link": "https://fal.ai/models/alibaba/abot-world-0"
-   },
-   "Image": {
-    "name": "Qwen Image 3",
-    "when": "2026-07-21",
-    "link": "https://fal.ai/models/alibaba/qwen-image-3/text-to-image"
    }
   },
   {
@@ -2701,19 +2774,6 @@
    }
   },
   {
-   "lab": "Veed",
-   "Video": {
-    "name": "Veed Reframe",
-    "when": "2026-12-02",
-    "link": "https://fal.ai/models/veed/reframe"
-   },
-   "Audio": {
-    "name": "VEED Clean Audio",
-    "when": "2026-09-21",
-    "link": "https://fal.ai/models/veed/clean-audio"
-   }
-  },
-  {
    "lab": "Sand AI",
    "Video": {
     "name": "Magi 2",
@@ -2745,14 +2805,6 @@
     "name": "Hunyuan Image",
     "when": "2026-01-28",
     "link": "https://fal.ai/models/fal-ai/hunyuan-image/v3/instruct/text-to-image"
-   }
-  },
-  {
-   "lab": "Ideogram",
-   "Image": {
-    "name": "Ideogram 4.6",
-    "when": "2026-11-18",
-    "link": "https://fal.ai/models/ideogram/v4.6"
    }
   },
   {
@@ -2801,47 +2853,13 @@
     "when": "2026-08-02",
     "link": "https://fal.ai/models/minimax/h3/text-to-video/lora"
    }
-  },
-  {
-   "lab": "OpenImagingLab",
-   "Video": {
-    "name": "FlashVSR+",
-    "when": "2026-11-05",
-    "link": "https://fal.ai/models/openimaginglab/flashvsr-plus"
-   }
-  },
-  {
-   "lab": "OpenAI",
-   "Image": {
-    "name": "GPT Image 2.6",
-    "when": "2026-11-04",
-    "link": "https://fal.ai/models/openai/gpt-image-2.6/flare/text-to-image"
-   },
-   "Audio": {
-    "name": "GPT Audio",
-    "when": "2026-01-19",
-    "link": "https://openrouter.ai/openai/gpt-audio"
-   }
-  },
-  {
-   "lab": "ElevenLabs",
-   "Audio": {
-    "name": "ElevenLabs Sound Effects V3",
-    "when": "2026-11-02",
-    "link": "https://fal.ai/models/elevenlabs/sound-effects/v3"
-   },
-   "Video": {
-    "name": "ElevenLabs Dubbing",
-    "when": "2026-01-14",
-    "link": "https://fal.ai/models/fal-ai/elevenlabs/dubbing"
-   }
   }
  ],
  "counts": {
-  "Image": 201,
-  "Video": 165,
-  "3D": 41,
-  "Audio": 71
+  "Image": 203,
+  "Audio": 73,
+  "3D": 42,
+  "Video": 166
  },
  "note": "Dates are the day each model was listed in fal.ai's or OpenRouter's public catalogue."
 }

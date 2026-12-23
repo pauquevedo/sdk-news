@@ -1,61 +1,151 @@
 {
  "id": "android",
  "title": "Android",
- "generated": "2026-12-22T05:21:24Z",
+ "generated": "2026-12-23T05:21:36Z",
  "max_age_h": 48,
  "highlights": [
   {
-   "id": "a572f601084c",
-   "title": "What to Expect From a Baseline Profile in a Small App",
-   "url": "https://proandroiddev.com/what-to-expect-from-a-baseline-profile-in-a-small-app-dad2fa8898be?source=rss----c72404660798---4",
+   "id": "54f652dea165",
+   "title": "Building a Compose design system without Material",
+   "url": "https://proandroiddev.com/building-a-compose-design-system-without-material-97315625ca60?source=rss----c72404660798---4",
    "source": "ProAndroidDev",
-   "published": "2026-12-21T15:05:57Z",
-   "image": "https://cdn-images-1.medium.com/max/1024/1*VboDrP24If4XkrllN8b-hA.png",
+   "published": "2026-12-22T20:57:55Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*tdDJBxuvoRzRTfNY_LJ8rg.png",
    "also": [],
    "sub": ""
   },
   {
-   "id": "717190b8f7f1",
-   "title": "Android Weekly Issue #758",
-   "url": "https://androidweekly.net/issues/issue-758/rss.xml",
-   "source": "Android Weekly",
-   "published": "2026-12-20T14:59:43Z",
-   "image": "https://androidweekly.net/system/images/6b27ed/0d3c93bc0d4c0017c2/square_aw.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "d88ad30cf8b4",
-   "title": "build-2.5.20-dev-9149",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9149",
-   "source": "Kotlin releases",
-   "published": "2026-12-22T01:06:03Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "4e3268874e93",
-   "title": "December 21, 2026",
-   "url": "https://developer.android.com/jetpack/androidx/versions/all-channel#december_21_2026",
-   "source": "AndroidX releases",
-   "published": "2026-12-21T00:00:00Z",
-   "image": "https://developer.android.com/static/images/social/android-developers.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "2f6554634c85",
-   "title": "Bitcoin developers target January 2027 for draf...",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUFB2N2JsN3V3emxGbWpHSEx0OC1KdkRqLWVka3h6U1FvaS1RV19PSWtDcWY3OEhiSGxXTktjbk52U1U3WjBlczI0LW1EWUtQSUVpNE9Zc2RSMnpFTHhPZ0FQV1VwVTFSbTJJR0RhZ0pxRzhULUFyRUFUdHJHdlpVU2R0ZElsa0VHXzcyYnQ4aUp1Q0RDVnhQZ3lNZw?oc=5",
-   "source": "Pluang",
-   "published": "2026-12-21T18:55:34Z",
+   "id": "082791bdc465",
+   "title": "Parcelize goes KMP",
+   "url": "https://www.zacsweers.dev/parcelize-goes-kmp/",
+   "source": "Zac Sweers",
+   "published": "2026-12-22T21:49:09Z",
    "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "454e14459dbd",
+   "title": "Android 18 Beta 2 rolls out to Pixels with bug fixes, 9to5Google reports",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5Rbnc5X2xCdmR6NDZTQ09fYXpZb2RVTTgtSS04eG5QMGpoYXJnUHJtekxDck9YYVI1d1owN1dCYmlucWl6?oc=5",
+   "source": "Digg",
+   "published": "2026-12-22T04:38:17Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "095f5f5a3a97",
+   "title": "Android XR Catalyst Program Showcases Apps",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeTNGWlR1Rlc4c0lVSll6VzVpdE1kbzJIRmx4dVZmS1pQRzN5WEtJS00zZWNMaDNiV1BFWGc1MlE5UlFCNEloaU5XcHc0bllBb1pRLWNzZndMTm9DTS1vX2tvczBuWEFCRzBmdWFpYXpiRXh1YVhvUGpMcVpqM1k5QXFR?oc=5",
+   "source": "App Developer Magazine",
+   "published": "2026-12-22T22:00:47Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "8b170c1d2bd8",
+   "title": "Android 18 could notify you about daylight saving time changes back home",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc3JaYThxMU9EVlJlUDlvc3JXeXE1V0tuaWRYcW5NRmgtampnazEzZUM1aXN6MGV2bzJZemxYQ3Bfb1ZxUkFiWjNkRmJXTTFURkcwMUpHd0RSeGpTSVlvMG1mYlZvUl9Wa0xFY1Q0MWxPUlc3dnRURXhiQ3hCc0xKZFlmOG5VdVpqSDRwNnozN1J4NThvNDNWRmhGVURPczFJY0E3SlVxVW4?oc=5",
+   "source": "Android Authority",
+   "published": "2026-12-22T16:48:00Z",
+   "image": "https://www.androidauthority.com/wp-content/uploads/2026/03/google-pixel-10a-review-lock-screen-1-scaled.jpg",
    "also": [],
    "sub": ""
   }
  ],
  "feed": [
+  {
+   "id": "e08c5fb30154",
+   "title": "build-2.5.20-dev-9240",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9240",
+   "source": "Kotlin releases",
+   "published": "2026-12-23T01:04:43Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "665c4410b8b8",
+   "title": "US task force says existing laws can hold developers accountable for tech misuse",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbjlyMHhJUGc0eUJyVl9CYkhvZG5ZYzUtTjBVbk1hUExjemRabEFJVHB2d1ZRVlBIS3l5MWh4VXpjVUdjRnlHU1duUE1RNDhkYm91dzNrSFA2cWNvQ1dkb1NzODg5ZmxLR3p1d1lYcTVFZm5VV1pKeTdxQXNEYjhCaXppcGp5VmZBVkxmcXp3VWVMekh4SGdLaA?oc=5",
+   "source": "Interesting Engineering",
+   "published": "2026-12-22T23:33:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "33e291bbf31f",
+   "title": "build-2.5.20-dev-9238",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9238",
+   "source": "Kotlin releases",
+   "published": "2026-12-22T23:21:33Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "9cf941223707",
+   "title": "build-2.5.20-dev-9236",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9236",
+   "source": "Kotlin releases",
+   "published": "2026-12-22T22:34:13Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "74955ef6e45a",
+   "title": "build-2.5.20-dev-9235",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9235",
+   "source": "Kotlin releases",
+   "published": "2026-12-22T22:27:58Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "f473cc32dee5",
+   "title": "Android 18 might tell people when daylight savings changes happen",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS0xiQVNGVkQ0cFY3d29GaTFwZXVMVUx0cTZ0QzRuTTgxVlN5TExjMWRZX0MyNTUxZ1FuVkwtRG9zVWpBZ0xibjAzVVpTV3RySFotb0FMTkJCblpaSVBudWVlcjlLRjhVR1NlMTVhQTZabjI4TmhyTW5UczVjd0FzdjdiYTlHLTBobVZnLVNmLUk1YV9oVzNpYmRBeUpWLXZsQ0Vpa1dubUVIamlCeHl2dw?oc=5",
+   "source": "Android Headlines",
+   "published": "2026-12-22T19:22:40Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "1706906e8c1b",
+   "title": "Android 18 reveals how Fast Switch could handle switching between devices",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZzZZZjZ2UkI5cDVKT2hmR2JLdTN4Z2hHbDVHdTNQYThUczNkM2ZKQVljVFQwSnZQTm5sNmpYeWd3SF9ROGsxczhMYm5URTVCeEw1ZE4yTUtIZnVoWmJnU1V1RU1VRkZ2cjhLSk5iaUdpZVhzNWVHai1LckN6QXNLcTVmZkVWMU5QTjk5VWtwMF9JWGRRYXZXQlZUcw?oc=5",
+   "source": "Android Authority",
+   "published": "2026-12-22T14:18:00Z",
+   "image": "https://www.androidauthority.com/wp-content/uploads/2025/08/google-pixel-10-pro-pin-ejector-in-top-sim-slot.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "ee27f514c484",
+   "title": "Android 18 could let apps open your phone's built-in screen recorder",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORkJoQXNwSnVQUHhGVDl5dlJVTUtfbm1rcGlSV3ZGeEJGOUkxVGFOY1U4RGpJSVdiUUtmdkJfdXlfc0tFQ1duVjJVQnJzSVdZVmtleDVhcDdxS0d5ajQ5MkNuc1RKbUk0djEzQXU5enI4clV3Z3E2XzNGYjdzamdlYWlZaHQ1amZXQU5MWnRjN1hiY2RDSXhTMTRVNEJtQVE?oc=5",
+   "source": "Android Authority",
+   "published": "2026-12-22T13:21:00Z",
+   "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/Android-18-screen-recording-on-a-Pixel-phone-scaled-1-scaled.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e9aa59961c53",
+   "title": "ARCore Jetpack XR Alpha03 Released",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QOFN1NGN6Q0lnclNGNVVGV3B4eF9PWnVSZEZfeWVUcGFWTm5DRVVwWGtNRVlxc2J5VXJIeG05TUFXR0xoZ1U3VS1EUUNnX0ZXVVpaMEpINlhYVlJTQm1Lb2JZQUItekdjUlFPOXUtREZMYkFNWlhV?oc=5",
+   "source": "App Developer Magazine",
+   "published": "2026-12-22T12:30:10Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "960aaad3b310",
    "title": "A2UI in Production: Custom Compose Components, Security, and Architecture",
@@ -87,42 +177,12 @@
    "sub": ""
   },
   {
-   "id": "0650b11b158c",
-   "title": "build-2.5.20-dev-9146",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9146",
-   "source": "Kotlin releases",
-   "published": "2026-12-21T23:52:01Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "7d1b79fab6b9",
-   "title": "build-2.5.20-dev-9144",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9144",
-   "source": "Kotlin releases",
-   "published": "2026-12-21T22:31:08Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "c49d5786f27d",
-   "title": "build-2.5.20-dev-9132",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9132",
-   "source": "Kotlin releases",
-   "published": "2026-12-21T19:20:46Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "0a438770ebdf",
-   "title": "build-2.5.20-dev-9131",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9131",
-   "source": "Kotlin releases",
-   "published": "2026-12-21T19:10:20Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "id": "2f6554634c85",
+   "title": "Bitcoin developers target January 2027 for draf...",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUFB2N2JsN3V3emxGbWpHSEx0OC1KdkRqLWVka3h6U1FvaS1RV19PSWtDcWY3OEhiSGxXTktjbk52U1U3WjBlczI0LW1EWUtQSUVpNE9Zc2RSMnpFTHhPZ0FQV1VwVTFSbTJJR0RhZ0pxRzhULUFyRUFUdHJHdlpVU2R0ZElsa0VHXzcyYnQ4aUp1Q0RDVnhQZ3lNZw?oc=5",
+   "source": "Pluang",
+   "published": "2026-12-21T18:55:34Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -138,7 +198,7 @@
   },
   {
    "id": "14e69721ec28",
-   "title": "From 12 Seconds to Under 1: Rewriting Our React Native App in Kotlin Multiplatform",
+   "title": "Our Home Screen Loads 14x Sooner After Moving from React Native to Kotlin",
    "url": "https://proandroiddev.com/from-12-seconds-to-under-1-rewriting-our-react-native-app-in-kotlin-multiplatform-2f45f1e6c8f3?source=rss----c72404660798---4",
    "source": "ProAndroidDev",
    "published": "2026-12-21T15:09:34Z",
@@ -162,36 +222,6 @@
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWmtYaGNfaG1BMG5yYWNiMVJfODJicUVEdVZZRHBITFF3ckdRT1J3RXBwTGt5NFNBQmFEc0pGT3ZLVnF0cmlOUEhuTDZyRGRCZk1HZUhOSTZUVHNGYk16Y3Qyd1FGdWx4aVRLSXg1bVl0OHhUTzNjak5lRHo1bXVxZmlLcGVNS2J6VmhN?oc=5",
    "source": "SammyGuru",
    "published": "2026-12-21T11:13:03Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "0170939f7a76",
-   "title": "Samsung reportedly aims to launch Android XR glasses with a display in October 2027",
-   "url": "https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/",
-   "source": "9to5Google",
-   "published": "2026-12-20T23:45:00Z",
-   "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/android-xr-intelligent-eyewear-warby-parker-1.jpg?quality=82&strip=all&w=1600",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "7f2353a36bd0",
-   "title": "My Guardrails for AI-Generated Java and Kotlin Code",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzeXVZN0pBWFQ1Z2lrM0lMTnV0Y2hsdnZkRDJva2Jrb09vLXk5aEV1MnRoTE1JYzMxV040ZGxiQnU3cF8zMVh6bVNuNDZtTWFMNllzOUY3YWozc2xmekFQTm9uRHlDRDlyemNieXppcUlqd0s4MnptTG5GbU81TEk?oc=5",
-   "source": "HackerNoon",
-   "published": "2026-12-20T17:15:52Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "efaed05e1b1b",
-   "title": "Android 18 May Let You Block a Single Device From Your Hotspot",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeDBOS3hFY1pMMWtxNGtyQzgycHBmWWc1NldjeklPTXVHMGptVkhkRWt1NnZETkxnYzRVV3BRcDJqSVNUTlFReGNXaGVwVVptTmZBVF90eFNIbjFjZnhxMWxtRkdRaHZ2eGloTDNHR1I2RTByeG9JNy1Ed2dsRUZLT0UycEJxaWI1cW5r?oc=5",
-   "source": "ShiftDelete.Net",
-   "published": "2026-12-20T11:58:25Z",
    "image": "",
    "also": [],
    "sub": ""

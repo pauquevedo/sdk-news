@@ -1,7 +1,7 @@
 {
  "id": "mediation",
  "title": "Mediation",
- "generated": "2026-12-22T05:21:24Z",
+ "generated": "2026-12-23T05:21:36Z",
  "max_age_h": 48,
  "highlights": [
   {
@@ -18,8 +18,8 @@
  "feed": [],
  "sources": 61,
  "sources_failed": [
+  "AdExchanger",
   "Gamigion",
-  "Naavik",
-  "VideoWeek"
+  "Lancaric"
  ]
 }

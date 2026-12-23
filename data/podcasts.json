@@ -1,6 +1,56 @@
 {
- "generated": "2026-12-22T05:25:05Z",
+ "generated": "2026-12-23T05:22:34Z",
  "episodes": [
+  {
+   "show": "Empower Apps",
+   "title": "A Linter on Steroids with Matthaus Woolard",
+   "published": "2026-12-22T20:18:12Z",
+   "duration": "2559",
+   "audio": "https://media.transistor.fm/b9718a3a/8811bcf6.mp3",
+   "link": "https://share.transistor.fm/s/b9718a3a",
+   "image": "https://img.transistorcdn.com/KDHqUmYD2tJiltuK8cd6y4dkGTdNj-UbpewRD3TTRgE/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS83ZDM2/YTFiNDhlYmI1MTk2/ZjkxZmZhYTA1NTNl/MjcxZC5wbmc.jpg",
+   "summary": "Matthaus Woolard, co-founder of Nil Coalescing and co-author of Swift Charts Beyond the Basics , joins Leo to talk about building SwiftFairy, a local MCP static-analysis tool for SwiftUI coding agents, and getting real p"
+  },
+  {
+   "show": "AdExchanger Talks",
+   "title": "Building The 'Fully Realized' Ad Stack",
+   "published": "2026-12-22T18:00:00Z",
+   "duration": "46:38",
+   "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/clean/secure/adexchanger/Rob_Emrich_Infillion_AdExchanger_Talks__515_Audio.mp3?dest-id=403846",
+   "link": "https://adexchanger.libsyn.com/building-the-fully-realized-ad-stack",
+   "image": "https://static.libsyn.com/p/assets/4/9/0/f/490fb9815bc44747e55e3c100dce7605/Rob-Emrich-Infillion.jpg",
+   "summary": "Advertisers shouldn't need a patchwork of vendors to find out whether their ads worked, says Rob Emrich, founder and executive chairman of Infillion. His answer is to own all of the pieces under one roof."
+  },
+  {
+   "show": "App Marketing by App Masters",
+   "title": "App Growth Lessons Behind $1M+ ARR (Best of 2026)",
+   "published": "2026-12-22T14:00:00Z",
+   "duration": "00:12:19",
+   "audio": "https://anchor.fm/s/1df311ec/podcast/play/131665452/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F439774841-44100-2-6f673a4c56b408.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/app-marketing-podcast/episodes/App-Growth-Lessons-Behind-1M-ARR-Best-of-2026-e3ugk3c",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/4924691/4924691-1797574070993-b8124ea3a78428.jpg",
+   "summary": "Join the App Founders Community: https://appfounders.co/ This is the best of App Masters 2026. We pulled the sharpest growth insights from five founders who built apps past $1M ARR, all in one video. In this video: ✅ Jak"
+  },
+  {
+   "show": "AdTechGod Pod",
+   "title": "Episode 160: Natalie Bastian on Authentic Marketing, CTV Evolution, and Building Brand Trust",
+   "published": "2026-12-22T10:59:00Z",
+   "duration": "1986",
+   "audio": "https://traffic.megaphone.fm/EAATE6258170599.mp3",
+   "link": "",
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/dc51f3ce-fdf5-11f1-b782-5f2279f79465/image/3f96867022d2dbc938427e30d4631284.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "summary": "Natalie Bastian, Founder and Chief Collaborator at Naturally Curious Collab, joins AdTechGod to discuss her journey through the media and advertising industry, the evolution of streaming and CTV, and the importance of au"
+  },
+  {
+   "show": "Next in Media",
+   "title": "Goodway CEO Paul Frampton-Calerao on 2026 trends that were and werent' - and 2027 predictions",
+   "published": "2026-12-22T10:00:00Z",
+   "duration": "00:33:12",
+   "audio": "https://pscrb.fm/rss/p/cdn.simplecast.com/media/audio/transcoded/0c5f6d0a-8d46-49e6-93ab-e1b788fbf085/52d0b960-b4ba-4ed3-b906-2cdf551997ff/episodes/audio/group/8d3b0ea7-7ad3-4613-803f-a40366017fcb/group-item/cc3a806c-3f74-4b29-8a5a-1117f710d2b5/128_default_tc.mp3?aid=rss_feed&feed=YFEXptae",
+   "link": "https://next-in-media.simplecast.com/episodes/retail-media-vs-agentic-ai-2027-outlook-fCfdzA30",
+   "image": "https://image.simplecastcdn.com/images/a37bf201-fbfe-499d-b159-d8b7f1e483ba/deaab7c3-4508-4ad7-a00f-70352714da71/3000x3000/nim-artwork-new.jpg?aid=rss_feed",
+   "summary": "Goodway Group CEO Paul Frampton Calero, joins Mike Shields to break down why retail media keeps climbing, why agentic shopping won't take over in 2027, and how human judgment still beats runaway AI hype in digital advert"
+  },
   {
    "show": "The Digiday Podcast",
    "title": "The 3 biggest AI decisions marketers made in 2026",
@@ -412,16 +462,6 @@
    "summary": "What changes when you move from selling inventory to deciding where the media budget goes? Daniel Gomez joins Hélène Parker to explore what his experience on both sides of programmatic taught him about buying better medi"
   },
   {
-   "show": "AdTechGod Pod",
-   "title": "Purchase Data and Agentic AI with Damian Garbaccio of Affinity Solutions",
-   "published": "2026-12-09T05:00:00Z",
-   "duration": "1372",
-   "audio": "https://traffic.megaphone.fm/EAATE3425713180.mp3",
-   "link": "",
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/98072f82-f331-11f1-b0cf-8f29a673edc2/image/12c190944e32746ff01c85c8484d8661.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "summary": "Damian Garbaccio, Chief Commercial and Marketing Officer at Affinity Solutions, discusses how consumer purchase data and agentic AI are transforming advertising measurement, campaign optimization, and ROI. He also explor"
-  },
-  {
    "show": "AdExchanger Talks",
    "title": "Syncing Audiences, With Dentsu X's Chief Experience Officer Maggie Summers",
    "published": "2026-12-09T00:56:00Z",
@@ -430,16 +470,6 @@
    "link": "https://adexchanger.libsyn.com/syncing-audiences-with-dentsu-xs-chief-experience-officer-maggie-summers",
    "image": "https://static.libsyn.com/p/assets/0/6/5/f/065f7997f063bb8240be95ea3302a6a1/AdExchanger_Talks_square.jpg",
    "summary": "Better connection, better results. Dentsu X's Chief Experience Officer Maggie Summers shares how a single team ensures audiences stay true through strategy, planning and activation."
-  },
-  {
-   "show": "App Marketing by App Masters",
-   "title": "The Most Comprehensive App Competitor Analysis Tool?",
-   "published": "2026-12-08T14:00:00Z",
-   "duration": "00:19:33",
-   "audio": "https://anchor.fm/s/1df311ec/podcast/play/130889000/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F438736548-44100-2-321da34a631ea.mp3",
-   "link": "https://podcasters.spotify.com/pod/show/app-marketing-podcast/episodes/The-Most-Comprehensive-App-Competitor-Analysis-Tool-e3totr8",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/4924691/4924691-1796678750882-e0fe1159811108.jpg",
-   "summary": "👉 Check out Similarweb App Intelligence: https://visit.similarweb.com/apps Ever wondered how your biggest app competitors are getting millions of downloads and generating massive revenue? 🚀 What if you could uncover thei"
   },
   {
    "show": "Next in Media",
@@ -650,16 +680,6 @@
    "link": "https://share.transistor.fm/s/991675a9",
    "image": "https://img.transistorcdn.com/JRFCqpIUD7IbzskRWEiG6K-u5XI-Ku-JUDpRX3K7IPA/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8zNTQ2/NTNmMmI3YTA1MWVm/MWU2ZmNlMzY5ZmJm/YTMwMy5qcGc.jpg",
    "summary": "On this week's episode of the podcast, I am joined by Jess Jacobs, the Head of Growth for Shop at Shopify, to discuss the platform's evolving consumer-facing strategy. Jess was previously a guest on the podcast in March "
-  },
-  {
-   "show": "AdExchanger Talks",
-   "title": "Principal Media Or Unprincipled Media?",
-   "published": "2026-11-24T05:30:00Z",
-   "duration": "51:20",
-   "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/clean/secure/adexchanger/AE_Talks_511_Principal_Media_Audio.mp3?dest-id=403846",
-   "link": "https://adexchanger.libsyn.com/principled-media-or-unprincipled-media",
-   "image": "https://static.libsyn.com/p/assets/3/f/7/a/3f7a72a4512690a4a04421dee9605cbd/Kamran-Asghar-Crossmedia-headshot.jpg",
-   "summary": "According to the ANA, nine in 10 marketers worry that principal media isn't serving their best interests – and yet more than half of them bought it last year. \"Why we accept this is mind-boggling to me,\" says Kamran Asgh"
   }
  ]
 }
