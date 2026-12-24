@@ -1,6 +1,56 @@
 {
- "generated": "2026-12-23T05:22:34Z",
+ "generated": "2026-12-24T05:22:11Z",
  "episodes": [
+  {
+   "show": "Sub Club · RevenueCat",
+   "title": "Why this $1M app wants to go free — Koby Conrad, Sunflower",
+   "published": "2026-12-23T14:00:00Z",
+   "duration": "3056",
+   "audio": "https://media.transistor.fm/d5ffe7d6/54460a3c.mp3",
+   "link": "https://share.transistor.fm/s/d5ffe7d6",
+   "image": "https://img.transistorcdn.com/SQ9jLoi-MXel7mTENHoDpefO-jAO9KsZUGBAxI5pjX8/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9jZTYx/ZWYwZThlZTdiZWI2/ZDJkZGExMGE3ZjUy/Y2YwOS5wbmc.jpg",
+   "summary": "On the podcast: how Koby Conrad built Sunflower into a $1M annual run-rate sobriety app in 10 months, why he put a creator on salary instead of paying per post, and why he wants to make the app free. Top Takeaways: 🌻 Sta"
+  },
+  {
+   "show": "two & a half gamers",
+   "title": "🚂 Full Steam Ahead Q3: 15 Steam Hits, Friendslop Wins & Mobile Is Already Copying",
+   "published": "2026-12-23T13:00:00Z",
+   "duration": "00:33:45",
+   "audio": "https://anchor.fm/s/7df81a74/podcast/play/131589374/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439667305-44100-2-70f389d917152.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/two-half-gamers/episodes/Full-Steam-Ahead-Q3-15-Steam-Hits--Friendslop-Wins--Mobile-Is-Already-Copying-e3ue9pu",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/21034117/21034117-1797484032527-cf9404eb46f95.jpg",
+   "summary": "Steam Scanner Q3 (July to September): 15 Steam hits that launched before GTA 6 and what mobile should take from each, from Sir, We Have an Orc Problem and Wanderburg to Dressmaker, BOMBANANA! and How to Fish. Half of the"
+  },
+  {
+   "show": "Mobile Dev Memo",
+   "title": "Weekly Darkpool Dispatch by MDM: December 23rd, 2026",
+   "published": "2026-12-23T12:06:42Z",
+   "duration": "359",
+   "audio": "https://media.transistor.fm/c1ada4ee/f7772164.mp3",
+   "link": "https://share.transistor.fm/s/c1ada4ee",
+   "image": "https://img.transistorcdn.com/JMUul8QyQ47UmAkVd55lh9UWG-2zCFRuSF19PBIlpIA/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8xNGQ2/ZWVkM2VmNTIxZGRj/YWE1MDZhZjg2YzVk/ZTJmMy5qcGc.jpg",
+   "summary": "EU TikTok fine, US chip export bill, EA Savvy merger, Google FTC settlement, Meta Muse ad targeting, FTC Roblox lawsuit, Brazil digital tax, and AppLovin Criteo acquisition"
+  },
+  {
+   "show": "Marketecture",
+   "title": "Episode 205: Year End Wrap Up and Predictions",
+   "published": "2026-12-23T11:00:00Z",
+   "duration": "2255",
+   "audio": "https://traffic.megaphone.fm/EAATE5078677591.mp3",
+   "link": "",
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/ce838cae-febc-11f1-94ee-2b8368f4c29d/image/047eac212861a933a6a2eb8d11d0ae2f.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "summary": "Eric and Ari end the year by reviewing and rating their predictions from last year and making some new ones for 2027. What will happen with The Trade Desk?Will agentic media buying take off?Where will the hot areas in M&"
+  },
+  {
+   "show": "The Programmatic Digest",
+   "title": "222. How to Turn Your Network Into Your Net Worth with Jai Parmar",
+   "published": "2026-12-23T11:00:00Z",
+   "duration": "16:11",
+   "audio": "https://traffic.libsyn.com/secure/programmaticdigest/222-Jai-Parmar.mp3?dest-id=1345089",
+   "link": "https://programmaticdigest.libsyn.com/222-a-conversation-with-jai-parmar-co-founder-of-the-bd-alliance",
+   "image": "https://static.libsyn.com/p/assets/c/9/2/0/c920957e450ec53527a2322813b393ee/222_Jai_Parmar_libsyn-artwork.jpg",
+   "summary": "In this episode of the Programmatic Digest Podcast, recorded live at Programmatic I/O, our co-host Manuela Cortes sits down with Jai Parmar, Co-Founder of The BD Alliance, to discuss the power of relationships, intention"
+  },
   {
    "show": "Empower Apps",
    "title": "A Linter on Steroids with Matthaus Woolard",
@@ -210,16 +260,6 @@
    "link": "https://share.transistor.fm/s/a5507966",
    "image": "https://img.transistorcdn.com/rysPudXKKGXLb-NUDhqu-RkpmDceoA-riLF9je7Qf4I/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9mYzNl/ZmUxZGM1MWFiY2Q4/ZmJjNTM5ZGEwOGMz/MDhjOC5qcGc.jpg",
    "summary": "Nvidia's chip-rental plan, state AI safety lawsuits, Meta's teen usage limits, OpenAI's GPT-6.3 Astra, UK WhatsApp AI order, Google's Gemini Agent, and OpenAI's Skydive tool"
-  },
-  {
-   "show": "two & a half gamers",
-   "title": "💰 Felix's 7 Ad Monetization Best Practices: Q1 eCPM Drop, the 12th-Impression Trap & Blended ROAS",
-   "published": "2026-12-16T13:00:00Z",
-   "duration": "00:16:26",
-   "audio": "https://anchor.fm/s/7df81a74/podcast/play/131482788/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439522823-44100-2-9fc9c78fe28b18.mp3",
-   "link": "https://podcasters.spotify.com/pod/show/two-half-gamers/episodes/Felixs-7-Ad-Monetization-Best-Practices-Q1-eCPM-Drop--the-12th-Impression-Trap--Blended-ROAS-e3ub1n4",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/21034117/21034117-1797406270188-0f79b833c7eb18.jpg",
-   "summary": "Felix flies solo for this one: an ad monetization episode with the seven best practices he recommends to anyone running ads in mobile games or apps right now, in the order he'd tackle them. It builds on his earlier video"
   },
   {
    "show": "The Programmatic Digest",
@@ -522,16 +562,6 @@
    "summary": "In this special episode of The MadTech Podcast, ExchangeWire's head of content, John Still, is joined by Dustin Cha, co-founder & co-CEO of Ad-Shield, to discuss Ad-Shield's latest dark traffic report. → Get the report: "
   },
   {
-   "show": "Marketecture",
-   "title": "Dark Traffic: How Ad-Shield Helps Publishers Recover Lost Ad Revenue with Dustin Cha",
-   "published": "2026-12-07T05:33:00Z",
-   "duration": "971",
-   "audio": "https://traffic.megaphone.fm/EAATE6593512916.mp3",
-   "link": "",
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/a596e8ba-f1fe-11f1-9b28-8b05a6997a89/image/2d6bab2c2eb3bb6741bf38976d5a3237.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "summary": "Ari Paparo sits down with Dustin Cha, Co-CEO of Ad-Shield, to explore the growing challenge of dark traffic and its impact on digital advertising. Dustin explains how next-generation ad blockers and network-level restric"
-  },
-  {
    "show": "PocketGamer.biz Podcast",
    "title": "Mobile gaming's D2C revenue revealed and UGC's AI game creation play | Week in Mobile Games podcast",
    "published": "2026-12-07T00:24:57Z",
@@ -640,16 +670,6 @@
    "link": "https://podcasters.spotify.com/pod/show/pgbiz-podcast/episodes/Unreal-drops-Blueprints--why-the-games-industry-needs-D2C-estimates--Week-in-Mobile-Games-podcast-e3t7c7k",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/16024766/16024766-1623867452861-9967bf7bff0e7.jpg",
    "summary": "PocketGamer.biz head of content Craig Chapple and deputy editor Paige Cook talk through the latest games industry news on the 112th episode of the Week in Mobile Games Podcast. On the show this week we discuss: Epic's de"
-  },
-  {
-   "show": "The Programmatic Digest",
-   "title": "218. The Trader's Corner: Behind the DSP, From Client Goals to Campaign Decisions",
-   "published": "2026-11-25T15:40:00Z",
-   "duration": "18:43",
-   "audio": "https://traffic.libsyn.com/secure/programmaticdigest/Fabian_audio.mp3?dest-id=1345089",
-   "link": "https://programmaticdigest.libsyn.com/218-the-traders-corner-behind-the-dsp-from-client-goals-to-campaign-decisions",
-   "image": "https://static.libsyn.com/p/assets/f/8/2/d/f82dde7f743494565f2e77a3093c12a1/social-square-original-template.png",
-   "summary": "Why does a programmatic campaign need more time to launch, and how do you explain that to a client? Recorded live at Programmatic I/O in New York City, Hélène Parker sits down with Fabian Ospina to explore the conversati"
   },
   {
    "show": "Naavik Gaming Podcast",

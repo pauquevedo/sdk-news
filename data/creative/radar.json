@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T05:29:02Z",
+ "generated": "2026-12-24T05:28:42Z",
  "new_days": 14,
  "news": [
   {
@@ -16,29 +16,16 @@
    "source": "fal.ai"
   },
   {
-   "name": "ACE Music V1 Flash",
-   "lab": "ACE Music",
-   "kind": "Audio",
+   "name": "Ideogram 4.6 Layerize",
+   "lab": "Ideogram",
+   "kind": "Image",
    "tasks": [
-    "text to audio"
-   ],
-   "when": "2026-12-23",
-   "link": "https://fal.ai/models/ace-music/v1/flash/text-to-music",
-   "image": "https://v3b.fal.media/files/b/0ab780d9/Xx0iMHXUhIiDAgtgwZ54u.jpg",
-   "note": "Generate music with optional lyrics from text using ACE Music's V1 Flash",
-   "source": "fal.ai"
-  },
-  {
-   "name": "Happy Oyster 1.5",
-   "lab": "Alibaba",
-   "kind": "3D",
-   "tasks": [
-    "worlds"
+    "image editing"
    ],
    "when": "2026-12-22",
-   "link": "https://fal.ai/models/alibaba/happy-oyster-1-5",
-   "image": "https://v3b.fal.media/files/b/0aa33438/j5v5zz7RhmKbCv-JZZPqj.jpg",
-   "note": "Creates an interactive world from a prompt and a first-frame image. Supports real-time exploration in first or third person, live text instructions, and 480p or 720p video.",
+   "link": "https://fal.ai/models/ideogram/v4.6/layerize",
+   "image": "https://v3b.fal.media/files/b/0ab76c86/KbOEMOT5RmbIKT5ISpEre.jpg",
+   "note": "Ideogram 4.6 Layerize separates a flat image into a background and individual object layers at 1K or 2K, with optional text guidance and positioning data for recompositing the laye",
    "source": "fal.ai"
   },
   {
@@ -55,16 +42,16 @@
    "source": "fal.ai"
   },
   {
-   "name": "Ideogram 4.6 Layerize",
-   "lab": "Ideogram",
-   "kind": "Image",
+   "name": "Happy Oyster 1.5",
+   "lab": "Alibaba",
+   "kind": "3D",
    "tasks": [
-    "image editing"
+    "worlds"
    ],
    "when": "2026-12-22",
-   "link": "https://fal.ai/models/ideogram/v4.6/layerize",
-   "image": "https://v3b.fal.media/files/b/0ab76c86/KbOEMOT5RmbIKT5ISpEre.jpg",
-   "note": "Ideogram 4.6 Layerize separates a flat image into a background and individual object layers at 1K or 2K, with optional text guidance and positioning data for recompositing the laye",
+   "link": "https://fal.ai/models/alibaba/happy-oyster-1-5",
+   "image": "https://v3b.fal.media/files/b/0aa33438/j5v5zz7RhmKbCv-JZZPqj.jpg",
+   "note": "Creates an interactive world from a prompt and a first-frame image. Supports real-time exploration in first or third person, live text instructions, and 480p or 720p video.",
    "source": "fal.ai"
   },
   {
@@ -135,6 +122,19 @@
    "source": "fal.ai"
   },
   {
+   "name": "MAI-Voice-2.1-Flash",
+   "lab": "Microsoft",
+   "kind": "Audio",
+   "tasks": [
+    "text to speech"
+   ],
+   "when": "2026-12-17",
+   "link": "https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech",
+   "image": "https://v3b.fal.media/files/b/0ab6d7d4/xMbNbDlemx_L1ArTn8HwX_mai-thumb-6.jpg",
+   "note": "MAI-Voice-2.1-Flash is Microsoft's low-latency expressive text-to-speech model for voice agents, with prebuilt voices and speaking styles across 28 locales.",
+   "source": "fal.ai"
+  },
+  {
    "name": "Meshy T3 Preview",
    "lab": "Meshy",
    "kind": "3D",
@@ -146,19 +146,6 @@
    "link": "https://fal.ai/models/meshy/t3-preview/text-to-3d",
    "image": "https://v3b.fal.media/files/b/0ab6cf46/0jyJjmcBvyz4gXeIskn1k.jpg",
    "note": "Meshy T3 Preview generates a 3D mesh from a text prompt of up to 800 characters. It defaults to mostly four-sided faces and also supports triangle meshes, optional textures and hum",
-   "source": "fal.ai"
-  },
-  {
-   "name": "MAI-Voice-2.1-Flash",
-   "lab": "Microsoft",
-   "kind": "Audio",
-   "tasks": [
-    "text to speech"
-   ],
-   "when": "2026-12-17",
-   "link": "https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech",
-   "image": "https://v3b.fal.media/files/b/0ab6d7d4/xMbNbDlemx_L1ArTn8HwX_mai-thumb-6.jpg",
-   "note": "MAI-Voice-2.1-Flash is Microsoft's low-latency expressive text-to-speech model for voice agents, with prebuilt voices and speaking styles across 28 locales.",
    "source": "fal.ai"
   },
   {
@@ -296,33 +283,6 @@
    "link": "https://fal.ai/models/mirelo-ai/sfx2.1/text-to-audio",
    "image": "https://v3b.fal.media/files/b/0ab5fd03/6PjbgSrSEoFDobtYdGl1S.jpg",
    "note": "Generates stereo sound effects and ambience from a text description, up to 600 seconds long, with up to 4 variations per request. Mono at /mono.",
-   "source": "fal.ai"
-  },
-  {
-   "name": "Flux 3.1 Video",
-   "lab": "Black Forest Labs",
-   "kind": "Video",
-   "tasks": [
-    "text to video",
-    "image to video"
-   ],
-   "when": "2026-12-09",
-   "link": "https://fal.ai/models/blackforestlabs/flux-3.1/fast/text-to-video",
-   "image": "https://v3b.fal.media/files/b/0ab5b97a/gaSWe0C1_VDvLdP_z2skt.jpg",
-   "note": "FLUX 3.1 Video Fast is the fast mode of Black Forest Labs' newest video model, at a lower price for high-volume work. Generate video with sound from a text prompt, in 720p up to 4K",
-   "source": "fal.ai"
-  },
-  {
-   "name": "Recraft Remove Background",
-   "lab": "Recraft",
-   "kind": "Image",
-   "tasks": [
-    "image editing"
-   ],
-   "when": "2026-12-09",
-   "link": "https://fal.ai/models/recraft/remove-background",
-   "image": "https://v3b.fal.media/files/b/0ab5c8d2/W7ZT-fnHH3XAtjOgWUTno.jpg",
-   "note": "Remove the background from photos, illustrations and SVG vectors with Recraft, returning a transparent image or a clean SVG.",
    "source": "fal.ai"
   }
  ],
@@ -1414,19 +1374,6 @@
    "source": "fal.ai"
   },
   {
-   "name": "ACE Music V1 Flash",
-   "lab": "ACE Music",
-   "kind": "Audio",
-   "tasks": [
-    "text to audio"
-   ],
-   "when": "2026-12-23",
-   "link": "https://fal.ai/models/ace-music/v1/flash/text-to-music",
-   "image": "https://v3b.fal.media/files/b/0ab780d9/Xx0iMHXUhIiDAgtgwZ54u.jpg",
-   "note": "Generate music with optional lyrics from text using ACE Music's V1 Flash",
-   "source": "fal.ai"
-  },
-  {
    "name": "MAI-Voice-2.1-Flash",
    "lab": "Microsoft",
    "kind": "Audio",
@@ -1947,6 +1894,17 @@
    "image": "https://v3b.fal.media/files/b/0a8bf550/lVS8zCathHyxFPybUe2dc_4afab9bbcdfe49379b8e6d3c05970958.jpg",
    "note": "Bring speech to your texts using Qwen3-TTS Custom-Voice model with pre-trained voices or use your custom voice with Qwen3-TTS Clone Voice model",
    "source": "fal.ai"
+  },
+  {
+   "name": "GPT Audio",
+   "lab": "OpenAI",
+   "kind": "Audio",
+   "tasks": [],
+   "when": "2026-01-19",
+   "link": "https://openrouter.ai/openai/gpt-audio",
+   "image": "",
+   "note": "The gpt-audio model is OpenAI's first generally available audio model. The new snapshot features an upgraded decoder for more natural sounding voices and maintains better voice con",
+   "source": "OpenRouter"
   },
   {
    "name": "Happy Oyster 1.5",
@@ -2503,11 +2461,24 @@
    }
   },
   {
-   "lab": "ACE Music",
+   "lab": "Ideogram",
+   "Image": {
+    "name": "Ideogram 4.6 Layerize",
+    "when": "2026-12-22",
+    "link": "https://fal.ai/models/ideogram/v4.6/layerize"
+   }
+  },
+  {
+   "lab": "Veed",
+   "Video": {
+    "name": "VEED Fabric 2.0",
+    "when": "2026-12-22",
+    "link": "https://fal.ai/models/veed/fabric-2.0"
+   },
    "Audio": {
-    "name": "ACE Music V1 Flash",
-    "when": "2026-12-23",
-    "link": "https://fal.ai/models/ace-music/v1/flash/text-to-music"
+    "name": "VEED Clean Audio",
+    "when": "2026-09-21",
+    "link": "https://fal.ai/models/veed/clean-audio"
    }
   },
   {
@@ -2531,27 +2502,6 @@
     "name": "Qwen Image 3",
     "when": "2026-07-21",
     "link": "https://fal.ai/models/alibaba/qwen-image-3/text-to-image"
-   }
-  },
-  {
-   "lab": "Veed",
-   "Video": {
-    "name": "VEED Fabric 2.0",
-    "when": "2026-12-22",
-    "link": "https://fal.ai/models/veed/fabric-2.0"
-   },
-   "Audio": {
-    "name": "VEED Clean Audio",
-    "when": "2026-09-21",
-    "link": "https://fal.ai/models/veed/clean-audio"
-   }
-  },
-  {
-   "lab": "Ideogram",
-   "Image": {
-    "name": "Ideogram 4.6 Layerize",
-    "when": "2026-12-22",
-    "link": "https://fal.ai/models/ideogram/v4.6/layerize"
    }
   },
   {
@@ -2599,14 +2549,6 @@
    }
   },
   {
-   "lab": "Meshy",
-   "3D": {
-    "name": "Meshy T3 Preview",
-    "when": "2026-12-17",
-    "link": "https://fal.ai/models/meshy/t3-preview/text-to-3d"
-   }
-  },
-  {
    "lab": "Microsoft",
    "Audio": {
     "name": "MAI-Voice-2.1-Flash",
@@ -2622,6 +2564,14 @@
     "name": "MoGe-3",
     "when": "2026-11-05",
     "link": "https://fal.ai/models/microsoft/moge-3"
+   }
+  },
+  {
+   "lab": "Meshy",
+   "3D": {
+    "name": "Meshy T3 Preview",
+    "when": "2026-12-17",
+    "link": "https://fal.ai/models/meshy/t3-preview/text-to-3d"
    }
   },
   {
@@ -2853,13 +2803,21 @@
     "when": "2026-08-02",
     "link": "https://fal.ai/models/minimax/h3/text-to-video/lora"
    }
+  },
+  {
+   "lab": "OpenImagingLab",
+   "Video": {
+    "name": "FlashVSR+",
+    "when": "2026-11-05",
+    "link": "https://fal.ai/models/openimaginglab/flashvsr-plus"
+   }
   }
  ],
  "counts": {
   "Image": 203,
-  "Audio": 73,
+  "Video": 166,
   "3D": 42,
-  "Video": 166
+  "Audio": 72
  },
  "note": "Dates are the day each model was listed in fal.ai's or OpenRouter's public catalogue."
 }

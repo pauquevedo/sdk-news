@@ -1,24 +1,12 @@
 {
  "id": "mediation",
  "title": "Mediation",
- "generated": "2026-12-23T05:21:36Z",
+ "generated": "2026-12-24T05:21:16Z",
  "max_age_h": 48,
- "highlights": [
-  {
-   "id": "1a69b2d1edcd",
-   "title": "Case Study: How Multiplayer Increased a Web Game’s Ad Revenue by 20% Without New Traffic",
-   "url": "https://app2top.com/case/case-study-how-multiplayer-increased-a-web-games-ad-revenue-by-20-without-new-traffic-300395.html",
-   "source": "App2Top",
-   "published": "2026-12-21T14:01:04Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/image1-768x403.jpg",
-   "also": [],
-   "sub": ""
-  }
- ],
+ "highlights": [],
  "feed": [],
  "sources": 61,
  "sources_failed": [
-  "AdExchanger",
   "Gamigion",
   "Lancaric"
  ]

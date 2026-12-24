@@ -1,6 +1,38 @@
 {
- "generated": "2026-12-23T05:22:28Z",
+ "generated": "2026-12-24T05:22:05Z",
  "news": [
+  {
+   "name": "Moloco",
+   "platform": "iOS",
+   "version": "4.14.0",
+   "date": "",
+   "source": "Swift Package Manager",
+   "link": "https://github.com/moloco/moloco-sdk-ios-spm/tags",
+   "seen": "2026-12-24",
+   "when": "2026-12-24"
+  },
+  {
+   "name": "DT FairBid",
+   "platform": "Android",
+   "version": "3.69.0",
+   "date": "2026-12-23",
+   "source": "Maven",
+   "mediation": true,
+   "link": "https://repo1.maven.org/maven2/com/fyber/fairbid-sdk/",
+   "seen": "2026-12-23",
+   "when": "2026-12-23"
+  },
+  {
+   "name": "Moloco",
+   "platform": "Android",
+   "version": "4.16.0",
+   "date": "2026-12-23",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://repo1.maven.org/maven2/com/moloco/sdk/moloco-sdk/",
+   "seen": "2026-12-23",
+   "when": "2026-12-23"
+  },
   {
    "name": "Start.io",
    "platform": "Android",
@@ -31,17 +63,6 @@
    "link": "https://www.npmjs.com/package/react-native-google-mobile-ads",
    "seen": "2026-12-17",
    "when": "2026-12-17"
-  },
-  {
-   "name": "Adjust",
-   "platform": "Android",
-   "version": "5.9.0",
-   "date": "2026-12-16",
-   "source": "Maven",
-   "mediation": false,
-   "link": "https://repo1.maven.org/maven2/com/adjust/sdk/adjust-android/",
-   "seen": "2026-12-16",
-   "when": "2026-12-16"
   }
  ],
  "rows": [
@@ -92,13 +113,13 @@
   {
    "name": "DT FairBid",
    "platform": "Android",
-   "version": "3.68.3",
-   "date": "2026-11-25",
+   "version": "3.69.0",
+   "date": "2026-12-23",
    "source": "Maven",
    "mediation": true,
    "link": "https://repo1.maven.org/maven2/com/fyber/fairbid-sdk/",
-   "seen": "2026-11-25",
-   "when": "2026-11-25"
+   "seen": "2026-12-23",
+   "when": "2026-12-23"
   },
   {
    "name": "Appodeal",
@@ -114,13 +135,13 @@
   {
    "name": "Moloco",
    "platform": "Android",
-   "version": "4.15.0",
-   "date": "2026-11-23",
+   "version": "4.16.0",
+   "date": "2026-12-23",
    "source": "Maven",
    "mediation": false,
    "link": "https://repo1.maven.org/maven2/com/moloco/sdk/moloco-sdk/",
-   "seen": "2026-11-23",
-   "when": "2026-11-23"
+   "seen": "2026-12-23",
+   "when": "2026-12-23"
   },
   {
    "name": "Unity Ads",
@@ -364,12 +385,12 @@
   {
    "name": "Moloco",
    "platform": "iOS",
-   "version": "4.13.1",
+   "version": "4.14.0",
    "date": "",
    "source": "Swift Package Manager",
    "link": "https://github.com/moloco/moloco-sdk-ios-spm/tags",
-   "seen": "",
-   "when": ""
+   "seen": "2026-12-24",
+   "when": "2026-12-24"
   },
   {
    "name": "Liftoff (Vungle)",
