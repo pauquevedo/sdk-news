@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T05:28:42Z",
+ "generated": "2026-12-25T05:26:41Z",
  "new_days": 14,
  "news": [
   {
@@ -2488,15 +2488,15 @@
     "when": "2026-12-22",
     "link": "https://fal.ai/models/alibaba/happy-oyster-1-5"
    },
-   "Video": {
-    "name": "HappyWan Prime US",
-    "when": "2026-12-08",
-    "link": "https://fal.ai/models/alibaba/happy-wan/us/prime/text-to-video"
-   },
    "Audio": {
     "name": "Qwen Audio 3.1 TTS",
     "when": "2026-12-08",
     "link": "https://fal.ai/models/alibaba/qwen-audio-3.1-tts/flash"
+   },
+   "Video": {
+    "name": "HappyWan Prime US",
+    "when": "2026-12-08",
+    "link": "https://fal.ai/models/alibaba/happy-wan/us/prime/text-to-video"
    },
    "Image": {
     "name": "Qwen Image 3",

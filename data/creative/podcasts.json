@@ -1,6 +1,56 @@
 {
- "generated": "2026-12-24T05:28:51Z",
+ "generated": "2026-12-25T05:26:48Z",
  "episodes": [
+  {
+   "show": "Deconstructor of Fun",
+   "title": "The Biggest Gaming Predictions for 2027 | TWiG #415",
+   "published": "2026-12-24T20:09:16Z",
+   "duration": "01:00:52",
+   "audio": "https://anchor.fm/s/500026c/podcast/play/132154945/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440446149-44100-2-2aa9c5cf67dcd.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/deconstructoroffun/episodes/The-Biggest-Gaming-Predictions-for-2027--TWiG-415-e3uvi41",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/738867/738867-1798140766482-d7309fa3c5f03.jpg",
+   "summary": "In this special predictions episode of This Week in Games, the crew makes their boldest bets for the year ahead.Will Microsoft spin off Xbox? Can AppLovin generate more profit than PlayStation and Nintendo combined? Will"
+  },
+  {
+   "show": "Latent Space",
+   "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+   "published": "2026-12-24T19:22:22Z",
+   "duration": "5092",
+   "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2a96e-0c78-7dbf-8d94-cdecf3eb5d89/01a2a96e-0e36-70dd-b626-8d8d70923380.mp3",
+   "link": "https://latent.space/p/greptile",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/d64a387d-53c8-47ec-9a61-3b6f7a64fb54/cover.jpg?t=1798139066",
+   "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to see Daksh’s slid"
+  },
+  {
+   "show": "The Cognitive Revolution",
+   "title": "AI:AM: GPT-Ada the Discovery Machine, Anthropic's Slide Into RSI & Rep. Liccardo Wants Pacing Ideas",
+   "published": "2026-12-24T19:08:34Z",
+   "duration": "6707",
+   "audio": "https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP5886362559.mp3",
+   "link": "https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/",
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/301495b6-ffcc-11f1-9875-fbf3dcaad512/image/5de1653a233c88311f20da94f17c5f2c.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "summary": "Nathan Labenz and Prakash Narayanan examine OpenAI's GPT-Ada, a frontier model described inside the labs as a discovery machine but available only to select customers, and Anthropic's report that Claude now leads about h"
+  },
+  {
+   "show": "The AI Daily Brief",
+   "title": "6 Things to Build With AI Before 2027",
+   "published": "2026-12-24T17:00:01Z",
+   "duration": "00:43:10",
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/132137654/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440420721-44100-2-1601c27bae657.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/6-Things-to-Build-With-AI-Before-2027-e3uv17m",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
+   "summary": "NLW and Nufar Gaspar introduce the AIDB Holiday Hack, six fun projects to sharpen your AI and agent skills over the holidays, from building a second brain to creating your own video game. Get started at aidbholiday.com ."
+  },
+  {
+   "show": "two & a half gamers",
+   "title": "💀 Review Radar #13: Which Games Are Dead & Which Keep Printing Money",
+   "published": "2026-12-24T13:00:00Z",
+   "duration": "00:33:09",
+   "audio": "https://anchor.fm/s/7df81a74/podcast/play/131965401/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F440178639-44100-2-554e4b6eeefda.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/two-half-gamers/episodes/Review-Radar-13-Which-Games-Are-Dead--Which-Keep-Printing-Money-e3upp0p",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/21034117/21034117-1798056389575-7af5dc9ef93278.jpg",
+   "summary": "Review Radar #13: back to the games we reviewed from April to August to see who's scaling and who's a corpse falling from the sky. Colony Flow leads sort, Meowdoku peaked at ~7M DAU, eFootball did ~$50M in November and G"
+  },
   {
    "show": "The AI Daily Brief",
    "title": "The Coming Two-Tier AI Economy",
@@ -78,7 +128,7 @@
    "duration": "7180",
    "audio": "https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP9935271375.mp3",
    "link": "https://www.cognitiverevolution.ai/from-cage-to-kradle-multi-agent-real-time-evals-raising-independent-ais-w-kemal-el-moujahid/",
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/9acb6216-fe07-11f1-8e4e-d7dd1e1bdedf/image/3422885f6648cf9397642f1b6518120f.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/9acb6216-fe07-11f1-8e4e-d7dd1e1bdedf/image/bb4f9637a01bab32a2d78f68c15c263f.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "summary": "Kemal El Moujahid, co-founder and CEO of Kradle and former head of TensorFlow, joins the show to discuss testing frontier AI models inside live, multi-agent Minecraft environments. Through KradleBench, systems like GPT-6"
   },
   {
@@ -158,7 +208,7 @@
    "duration": "4120",
    "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a298e4-0569-7131-9ab3-9186861ac98a/01a298e4-079b-7a7e-9bf2-fa03f9dd4276.mp3",
    "link": "https://latent.space/p/yc-ai",
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/ec1d112b-63ae-45db-8c36-2f3c97842280/beehiiv-yc-chart-imagegen.jpg?t=1797871185",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/ec1d112b-63ae-45db-8c36-2f3c97842280/beehiiv-yc-chart-imagegen.jpg?t=1797871185",
    "summary": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) "
   },
   {
@@ -202,16 +252,6 @@
    "summary": "Live from FastSpring HQ in Santa Barbara: just Matej and Chip Thurston, FastSpring's Head of Gaming. Linking iOS players to a US web store is still fee-free, Google has charged 20% on linked payments since October 2026, "
   },
   {
-   "show": "The AI Daily Brief",
-   "title": "12 Ways Real People Are Using AI",
-   "published": "2026-12-20T13:08:33Z",
-   "duration": "00:24:10",
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/131817412/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F439982741-44100-2-35a2e04cf6175.mp3",
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/12-Ways-Real-People-Are-Using-AI-e3ul8g4",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
-   "summary": "A 73-year-old contractor uses Claude as his chief of staff. A school superintendent replaced commercial software with an app he built. A neurosurgeon built a system for managing his practice. NLW shares 12 AI case studie"
-  },
-  {
    "show": "two & a half gamers",
    "title": "🚨📢 BREAKING NEWS: Roblox Pre-Roll Ads, Scopely Buys Into Godforge, JP Morgan Upgrades AppLovin",
    "published": "2026-12-20T05:59:35Z",
@@ -248,7 +288,7 @@
    "duration": "3343",
    "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2890c-6139-769b-b5ce-acb296a5332c/01a2890c-62bc-7f14-b39c-ff573d3e2c6a.mp3",
    "link": "https://latent.space/p/atlassian",
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/9f1c54ee-1c26-4a53-bf25-82e2450f60ae/atlassian-context-official.jpg?t=1797861241",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/9f1c54ee-1c26-4a53-bf25-82e2450f60ae/atlassian-context-official.jpg?t=1797861241",
    "summary": "Watch the annotated episode on YouTube : 📺 https://youtu.be/5AC_gIAjrtg When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue. A decade later at $7B ARR, the co"
   },
   {
@@ -338,7 +378,7 @@
    "duration": "4790",
    "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2835b-59cc-7dc2-a1a2-5f6ea259a626/01a2835b-5bda-7f20-a395-11e0ba440259.mp3",
    "link": "https://latent.space/p/langchain-agents",
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/dc424207-768e-4edd-9119-fae24fb63476/podcast-cover.jpg?t=1797500671",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/dc424207-768e-4edd-9119-fae24fb63476/podcast-cover.jpg?t=1797500671",
    "summary": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A "
   },
   {
@@ -350,16 +390,6 @@
    "link": "https://podcasters.spotify.com/pod/show/deconstructoroffun/episodes/TWiG-414-What-We-Got-Right-and-Wrong-About-Gaming-in-2026-e3uessn",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/738867/738867-1797512525207-c39c44c9ac42a8.jpg",
    "summary": "Back in January, we put 12 gaming predictions in writing. How many held up? Did GTA VI drive double-digit growth on consoles? Did publishers step in when VCs pulled back? And did Chinese studios gain ground on Turkey in "
-  },
-  {
-   "show": "two & a half gamers",
-   "title": "🧹 Tidy Room: 900K Downloads a Day, #1 in 11 Days and the Clones Are Already Here",
-   "published": "2026-12-17T13:00:00Z",
-   "duration": "00:40:41",
-   "audio": "https://anchor.fm/s/7df81a74/podcast/play/131480624/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439519900-44100-2-42693504a65ec.mp3",
-   "link": "https://podcasters.spotify.com/pod/show/two-half-gamers/episodes/Tidy-Room-900K-Downloads-a-Day--1-in-11-Days-and-the-Clones-Are-Already-Here-e3uavjg",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/21034117/21034117-1797483826607-0d0dd0e58ef5a.jpg",
-   "summary": "Tidy Room went from launch to #1 in 11 days and now does ~900K downloads a day. Not DAU, downloads. Circle Games (Dream Games and Good Job Games alumni, $25M Series A led by Tencent) built the perfect torture sort: toolb"
   },
   {
    "show": "No Priors",
@@ -380,16 +410,6 @@
    "link": "",
    "image": "https://megaphone-images.spotifycdn.com/podcasts/6a1c6e3c-af7c-11ec-a955-fb60e2a1bf27/image/56f6346e8f14754f1e53f54e5f23a775.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "summary": "Free Claude Skills Library: https://clickhubspot.com/cmtg Ep. 478 Can you believe an AI-native company hit a $2 billion valuation in under 10 months? ? Kipp, Kieran, and guest Matt Swulinski (Head of Growth at viktor.com"
-  },
-  {
-   "show": "Latent Space",
-   "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
-   "published": "2026-12-17T02:22:56Z",
-   "duration": "6951",
-   "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a281bc-e138-73a1-b0ea-caac4bda0caf/01a281bc-e338-7a87-a12d-a428b8c13327.mp3",
-   "link": "https://latent.space/p/dyno",
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/e4e9fd26-2454-4429-9276-84bb0a4474cd/cover.jpg?t=1797473034",
-   "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, "
   },
   {
    "show": "Mobile Dev Memo",
@@ -470,16 +490,6 @@
    "link": "https://www.cognitiverevolution.ai/the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-books-outcome-pricing/",
    "image": "https://megaphone-images.spotifycdn.com/podcasts/12d39272-f4a0-11f1-adf9-1f2b66ebb4b0/image/06c0dd29c646d004c2c6f2dd24120edc.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "summary": "Stephen Hedlund, Head of Finance & Growth at Rillet, joins the show to discuss how agentic ERP architecture is modernizing corporate accounting and replacing legacy giants like SAP and NetSuite. He explains how AI agents"
-  },
-  {
-   "show": "Deconstructor of Fun",
-   "title": "Is GTA VI a Shooter? Marathon Is Dying and CoD Makes DMZ Premium | Shooter Monthly #12",
-   "published": "2026-12-15T15:00:01Z",
-   "duration": "01:01:31",
-   "audio": "https://anchor.fm/s/500026c/podcast/play/131443316/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439469078-44100-2-d5798155fe6498.mp3",
-   "link": "https://podcasters.spotify.com/pod/show/deconstructoroffun/episodes/Is-GTA-VI-a-Shooter--Marathon-Is-Dying-and-CoD-Makes-DMZ-Premium--Shooter-Monthly-12-e3u9r5k",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/738867/738867-1797340151186-e067d7914d2408.jpg",
-   "summary": "Everyone wants to crack the extraction shooter genre. But does anyone actually agree on what makes it work?The Shooter Monthly crew debates whether GTA VI is a shooter, where Bungie goes next with Marathon, what makes Ro"
   },
   {
    "show": "Motion Hatch",
@@ -640,16 +650,6 @@
    "link": "https://99percentinvisible.org/?p=48743",
    "image": "https://image.simplecastcdn.com/images/96792a27-13c3-40ce-b933-36bdb43a299e/59767bbd-9122-4a57-8d0a-a3c7fa9a954d/3000x3000/028_100objects_appleseed_3000x3000.png?aid=rss_feed",
    "summary": "Unlike many American folk heroes, Johnny Appleseed was a real man, who really did plant apple trees. And the motivations behind the real man are far stranger and more unbelievable than any story passed down about him."
-  },
-  {
-   "show": "The Cognitive Revolution",
-   "title": "AI:AM: Make Me a Million? Frontier Models ≤10²⁶, Leopold's Black Hole & the Rise of Open-Ended AI",
-   "published": "2026-12-10T22:05:32Z",
-   "duration": "7971",
-   "audio": "https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP6356069781.mp3",
-   "link": "https://www.cognitiverevolution.ai/ai-am-make-me-a-million-frontier-models-1026-leopold-s-black-hole-the-rise-of-open-ended-ai/",
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/eef1b146-f4da-11f1-a30a-fb4cf09febb9/image/c62eb11900c723ef8b22b61cc4a1ceeb.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "summary": "Nathan Labenz and Prakash Narayanan explore whether frontier AI systems unleashed on the real world are optimizing for us or against us. Featuring insights from Exiger CEO Brandon Daniels, Lila Sciences' Ken Stanley, Rai"
   },
   {
    "show": "No Priors",

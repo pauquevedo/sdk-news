@@ -1,21 +1,146 @@
 {
  "id": "pub-us",
  "title": "Publishers · US",
- "generated": "2026-12-24T05:21:16Z",
+ "generated": "2026-12-25T05:21:09Z",
  "max_age_h": 48,
  "highlights": [
   {
-   "id": "a2a998c9a474",
-   "title": "Italy investigates Microsoft over Xbox Game Pass cloud gaming limits",
-   "url": "https://www.pocketgamer.biz/italy-investigates-microsoft-over-xbox-game-pass-cloud-gaming-limits/",
+   "id": "bee3de297fc2",
+   "title": "Moon Active enters sort puzzle genre with Sort Perfect",
+   "url": "https://www.pocketgamer.biz/moon-active-enters-sort-puzzle-genre-with-sort-perfect/",
    "source": "PocketGamer.biz",
-   "published": "2026-12-22T13:15:00Z",
-   "image": "https://media.pocketgamer.biz/images/140327/90553/xbox_l660.jpg",
+   "published": "2026-12-24T10:30:00Z",
+   "image": "https://media.pocketgamer.biz/images/142849/90566/sort-perfect_l660.jpg",
    "also": [
-    "Pocket Gamer.biz",
-    "Game World Observer",
-    "App2Top"
+    "Pocket Gamer.biz"
    ],
+   "sub": ""
+  },
+  {
+   "id": "ef08cab8df49",
+   "title": "Gundam Blitz Order Opens Pre-Registrations",
+   "url": "https://www.enduins.com/news/gundam-blitz-order-opens-pre-registrations",
+   "source": "enduins",
+   "published": "2026-12-24T16:00:00Z",
+   "image": "https://www.enduins.com/wp-content/uploads/2026/12/01-2.jpg",
+   "also": [
+    "opencritic"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "797ccbfe7c65",
+   "title": "All I Want For Christmas Is Parental Control Over Streaming Ads",
+   "url": "https://www.adexchanger.com/on-tv-and-video/all-i-want-for-christmas-is-parental-control-over-streaming-ads/",
+   "source": "AdExchanger",
+   "published": "2026-12-24T05:35:11Z",
+   "image": "https://www.adexchanger.com/wp-content/uploads/2026/05/jared-collett-headshot.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "83d9cde17725",
+   "title": "Line Games releases developer interview showcase ahead of Ember and Blade early access launch",
+   "url": "https://gamesbeat.com/line-games-releases-developer-interview-showcase-ahead-of-ember-and-blade-early-access-launch/",
+   "source": "GamesBeat",
+   "published": "2026-12-25T05:00:00Z",
+   "image": "https://gamesbeat.com/wp-content/uploads/2026/12/Line-games.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "211f387c5f46",
+   "title": "Top Mobile Marketing Reads of 2026",
+   "url": "https://www.mobilemarketingreads.com/top-mobile-marketing-reads-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=top-mobile-marketing-reads-of-2026",
+   "source": "Mobile Marketing Reads",
+   "published": "2026-12-24T07:32:33Z",
+   "image": "https://www.mobilemarketingreads.com/wp-content/uploads/2026/12/mmr-top-reads-2026-featured.webp",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "30bf2532c881",
+   "title": "How to Gift an iPhone App for Christmas: Step-by-Step Guide",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQlpmckNuZkJiZmJxNHIzcEd4MjV6WUIteGdRYkRySzZ5RmsyNjdjU0pBeXR5cENHZG1lcGQ3SzFPZWdXMThkSnJQTmd4R1BBMXlxWElUUXQ1b21yMGpLT3FmWlpmZjZqTGFRX1BsNmo1RG8xLWRCR3RFSnl3a0VaOFlJZmI2b2E3TkFZdlNVR1l6dHBnU1cySTlyQlk?oc=5",
+   "source": "Gadget Hacks",
+   "published": "2026-12-24T21:25:03Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "7b3066abe327",
+   "title": "The US, Japan and China make most of the world's games. Most players live somewhere else",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeFNUaDBOQlpXa2pwaXVXSVkyZnBqbFNlN2VGNlA0N2xua3B4VEVVS3luYW01bUpRcjlTNmw0QXo3SEZaaU9DTExXTk5vbkJKbUI0elVQZUI1anI0NFFzOE5MamxNNEMzU3loSVg3N1UybXZ1bDNOSm5ZaC1uRE9GbWRyb0E4aGs?oc=5",
+   "source": "TalkEsport",
+   "published": "2026-12-24T16:23:09Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "030bc2c4c896",
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "source": "TechCrunch",
+   "published": "2026-12-24T15:00:00Z",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "37f0858a3fa9",
+   "title": "BGMI falls to third in India behind two Free Fire games",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42RVJqS3dUVjZhWWxST3lkX1RPVWxBT2JEcWN3M2JiTTlKTGR1NVpHVTIwTEg2ejhMRWpKZ3R3NWNyOTV0bG9UUERKcXIwV0lITDQtdy1FSklfdGJZYjFGaDRmOA?oc=5",
+   "source": "Mobile Goddess",
+   "published": "2026-12-24T14:48:33Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b972b9664bbc",
+   "title": "John and Brenda Romero on the games industry crisis | Best of 2026",
+   "url": "https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026",
+   "source": "GamesIndustry.biz",
+   "published": "2026-12-24T13:17:00Z",
+   "image": "https://assetsio.gnwcdn.com/Brenda-and-John-Romero.jpeg?width=690&quality=85&format=jpg&auto=webp",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "6c3096437f15",
+   "title": "Roblox agrees to pay Texas $75m to settle child safety lawsuit",
+   "url": "https://www.pocketgamer.biz/roblox-agrees-to-pay-texas-75m-to-settle-child-safety-lawsuit/",
+   "source": "PocketGamer.biz",
+   "published": "2026-12-24T10:15:00Z",
+   "image": "https://media.pocketgamer.biz/images/142225/90564/roblox_l660.jpg",
+   "also": [
+    "TechCrunch",
+    "GamesBeat"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "0a3e7bb83b53",
+   "title": "Roblox has settled a lawsuit with the Texas authorities",
+   "url": "https://app2top.com/news/roblox-has-settled-a-lawsuit-with-the-texas-authorities-300512.html",
+   "source": "App2Top",
+   "published": "2026-12-24T06:43:03Z",
+   "image": "https://app2top.com/wp-content/uploads/2026/12/tehas-768x403.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "3e2363faba96",
+   "title": "Explore a casino mobile app for fast, convenient play on the go",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbWF3bkR0bVJQQTdQWlVTR1l2ZGlWbkRGSWZ5RkdOM0Itc3JPQnlVSlhnNVZyWW80NFlpdWN0SXBzUldDamxMQTk5UHUwRHctdVAxMkhlT3lLZFl0dnBzSlNQbFZKR2ttV1k1X196VjJxbTBpY2tVMU1GS0FrdFgzNmZLTFdNemZ6WXo4c1lEZXpzVGtDRGFXSjZ0SkowMVZUV3dGQzl5NEgxQQ?oc=5",
+   "source": "veryinutilpeople.it",
+   "published": "2026-12-24T05:23:50Z",
+   "image": "",
+   "also": [],
    "sub": ""
   },
   {
@@ -29,37 +154,15 @@
    "sub": ""
   },
   {
-   "id": "1526728515e6",
-   "title": "OpenAI’s Ad Growth Stalls; Safari On The Global Privacy Control Bandwagon",
-   "url": "https://www.adexchanger.com/daily-news-roundup/wednesday-23122026/",
-   "source": "AdExchanger",
-   "published": "2026-12-23T05:03:04Z",
-   "image": "https://www.adexchanger.com/wp-content/uploads/2026/02/bot-yacht-comic_Kevvo-detail.jpg",
+   "id": "335ff7b11e16",
+   "title": "Vietnamese spending on AI apps doubles to $36M in 2026",
+   "url": "https://e.vnexpress.net/news/tech/vietnam-innovation/vietnamese-spending-on-ai-apps-doubles-to-36m-in-2026-5159790.html",
+   "source": "VnExpress International",
+   "published": "2026-12-24T03:07:00Z",
+   "image": "https://vcdn1-english.vnecdn.net/2026/12/24/wm1wm1lq1798043751260717980440-5274-9735-1798100998.png?w=680&h=0&q=100&dpr=1&fit=crop&s=aBVqsjoqG3DokSHUgQ6_hQ",
    "also": [],
    "sub": ""
   },
-  {
-   "id": "937053a80ea5",
-   "title": "19 crore astrology app downloads, but who is checking what AI astrologers tell Indians?",
-   "url": "https://bestmediainfo.com/mediainfo/mediainfo-marketing/19-crore-astrology-app-downloads-but-who-is-checking-what-ai-astrologers-tell-indians-12942754",
-   "source": "Best Media Info",
-   "published": "2026-12-23T20:48:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.h8sbbI0mHrx1PAeZsAb7gw&w=640&h=360&c=14",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "86a4e5f92858",
-   "title": "Game Developer Company Malaysia: Creates Games That Work For You !",
-   "url": "https://theshaderoom.com/article/game_developer_company_malaysia.html",
-   "source": "The Shade Room",
-   "published": "2026-12-23T20:08:00Z",
-   "image": "https://theshaderoom.com/wp-content/uploads/2019/04/Logo-For-White-Backgrounds.png",
-   "also": [],
-   "sub": ""
-  }
- ],
- "feed": [
   {
    "id": "8e790f3c6c9d",
    "title": "It didn’t take long, but Fox is already shoving ads into Roku",
@@ -71,12 +174,22 @@
    "sub": ""
   },
   {
-   "id": "aeb494bf2ace",
-   "title": "Roblox settles lawsuit with Texas and agrees to pay $75M",
-   "url": "https://gamesbeat.com/roblox-settles-lawsuit-with-texas-and-agrees-to-pay-75m/",
-   "source": "GamesBeat",
-   "published": "2026-12-23T23:56:40Z",
-   "image": "https://gamesbeat.com/wp-content/uploads/2026/06/Roblox.jpg",
+   "id": "f4e85a4f234b",
+   "title": "Final Fantasy Resonance's producer snuck a beloved recurring character into the game late in development",
+   "url": "https://www.polygon.com/final-fantasy-resonance-recurring-character-gilgamesh/",
+   "source": "Polygon",
+   "published": "2026-12-23T23:59:00Z",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/final-fantasy-resonance-future-of-final-fantasy.jpg?w=1600&h=900&fit=crop",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e2b94102e571",
+   "title": "AR Advertising - Denmark",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sUzA4ZDd2d1lFZVZ0elV6M0lkWlBmZEZLZVRXVGVHaDA3X21tUEVQNmZsdW1FZEVGODNyYmNvV1NCNmN3aHhaOEFoVjRHeDA1Yk5OUmp0TmVlMGFPQk42VVBvRzVyd1FjUnJwalA3UzFjU2tIMndn?oc=5",
+   "source": "Statista",
+   "published": "2026-12-23T23:19:18Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -111,12 +224,42 @@
    "sub": ""
   },
   {
+   "id": "cef69b6174d6",
+   "title": "The AdTech Interoperability Challenge: Why Advertising Platforms Still Struggle to Share Data Seamlessly",
+   "url": "https://agencyreporter.com/adtech-interoperability-advertising-platforms/",
+   "source": "Agency Reporter",
+   "published": "2026-12-23T16:00:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.mA7LFE0Ji_c--3zz4n0p2A&pid=News",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "6b1f9fdbecf6",
+   "title": "The Results of 2026 on VK Play: More Games and Developers, and Among the Bestsellers — “Gostomel Warriors”",
+   "url": "https://app2top.com/news/the-results-of-2026-on-vk-play-more-games-and-developers-and-among-the-bestsellers-gostomel-warriors-300490.html",
+   "source": "App2Top",
+   "published": "2026-12-23T14:18:16Z",
+   "image": "https://app2top.com/wp-content/uploads/2026/12/vk-play-768x433.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "7cd8cc4098bd",
+   "title": "The Russian music label SP Rights Services has set its sights on the gaming industry",
+   "url": "https://app2top.com/news/the-russian-music-label-sp-rights-services-has-set-its-sights-on-the-gaming-industry-300485.html",
+   "source": "App2Top",
+   "published": "2026-12-23T13:09:54Z",
+   "image": "https://app2top.com/wp-content/uploads/2026/12/muzy-ka-768x431.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "4237d618214f",
    "title": "Akamai delivers nearly 2 exabytes of GTA VI downloads amid more than 1,000 cyberattacks on Rockstar",
    "url": "https://gamesbeat.com/akamai-delivers-nearly-2-exabytes-of-gta-vi-downloads-amid-more-than-1000-cyberattacks-on-rockstar/",
    "source": "GamesBeat",
    "published": "2026-12-23T13:03:23Z",
-   "image": "https://gamesbeat.com/wp-content/uploads/2026/12/akamai-logo-og-default.jpg",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -127,9 +270,17 @@
    "source": "PocketGamer.biz",
    "published": "2026-12-23T12:28:00Z",
    "image": "https://media.pocketgamer.biz/images/142225/90559/roblox_l660.jpg",
-   "also": [
-    "GamesBeat"
-   ],
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "39d871e19415",
+   "title": "The developers of “Kujlevka” and “The Celt” — now publishers",
+   "url": "https://app2top.com/news/the-developers-of-kujlevka-and-the-celt-now-publishers-300480.html",
+   "source": "App2Top",
+   "published": "2026-12-23T12:18:53Z",
+   "image": "https://app2top.com/wp-content/uploads/2026/12/klet--768x432.jpg",
+   "also": [],
    "sub": ""
   },
   {
@@ -139,16 +290,6 @@
    "source": "Priori Data",
    "published": "2026-12-23T12:00:00Z",
    "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "b536917d1384",
-   "title": "Gundam Blitz Order Pre-Registration is Now Open",
-   "url": "https://finalweapon.net/2026/12/23/gundam-blitz-order-pre-registration-is-now-open/",
-   "source": "Final Weapon",
-   "published": "2026-12-23T11:35:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.fd7lpEk6B5KWu0OsvurEnw&w=640&h=360&c=14",
    "also": [],
    "sub": ""
   },
@@ -185,202 +326,12 @@
    "sub": ""
   },
   {
-   "id": "65878e787c0a",
-   "title": "The launch of Warhammer 40,000: Dawn of War IV exceeded the developers’ expectations",
-   "url": "https://app2top.com/news/the-launch-of-warhammer-40-000-dawn-of-war-iv-exceeded-the-developers-expectations-300464.html",
-   "source": "App2Top",
-   "published": "2026-12-23T09:11:32Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/Dawn-of-War-IV-1-768x432.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "a1abda7f7164",
    "title": "Do game subscription platforms owe developers more? | Opinion",
    "url": "https://www.gamesindustry.biz/do-game-subscription-platforms-owe-developers-more-opinion",
    "source": "GamesIndustry.biz",
    "published": "2026-12-23T09:00:00Z",
    "image": "https://assetsio.gnwcdn.com/GAme-Pass-Standard.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "70205ed8da9b",
-   "title": "How the Minotaurus Maze Game Is Designed to Work",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcVB2a012NkpkNE11VkFJRnZlM1JYM0VuejQ3al9WOW9pUTZCWHEzYTBzYzc0aER0UXItNHZqRnlZQTNqSGpiVjl3d053TDNScTEtZVlScURXWXQxbVlTQ0V2WnVsQWRoYmNtWWVudDhPd21lM1UwQ1dCSmgxNjVVcGgtNllfaDhxVWFYSQ?oc=5",
-   "source": "openPR.com",
-   "published": "2026-12-23T08:26:20Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "d4a85132e74e",
-   "title": "The Future of Consumer AI Apps",
-   "url": "https://www.bbntimes.com/technology/the-future-of-consumer-ai-apps",
-   "source": "BBN Times",
-   "published": "2026-12-23T07:40:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.TD-dG2s0nEOCdh-hLQK7Gg&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "81dcf725d594",
-   "title": "The remake of Star Wars: KOTOR has become the most expensive game in the history of Saber Interactive",
-   "url": "https://app2top.com/news/the-remake-of-star-wars-kotor-has-become-the-most-expensive-game-in-the-history-of-saber-interactive-300454.html",
-   "source": "App2Top",
-   "published": "2026-12-23T07:28:28Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/Star-Wars-Knights-of-the-Old-Republic-Remake-768x432.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "a1b8f6691c2e",
-   "title": "Central Coast family creates a mobile game that stars their hometown",
-   "url": "https://www.sanluisobispo.com/news/local/article318692908.html",
-   "source": "San Luis Obispo Tribune",
-   "published": "2026-12-23T05:01:00Z",
-   "image": "https://www.bing.com/th?id=ONUT._jUuK6fQauLlv2m6IVWwAw&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "c5b570c00c2d",
-   "title": "Sakamoto Days gets its own mobile game in 2027: new action RPG revealed at Jump Festa",
-   "url": "https://www.msn.com/en-in/news/other/sakamoto-days-gets-its-own-mobile-game-in-2027-new-action-rpg-revealed-at-jump-festa/ar-AA2kcHLK",
-   "source": "Newspoint on MSN",
-   "published": "2026-12-23T04:00:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.8HDopesFy-nKRuKBgBq_BA&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "09bda344ac26",
-   "title": "Which Apps Were Downloaded the Most by Pakistanis in 2026?",
-   "url": "https://www.techjuice.pk/most-downloaded-apps-pakistan/",
-   "source": "TechJuice",
-   "published": "2026-12-23T02:00:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.hhHKQEGSZReYsIi9oWVdAQ&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "dc0890999ef1",
-   "title": "‘Tomb Raider: Legacy of Atlantis’ Star on Reloading Croft Manor for Remake, How Lara’s Origin Story Is a ‘Perfect Swan Dive’ Into ‘Catalyst’ Game",
-   "url": "https://variety.com/2026/gaming/news/tomb-raider-legacy-of-atlantis-lara-croft-manor-catalyst-1236983098/",
-   "source": "Variety",
-   "published": "2026-12-22T23:32:46Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Tomb-Raider-Legacy-of-Atlantis.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "ede35503caa6",
-   "title": "These are the top 10 Android and iOS apps",
-   "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOY2x0VFFsdm12bjBsQzBPcXQzUnRjTjhLTE81bkVYZWlWVGl1dWZvTnRrRUFzRGhOa2dKOXp5ci1NZ1NhWXZfWDVvU3Z6RDhoWURqQ25MZ0xETDRuNE9TLUdnMnF2SkdQZTNoV0NBTEJtSjRzYVVKUHNaU2JXcWNTSGtCUmNkbFMwTVJaTjIzSklGTE9VT3I4Sjd3eE1vZGFQVXFPSFJoeDlMbDIwTEhlbmVsQV9FUWl5TGpJN3dBZk5XMGhOUU1iUGttaUFtaUh1UHRUbmFHRHA5MWowWjNZVktXLTFMTDhueEZVeFoyQURuS2VvbjJQRVg4d2FIcEc0bU9pMUhxYUNhamlSb2EtdVM5cGtZNkx0YkZPM29XSGlvMVUwZzNsVkNldTJyanpRa2xnY014Um5DQk5oMExB?oc=5",
-   "source": "TechPana",
-   "published": "2026-12-22T21:09:41Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "32ee80b664e0",
-   "title": "Partner ContentHow Scopely is bringing the world’s biggest entertainment franchises into Monopoly Go! | GamesBeat Hollywood & Games",
-   "url": "https://gamesbeat.com/how-scopely-is-bringing-the-worlds-biggest-entertainment-franchises-into-monopoly-go-gamesbeat-hollywood-games/",
-   "source": "GamesBeat",
-   "published": "2026-12-22T20:40:12Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "98dfa45cb92e",
-   "title": "With ‘Avengers: Doomsday,’ Disney Launches Tie-Ins Across 10 Video Games — the ‘Largest Theatrical Gaming Initiative’ in Marvel History",
-   "url": "https://variety.com/2026/gaming/news/avengers-doomsday-game-tie-ins-fortnite-marvel-rivals-1236981866/",
-   "source": "Variety",
-   "published": "2026-12-22T16:06:21Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Marvel-Strike-Force_Doctor-Doom.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "c1e0b6ecf8b9",
-   "title": "Sort games in 2024 to 2026: Rapid market growth and the changing rules of competition",
-   "url": "https://www.pocketgamer.biz/sort-games-in-20242026-rapid-market-growth-and-the-changing-rules-of-competition/",
-   "source": "PocketGamer.biz",
-   "published": "2026-12-22T15:50:00Z",
-   "image": "https://media.pocketgamer.biz/images/142565/90494/oxana-fomina_l660.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "f14ded532247",
-   "title": "I found a free app that makes Home Assistant doorbells ring my phone like a real call",
-   "url": "https://www.howtogeek.com/free-app-makes-home-assistant-doorbells-ring-my-phone/",
-   "source": "How-To Geek",
-   "published": "2026-12-22T13:30:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.3VelILPWtgyvjtZo_Hiraw&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "0e19cd721c66",
-   "title": "How The Business Of Streaming TV Will Transform In 2027",
-   "url": "https://www.adexchanger.com/content-studio/how-the-business-of-streaming-tv-will-transform-in-2027/",
-   "source": "AdExchanger",
-   "published": "2026-12-22T13:00:28Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "3a98c8313f55",
-   "title": "Code Violet — the worst game of 2026 according to Metacritic",
-   "url": "https://app2top.com/news/code-violet-the-worst-game-of-2026-according-to-metacritic-300444.html",
-   "source": "App2Top",
-   "published": "2026-12-22T12:29:15Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/Code-Violet-768x403.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "2d514fd66c65",
-   "title": "The lead designer of Portal has opened her own studio — she will be creating multiplayer games",
-   "url": "https://app2top.com/news/the-lead-designer-of-portal-has-opened-her-own-studio-she-will-be-creating-multiplayer-games-300439.html",
-   "source": "App2Top",
-   "published": "2026-12-22T12:08:30Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/Larkspur-Interactive-768x403.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "ff651dcc0c84",
-   "title": "EA's boss gets a second job: running Saudi Arabia's games group",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZi1aeGtTYmpFZHRWREEzOFRzOUxSSW9hbTJnUGdTRlFVMXVwRjNBRkdzbFZkWTdhWjI0OU5xWGplQUlEN2h4NERUU2FST2pRamZDUE1OUkRtcUt4UWxVUldpams3SFREdXVqU1gyZmxaX3V4ZlU5OTJJT19hMkh2czQwVVY?oc=5",
-   "source": "PPC Land",
-   "published": "2026-12-22T09:46:25Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "b7db41adab00",
-   "title": "Newlisting $POWER: Blockchain Gaming & Consumer Entertainment Ecosystem",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYWJYS2FRTWZ3VVFzMlNiSlpMMjZsQnNMNXVYZ3IySFhaUFU5NUhBUGM1LXhPaUlFVDdWdGJONEw5RW1qMHhnbVl0a3ZPZmVVQWxxMWY2SF9XSDdxQTh2VFptMURXLU1GTXVPaThBRVFUcVFCR0RGdDNpTUlrWUNmYzVpTEx0QzB3X3ZaTmdLd0dvUW8wWTNfRkN1MUNZaTE2UUtaekllUl8?oc=5",
-   "source": "KuCoin",
-   "published": "2026-12-22T08:09:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "472bfaf1e632",
-   "title": "Candy Crush Saga becomes the first Western mobile game to surpass $15 billion in in-app purchase revenue",
-   "url": "https://www.mobilemarketingreads.com/candy-crush-saga-15-billion-lifetime-iap-revenue/?utm_source=rss&utm_medium=rss&utm_campaign=candy-crush-saga-15-billion-lifetime-iap-revenue",
-   "source": "Mobile Marketing Reads",
-   "published": "2026-12-22T07:55:53Z",
-   "image": "",
    "also": [],
    "sub": ""
   }

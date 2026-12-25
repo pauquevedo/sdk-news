@@ -1,35 +1,37 @@
 {
  "id": "dsps",
  "title": "DSPs & networks",
- "generated": "2026-12-24T05:21:16Z",
+ "generated": "2026-12-25T05:21:09Z",
  "max_age_h": 48,
  "highlights": [
   {
-   "id": "a1d3b5475a4f",
-   "title": "John Lewis installs six LED screens at Oxford Street flagship to expand retail media",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQVVGRGtpcko1X19KM05ldW5rZE5pNVVHRVhSMk9oQ2VDbEt3b0ZWd2NUR2lGbXRpeW03bGdmdUVTOURiNGFQcHc4Z1c0b19NeDJUQ1VmaWtLaGlUZlVTOEVLbEh4Q3NnU2dHeVg2N2txR3RXY0p4cXJ0RHBiS2ZzSFVGQk5BMmZjb2EyVQ?oc=5",
-   "source": "Home of Direct Commerce",
-   "published": "2026-12-23T16:13:13Z",
-   "image": "",
-   "also": [
-    "Retail Bulletin",
-    "Retail Technology Innovation Hub",
-    "Retail Week"
-   ],
+   "id": "4ac24caec025",
+   "title": "As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027",
+   "url": "https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Digiday",
+   "published": "2026-12-25T05:01:00Z",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2024/11/walmart-commerce-digiday.png",
+   "also": [],
    "sub": ""
   },
   {
-   "id": "46917af27a47",
-   "title": "MCU will simplify to a singular universe following Avengers: Secret Wars",
-   "url": "https://www.asiaone.com/entertainment/mcu-marvel-doomsday-simplify-to-singular-universe-following-avengers-secret-wars",
-   "source": "AsiaOne",
-   "published": "2026-12-23T14:16:00Z",
-   "image": "https://media.asiaone.com/sites/default/files/styles/article_top_image/public/original_images/Dec2026/Kevin%20Feige%2C%20Anthony%20Russo%2C%20and%20Joe%20Russo%20at%20an%20event%20for%20Doomsday.jpg?itok=HHJDIjS4",
-   "also": [
-    "Polygon",
-    "Times Now on MSN",
-    "AOL"
-   ],
+   "id": "4aacc17fbe66",
+   "title": "Brands Must Integrate Linear TV, CTV and Digital to Win Consumers: Experts at Straight Talk 2026",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOU81WGY4d3NQVnV4LUdPeF9fNWo3TmtGODFPU2VRVmdLVThnUk5ieUcwamJ5Y3RPNWtoWG5HVDMzRTBvYW1XNG9iOU1ib1VTSjdpVFpEaW9SMVpmaHdPMWhVOWFGaWdHSllnVkxUeUlOZWVoaFRLcnJRczZNUkw3X2ZTQkJONDFidlg2R1N6c0VrMDdicWZnUTctWkxnclR1WG91dGpURDdDYW1VUjZYYi1FSUN4RkxQR0g1SERuT0M?oc=5",
+   "source": "MediaNews4U",
+   "published": "2026-12-25T02:53:07Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "450c58632f59",
+   "title": "The Trade Desk Lost 59% in 2026 While Amazon Gained 20.5%. Is It Time to Sell, or Load Up?",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQlZUNUU2X2NvbXFCZVhtTV81NUtxekJBOE9kMjZBSHVPRXdreXg1aGttaU9mUEhpaU1XNlY5eHRtd2ZFMG5tejIxNHdTQTJyVTJhRGJfT2lydDZLT21zN2NmakpPbmJYM1E5SnpfU1JQdEliaWl4Q01rbzhfZGdGNXJQdGpGck1VZ09wQjNKbVdxek1kU0FRN0hPWHRXNUc4Tk5admNQQ3VHT2doOFRkZw?oc=5",
+   "source": "TIKR.com",
+   "published": "2026-12-24T20:14:20Z",
+   "image": "",
+   "also": [],
    "sub": ""
   },
   {
@@ -47,9 +49,134 @@
    "title": "Magnite Is Buying Yospace: What the Deal Means for Ads on Live Streaming TV",
    "url": "https://agencyreporter.com/magnite-yospace-acquisition-live-streaming-ctv-ads/",
    "source": "Agency Reporter",
-   "published": "2026-12-23T16:00:00Z",
+   "published": "2026-12-23T20:43:00Z",
    "image": "https://agencyreporter.com/wp-content/uploads/2026/12/magnite-yospace-acquisition-live-streaming-ctv-ads.jpg",
    "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "50f20ef220d0",
+   "title": "What Changed in App Attribution in 2026, and What to Check Before 2027",
+   "url": "https://www.airbridge.io/en/blog/app-attribution-2026-changes",
+   "source": "Airbridge",
+   "published": "2026-12-25T05:14:06Z",
+   "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/app-attribution-2026-changes-banner-1796288893509.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "08d6bbdac323",
+   "title": "What Still Works When Users Deny ATT? SKAdNetwork, AdAttributionKit and AdServices Explained",
+   "url": "https://www.airbridge.io/en/blog/what-works-without-att-consent",
+   "source": "Airbridge",
+   "published": "2026-12-25T05:14:06Z",
+   "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/what-works-without-att-consent-banner-1796289025048.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "fa107e9ad5d0",
+   "title": "Do Any Mobile Attribution Platforms Offer a Real Free Trial?",
+   "url": "https://www.airbridge.io/en/blog/mmp-free-trial",
+   "source": "Airbridge",
+   "published": "2026-12-25T05:14:06Z",
+   "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/mmp-free-trial-blog-banner2x-1793860261329.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "d3607bfb77a5",
+   "title": "Google Awareness Campaign Focuses On Agentic Accessibility 12/24/2026",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSVAxU3dGMjFqdU9US1JfX0ZCREVQZHVhVWZBS1JnVXlBdlJCd1QyXzJ4ckpUa2lZc3l2Uzlic3BXX1BzbElVSDMzYjctUHExREliWEYtWExLdDYyY0sxNXZSQ05GT0hxaTY5QWdqYlZSSE15UjhpSGVjaUV1ZFBBby0wSlBCel8wYkdQekN1T1hxb0FMb1EyczNhTC13SDFsUVI3Q1M5VVItamcweGlmRU91REJlNVVNZ3N1LXNBZUhBQQ?oc=5",
+   "source": "MediaPost",
+   "published": "2026-12-24T16:38:12Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "ea4513699a1c",
+   "title": "This Year in Commerce Media: Six shifts that defined 2026",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeXNXS1NXQVJidjB6WDJmcjY4amRFNlJyeUpjTDRKVnMxal9ldzdIa1JSS01mSDdXZlJneDJqSG5tVjUtd2ZvQ2dPNTVvaTJoM01ET0pJTzJnY0NLcUF5MmJISTNZUjdmSGlJOS1lQ2dNdkNiYzZmY0dSUlpOVHdDX0lYQ3JnanZiT0t1TXYzSS0xQQ?oc=5",
+   "source": "The Drum",
+   "published": "2026-12-24T12:55:53Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "1cdf7759c555",
+   "title": "49ers adjust travel plans to give players extra time with family on Christmas",
+   "url": "https://www.49erswebzone.com/articles/206479-adjust-travel-players-family-christmas/",
+   "source": "49ers Webzone",
+   "published": "2026-12-24T08:41:00Z",
+   "image": "https://cdn.49erswebzone.com/v/GeWUVJ/content/media/article/f01d238e1538f7cb8e4ab04f7011fd09.jpg?social=true",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "4330797d226c",
+   "title": "How to adjust your PC's screen brightness manually and automatically",
+   "url": "https://www.msn.com/en-us/news/other/how-to-adjust-your-pcs-screen-brightness-manually-and-automatically/ar-AA2ki9Cu",
+   "source": "How-To Geek on MSN",
+   "published": "2026-12-24T08:01:04Z",
+   "image": "https://www.bing.com/th?id=ONUT.wT1inCMzpzFzOkfx2AeTdQ&w=640&h=360&c=14",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "1f796080cb24",
+   "title": "We Have Strengthened Our Platforms With Agentic AI Capabilities: Manish Agrawal, Comviva",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOHIxMk5RVlpVRGlWdmN4eEpCOTZHZ1dCYkptc1lqT1dqTkY4NVFZdXgyMkpKVVpTaHN4Zk43bldYVUM2Wmo1WmZ0ajRTSnczUm16cFpPUUwzMTRJUEFudF9KUHFVYThLWmZxenBpZEhjeFEyNXk1S09HX1dQQ1d2MjZXckF2UjUtSWhUR2ktOFpxZ0JYRDZwY2hQS3hjU1MwME91dzNWNDJjczUtNlpGaDYwa0x0VDNwN0oxZzdzWlhrekxGeXVGNjA1LVA4NjA?oc=5",
+   "source": "BW Marketing World",
+   "published": "2026-12-24T05:34:09Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "40fa0b8ed54e",
+   "title": "TikTok Shop looks back on 2026 and sees creators everywhere",
+   "url": "https://digiday.com/marketing/tiktok-shop-looks-back-on-2026-and-sees-creators-everywhere/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Digiday",
+   "published": "2026-12-24T05:01:00Z",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2025/07/tiktok-jeans-digiday.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a2f6105f1e65",
+   "title": "GLP-1 Patients Help Drive Sales Of Waiting Room Programmatic Ads 12/23/2026",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV1hFXzRhTDczVnVIRkhWMHo4VjNqbkl4VWo1UHl2b09MOEpzS001OHFJelF1OE9GMndYQWVVZmdFN2NTV0tCbnpQVUttWk96TjVVNWhLQUlXbVdMdENuRUFKeTJzSWl6UVljUFBSSVg0dVFRSlVueVpIM2hHVkFmZ0tHYi1COFJlWXV1Rm80WTRYOXctM3ByRmRHMTZPSG9BQW9XOGVPR0R3czAwRWZYTTFCZnFCZ1VQQ1QyNmFvNXk?oc=5",
+   "source": "MediaPost",
+   "published": "2026-12-24T02:05:52Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a239cffad345",
+   "title": "Retail Media’s Proof Problem",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TWlE5aF9ucFlFZ1dHS2xhN0xVR2EzTVdZc1o5RHVKaU0wQmRnTDJzcHU5M2dtVGJpRi13WFpzUHF1VnUtMDlwVHpGMlJ2bEk1cXg2cU9QQzM5TXZjN0dXQzlXblBBbF9CVmtZTA?oc=5",
+   "source": "eMarketer",
+   "published": "2026-12-23T16:31:21Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a1d3b5475a4f",
+   "title": "John Lewis installs six LED screens at Oxford Street flagship to expand retail media",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQVVGRGtpcko1X19KM05ldW5rZE5pNVVHRVhSMk9oQ2VDbEt3b0ZWd2NUR2lGbXRpeW03bGdmdUVTOURiNGFQcHc4Z1c0b19NeDJUQ1VmaWtLaGlUZlVTOEVLbEh4Q3NnU2dHeVg2N2txR3RXY0p4cXJ0RHBiS2ZzSFVGQk5BMmZjb2EyVQ?oc=5",
+   "source": "Home of Direct Commerce",
+   "published": "2026-12-23T16:13:13Z",
+   "image": "",
+   "also": [
+    "Retail Bulletin",
+    "Retail Technology Innovation Hub"
+   ],
    "sub": ""
   },
   {
@@ -61,45 +188,13 @@
    "image": "",
    "also": [],
    "sub": ""
-  }
- ],
- "feed": [
-  {
-   "id": "50f20ef220d0",
-   "title": "What Changed in App Attribution in 2026, and What to Check Before 2027",
-   "url": "https://www.airbridge.io/en/blog/app-attribution-2026-changes",
-   "source": "Airbridge",
-   "published": "2026-12-24T05:09:55Z",
-   "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/app-attribution-2026-changes-banner-1796288893509.png",
-   "also": [],
-   "sub": ""
   },
   {
-   "id": "08d6bbdac323",
-   "title": "What Still Works When Users Deny ATT? SKAdNetwork, AdAttributionKit and AdServices Explained",
-   "url": "https://www.airbridge.io/en/blog/what-works-without-att-consent",
-   "source": "Airbridge",
-   "published": "2026-12-24T05:09:55Z",
-   "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/what-works-without-att-consent-banner-1796289025048.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "fa107e9ad5d0",
-   "title": "Do Any Mobile Attribution Platforms Offer a Real Free Trial?",
-   "url": "https://www.airbridge.io/en/blog/mmp-free-trial",
-   "source": "Airbridge",
-   "published": "2026-12-24T05:09:55Z",
-   "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/mmp-free-trial-blog-banner2x-1793860261329.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "a239cffad345",
-   "title": "Retail Media’s Proof Problem",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TWlE5aF9ucFlFZ1dHS2xhN0xVR2EzTVdZc1o5RHVKaU0wQmRnTDJzcHU5M2dtVGJpRi13WFpzUHF1VnUtMDlwVHpGMlJ2bEk1cXg2cU9QQzM5TXZjN0dXQzlXblBBbF9CVmtZTA?oc=5",
-   "source": "eMarketer",
-   "published": "2026-12-23T16:31:21Z",
+   "id": "661a940aa7e3",
+   "title": "Google Agentic Updates Mean Shorter Commerce Timelines 09/17/2026",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ3l0TDE2MkozZWJNeE1MUzNubTVoVFh5TzFJU1ZqckQ3WDlFWXRwUFFMcDVrSmhLM281bkVBYXlMR2FyX2JGTDJWLVFoV1l1QXYxQVZkZ0trZGRValdKWnctWEh6YmYwRlY2b1h5S0UzU280TmtENUxxNEF4UzBFallEc214RVRienJlSzh5c18xUWhzRFJuOFM4WWVOSVpNVmVQYkpSYm10T0xVd0RkUkFWaVVOUjItZzk0YWl2eGRtUQ?oc=5",
+   "source": "MediaPost",
+   "published": "2026-12-23T15:31:32Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -115,16 +210,6 @@
    "sub": ""
   },
   {
-   "id": "19d9efaf51ee",
-   "title": "'A Singular Figure': DiCaprio, Stallone and Global Stars Continue Mourning Clint Eastwood",
-   "url": "https://www.news1.kr/en/entertainment/1000023710",
-   "source": "News1",
-   "published": "2026-12-23T10:30:00Z",
-   "image": "https://i3n.news1.kr/system/photos/2026/12/24/8279409/high.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "e6db59d4e8ea",
    "title": "Agentic Affiliate Review Is This AI-Powered Affiliate Marketing Solution Worth Trying",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONVVUdzdIbEVudEVLT0hDM3Q5VlRyZE9ONllVMnRWQVZOQl8tdFdkbHRKOC1VS1hGd2FQb0RDSHJibFZfbEJ2RFpBT1FmbERQTlU5Vm41QXRnVklsbTU3b3cyUGJnd2o1cUdKOHFycEpNNGM5dXlDUVBwelJMT3dBVTc3RWpGU1ppWThkeEdLM2ZBa29WOVpGVjUzY3VHcUszRFNiLXNWZVljaWlyOWc1OUJIRXpncG9EbXNpbGFNbnZ5TmQ0NThVQURBWXh5ZnpXV1B6akgwQTFaNzBhS0tnU3BJWGNPc3RXSUNfV01ORHlYTnBnNjQw?oc=5",
@@ -132,6 +217,19 @@
    "published": "2026-12-23T07:32:22Z",
    "image": "",
    "also": [],
+   "sub": ""
+  },
+  {
+   "id": "d7c818e2f65a",
+   "title": "Avengers: Secret Wars officially returns the MCU to a ‘singular universe,’ Marvel boss says",
+   "url": "https://www.polygon.com/avengers-secret-wars-return-mcu-singular-universe-reset/",
+   "source": "Polygon",
+   "published": "2026-12-23T07:06:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.6E_0zdWzaYOf8kSASRNyBA&pid=News",
+   "also": [
+    "Times Now on MSN",
+    "Yardbarker on MSN"
+   ],
    "sub": ""
   },
   {
@@ -150,188 +248,6 @@
    "url": "https://www.adweek.com/commerce/7-moves-that-shaped-agentic-shopping-in-2026/",
    "source": "Adweek",
    "published": "2026-12-23T06:00:00Z",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/AI-Apps.jpg?w=600&h=315&crop=1",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "8854b4462eb3",
-   "title": "Bills should arrive in Denver early to adjust to biggest Mile High challenge",
-   "url": "https://www.msn.com/en-us/news/other/bills-should-arrive-in-denver-early-to-adjust-to-biggest-mile-high-challenge/ar-AA2kclok",
-   "source": "Sports Illustrated on MSN",
-   "published": "2026-12-23T04:00:11Z",
-   "image": "https://www.bing.com/th?id=ONUT.uHwFqd7lHK8LwkjRrcmplA&w=640&h=360&c=14",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "d5edc760f774",
-   "title": "Matthew and Kelly Stafford adjust holiday plans to accommodate Rams-Seahawks Christmas Day game",
-   "url": "https://www.msn.com/en-us/news/other/matthew-and-kelly-stafford-adjust-holiday-plans-to-accommodate-rams-seahawks-christmas-day-game/ar-AA2kbTUq",
-   "source": "Sports Illustrated on MSN",
-   "published": "2026-12-23T04:00:09Z",
-   "image": "https://www.bing.com/th?id=ONUT.-pRvQcqiGgvr6vLFEx-MMw&w=640&h=360&c=14",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "cf3795dfac91",
-   "title": "What Canadian Retail Media Needs to Prove in 2027",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa2tFcG9iTkhVelhNdzN5aFpCLVh6NUxTalVUSXJiZHBMbFlpLVZ1ckg4OFhXUHhlQVFLbENLMFdHclk1WTB3eC1JbWM0azZaMDFzVEJIb0lGRWdyQkptdUc1dFFfS21QV04xV21aVG5DVFpNblI2ZWxXN21oMEJGT2s2TkZWWGo2MTRLcndoUQ?oc=5",
-   "source": "Marketing News Canada",
-   "published": "2026-12-22T20:53:48Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "04473f1177ed",
-   "title": "The Commerce Media M&A Deals To Watch in 2027",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOUJGZjZpZW1NUmdhNjNHRUxacmdRNUtFcjhFRU94RTlNODh3RjRWQWVleGJHVWtPRVRvSkt2VWNVWElDWm9KR1ZPdjViUFhZU0RCSHA4R3VTVVgzNk1XMU9ySnNpODRKcmNtNjBpeVNZRXdSMy1JcWFRel9hajVNeU1Kdw?oc=5",
-   "source": "ADWEEK",
-   "published": "2026-12-22T19:00:00Z",
-   "image": "",
-   "also": [
-    "Adweek"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "92700e7e1f1d",
-   "title": "Consumable Taps Retail Media Data To Prove Audio’s Impact.",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVmpEYmFWeF9uY1c3WDBNR2MwaTJmQnJDUXY0R0VCaF92UGZIWmRfUG41ZGhDRXZmbTZjNHJBT2JCa2cteDNFRzNpbUhrTVc0Z0ROc2dQVlZ6eGhPb2RVRy1OcmpKMXk0eVZraTd2OGJRYVB5bmZlMUFja092cGswcVViNnhNQVdWbHVZd2JyRXFKRGxVQ1JsSjNWbGRfWmV2UmxGWFJELXV3ZzFIQl93cU1hZlVlUjJ1SHVOSXh5VjNqQlFVY3llM3IxZkUtUjV2Ym01cEVrbFptX0xVaXc?oc=5",
-   "source": "https://www.podcastnewsdaily.com/",
-   "published": "2026-12-22T16:30:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "64512bd2e753",
-   "title": "25+ Used Nissan Magnite Cars in Warangal",
-   "url": "https://www.cardekho.com/used-nissan-magnite+cars+in+warangal",
-   "source": "CarDekho",
-   "published": "2026-12-22T16:01:00Z",
-   "image": "https://stimg.cardekho.com/pwa/img/Desktop-logo.svg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "7ad0013f4f91",
-   "title": "Food, festive ads fight it out for best new November CTV spots",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRFdlREVKdHB0bUF3U00xM0pfbGJ0ekFudTVCZTNCeHBGUWoza0wzLWVRSmxhMlFIeEV2alRnY1NkZ0lKTUs5THJxWGI0MFdfZS1VOGgzOWh1a3RYUDZNQm1VRDNyMFJSbXhrRnNXcWEyWnE0MC1waTBoT0VRSnBzS0JXZERUU0NBdWNOaHpRN3ppLWJOdnptNTFFRHJkRzB5SFlZ?oc=5",
-   "source": "StreamTV Insider",
-   "published": "2026-12-22T14:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "0cd6a3428ae9",
-   "title": "How P&G’s new brand operating system scales marketing with agentic AI",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0ozaUphVWpCaUxkWnlnSV9iMEcwSzVvWkNQYU1IWVR1emJRV24wT3d4WUtlX09aMzlUZ0hEbkhsMXQwVWNicUYxSUFESk4wbnVRajE3THV0dklmZVZnX1pIOTlNNmxPUHM0QzVHT3dCVk5lczJteFZqWW1kWW5nWlFieXY0a3hjSFVqVmViWXpsUmZBQUdvckk4MXN5U1FTOEloWU0zZXJHQ3c1Q3VN?oc=5",
-   "source": "Marketing Dive",
-   "published": "2026-12-22T13:18:18Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "1791db3d8dec",
-   "title": "RIP retail media 1.0. Criteo was built for the bubble, not to outlast it",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVhYTmxZSEQ5ZEJkY0Zrc0VjZEdBd21hWHRFVWttWU1ERnFkX2h4dGtQbjVlVUdOcmhFZGc3eTByUmtoeVRuNzk4ZXJyXzhrTVFFa001NkZ4NjNrekh4UkY4Q1NCNnhDYkpwQXBFWVMxa2pYTHB3OWdsc1AxWERyQzI5OWVLRkFWZURxRnZYYVljd25RSDI5aEtqNkJkTlVQSnpjcG5OODYyOGpCRGgyZGxvMTJuNWFzN0E?oc=5",
-   "source": "The Drum",
-   "published": "2026-12-22T11:51:35Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "e83dbeb20a5e",
-   "title": "India’s 100+ Biggest Brands to Gather at Agentic AI, MarTech & CX Summit",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRDVnNVVoZE5FVE5pTWhrVHA2WThYY1NOTnR5ZW5WTjAzdlYtVkhneTAyZ1BwUUMxa25TdFNxbEh1Sy1xM2h4SVlJaUJyRDNnYWlFRkU1T0Y0by1FUHQzRmZJN2VnLVRrTnkxWHdjYkRvNFhfemVLRzNrUlVmdU9mWmdIcFZBNXhNQXB2S21mOXl6aTJVY2hRNkdiTDVxUmJXeWNwRGd3SURMR2xfMWVpVkhfcW1xNUpqQVRGazczSDNUZ00?oc=5",
-   "source": "Exchange4Media",
-   "published": "2026-12-22T11:35:28Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "b06b91c9613c",
-   "title": "The 6 Retail Media Trends That Shaped 2026",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSmc2UWJGamdEWVpldTI3M0Vxci1WbFZ4SFZrdnRLVHQ4emhvRk9vSkVSRzRoMTFxOXdaa2ZwYmU2QVJYUnZ0NGpKT3cyTkRqRW1oTkF5azRjUXZGUUFVRWhKSWxxbTRPZV8wbkNWYjgtZm5veW9CUk50ekkxRkRKdg?oc=5",
-   "source": "ADWEEK",
-   "published": "2026-12-22T11:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "71c3313b349c",
-   "title": "ROCKAPP on user acquisition and full-funnel optimization",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MNTB5THdiRndIREFnVXJ0WGRfVDBqVXNEem12ZFdkUWV3QUZDU0JFaUdXTFptaU5IR0ZnVUxRWlBXSFFvZER6VVA2S24xTFZjQjhzODc4dWlES2tXdUxPc1pxOA?oc=5",
-   "source": "ContentGrip",
-   "published": "2026-12-22T09:48:45Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "758ae21a8882",
-   "title": "Retail media is reshaping digital ads: What brands need to know before 2027",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNEZuSzRJc2g1NUtDTFVwT0FLSDNKVFR4bjBma2pZSHBxWVBVZVlsZjhPbFR3OUMyVVpJVDhxU0pxMlZZUmNQZ0Z6NVZKT3BvU1h6ZnctR0NVTWttbllZalgtTkIybjNFX0dSanFLVm1ZTXBjaDQ3amhqemp3MW81UlRsMWpXVnlWd1MxVWtOUTdpZlBnY2t6VzlhSnpWZkprT2FsQ0pEcUpZMVNmNEE?oc=5",
-   "source": "Adgully",
-   "published": "2026-12-22T09:38:37Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "bb4db9e4f178",
-   "title": "Razorpay Launches ACE, a Gateway to Agentic Commerce for 5,000+ Brands",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNENDaE9odXdCdXV0clh4VmJZU3djdnpCeGlnTHZVemhxU2dFbVZjOE85SzdoS1V3cGZ6N0xILTY5M0JUbGJkbzE4VElFZEhXYTcydWVSekIwNXN0LTY0QlRkWnhrTlJZNXFSYW9taW14WDhnb05sbVVYRGdLVUtGTG1sOVNsMUtZekRYOVA2a24yZXdrQjhCZnhnM1RiRFNLS0kwSFpad0F5ejltUkpQeGVaQUlickpBRzFXZEFRdklZb1hyVzZFNWJIc3I4akFM0gHQAUFVX3lxTFA0Q0NoT2h1d0J1dXRyWHhWYllTd2N2ekJ4aWdMdlV6aHFTZ0VtVmM4TzlLN2hLVXdwZno3TEgtNjkzQlRsYmRvMThUSUVkSFdhNzJ1ZVJ6QjA1c3QtNjRCVGRaeGtOUlk1cVJhb21pbXhYOGdvTmxtVVhEZ0tVS0ZMbWw5U2wxS1l6RFg5UDZrbjJld2tCOEJmeGczVGJEU0tLSTBIWlp3QXl6OW1SSlB4ZVpBSWJySkFHMVdkQVF2SVlvWHJXNkU1YkhzcjhqQUw?oc=5",
-   "source": "The Tribune",
-   "published": "2026-12-22T08:37:29Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "0d8149165dcc",
-   "title": "Retail media earns its place in Romania’s advertising mix",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTVRxOUJEdVJnN0xVMENvZmxUcnpRRG1HQlROS2pFVktjQUZ3cmJaSWN2TFo1MG5NcnN3Tl8zSDlycEljd2hkNXJlN1NLVlJqakJydHg3eFNPdmFubmhuY3R6XzZwR2VXcUpBYnNMUGU5WnJDUHhSRlJKMlRoSFFjRGdJUDUwd2dTZlBXR2VmNFFSdlVwc2lESDlOcjVuanlYSWhkS1E4TFBnWUtURWljTVZZVnRfR3draHRxLWNuOVdWMjdzSU5fbXlR?oc=5",
-   "source": "Business Review",
-   "published": "2026-12-22T08:31:03Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "737a81047796",
-   "title": "Visa webinar tackles trust in agentic commerce as AI agents move toward payments",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UM0xaTnd1YnVITDRNekY1UzJJZFN6NWtJXzk0Y1JJU3FFbnRWUmZIUTJobGd6WFZOc0tQRzhWaFdpejJTTE55RmxnTzRvT2F4dmFDWmVUVEZ4bmYtRE1YMDBDOS1MdE16TERJRA?oc=5",
-   "source": "The Cryptonomist",
-   "published": "2026-12-22T08:29:10Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "f049c9b0b45f",
-   "title": "Rethinking primetime through the flexibility of CTV",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN3JTbTZucTZkWGdWaTNZWWg0WHJ1R0NMZmIyOHRLclpZd3BKeXRxSFVVa0dSWUtyVGNZZWhUWkxYU05UVm9OLTF6a0RvVnBWZnNRd3F0YUxUUWZ3aXJEU01zVmFFTmhnSEN6b1dvR2FyM3IyMGZRX0NSR1FtNnZhLVFhMjE4YVZ2YW1YdXJkTTVFZjJkaTZ1OG5BYTY1QmVPSU1YTEdCaWlkLWNoVUpnYzgwUE53b2JIR0xCU0dB0gHDAUFVX3lxTFAwcVRuV05Sc290dC1HMTFuTWpzTWdoU3BocFlDQmRWUlAwNHRpaHNOUHl6dmh3NFppLVZJVWlZa0M2b05hZ0Vvbk1vU2FUMXhnVFRLcHIxSl9CQ3ZYdGZ3S0cxY2poa2djQ2x1UElJQTBLUExYY0ZCTXMyWGtkZmRuM1k1bThZZ2VQZFowTS1BbFQtSFd5Y0ZRaDNSRmFWM1FNRWszVnVVdnY4ekRRU0s0ODZkWElaMkdRVzYwb2pWZTRqNA?oc=5",
-   "source": "ET BrandEquity",
-   "published": "2026-12-22T07:51:57Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "97e8fda837f5",
-   "title": "Snap files patent application for AI-generated ads featuring users’ own faces",
-   "url": "https://www.mobilemarketingreads.com/snap-ai-generated-ads-user-faces-patent/?utm_source=rss&utm_medium=rss&utm_campaign=snap-ai-generated-ads-user-faces-patent",
-   "source": "Mobile Marketing Reads",
-   "published": "2026-12-22T07:44:29Z",
    "image": "",
    "also": [],
    "sub": ""

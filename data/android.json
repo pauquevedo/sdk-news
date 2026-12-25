@@ -1,38 +1,139 @@
 {
  "id": "android",
  "title": "Android",
- "generated": "2026-12-24T05:21:16Z",
+ "generated": "2026-12-25T05:21:09Z",
  "max_age_h": 48,
  "highlights": [
+  {
+   "id": "1e4e33881faa",
+   "title": "I Built an MVI Library My AI Coding Agent Can Debug Live",
+   "url": "https://proandroiddev.com/i-built-an-mvi-library-my-ai-coding-agent-can-debug-live-b35a9763b2dd?source=rss----c72404660798---4",
+   "source": "ProAndroidDev",
+   "published": "2026-12-24T15:10:53Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*Ln3-7eauWocJtVpRA8bTww.jpeg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "ce64100d5f1d",
+   "title": "Android 18 Beta 2 Out Now for Pixel: Key Features & Details",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uV3VpVC0yMEtUMGlOWHRVeUdBa1ZmRGhMeVBRdERaczJWek1VQU5za3ZsVEpkWHhlZF9sdzc1RktvNFo1THRMYUR0Nl9UQXdJdXRNNy1BR3I0d19LUktBUVZZNlFTUXFHOUxYTk5meDljdDdycGNUSUNB?oc=5",
+   "source": "Technowize",
+   "published": "2026-12-24T15:45:27Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "d34f90bf11a9",
    "title": "Android 18 Could Bring Seamless Switching Between Devices With Google's Fast Switch",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZFV4VEtGLVVmVFJzdFJPaTZQRGoyZU5MT2tkVDMxdHNYdHlCcGNmckRuMlhtSFJ4ZEEybHRlNE05YXl5T2d4eHB3X1Fid01OWkZsX3JJSUNlVXlrbTVaaEFDSXYzWjg0SV9fclRUaTRyYlVpN2l6MGZSeVdlUE02UkJoSEFnT2V1MF9BUE5ITGUwTU5teXoxOUtDRXRxU3Y5SkNaUTdEeTVJR1JlUGNhajhGc3c3M0dnZjBaWnRnSWo2ZllJeEhN?oc=5",
    "source": "Android Headlines",
    "published": "2026-12-23T20:52:53Z",
-   "image": "https://www.androidauthority.com/wp-content/uploads/2025/08/google-pixel-10-pro-pin-ejector-in-top-sim-slot.jpg",
+   "image": "",
    "also": [
-    "NeoTeo",
-    "Android Authority"
+    "NeoTeo"
    ],
    "sub": ""
   },
   {
-   "id": "54f652dea165",
-   "title": "Building a Compose design system without Material",
-   "url": "https://proandroiddev.com/building-a-compose-design-system-without-material-97315625ca60?source=rss----c72404660798---4",
-   "source": "ProAndroidDev",
-   "published": "2026-12-22T20:57:55Z",
-   "image": "https://cdn-images-1.medium.com/max/1024/1*tdDJBxuvoRzRTfNY_LJ8rg.png",
+   "id": "7cdfcca18cff",
+   "title": "build-2.5.20-dev-9361",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9361",
+   "source": "Kotlin releases",
+   "published": "2026-12-25T01:06:43Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
    "also": [],
    "sub": ""
   },
   {
-   "id": "454e14459dbd",
-   "title": "Android 18 Beta 2 rolls out to Pixels with bug fixes, 9to5Google reports",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5Rbnc5X2xCdmR6NDZTQ09fYXpZb2RVTTgtSS04eG5QMGpoYXJnUHJtekxDck9YYVI1d1owN1dCYmlucWl6?oc=5",
-   "source": "Digg",
-   "published": "2026-12-23T19:35:27Z",
+   "id": "5c69ee90baad",
+   "title": "Android 18 early preview: What to expect for the next update",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcE11bmw0UHZBS2kyNWYtMGZxUDBoX3BDYVRVX29NSFlPeko0b3ZEU0dUNGhVbTFSRjhZQ3JLU0VBTG1XelNDZ0ExYThXZHkzcWgwamR0SmFFRTU5bWE1V2tCT0wzTU82OEt1eWtZMFQ1YzlWWFlPczdLOHpxejhpalZXZ0c5N002WklURWMzSlFOSEdXcTAzWVppTE43Yl9BQ2o1dGtMX0lnNHk3OUt0VGlKZXpYaU520gG_AUFVX3lxTE5HUTVCclBBaE56bElBcG5Ic2M4T3M5TkUySVlTeEhqSkgwYVQ4MG45QzFXOXQwUmtCb0VObTNpUUNQdnQ2MEs0c0ZjYmdKQ2ZBRGUwZ1FRYWJjeUhIOXJlb2lfQ0dZMVhwTEduZUdzZm1xSDBtVkdBRXdDYmFPc2RKRlhnZHRGZzVkNUVsX05zZ0Q4UHoyUUxxTks3SlhtS2tULTV1YnZDcWI5YUthckNOLTlZSU5oV3RsbjlfclFz?oc=5",
+   "source": "The Financial Express",
+   "published": "2026-12-25T02:16:18Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "7284dbd767f7",
+   "title": "Beware of Platform Types in Kotlin",
+   "url": "https://proandroiddev.com/beware-of-platform-types-in-kotlin-47b96f9e3419?source=rss----c72404660798---4",
+   "source": "ProAndroidDev",
+   "published": "2026-12-24T15:11:42Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*aQndjjjoVVLa9u6QvFE8fQ.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "07e0782b55cb",
+   "title": "How Does That Blue Cloud Move in ChatGPT Voice?",
+   "url": "https://proandroiddev.com/how-does-that-blue-cloud-move-in-chatgpt-voice-5c4e5b82ef90?source=rss----c72404660798---4",
+   "source": "ProAndroidDev",
+   "published": "2026-12-24T15:06:18Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*pMPOicqRvGoInLbrVoC3aQ.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "72e0b7ad9298",
+   "title": "Your Smart Reply Was Right One Message Ago",
+   "url": "https://proandroiddev.com/your-smart-reply-was-right-one-message-ago-242bfdad0d2e?source=rss----c72404660798---4",
+   "source": "ProAndroidDev",
+   "published": "2026-12-24T15:05:25Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*7-sqqMontr-bXkYtaoiltQ.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b7cf8fdbca30",
+   "title": "build-2.5.20-dev-9358",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9358",
+   "source": "Kotlin releases",
+   "published": "2026-12-24T13:24:22Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "f82ea0bc1afe",
+   "title": "build-2.5.20-dev-9354",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9354",
+   "source": "Kotlin releases",
+   "published": "2026-12-24T11:04:41Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b74277ebde2d",
+   "title": "Android 18 to add cool daylight savings time alert for your home time zone",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQWUyZFA2bFRFVWxfaWVmY0NaOW96bmRvTWRjUTVfZFVlWXhuU2NyVzVpSlhFVTd3ODQzVmtVSWZuSlFlR1d2OGRUWU9Wc2tEemRMZDg4X05ZamJNNmhiVGl4OGswWTlvdFRqSUYxemZRWHI4cG01RTRIWnY1eThHbkRGa3ByS2c4LTBJS3hNbHEyV19yMkE?oc=5",
+   "source": "PhoneArena",
+   "published": "2026-12-24T10:25:02Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "d56863656561",
+   "title": "build-2.5.20-dev-9349",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9349",
+   "source": "Kotlin releases",
+   "published": "2026-12-24T09:59:36Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a0c93fef73a6",
+   "title": "Aether runs Android apps on Macs without an emulator, with its first beta supporting 14 applications",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ1NJaFRwZnpxMTU2Nm9oR3hFRFI5bGNFZVFIRUYwN2FQTy1NRmsweHpKdXFHa2NjUm52cHI1cC1HRG0xQ3VnMDV4TzgwMExOTnJyMm5mNjlXdXRBbHdTcGRHNmhobE42N1RsQ2lFS3J2d214ZVR1T0JIblltMG90a1dJZTRXX3V5NTJPa05EMUgxS3BVNHd4LWpXbUxUTnFSOVZlUmNsTEVYNkc3V3pIWmlfdTNtT1hFaFpoSUp3?oc=5",
+   "source": "KarloBag.eu",
+   "published": "2026-12-24T04:08:09Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -48,63 +149,21 @@
    "sub": ""
   },
   {
-   "id": "082791bdc465",
-   "title": "Parcelize goes KMP",
-   "url": "https://www.zacsweers.dev/parcelize-goes-kmp/",
-   "source": "Zac Sweers",
-   "published": "2026-12-22T21:49:09Z",
+   "id": "b916bba14315",
+   "title": "Loudoun County Faces Fourth Lawsuit From Data Center Developers: Report",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcFQ3Y01nSVZ1SGxlTUdGbkNndjRGN0VzWE9sbUZ4elZMNXlfaVhhSHBiYWtiUVB3WUNDckFDRUtlRFdfdEJHcmxVOXI5bjBJUGRyZURZajBlOUc4Q1huc2kzY1BKUjJmQ1lDRThlVV9LVzlQRXlSM3Y5aE1BeVExSjUyZjZhTzF1clhob0V2LThJMUpzanJfZ0V6eDhWb2E2RUV4aEdvS3gyd1Z0aHlZWDlR0gG6AUFVX3lxTE9mLVZOSlJpQmNRLWYxcG9JdFFXb0VxWmZYSnFmM09wQWlHeDdmVkNJRVFtN2REZ2pDMkV1SHBhUlFZcVFYSTU5a3VlMlBjLUNTUmZZd0RIcS1hQlZVZDQxWFhNbWNoN0RNQXFnUmV4T05qaE1McFpwc3M2aGpDZG5odk9rUGNDTzhYdW8xYWNWSmNfY2REbE9HLUc5WFo4ZF9FdWx3VTN5SXVhWU9rdm9FdS1KenlMNFlzUQ?oc=5",
+   "source": "Patch",
+   "published": "2026-12-23T20:20:30Z",
    "image": "",
    "also": [],
    "sub": ""
-  }
- ],
- "feed": [
-  {
-   "id": "749cdb4ca6a4",
-   "title": "build-2.5.20-dev-9344",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9344",
-   "source": "Kotlin releases",
-   "published": "2026-12-23T22:53:21Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
-   "also": [],
-   "sub": ""
   },
   {
-   "id": "813e4b950145",
-   "title": "build-2.5.20-dev-9342",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9342",
-   "source": "Kotlin releases",
-   "published": "2026-12-23T22:11:31Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "bb4627706271",
-   "title": "build-2.5.20-dev-9341",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9341",
-   "source": "Kotlin releases",
-   "published": "2026-12-23T22:09:52Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "24734ed70901",
-   "title": "build-2.5.20-dev-9339",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9339",
-   "source": "Kotlin releases",
-   "published": "2026-12-23T21:33:27Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "02f2abf0913a",
-   "title": "Google launches the Antigravity mobile app so developers can steer coding agents from Android and iOS",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4bXNuWEhkMTNiaFhkVkZWLUNXUTVFRmZSek51ZUtBV1lLaFBvZFAzeWtYZlZNY3hubkdOVG5FeHRpWTVHQXlXeXVmWGFCOXZIeGdqYUNhRVNFUUlqZ1Z4cmR6OWxoSllTa3RBcUJxR1NqcXhFdVE?oc=5",
-   "source": "OpenTools",
-   "published": "2026-12-23T18:36:24Z",
+   "id": "454e14459dbd",
+   "title": "Android 18 Beta 2 rolls out to Pixels with bug fixes, 9to5Google reports",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5Rbnc5X2xCdmR6NDZTQ09fYXpZb2RVTTgtSS04eG5QMGpoYXJnUHJtekxDck9YYVI1d1owN1dCYmlucWl6?oc=5",
+   "source": "Digg",
+   "published": "2026-12-23T19:35:27Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -126,56 +185,6 @@
    "source": "Android Authority",
    "published": "2026-12-23T11:42:44Z",
    "image": "https://www.androidauthority.com/wp-content/uploads/2023/11/Galaxy-S23-FE-6.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "665c4410b8b8",
-   "title": "US task force says existing laws can hold developers accountable for tech misuse",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbjlyMHhJUGc0eUJyVl9CYkhvZG5ZYzUtTjBVbk1hUExjemRabEFJVHB2d1ZRVlBIS3l5MWh4VXpjVUdjRnlHU1duUE1RNDhkYm91dzNrSFA2cWNvQ1dkb1NzODg5ZmxLR3p1d1lYcTVFZm5VV1pKeTdxQXNEYjhCaXppcGp5VmZBVkxmcXp3VWVMekh4SGdLaA?oc=5",
-   "source": "Interesting Engineering",
-   "published": "2026-12-22T23:33:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "095f5f5a3a97",
-   "title": "Android XR Catalyst Program Showcases Apps",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeTNGWlR1Rlc4c0lVSll6VzVpdE1kbzJIRmx4dVZmS1pQRzN5WEtJS00zZWNMaDNiV1BFWGc1MlE5UlFCNEloaU5XcHc0bllBb1pRLWNzZndMTm9DTS1vX2tvczBuWEFCRzBmdWFpYXpiRXh1YVhvUGpMcVpqM1k5QXFR?oc=5",
-   "source": "App Developer Magazine",
-   "published": "2026-12-22T22:00:47Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "f473cc32dee5",
-   "title": "Android 18 might tell people when daylight savings changes happen",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS0xiQVNGVkQ0cFY3d29GaTFwZXVMVUx0cTZ0QzRuTTgxVlN5TExjMWRZX0MyNTUxZ1FuVkwtRG9zVWpBZ0xibjAzVVpTV3RySFotb0FMTkJCblpaSVBudWVlcjlLRjhVR1NlMTVhQTZabjI4TmhyTW5UczVjd0FzdjdiYTlHLTBobVZnLVNmLUk1YV9oVzNpYmRBeUpWLXZsQ0Vpa1dubUVIamlCeHl2dw?oc=5",
-   "source": "Android Headlines",
-   "published": "2026-12-22T19:22:40Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "8b170c1d2bd8",
-   "title": "Android 18 could notify you about daylight saving time changes back home",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc3JaYThxMU9EVlJlUDlvc3JXeXE1V0tuaWRYcW5NRmgtampnazEzZUM1aXN6MGV2bzJZemxYQ3Bfb1ZxUkFiWjNkRmJXTTFURkcwMUpHd0RSeGpTSVlvMG1mYlZvUl9Wa0xFY1Q0MWxPUlc3dnRURXhiQ3hCc0xKZFlmOG5VdVpqSDRwNnozN1J4NThvNDNWRmhGVURPczFJY0E3SlVxVW4?oc=5",
-   "source": "Android Authority",
-   "published": "2026-12-22T16:48:00Z",
-   "image": "https://www.androidauthority.com/wp-content/uploads/2026/03/google-pixel-10a-review-lock-screen-1-scaled.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "ee27f514c484",
-   "title": "Android 18 could let apps open your phone's built-in screen recorder",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORkJoQXNwSnVQUHhGVDl5dlJVTUtfbm1rcGlSV3ZGeEJGOUkxVGFOY1U4RGpJSVdiUUtmdkJfdXlfc0tFQ1duVjJVQnJzSVdZVmtleDVhcDdxS0d5ajQ5MkNuc1RKbUk0djEzQXU5enI4clV3Z3E2XzNGYjdzamdlYWlZaHQ1amZXQU5MWnRjN1hiY2RDSXhTMTRVNEJtQVE?oc=5",
-   "source": "Android Authority",
-   "published": "2026-12-22T13:21:00Z",
-   "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/Android-18-screen-recording-on-a-Pixel-phone-scaled-1-scaled.jpg",
    "also": [],
    "sub": ""
   }
