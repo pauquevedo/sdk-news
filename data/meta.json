@@ -1,11 +1,11 @@
 {
- "edition": "2026-12-25",
- "generated": "2026-12-25T05:25:42Z",
+ "edition": "2026-12-26",
+ "generated": "2026-12-26T09:45:30Z",
  "sources": 354,
  "blocks": {
   "competition": {
-   "highlights": 4,
-   "feed": 0
+   "highlights": 5,
+   "feed": 1
   },
   "mediation": {
    "highlights": 0,
@@ -13,35 +13,35 @@
   },
   "pub-us": {
    "highlights": 5,
-   "feed": 27
+   "feed": 14
   },
   "pub-emea": {
    "highlights": 5,
-   "feed": 32
+   "feed": 22
   },
   "pub-apac": {
    "highlights": 5,
-   "feed": 5
+   "feed": 1
   },
   "pub-china": {
    "highlights": 5,
-   "feed": 25
+   "feed": 13
   },
   "android": {
    "highlights": 5,
-   "feed": 13
+   "feed": 10
   },
   "ios": {
    "highlights": 5,
-   "feed": 23
+   "feed": 13
   },
   "tech": {
    "highlights": 5,
-   "feed": 43
+   "feed": 33
   },
   "dsps": {
    "highlights": 5,
-   "feed": 19
+   "feed": 9
   }
  }
 }

@@ -1,96 +1,671 @@
 {
  "id": "genai",
  "title": "Gen AI",
- "generated": "2026-12-25T05:25:43Z",
+ "generated": "2026-12-26T09:45:31Z",
  "max_age_h": 48,
  "highlights": [
   {
-   "id": "882cca9ab465",
-   "title": "Christmas AI photo editing prompts: 10 ways to turn your pictures into Santa Claus, the Grinch and festive family portraits",
-   "url": "https://economictimes.indiatimes.com/news/new-updates/christmas-ai-photo-editing-prompts-10-ways-to-turn-your-pictures-into-santa-claus-the-grinch-and-festive-family-portraits/articleshow/137021687.cms",
-   "source": "The Economic Times",
-   "published": "2026-12-24T18:51:00Z",
-   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-209013,resizemode-75,msid-137021687/news/new-updates/christmas-ai-photo-editing-prompts-10-ways-to-turn-your-pictures-into-santa-claus-the-grinch-and-festive-family-portraits.jpg",
+   "id": "38c461d5ce5a",
+   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+   "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+   "source": "The Decoder",
+   "published": "2026-12-25T18:45:28Z",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png",
    "also": [
-    "Business Today on MSN",
-    "Times Now on MSN",
-    "HerZindagi"
+    "WEEX",
+    "Dealroom"
    ],
    "sub": "Image & design"
   },
   {
-   "id": "ffba0fd9a95f",
-   "title": "97% free, 17,000 agent actions and ~50k robots: Hugging Face CEO Clément Delangue on the OpenAI hack, Nvidia's deal and open-source AI",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdWloV1dDTEhvZmJ0aVp3MUlUWS1TNHVZVnREc3d0b1QyYVQ2VV9PQmtsRmNwVGtmdmNUTmVXT1BEaWlWb0VqYzJleTRhZVZQSEdTNHlmRlRXdE81amNYeHNoU1Y1MmpBVmpvLXBhODJKa1lTSlVWcTE3b1BMSWp1UGpNUWt5c2dXZmdrdmF4NnVveEZmUERraV80VG5KWHpKRlBrYmRsU3lFRzdHQWZkeHAwdGMxa3JVNWswd0tzekN6WkNacGVNaDBpbW82LXlITGFnR2QtVDZUV0k3WU9vQ056eHhEQzBIWEhxN2Q3ODBrSFdXLXc?oc=5",
-   "source": "Dealroom",
-   "published": "2026-12-24T17:32:55Z",
+   "id": "6c615b91ce0f",
+   "title": "10 Best Logo Design Apps in 2027: Canva, Adobe and Free Affinity Lead as AI Tools Turn Anyone Into a Designer",
+   "url": "https://www.ibtimes.com.au/best-logo-design-apps-small-businesses-2027-1881842",
+   "source": "International Business Times AU",
+   "published": "2026-12-25T14:56:00Z",
+   "image": "https://d.ibtimes.com.au/en/full/1892803/canva.jpg",
+   "also": [
+    "International Business Times Australia"
+   ],
+   "sub": "Image & design"
+  },
+  {
+   "id": "694bf95c0659",
+   "title": "DeepSeek Adds Image Search to API, Supporting Text-to-Image and Region-Based Queries",
+   "url": "https://phemex.com/news/article/deepseek-adds-image-search-to-api-supporting-texttoimage-and-regionbased-queries-107658",
+   "source": "phemex",
+   "published": "2026-12-25T05:34:00Z",
+   "image": "https://static.phemex.com/pubimg/5f24b9c7d4a63a9b37534cc0f17bac8297747a09775c6caafd6b97af02f9b372.png",
+   "also": [
+    "panews.io",
+    "kucoin",
+    "Pandaily"
+   ],
+   "sub": "Image & design"
+  },
+  {
+   "id": "7ea41bdd3172",
+   "title": "Meta Faces Copyright Suit Over Llama Training and Alleged Book Piracy",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZHY1dllOUjI1WjJJYjU1ejc0eDY1bklNY2NXanNYLXMxR3pHN0c0V0ZhRTdXR1hnVTUtSlo0bExKWG5CeFdHcGVvall1aWdteFhiT2pDUmZZaHFUNUVOeERfc0ViVzVRbFRnU2VyMHBOTmxxZFN5UG54aWR1YUxIV1B2YmljVWRNcDNfYV9ad1ZPRGNZ?oc=5",
+   "source": "gadget.qoo10.co.id",
+   "published": "2026-12-25T11:48:43Z",
    "image": "",
    "also": [
-    "XDA",
-    "BigGo Finance",
-    "Crypto Briefing"
+    "Limapagi",
+    "Demokratis.co.id",
+    "cwibc.co.id"
    ],
-   "sub": "Models"
+   "sub": "Copyright & rules"
   },
   {
-   "id": "bf20d7d60999",
-   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-   "source": "The Verge",
-   "published": "2026-12-24T13:08:03Z",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "also": [
-    "news.lavx.hu",
-    "OpenTools"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "cf2b0a45e112",
-   "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
-   "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
-   "source": "The Decoder",
-   "published": "2026-12-24T11:46:27Z",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
-   "also": [
-    "Zee Business"
-   ],
-   "sub": "Models"
-  },
-  {
-   "id": "dd8ddd4eff50",
-   "title": "White House photographer responds to AI claims over Donald and Melania Trump’s Christmas portrait. Explains why two photos look alike",
-   "url": "https://www.aol.com/articles/white-house-photographer-responds-ai-202042000.html",
-   "source": "AOL",
-   "published": "2026-12-24T12:30:00Z",
-   "image": "https://hermes.media.transform.aol.com/642a3e714ecc539abc18da52c359f0510b8b7116/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/24/1aa6dbab-bc1c-39ab-ad86-a7a54c92465a/0279caa7-7d2e-432b-896a-9989d942f90d.jpg",
-   "also": [
-    "The Independent on MSN",
-    "The Independent",
-    "Tyla"
-   ],
+   "id": "cd538cd8f697",
+   "title": "AI is giving homeowners design confidence",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVGRfNDNhaXVvREhvTmo1UEhLbjhuSktGMmJIOGFHNWg0TlN6dTV5OXltS3pFMFJoQ3NsaHBvWUVWM3A5TXFHZkhob1BwdmhUTm11ZVE5RXdqaGlUR0RHeFprdkRaejNuVEl5cFEwSGFtMGFIcnZpQmt0ZXFzenowRE10SXBBamg3bXJjN19yRWdOU3p0RXFDVHZZNzdOZnI3R2hTbWZXajIxbmc?oc=5",
+   "source": "Observer-Reporter",
+   "published": "2026-12-26T07:29:07Z",
+   "image": "",
+   "also": [],
    "sub": "Image & design"
   }
  ],
  "feed": [
   {
-   "id": "6b2769455844",
-   "title": "Merry Christmas 2026: How To Create Personalised WhatsApp Stickers Using ChatGPT And Gemini",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYV93RXZpaXZ0X05ETEYwWHhyNTJFd0NJQjNwMk9RV1ZHay16VnY4RTgySjV3VDFBZGdEVGlZSk9tMHRXNU1lbFk5Qi1ScVFXYkUxUmFFRzdId2FoSkJCTHBUcWdfT3hWd21pSEJndFlUOHg4cG04c0ZDenM4cFZvWWE4eUp0YjBQanhaN0E5U1hNNHlsQTY2eXJDRE9EZl9uOUxhS0lJRDV0TnNRU1FVNGFSM1Y5R014TWR5SFh2RGpxUVVLQ25QRDlrWEJ6WlVnS1ZTSnA4cnZwd2hDWFV3eVZ6ampJRHhYUVhFcdIB8gFBVV95cUxPc3EtbjVBeEdwNjlmUkFGc1pmQWFUWXNVcDJjdnkxNUNIYnUzYkdabVlpWUp2Y2IwYml4VktfU21sNW9rbmpxUXFPdlVaVGEwU3ZXM0FaWmZXTXdOSktpQnp5MWN5bEtaWC16OHJjd1NIS1JTa0RrTEwyRk9QR1h0d01UWkVtc0NwRWVZdWJNaVFyaDVkcDI1QzNiaTZuNFBXS3dMZXhDamhkaC1rRDVyRDQxTXl1cXVQS2VVOWg5U3JKVEVBaV80SE1WYk5aelM1THAyODNpY01jcW5IakJBWlJwck5GNTU4aGxWdkV1c3JPdw?oc=5",
-   "source": "Times Now",
-   "published": "2026-12-25T03:47:00Z",
+   "id": "8a11965a8a45",
+   "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+   "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+   "source": "The Decoder",
+   "published": "2026-12-26T09:34:32Z",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/claude_logo.png",
+   "also": [],
+   "sub": "Apps & tools"
+  },
+  {
+   "id": "3bd2369a7208",
+   "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+   "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+   "source": "The Decoder",
+   "published": "2026-12-26T09:34:13Z",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg",
+   "also": [],
+   "sub": "Models"
+  },
+  {
+   "id": "4f31a417f18d",
+   "title": "Researchers test AI agents on cloning popular open-source software without source code",
+   "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+   "source": "The Decoder",
+   "published": "2026-12-26T08:12:33Z",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/programbench-pro-generated-image-nano-banana-pro.jpeg",
+   "also": [],
+   "sub": "Models"
+  },
+  {
+   "id": "489da2eaa650",
+   "title": "Google Translate lost 1.34 billion visits due to AI.",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2SEhjdFBzZ1ltOC1lTk0tdVN6WXZoU0NWd25ydkYwblNUZTBla25taWRYZVJHTElPQWo1UDFZQXFLV1ZoRElfZmcwX0F0YVhsdURyOGdOeThsaW1fNlkxaHd2RnN5M09DVmRGZ0tncUZtMlZVZ3NfaQ?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-26T08:07:21Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "7223e1435775",
+   "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+   "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+   "source": "The Decoder",
+   "published": "2026-12-26T08:00:06Z",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/cale_qwen.jpg",
+   "also": [],
+   "sub": "Models"
+  },
+  {
+   "id": "eebd0e680106",
+   "title": "Which AI Has the Best Voice Mode? 6 Apps Compared",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sUHZMdks3Smc2ZlR4anJnZkE5d1BBcHYtSXVxRXpzalVaX1dkZkpmd0ZwZGl5TkRrQXRRTGdYVXpaVnZib0ZoYnBLcmVxUExi?oc=5",
+   "source": "Fello AI",
+   "published": "2026-12-26T07:07:44Z",
+   "image": "",
+   "also": [],
+   "sub": "Audio & voice"
+  },
+  {
+   "id": "c506b3cd4b37",
+   "title": "🧠 Understand how AI peer interaction alters goals",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMUFYc09WNzhKREMxeW1MOFJSS0p0WlVJT3Y3eGdhYzNrVC1ZZDVoNW85bnNSM3h0dzAzbVotSEZpbGdpY0dtZWwtYkZtU0luWTJub2VGMzZqRGpibzRFN1poSW9ob2phakJZclhBU0x4M1ZSV3N5WXExd1JXRC1GWFVOemJqdnpCR0dGQmtIcDJ2T21rMEE?oc=5",
+   "source": "Buttondown",
+   "published": "2026-12-26T06:50:13Z",
+   "image": "",
+   "also": [],
+   "sub": "Apps & tools"
+  },
+  {
+   "id": "014a7272c43c",
+   "title": "AI Textbooks: Designing for Understanding",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jM2oyTy1NY1E2VFVFSExIekU0NzVKTXAwcGVXOUFTeFkwZS1pVk51UzNkQW9ScnlORzM2bGNpak1IWldmWWphSUgxNjFNc3lOOTVOQmZKeE5Tdw?oc=5",
+   "source": "economy.ac",
+   "published": "2026-12-26T06:43:37Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "0442b81b208b",
+   "title": "Spending on generative AI apps doubles to 36.2 million USD in 2026",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaE5mVkRxYkhPZTY5cTdHQ20zelFYTlplYS02cm8tbXdTVTZSS1ItMTdSeS1HTWdOcUhjby1DTWR2VEN2ZmRyazhqTjFfTkxPb01lOE1qejhzUF9rb0JMS3VHMThBUHhHRFhZcjl2V3lwQnAxR1VDYVpDUUhKc2VsSkFoczlBT1VndWEtWW43Q0YtNGplVDI3bzFscVZjTDY0RlRpVjVvTQ?oc=5",
+   "source": "Báo VietNamNet",
+   "published": "2026-12-26T06:03:00Z",
+   "image": "",
+   "also": [],
+   "sub": "Apps & tools"
+  },
+  {
+   "id": "683db2cfe3fc",
+   "title": "Suno v6.1 Improves Audio Quality in Long Songs and Reduces Stem Bleed",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5tNGxGRHVncVNkQUFxQzAwWFpaU1VVQ3NDN0hjVDJTTUJsUWlEYzRfdmdiazZhSS1UZ05LcVhVR0x4czQ?oc=5",
+   "source": "월간 믹싱",
+   "published": "2026-12-26T05:50:00Z",
+   "image": "",
+   "also": [],
+   "sub": "Audio & voice"
+  },
+  {
+   "id": "dd8a7e0f9141",
+   "title": "Quoting Sholto Douglas, Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "source": "Simon Willison",
+   "published": "2026-12-26T05:10:47Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a6abd8bfa1f7",
+   "title": "The Future of AI-Powered Photography: Making Everyday Images More Useful",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObHZCRm55Wnk3c3ZYQndEbUQ1d1VyUkRvMGNwa3NoMzF6VWFZMjhDZDBNZ25VWGw2LUhCT3hhaW1DdWRLb21FOFFraWZXRVJGNkRkUjVxUlNqTEFZT0d3a3Y1cjcxWGNyQXdZMGd4YkFJZ1dNQWFZQVNWajhKcXo2d2FsVjRkdzlaVHpnYTNERHpGdG1UZS14T2Vwd0lTclRUU3V0OEpZTFc?oc=5",
+   "source": "Vocal",
+   "published": "2026-12-26T04:38:27Z",
+   "image": "",
+   "also": [],
+   "sub": "Image & design"
+  },
+  {
+   "id": "1b23ddbbf995",
+   "title": "How EzMaker AI and Nano Banana 3 Are Transforming Online Image Creation",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSzdFdUlYQ3VwZE5FU2hIVlpaVk1IMDYyV3FoUzZ0TGdfY1MzNWRwMkk3X0RxVTV3RXhncmktQXdCWE8zUHZwcEpIai1WMjBqeUItQkVkVVZCaXJoQXAyZE4tTGFZcjZ4Ui1xYV84cWVhaTRIM18wQnJEMndSZDZpSnhUU1Q0ak1FNHI1SlRsVDhmcDdFcU1wQmZHYk1pTWxHNWNQc01iUjFlNDBuVUxVU3FwTzU2dw?oc=5",
+   "source": "The Hype Magazine",
+   "published": "2026-12-26T03:36:18Z",
+   "image": "",
+   "also": [],
+   "sub": "Image & design"
+  },
+  {
+   "id": "e047e3c8edec",
+   "title": "Buying AI Training Images? Check the License, Shutterstock Expert Says",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV1RadC1pVUJGdFRWVWp3eHg2cTRmRFVfZUdPZFpweGJ1am5Xb3pwcWc5T1ZEcl9JMTR2RDFXbEJRYjQtc3REU0d5QzYzYTEyb2c1OWVQVi1LdnZfdU5ERWcyeDFXRkJocW1GSjFWSlpIZTBVeGh5TmNKdWRwbDlSVGxBc05OdU9O?oc=5",
+   "source": "TechRepublic",
+   "published": "2026-12-26T02:15:16Z",
+   "image": "",
+   "also": [],
+   "sub": "Image & design"
+  },
+  {
+   "id": "781cdf51c38c",
+   "title": "Why Is ChatGPT So Slow? Causes and Fixes (2026)",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kUzF5Y1otenY2cW1wLXBHRmJHRElBbkJDNlVVT1RsdWtBUE92YkxHMkhvLVdIbFphekFjMEJ6RUQxbUdSa3BoNEI2SGx2a0pwWTRWUWtB?oc=5",
+   "source": "Fello AI",
+   "published": "2026-12-26T01:50:20Z",
+   "image": "",
+   "also": [],
+   "sub": "Apps & tools"
+  },
+  {
+   "id": "974a8bf15744",
+   "title": "Meta accused of big spending on 'systematic and widespread copyright theft' — to feed AI models",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnbW5YWk91amhzWVprY2k5LXBMUjBORmNCRjIzV3cta19aX3dLdUd4VWYyZllBNU01V29VU1hUOUlfUHlpNmE4ejR6bk9tQ0pJQTR3Sm9xb050OGVPWnQ4clFMdWVaaDQ?oc=5",
+   "source": "Blaze Media",
+   "published": "2026-12-26T01:47:54Z",
+   "image": "",
+   "also": [],
+   "sub": "Copyright & rules"
+  },
+  {
+   "id": "49bf71a33477",
+   "title": "Breaking: Overwatch’s French Voices Have Paused Recording Over AI Cloning Terms, Says D.Va’s Actress",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1pDdHlKd2g5UG9jSE1NanBRUXY1eXRpMF83VDFMdW5iRGQzUURMUkJ0UVV1b2pOU3FlYnAzQmQzaERJb1JEeW5fVnlPRWlmM0hyVHQxbC1CV0ZuLWNzUWtJall1czkwWGdSWVQ4TjBJWURuQ2xvYXBVcnlaN3hBeEM3d3VYMms2eHdFaVUyRUhxZkNDa0x2NQ?oc=5",
+   "source": "Voice Over Herald",
+   "published": "2026-12-26T00:00:00Z",
    "image": "",
    "also": [
-    "Mashable India"
+    "Windows Forum"
+   ],
+   "sub": "Audio & voice"
+  },
+  {
+   "id": "c29ce0efef08",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "source": "TechCrunch",
+   "published": "2026-12-25T23:25:29Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "cd33e659b7e3",
+   "title": "Mistral's Voxtral 3.1 claims 37% fewer transcription errors than ElevenLabs",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ0tpWmU4cmJybFV0dVQzVmRhaGJ5Z1d5a3VmNHoyVkVldjlsRXV6SVVwdkJ2MTVueTc2bVN0bWVxNXlRTVhaLTh4dk42YWEzZGtrUktnaTJ6U1U1Rm5IQjM0QTFsdFBlNHVVVS1zT3hObFI4M192ak9RRVc5R0EwWFA2LVFxUFJfb0p3VXdwbktqWDlZcXZWbA?oc=5",
+   "source": "MLQ.ai",
+   "published": "2026-12-25T22:19:26Z",
+   "image": "",
+   "also": [
+    "Digg"
+   ],
+   "sub": "Audio & voice"
+  },
+  {
+   "id": "7cfc1a958de9",
+   "title": "9 Best AI Website Builders for 2027: Prices and Limits",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ET1FqV0hxZlFhMW5DWFJWR1FzclZTbTUzVDFNY1BrdWNqT3Z1V3R5SXozU2VhcWpLZ1UySUlDZTJsOXZUMEJYTWFEMFBBeVVVMDlnZmt6OVNwRkNr?oc=5",
+   "source": "Designmodo",
+   "published": "2026-12-25T21:52:01Z",
+   "image": "",
+   "also": [],
+   "sub": "Apps & tools"
+  },
+  {
+   "id": "eac43f9e8317",
+   "title": "MD Anderson uncovers what attracts immune cells to tumors via new AI tool",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRUxLSV9SSzA5RFNwazFHbXI2b0RaTjlCOUJPeDJ6V0d3N3ZEc0J6MTBRSjdLTU1MTEs2MkpySWc0ZGt0M3I2MzBLeTlpMmRjVWNkTW9nQm82azZadmFHSUVEWFVNMzlhblVlN2VWTHRUckFXVmNycmM2bVRTMUZ0SXJCYw?oc=5",
+   "source": "InnovationMap",
+   "published": "2026-12-25T20:33:32Z",
+   "image": "",
+   "also": [],
+   "sub": "Apps & tools"
+  },
+  {
+   "id": "ff7c661799fe",
+   "title": "Flux to USD price Chart",
+   "url": "https://crypto.news/price/flux/",
+   "source": "crypto",
+   "published": "2026-12-25T19:33:00Z",
+   "image": "",
+   "also": [],
+   "sub": "Image & design"
+  },
+  {
+   "id": "9fc36fb3866b",
+   "title": "AI Companies Are Paying People To License Their Voices — How Much Can You Make?",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUHlPelRkcUhKSEc4U0V1d3FrdWtjdHk4NXZZcTRGMnZhZUJlMjB1bFRZanRndUhUU2xfdUNBZlB0TkVFSnlzX0dfRExFb1VJaWhLMDNsNmVMVlJNNUs3SVhsUWN2d2toWG5Pc0g2NTdLTjJaVlY5cGx5WnRNR1kzQkdhdmRSaWs?oc=5",
+   "source": "AOL.co.uk",
+   "published": "2026-12-25T19:30:33Z",
+   "image": "",
+   "also": [],
+   "sub": "Audio & voice"
+  },
+  {
+   "id": "7e38a33913e5",
+   "title": "Open-Source Community Strikes Back: Chinese AI Firm StartLux Adopts MITNC License, Refuses to Grant Anthropic Rights",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sVFgxYjZjQ29uZnhGYjdVSXFsVjJma0p3V2YzRW10aGhKQlA5Z1lEdkpYMUl3QmVVbmU0RGduWGVLUGYxbFNJNjJXd1JqTHB5bmE4UHJZR3NOczJ6R0E3VzFGZHB5UFlDZTItSGh0b0dsaWI2dlE?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-25T18:25:00Z",
+   "image": "",
+   "also": [],
+   "sub": "Models"
+  },
+  {
+   "id": "b7b48ae104a8",
+   "title": "Andreessen Horowitz Funds Sexualized AI Apps",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbVJKWTlwZ1pBMk5vR0FqUWU1cHVla2JiNVRUMEhUM25wRlZCVWpUWEhsV2J6ZHc5TlBLbTVWeTRTX1Itd2xBVXBfV0ZCSjNYLXVNSE5DbXBSZG5CcFZTLWM3R2pVOTI3S0paM1gyMXlnTU5hekhXbFNkWkVDVHFUQTA1OXM2cWk0TFU4WUwweFptMllFclRaSw?oc=5",
+   "source": "Brief IA",
+   "published": "2026-12-25T18:17:13Z",
+   "image": "",
+   "also": [],
+   "sub": "Apps & tools"
+  },
+  {
+   "id": "59854f1672b7",
+   "title": "Rankin AI – AI Search Visibility Platform, Brand Tracking & Citation Analysis",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLXdiejZSSk5haktkSE9pQ0FHbEpBcHpBbDFSejN5TzJDMzVKQzZNVjVvamRybUstTEoxa0VWUWtrSGl3OWJILVdsbHBxZ3hwWjdpVmczVFpPMXgtSjdXRE4tMXZCZkFfWWduRUlUZVZENnhsMVVVaFQyWHdDcFZwRkVQMmgtMGxfaTl2M2tiUUZuNFRQTVF0SjlCdw?oc=5",
+   "source": "quasa.io",
+   "published": "2026-12-25T17:54:19Z",
+   "image": "",
+   "also": [],
+   "sub": "Audio & voice"
+  },
+  {
+   "id": "dec377a47079",
+   "title": "Meta AI and publisher traffic, what the court files say",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWHh4aFlPLUl0eGVsUjJFTkVYOVppOU5ZNXYwWUVXQXJLSnI1YnI2ellzLU56QjZpRkV1anhvOUFWOWd2SVJSR0N3cTJ0WnRlMnJLa245V29XT0dnRDVhLUowemJLWjJwcHdzLU14VmcyZXQ4ZW9RZ0xOSHRFNlFrWFdGUGc4NGlrbUxMVmJheDJ3NDJJZWc?oc=5",
+   "source": "Meteora Web",
+   "published": "2026-12-25T17:34:30Z",
+   "image": "",
+   "also": [],
+   "sub": "Copyright & rules"
+  },
+  {
+   "id": "20591410ae7d",
+   "title": "AudioPod AI – Online Audio Studio, Speaker Separation & AI Voice Generation",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQnNNNXloUEpWdDV3c2VOS09uMGNDOWJBYkVfeXp5a01Ec2NMVFBBM01MWFhxbzJFd3FFbHA0dm5NLVhlczFXUXdJVWRpLTc4U3llWlNqckJKVjAtbGJpN0JLS0JWOTN6V0doLVVOS0F2emk3MGJ3TXh5V3hmT2tzWUpjd0VWV0xycTRlMmNUTTZtRURWZHJxWA?oc=5",
+   "source": "Quasa.io",
+   "published": "2026-12-25T17:30:01Z",
+   "image": "",
+   "also": [],
+   "sub": "Audio & voice"
+  },
+  {
+   "id": "c0f1cde9d1be",
+   "title": "SocialCTL – AI Social Media Management, Content Creation & Automated Publishing",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb013REdtaEgtc0s5eDVpUEZpQmI3bjlndmVLeFVjTk0zZU5NMFJYVTN0VVhfV0hVYm8xNWFSemRwb05WdFNuNk1uakZoQ0xyeUN1SXhqeEt1M1NSaFYzV21IUDRJUC1kQ240VUV1YjUwTFNZUkRVRnJVRHF6WHhIWEROdEYzbnR6dUhoLTN1YVFxVFpabmJWTTVBZktUZw?oc=5",
+   "source": "quasa.io",
+   "published": "2026-12-25T17:03:50Z",
+   "image": "",
+   "also": [],
+   "sub": "Audio & voice"
+  },
+  {
+   "id": "fbed8c232f4e",
+   "title": "When Do ChatGPT Limits Reset? 5-Hour, Weekly & Reset Types",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtTC16ZjY5emRZVlhaUUZjemtNbHV1YnB6ZlBCdWN2RVpSV0FKU1FnaGNWdHdaMkhkYlRIcHB6cXFsSGhSQzUwSFNnNA?oc=5",
+   "source": "Fello AI",
+   "published": "2026-12-25T16:58:18Z",
+   "image": "",
+   "also": [],
+   "sub": "Apps & tools"
+  },
+  {
+   "id": "88317d621a50",
+   "title": "What Is Nano Banana 3? Technical Architecture, Production Capabilities, and Honest Review (2026)",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZGhubE0tQmdNbTRkRFpLM2pidVZvNU5XN2xXVnMyMUhLTWROYktfNWYxbWtkZUJ3QUNFWVY5aGFSaFhNZ244TG0teDQyWjA1QTJic2dvZGtpNGtaOEZFM1VpUzhZUHRjWXJnYXhUc3liZ2FScndxRWFCNGxfUTJTdE1BMlRnSHNTRDFQNXhRVVY2WmhVOVZkMW93dkZPXy1RV0N1TDFfWjZKT3QySlZxX1VXTks5WFRnVC14Q2xOZzJ6Z0FMYWd5V2Fn?oc=5",
+   "source": "The Good Men Project",
+   "published": "2026-12-25T16:54:30Z",
+   "image": "",
+   "also": [],
+   "sub": "Image & design"
+  },
+  {
+   "id": "52882cbd8eed",
+   "title": "Wubble – AI Audio Platform, Music Generation & Conversational Editing",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOazRqem42SEhvZ3FNcXA5aTZPVzFOdjFVa00zTnFOQ3hWUF96OHduLVFMZlZZUnM4UnZEbW1ndUpxOHlNRWpaVG82MXBKYThPRkFXWllmZ2tKd0RTaGhQZDhtdlZpakUwRDZ2dVRweVJLS1RYRk9UTDVrWXlrQk1pZ0NTNXd3dmxseThLRUp5Tnk?oc=5",
+   "source": "quasa.io",
+   "published": "2026-12-25T16:34:18Z",
+   "image": "",
+   "also": [],
+   "sub": "Audio & voice"
+  },
+  {
+   "id": "a6f0f42e535b",
+   "title": "Anthropic launches Claude Design: AI that creates prototypes and presentations at the click of a button",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQjV4YmtqWVZhUFBLVXV2c1dSanUzRG52d2JibnFES05RZzRncWMtOGIwS2dnS0NqTUFQY2pqNnpwLVJVQ09MaXVyemJZN3BJSXowUVotWlpnZURwU0hfQ0pZNEF3a2gwbXloeDMyVXBJeGxjLUhKVlBiNFZ2em9pQTJJengzZ3ptMFJGU3JwMmZlWnBJRHdELTBLTVJocndKNmUtbU9mdWU2TWw2N01CNTlZeDVmc29mZ3BWMU11WmxSSHlhbmhpVUtYRC10VnB2c3JvUExueFRubGxJVjJ5OTUwbi1FaUU0?oc=5",
+   "source": "آي-فون إسلام",
+   "published": "2026-12-25T16:21:59Z",
+   "image": "",
+   "also": [],
+   "sub": "Image & design"
+  },
+  {
+   "id": "d72aec75f52d",
+   "title": "sanoTTS Packs an Entire AI Voice Into One QR Code, but It Fumbles One Word in Nine",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVFNHSGszREpxRjk2aGdha1l5bWRYcmJPQzhjNWdVOGVFWmprTDRXcUs2MVFzcUxtRWdBSHBOQXpZeHQxRFlTWnFERXFDODNhbEZKdWQwOC1zYnlIcTBzN0ZwQk5ZNWNwZjhUUGNxVkhiWmRTNmhTNW1FQmVWSFJfQ1VtbUxqOGFnWTZqVFFIbmJ3Zmxzd2c4d2R2c2JEX0pkR1QyZWJwRHQ1NmthdUE?oc=5",
+   "source": "Hardware Busters",
+   "published": "2026-12-25T16:08:37Z",
+   "image": "",
+   "also": [],
+   "sub": "Audio & voice"
+  },
+  {
+   "id": "40a57cef38cc",
+   "title": "Phosphene’s Free Offline AI Editor for Mac Now Speaks Arabic",
+   "url": "https://tbreak.com/phosphene-offline-ai-image-editor-mac-arabic/",
+   "source": "Tbreak",
+   "published": "2026-12-25T16:01:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.wBVkiZx0TdsnOH6yZXjjqQ&pid=News",
+   "also": [
+    "Tbreak UAE"
    ],
    "sub": "Apps & tools"
+  },
+  {
+   "id": "7a1c4ae175fb",
+   "title": "Claude vs ChatGPT: 2 New Models, 2 January Deadlines",
+   "url": "https://shattered.io/claude-vs-chatgpt-two-new-models-two-january-deadlines-dec-26/",
+   "source": "shattered.io",
+   "published": "2026-12-25T16:01:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.alZiSFxzRTyCdqxC_LtWxA&pid=News",
+   "also": [],
+   "sub": "Models"
+  },
+  {
+   "id": "e460494d7859",
+   "title": "ChatGPT for Beginners: How to Use It for Everyday Tasks in 2026",
+   "url": "https://www.online-tech-tips.com/chatgpt-for-beginners-everyday-tasks-2026/",
+   "source": "Online Tech Tips",
+   "published": "2026-12-25T16:01:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.zCR6s1r9Rkm07gN5od1iTg&pid=News",
+   "also": [],
+   "sub": "Apps & tools"
+  },
+  {
+   "id": "ba95a5585e0f",
+   "title": "Alice – AI Study Platform, Course-Based Quizzes & Oral Exam Practice",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOWlySlJkbDJPTmE5ZjBCeF80MkpDeGo0VEdSTFBhUWhfVWRkdmdlalpxYVJBZVNpNGV2WnUxZjFNYmRtbHdNZ3JLSmF1dWJQeW1kd0VIZVBtTGlfNE5PdHM0Mmh3dGZtYXJxWU9feHlYNlptQ2VUNWl0V3llYVZWOWRXNmNJdXJxb3hfN2cydw?oc=5",
+   "source": "Quasa.io",
+   "published": "2026-12-25T15:52:18Z",
+   "image": "",
+   "also": [],
+   "sub": "Audio & voice"
+  },
+  {
+   "id": "efc677c4158a",
+   "title": "TravelAI – AI Travel Platform, Portable Traveler Profiles & Trip Planning",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRzg1N1kzdDBKclVsOERLQWtCazZUT2xvUC15YVJUc25fNzlpOUFhYzRsUmQ4ZGQwV2pSZnZ0c0JHaVBnb1BXTmtTMVBtZXAxUGpmUGFzZHV6WFZ1NzlEdDY2aUNlMWNCam1fdTgwNVNzclBmUl9hbVdYMmlVUmZILWpfcHAtdTNvN19tNDhnY1JlN1JXclE?oc=5",
+   "source": "Quasa.io",
+   "published": "2026-12-25T15:45:21Z",
+   "image": "",
+   "also": [],
+   "sub": "Audio & voice"
+  },
+  {
+   "id": "06bb862f33e5",
+   "title": "An AI-generated sequel to beloved Chinese sitcom brings fan creativity, copyright protection and rules governing AI into focus",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8ydFlSTXlaZEhqTUpSRFcwRlZVWmg2MWNuZnIwRW1YRFY5bjB3TjFNcmtHbEdHMEZLTWZORUItaWIxaWJPN2I4bVlaSEJONV92QTR6T2JmWUxKTDlrSEJySlZ3?oc=5",
+   "source": "Global Times",
+   "published": "2026-12-25T15:27:00Z",
+   "image": "",
+   "also": [],
+   "sub": "Copyright & rules"
+  },
+  {
+   "id": "b35a648fe01f",
+   "title": "ChatGPT Search Personalization: What Stays On With Memory Off",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yVDdfQnp4YjBHbkhNVWM4cVJkREVBc1I3YllfbGxNSFZRUy13U3V4UUlvTEdsM1V1dzhPQWtoeEhhS3pZMDZWTGxTcjRBS2JDdlk5SVRjR2hJQzBtYXphV2tvN0hHN3VhNDA4N3paRkhDRWhnRnc?oc=5",
+   "source": "DigitBin",
+   "published": "2026-12-25T15:11:48Z",
+   "image": "",
+   "also": [],
+   "sub": "Apps & tools"
+  },
+  {
+   "id": "979de56e46cd",
+   "title": "New AI model sharpens 3D pruning maps for dormant apple trees | Newswise",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeThmOHA2TnhQSG1vZFROdWNxaThRRkNpQ1hodVE1Vjlibjd2SFZYb1JuU2RWLU5JVDMzOFNnRld6S3NHZ0FFMTBFM3pCcUV0emJvY0pLSHNLWVRGWkwyb185bjZ0UF9kRm9qTUZxLXBYM0hiNWxsMVVMQ095OFRwN0tkQXdsQW5GU2ZhZ0hzUmt0bEQtREpwR1JIQdIBmwFBVV95cUxPeThmOHA2TnhQSG1vZFROdWNxaThRRkNpQ1hodVE1Vjlibjd2SFZYb1JuU2RWLU5JVDMzOFNnRld6S3NHZ0FFMTBFM3pCcUV0emJvY0pLSHNLWVRGWkwyb185bjZ0UF9kRm9qTUZxLXBYM0hiNWxsMVVMQ095OFRwN0tkQXdsQW5GU2ZhZ0hzUmt0bEQtREpwR1JIQQ?oc=5",
+   "source": "Newswise",
+   "published": "2026-12-25T15:05:00Z",
+   "image": "",
+   "also": [],
+   "sub": "Image & design"
+  },
+  {
+   "id": "4237fcae58fa",
+   "title": "Live3D AI Image Editor: Transform Your Photos with the Power of Artificial Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcFRJZUVoZk5lcEN3QUE2WC12U2J3VGRMMmJKXzY5d2hPYkZNNUFmM2lwa2tfazRST1NYcG9lWE9pbXNtSV9vOW9MV2VQZTloTHY4M1R3SDVCcFl4SkJ6OWFMLS1SOVYyRnpqY2tFZ0tIZUpYb0pid1dxRDhyaHBJcDVRa2dKd1RNQ2RqQk1fbk5NVFNDamVMdU12ZTJIQXhTUDAxSTExdkNFV3BoMjhKZC1qZ0VlUzQxSHZjQ2FFa2tzOFU?oc=5",
+   "source": "The Good Men Project",
+   "published": "2026-12-25T14:36:12Z",
+   "image": "",
+   "also": [],
+   "sub": "Image & design"
+  },
+  {
+   "id": "ae453a80a784",
+   "title": "AI-Powered Interior Design 4.0",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VVWktaDNsbDdsOGo1QWFwODJlUXY4bl8zM2htSEJ0OTBDMmdUWGM5YXhVTG5Ha1kxS1ZfRE9nU1J4NklLLUNYOXJ1eVNzVll4M055TWNrR0VJUUs3aTZVVGVRbHRaeDNDTW90QjBWaURmaXI5NWc?oc=5",
+   "source": "Parametric Architecture",
+   "published": "2026-12-25T13:17:56Z",
+   "image": "",
+   "also": [],
+   "sub": "Image & design"
+  },
+  {
+   "id": "af603fb262a4",
+   "title": "Meta spends over $100 million a year licensing news for AI, filing says",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPODZQYmZraHdWUGdUaWs0RHRxRFBwMzBIMmo1bkEwUkpHeWFLUEJPc0RsUURMSHlBYURvZG9PNTVaNHJnb2ZiSzBqcUFFcWVLR0N1eXdSQzNZU21Jckw0YVU5blNiWFlmbXhnNm5wMVdQS0ZwOTdjNXVWQ1NvZUVhLVEyenZucUplUWg5bzd5UDk3UTdv?oc=5",
+   "source": "MLQ.ai",
+   "published": "2026-12-25T12:54:24Z",
+   "image": "",
+   "also": [],
+   "sub": "Copyright & rules"
+  },
+  {
+   "id": "08654fe0a9df",
+   "title": "From Snapshot to Studio Portrait: A Practical Guide to Writing Better AI Photo Prompts",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMkJScDljeE9EaU1JSEFuWXpsZmNTaVh4TEZUUXBXMWgtNEZONWJtTjU3NlM3ZHlWTHZhcGtHUjhBMmV5VGMwUXhnZGhDdVUyN2RCT1QxZ29INVZNMThwNktvbHhxN2xHMjl6cWdvOE95SE5OSHp5alhvRm9mZFBEbUE3cU11bkdMYXItc3pXR0FNM28xTUZ2TXFLcnI0N1UtOXRYZjJVd2tBS2ZpbWdDMUdvZ3VMVlIzTjBSZnpTZE0tTzV5V2Y2aQ?oc=5",
+   "source": "The Hype Magazine",
+   "published": "2026-12-25T11:55:55Z",
+   "image": "",
+   "also": [],
+   "sub": "Image & design"
+  },
+  {
+   "id": "4df273bed2db",
+   "title": "Entrepreneur Challenges Meta Over AI Training and Publisher Losses",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Fb1JhQlhiVDNWUC12Mmt5VnUzQXJWcGl1ZGxKTndnelVGZG5LVG5xd3NDczRwak00Smp0Q05oVTNzSmhKTDJLS0dUQm5MZm0tMDRJS1V0Ujh6bVlyM1dBVGZaOTlrRWZ2MlpYOG9Zaw?oc=5",
+   "source": "Peradaban.id",
+   "published": "2026-12-25T11:42:45Z",
+   "image": "",
+   "also": [],
+   "sub": "Copyright & rules"
+  },
+  {
+   "id": "909d99276da9",
+   "title": "China AI Law Heads to Lawmakers: Generative AI Penalties Still Lean on Other Statutes",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOc3p3c2hIRVAtSkZCbG1UQTNRR3JxMTJXemQ3SmJtRnR6M0UyaTd1SzdjOFhyWU80V29ELXZsUkdDM19USURMT292SXFNQWU5WUl3NlNMLXpoaUpOOGJMTXhNRVl4QnRCQmV6Q1JZdTRJNGJENHotUjdiTng4a0hqRmZiWFNRZUFZRDQ1Uk05MlE2SU1yU0NVZWxCZ1BkZ0F6dEc4bUdOU2NHS21MUl9zZVk2cUFDRFZkRHpXM3ZpNUpfdDBvZXk0azhLeWFvQQ?oc=5",
+   "source": "Tech Times",
+   "published": "2026-12-25T10:52:51Z",
+   "image": "",
+   "also": [],
+   "sub": "Copyright & rules"
+  },
+  {
+   "id": "a0d99c4125d0",
+   "title": "Chinese Open-Weight AI Cyberattacks: 19 Targets, 10 Hit",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSjNqVkpYaDBrVmdiUDQ4a0xjX0lEX25pb21lMVJZZHRjV2NIU1lXUXFLTktoMWRlUG5URGU1ZXlRZlNNMFExYnZyZE1RTUVHQjFFWEExVXAxTDk0X1J2NTItMVJ2d2U2b1FiN3pjTzZTaVIzNWJSNlc4Nl8yckQ0SkJBRVVFOTBiaUlhdjBHNjdCVDY2LUNlUTlEMk8wM3l1cDV1bWZsMFg?oc=5",
+   "source": "shattered.io",
+   "published": "2026-12-25T10:49:05Z",
+   "image": "",
+   "also": [],
+   "sub": "Models"
+  },
+  {
+   "id": "65a681f7036c",
+   "title": "Meta Accused of Using Publisher Content to Train AI, Diverting Traffic and Sales",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GWFFoTGt1VXN2clc1UHEweS1vRlBxQW9qTFhfT1d0NEVWMEVBQ2kzdDRfQ0dRTVl6a2I2S1pVeXgxYzQxSlBiaFNaUlprYUN3V2ZsMVl1OA?oc=5",
+   "source": "OECD AI Policy Observatory",
+   "published": "2026-12-25T10:42:20Z",
+   "image": "",
+   "also": [],
+   "sub": "Copyright & rules"
+  },
+  {
+   "id": "c1887debaf6d",
+   "title": "Taiwan’s first AI copyright guidelines urge licences for training, deny protection to AI-only translations",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1S1hsUmZkQkxuaG5taWc0UzJ0cnJ5NVUtQ0liTzNJQUVLby1HejZkQkluQjF4YWczUWVFTmxGb2NHWHNUZUJWa2ZsS0sxUDhid3dxbFE3TWVUd3d5YXNNSVdnZjJTdXpzNDZjVkd3LTZVUG1LNVBscGxB?oc=5",
+   "source": "CASRAI",
+   "published": "2026-12-25T09:32:29Z",
+   "image": "",
+   "also": [
+    "Tech Times",
+    "Rti 中央廣播電臺"
+   ],
+   "sub": "Copyright & rules"
+  },
+  {
+   "id": "b6549c45223e",
+   "title": "Entrepreneur filing cites a Meta AI test with outside citations in just 0.24% of answers",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLS1vdjZReGdFNWZMdDIycHdERW9STlhiUWlHQzl1SmpxajJYYWNGdjY3cmh2QUo0QjlNMm9FZVk1dFF0TUZKT1hndU9fNlBUTW42R09sUmdJSERjbDc0WTV4UHNKX3ZmSWxSYXZHenBoazZ3NFZGUndpRzFZRTRpZ3RzMVNNV0JkT0R3NjdZNW5reHBUaWx4ZUhOSnJQTEUydTByRGtmaUltRjl6ajZ5Q2VlRmpxLUlzUW9ZOU13?oc=5",
+   "source": "Superpower Daily",
+   "published": "2026-12-25T09:11:24Z",
+   "image": "",
+   "also": [],
+   "sub": "Copyright & rules"
+  },
+  {
+   "id": "6b3d8266f1ba",
+   "title": "Seedance 2.6 vs FLUX 3.1 Video: 141 Elo for 2.8x the Price",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93UFFoa1I3ejdBY2p4b2tXdkE4RlMzMmllZDFHM2t5TDhjWk9MajNacldpSXRMNW9jOWNabG1tMm01bEVNbUNwUHR1bFBvMFRIYjJRcXV4eHFnQ0RZbHI1QkM4dFg4eU9zVnRicmR3?oc=5",
+   "source": "OrcaRouter",
+   "published": "2026-12-25T08:39:55Z",
+   "image": "",
+   "also": [],
+   "sub": "Image & design"
+  },
+  {
+   "id": "2318e9e9b5d9",
+   "title": "Hugging Face and Mozilla Join Open AI Coalition Opposing TRACE Act Download Checks",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSk9fQWUxVmhFNnczelVBTDZZOTJHdzk2Mjc3blU2RkJJWGpaMkU0UWl3VDFRUXVSdzU0RnZ3VVQyZDhEVVlIcDk0UDhfTGpGc1BadWV3NTJJTFh2WGFPd2JqSXVaREs2ajFSMlMwaGp3MDdNWWcwclJsX1JFUk8zeGV4QzVJS1hsemtQY1c0czFqNWpRWTIxOENEU3lfQzk3WHkxUjlpOVNSM1JVMko4NkF2YWpoY3M2QjZMVQ?oc=5",
+   "source": "Windows Forum",
+   "published": "2026-12-25T08:17:50Z",
+   "image": "",
+   "also": [],
+   "sub": "Models"
+  },
+  {
+   "id": "c5898ec4e5fe",
+   "title": "flux 3 runs on 8gb gaming gpu",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aMVhMam1XZzBUMUF1d2ZNR3JLY2FSWVZvVWxlSTNQSThiQ1NabHNWWWJ3VUFpSi1ScFE0NFRybXhvdjNmQXVWMnY0eEZpajZiSkRSeWF1SnNjNC1LWUtScEU3QmtSYVIzbWpEVlBn?oc=5",
+   "source": "Startup Fortune",
+   "published": "2026-12-25T08:15:04Z",
+   "image": "",
+   "also": [],
+   "sub": "Image & design"
+  },
+  {
+   "id": "69583ad04087",
+   "title": "Meta employees admit their AI models harm publishers",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV2U4NGs4UjI4MWhBa0VfT1FLaUJDRk9LOWVpQXViTzMwUnp0Q0hJODNpMk1pY3pZT0VZQ1AxU0h3M19GeUh0NVFQN2pwV0RaU2RaelpqNGhRVTJKbDNtSXk5eWNQR0FjNl9MbGpwZTlZZjVDdUFuT2ZUVWtBNUl1a0Vka3ZlRzI1Y3NqR044Y1cwNFZzbDNncXF5MWJLZGVJZzI0cWJ2YUdvQTJEODM4?oc=5",
+   "source": "NewsBytes",
+   "published": "2026-12-25T07:28:50Z",
+   "image": "",
+   "also": [],
+   "sub": "Models"
+  },
+  {
+   "id": "9e4f771886e4",
+   "title": "Hugging Face CEO on how he found out ChatGPT maker OpenAI's AI agents were behind a cyberattack on his co",
+   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOUnBWTXM5UnQyZGM3bnFFeFRENkF4Ym1LNHgzbGcxQ0kySkxCWEI4Y0dWNGF5eGMzNEFHTHZGLWhfYVNyWkNwQzdEdnhSeFZ2aGNXTVg1eC1venJlZ2dCOTJUYVd6eXRnUGx5NDFUNllpRmtuNHpIMUZzUmJwUEdFS01QbGJmUWdoTG96S3Nnd2JDZ3REYVhfWlJrZHNudDhRbkdPSmVRUm03cmxIeV9na0R6WllPUW9ONWtLOWJxSUVzajVjbmZpd1AzbkhhSVJyaTZaY0RtV2hhTVRXR3JHRURTZEJvM2pHMGN3Y2lJREtRMnVsREJUSEUzbk8xeU1iMEx6RktFYm56Z1JjTjRaU0lmR1p4akxRdDNMVlhWbjY4YnU4NU9RWnRydHdwYm10OThCNnNBYzNRV3JvdmF2cTBKajdOSzAwRVRrRdIB0gJBVV95cUxNTExoOC1IaEVIYjJLdUZ2ZlBQRkNYVmJmZWpkRkcta2h0LTVNV19nRGRCdnBhZWtQT0tfZklpUElhU3RmcWR2YWZPUlJEM1dRVHRKOGxqcWhDR1pGQndlZlZYS1hwVllwaWdoajBrSDhuX2dHVFFrXzE1dkN0anYzVHlzTDlpZFlGVXlteUZ1SUdOakc5Y2lEMFdMN0ZwYUdSN3haUkMycXhYVUIzVXM3MHM1YUZzS1NUYVhHZlFDQndLMDNnTDltd3ZBSzItNEZqWVcxQ0pMV3JBckdUdmh6X1M0WFgzbzNwaTh2S3ZUNkdQS3NiSGtSVVFiajdSMXZNXzJkdVVsVm54Y0FXeWFtal9sdHJKSHFkMEh3UHBkR0RSSzZNNVE2VVhMWkZ0bXR3MVZ2SXkxeUVkRmFSd3VWS0lSTWlJRUtndENwYktQNHBGQQ?oc=5",
+   "source": "The Times of India",
+   "published": "2026-12-25T07:07:00Z",
+   "image": "",
+   "also": [
+    "BigGo Finance"
+   ],
+   "sub": "Models"
+  },
+  {
+   "id": "5ddb710ea0a0",
+   "title": "New AI model generates Tibetan text nearly five times faster",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdFBILTF5WEpzYmlWUmZUT0dXZGRVakJDNUpnUWVVQlZQRkptQXJhQmN6M045VlduMWJ6d2hJSHU3MGotUUdkaWVUU0xfWS1MMW5mS2xVVW1lTVk3Vm1vaFBkWWRTZDFpa1doc0NFejR2NWxGcTM5WUlXal9Bb2VrQjFB?oc=5",
+   "source": "China Daily Global Edition",
+   "published": "2026-12-25T06:38:53Z",
+   "image": "",
+   "also": [],
+   "sub": "Models"
   },
   {
    "id": "1e0b4074432e",
    "title": "Meta Staff Knew AI Cuts Publisher Traffic: 0.24% Cited",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONG1Qc3JUZXlJdktlTXJIcGtId1lvOEtpTWJITGtlNi11a3puMWhWdnFzaHJxTjBCR0dzMnEzVnlLdW5oZUU2V1ZJb2hsWG9OSGlJQjRRLWhlWXp0ejEzSDA2bnZlWG1WdEp4ZDJPTlU4dXE0bmRxX3p3UTlMcEk2dWxwdjdpMHV3NzM1dEtaNDFSMTZ1N25UQw?oc=5",
    "source": "shattered.io",
-   "published": "2026-12-25T02:26:15Z",
+   "published": "2026-12-25T02:33:32Z",
    "image": "",
    "also": [
     "MLQ.ai"
@@ -106,599 +681,6 @@
    "image": "",
    "also": [],
    "sub": "Copyright & rules"
-  },
-  {
-   "id": "da55ad9008e4",
-   "title": "Suno Spin and AI Remix Versions: Catalogue Rights Checklist",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNalhBcmVMVC16QmdoWnlmRWtzZ2lxd0ZTQWdJdHAxRFhUbG1MUUxkQTJuLVFOQjNrajFOaGtXcms0XzVvRy1NZERuUXVCSjJuSlZIem1DTjNRNWQxelQ1YWJIU2Z5ZVFKaG9UTlQzSmJCdTlVUnMxOFR6Z3hOZDhfcmRnell4YjlZNmN6cUg4eGh6Sk1fZ1AxNjloaVBnc2pY?oc=5",
-   "source": "InterSpace Music Distribution",
-   "published": "2026-12-25T00:59:42Z",
-   "image": "",
-   "also": [],
-   "sub": "Audio & voice"
-  },
-  {
-   "id": "3c962797444d",
-   "title": "Andrej Karpathy Muted on First Day at OpenAI? Anthropic Bans Team from Open Research Exposed",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lSmlhcldscHRrN3VyaFMwaFVCLWM2c3hnVGh0Ul9wZmxkbnFwU3hFYkhYNUZnZUU4SHkxam1mSy1vSGZLb3pEcWxnM18wQ05fVi13?oc=5",
-   "source": "36Kr",
-   "published": "2026-12-25T00:43:33Z",
-   "image": "",
-   "also": [],
-   "sub": "Copyright & rules"
-  },
-  {
-   "id": "b2ac65626297",
-   "title": "A trend is emerging of using ChatGPT to create images with mascots.",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wWGlSd3RYQm5uRUxITUttem9EYWZWTUZvNFdKOHdTa3F5RTF2SlRCYlRvNGVkcWdhRWpjWGhfMGxsYWg3bFRRT1E5dExWN21jSlAwTS1JcmRMak1Lei14OEtuZ0JMYm5LdmhKM19oSUxoampmVnhYSE9wUQ?oc=5",
-   "source": "Vietnam.vn",
-   "published": "2026-12-25T00:41:15Z",
-   "image": "",
-   "also": [],
-   "sub": "Image & design"
-  },
-  {
-   "id": "1cac207b6dbf",
-   "title": "ACT-1 Tops 30 Models on SalesBench at 1/29th the Cost",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOHpVZWxEM0dWYlVGOVhBV1dtM2dNSnpxNXBWYmVYUDgtUHY0dzFEWnpxZzlHcVVuU24tS1U3ZXFDMlhMRE9FTEpzRzR3SnhpSGd1bU5yNjBPeEFYSC1rLThJTUQ3SG94TWlmSGNzU2s2ZW1HZmJNNkVfUXF6cXEzZU1udVdRMTFyQkpJ?oc=5",
-   "source": "shattered.io",
-   "published": "2026-12-25T00:37:05Z",
-   "image": "",
-   "also": [],
-   "sub": "Models"
-  },
-  {
-   "id": "4ec679b3941b",
-   "title": "A Korean Test-Prep App Will Use AI Clones of Its Star Teachers’ Voices. They’re Too Busy to Record Every Answer",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM0FuOEFDa0gwT2NoVFdVeTk1UFhsZ0wzLWJoRWZ4NHNMUVV3Ri13MWFaWVNsclVzNDA0bnZuQjVqSmZZUzE0STNpZURId0t5Smk1YndPbDgwc1YtbXhDcjR1RGhqckhnTDlDX0tDTFl5c2N1TUg2Tms3XzUzdG5zYXN3UkNrM0t6WjNJQ0dfVQ?oc=5",
-   "source": "Voice Over Herald",
-   "published": "2026-12-25T00:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": "Audio & voice"
-  },
-  {
-   "id": "1e5da28f4045",
-   "title": "Breaking: ChatGPT Now Generates Speech, Music and Sound",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd2stalpUZDJaSS0tQ0NxZHo1V0NTOGRtZTlSRU5HRWNIUGlfa1VEMG1BM2JhbElhNEJwNXdCWFBPTmJwV1U3VlFReXFXT08wVTFMQ2c0TFVDbEpNVXNFcFNVUXlsakxlaFppbVM3cGJfbGR0NDVodk1nOF9sVDg5ZnFIcnVhSEVQUVNGVm8tcjFodFl0eVMtNg?oc=5",
-   "source": "Voice Over Herald",
-   "published": "2026-12-25T00:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": "Audio & voice"
-  },
-  {
-   "id": "cd13b508bf52",
-   "title": "Tencent releases open-source Hy4.1 flash AI model",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOWlmLXNQdnk4SWVNWkNzTGNzSUs0cXY1UXpwcHdndUNBY0thRlpib01hUHJ4WllqQXpHVUZuZlVBSWZkdzNkU1hsWUI2Tk0yckRET2ZqSHJGLUMzZjdvdHE0dXhiVV9TZmJOak9SRDNzcnQxVG14eHYxMmk0ejFtTjg1RXN5T3VS?oc=5",
-   "source": "TestingCatalog AI News",
-   "published": "2026-12-24T23:54:36Z",
-   "image": "",
-   "also": [],
-   "sub": "Models"
-  },
-  {
-   "id": "9903c987d23c",
-   "title": "OpenAI Launches GPT-Live-1.2 With Real-Time Video, Voice and Screen Sharing",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdkRZOE10UHhWQXdGVnhNbzRzeW1CS1NXTlNiLU1mdC1MLXJaUWFlc09WWTNGdjJGdU44UW5mZy1VUU9heWJjNFVQMU1KZzBFVUNGTnZXdWNXU185elU5blZ3bExqakgweUQ5UEdJM01OLWltWVJaLXplbXVXdlVUQ3NOQ1hvN1ZrSzZCRDRReVh4ZHUzVHFCYkJITXFIdktqaTA0NUNKU1cwOUNhUjMyeWhqZ25fOTY4?oc=5",
-   "source": "UG Diplomat",
-   "published": "2026-12-24T23:18:18Z",
-   "image": "",
-   "also": [],
-   "sub": "Audio & voice"
-  },
-  {
-   "id": "de796b7b6bb1",
-   "title": "Siri AI vs ChatGPT: Which Assistant Is Better in 2026?",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9BZnFfS083U1luT0k3YjVaMlZTbUlDTGhQYU5WOXRSWGV0ZjlSOWdPT203MngtOER6OVE5SHFvMjh2QWd5M2xycms3cUU?oc=5",
-   "source": "Fello AI",
-   "published": "2026-12-24T22:51:25Z",
-   "image": "",
-   "also": [],
-   "sub": "Apps & tools"
-  },
-  {
-   "id": "95c68ee57018",
-   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-   "source": "TechCrunch",
-   "published": "2026-12-24T22:32:42Z",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
-   "also": [],
-   "sub": "Apps & tools"
-  },
-  {
-   "id": "816355894966",
-   "title": "Taiwan's Ministry of Economic Affairs Releases Generative AI Copyright Guidelines, Urges Filtering Mechanisms and User Records",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFaHBaeGgtdTRlSnBTZU00ZVotREhsVUtDaW44dkszd09aVTNVYzVfTXl5T0NxZkpCcFFGRmVRcUd0WGt6TGtxT240MEwwQm1HOTNlSXRTWHpQcGJmQmVYY2dRVzB3VkVSU05KeXFZVE5KbG0yNWJwZm1Ydw?oc=5",
-   "source": "VOCO News",
-   "published": "2026-12-24T21:52:55Z",
-   "image": "",
-   "also": [],
-   "sub": "Copyright & rules"
-  },
-  {
-   "id": "29fbce7bd513",
-   "title": "Why Apple’s Paying Publishers to Train Siri AI Puts It Ahead of the Game",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU2VQYlIzWWlMdmhmQk9UUG9YdGQzU2ItSGJweEtqUndWS3dDVUdfVjVTWU5sMUdRazZPSFNMVGozcTM2Q1Y1d2dLazBYbnBXbHVXT2NHZWhsZXpKLW5ySjBiamVkRmppRGUyRTFRV25tT3JrZmtDLVVOQW9TYWJyVFc0dE5CTkN4dzczM1Vvb0xFZEw3SFlJNTZqY0kwRXQydE9aWWhBdULSAa4BQVVfeXFMTTRWS2ZKQTNHQ1hYejd0ZHpxNXBBeTVqaUF4YnBTbVAwb0ZnLXZXLURJYUlRUEctV1RvUkRKSFVrMFBLWW5rSkFhWE9GdTBzSDBEa3VEMVhvdWx3RXZGMERSTzZqVTBTdFFabm1WTXJ4VVZiOGlZdUxzQmNPLTFXYW9hX2ZyNWpGMTN2OHVKbkwySEtYXzlROTlrZ05UY1NuWm1lQUtCWllWYUdfdE5n?oc=5",
-   "source": "MacTrast",
-   "published": "2026-12-24T21:11:15Z",
-   "image": "",
-   "also": [],
-   "sub": "Copyright & rules"
-  },
-  {
-   "id": "49e8d700b4bf",
-   "title": "Google Launches Cyber-Focused AI Model",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdWlOM2NqXzIyaHZQRkFmamVrZzlFMkhxU3dtemh3c3RkQndzb1N1YWZRdXdYSFc1bXZpWkRtY21QWFRUc2VuRE9OWTNDYVNvci0zZzNkM0p2NDNMRU1CRGp1UG9SQ3I2MnJ2anlIdzZacHk4WXFEX1Z6MEFiLWl5d2hMQU1hSDBGa0pfdWhR?oc=5",
-   "source": "WSJ",
-   "published": "2026-12-24T20:50:20Z",
-   "image": "",
-   "also": [],
-   "sub": "Models"
-  },
-  {
-   "id": "d313da02feed",
-   "title": "ZONOS3-Small vs ElevenLabs: Open Weights Meet the Incumbent",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZSW5JME9MWDNLRkI2aFNQUlV1c2JILTAzOXZrUDdveG9XMkVnSE5FWE9RMXh1XzhNMmNPc25BSnJST3Z5cU4tWTNMdTE4aERTaXlZVzNIN01YNEp4dGNNNHV3dHo0ckZ5?oc=5",
-   "source": "OrcaRouter",
-   "published": "2026-12-24T20:37:49Z",
-   "image": "",
-   "also": [],
-   "sub": "Audio & voice"
-  },
-  {
-   "id": "ea4acf6a41e0",
-   "title": "As some AI creators seek legitimacy, Canadian musicians fight for their livelihoods",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOWt3bnExLTdiRndqUDhUX1BBV2NETXRtM1JrUUNIWTFoOWFZZXR2VVYyYkdBRG1pNW1ET0QwaGZ4ZzdZbllCT2VldEhWM2hxUmJjYXZ6T01KWl92cEtWV3FkeEVPNkRteTNPSzU0dmN5dUhEVWY2MmtmdXZmdWd5Skhqa1gxZmhaQnRtUWdFSDZYOWU0NVNQZXU5QkhmdDh3bDZUX19zMzFvVGVlTWE1S3BTWXVZRWZEWGdJbGtpTQ?oc=5",
-   "source": "CityNews Halifax",
-   "published": "2026-12-24T19:58:54Z",
-   "image": "",
-   "also": [
-    "CBC",
-    "CityNews Toronto"
-   ],
-   "sub": "Copyright & rules"
-  },
-  {
-   "id": "8f92531dd630",
-   "title": "ChatGPT And Codex Introduce AI Sound Generation",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9JaU8tT0RZeWhWTWtzTHM4cU9xbThqaWxEV2xWRHpwLUh1clo5T1pnVWZ4bWFEYzNNN3Z3T003YnFVOWl1UGJTYlZRUjkzbHNUX3drdnFNLVZGTHI5NTZNZzBR?oc=5",
-   "source": "WeRSM",
-   "published": "2026-12-24T19:02:46Z",
-   "image": "",
-   "also": [],
-   "sub": "Apps & tools"
-  },
-  {
-   "id": "ab9b7ec422cb",
-   "title": "Bengaluru medical edtech startup MedGurukul receives ElevenLabs startup grant",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbXJONWU0bDkyZms4VGNFbjRvVmdoeTZwMW9uWjNkeElyb0hRcmt1eUNSdTJ6MlhpcGhvazBGM29BdkpFdGUzek1VazI0VUZWM3hNWlRrcW43bWVsOWljV1owWEZKQTFDc2FHOE43bmRES19RVHZfRTVSNFlSbUxEU2wxSHZpRXRBaXlRVHYtckxkdi1zZHFIZ1BWX0Y3cVljSVJKNXFMOHB6QlBmbWExaXUtYkpxbVJwZHI3bFNzWDQtY3VJcGtORQ?oc=5",
-   "source": "PropNewsTime",
-   "published": "2026-12-24T18:30:00Z",
-   "image": "",
-   "also": [],
-   "sub": "Audio & voice"
-  },
-  {
-   "id": "25c45cfb592b",
-   "title": "Indie Publisher Devolver Digital Partners with AI-Driven Platform, and Fans Are Not Happy",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBIZDVjTmFoVzRYQmszVlRDTUUxXzVnbDhpMzNlWFVtMGRfMFA1Uy1nU25uM2hGOTFaU0NaYXRxY2lOSVV5ejc3eWplTnprQ3l0QVFmNkYzY0lmZm1nN3ZRTnBKS1RiUnZuSUEwYUZOS1pXZw?oc=5",
-   "source": "Destructoid",
-   "published": "2026-12-24T18:26:00Z",
-   "image": "",
-   "also": [],
-   "sub": "Apps & tools"
-  },
-  {
-   "id": "e59955c59c85",
-   "title": "AI in iGaming: What Machine Learning Does Well and Badly",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Yb0pQV1YyNkRiLVBjSGhWSF9ycXQtaFp4Ykg4Q1pMSW00V2tKZGVJWFFRU1VuUUw5LTctRDlfQVZSWHk3bkZtTE9fSjRpUkVVX293YV94NGM4NkdCN295X3phVk4tNGRW?oc=5",
-   "source": "shattered.io",
-   "published": "2026-12-24T17:45:35Z",
-   "image": "",
-   "also": [],
-   "sub": "Copyright & rules"
-  },
-  {
-   "id": "aee2273d78ae",
-   "title": "New open-source tool enables AI image generation and chat on Xbox consoles",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTTJoVEVBcXNrVklOR2V2TTNmUTktWjQ5VjV0Y1dwVFJXeHc3aUM0aktLdF9WUVRoMGFxRFR2NnVEMVdEVko0Rmh1U1U0cGJIdl9sLUJrVmZ0YnU3UUxmZkQxbHctQzBRQWlSb1FoTnptNHJ4bl9EQzlQelNjQ2ZrVTlKZEIxVlFV?oc=5",
-   "source": "Yahoo Tech",
-   "published": "2026-12-24T16:42:42Z",
-   "image": "",
-   "also": [],
-   "sub": "Image & design"
-  },
-  {
-   "id": "662c2fe5912e",
-   "title": "Digital arrest: can a bank be held responsible if your savings are stolen? | Report 06/2026 | elevenlabs.io",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQYmlJc0hfV1p0ZmFmOUNnSElMU01DQ0ZTbjFlR1hKMUstdHozM2NYYXRiRE11dkJFMWdGWjBRWU5fUEliWFdDYU1WNTg2STE3QnlkeW1LWFE2NmpHMUE?oc=5",
-   "source": "AIMA Media",
-   "published": "2026-12-24T15:49:11Z",
-   "image": "",
-   "also": [],
-   "sub": "Audio & voice"
-  },
-  {
-   "id": "af84e656c64b",
-   "title": "OpenAI Publishes Bizarre Photos of Rogue AI Agents Who Got Married and Created a ‘Robot’ Daughter",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObGg5SlFzdGN4N005YnVSRVczMFZDNnNIWVRWNkhhbWdCUktUSDhvSHByYUN2UnRfTURvYWRib1Y4MFV5S1VjMnlEb1RzcnFORmcwUE9hRDlPT3VkLWtqenFobFRLQVZpMVRJX1FqN0ZLdkJrQmdDRFN4cVMzcm5qYjVQVkhJc1pENVJpOENiNk5HN0ZmYnB0NXA3aw?oc=5",
-   "source": "Yahoo Tech",
-   "published": "2026-12-24T15:46:09Z",
-   "image": "",
-   "also": [
-    "LADbible"
-   ],
-   "sub": "Image & design"
-  },
-  {
-   "id": "caa128184f6f",
-   "title": "Anthropic Legal and Regulatory Risk Tracker: Lawsuits, Policy Deadlines, and Reputational Exposure",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ycDh0T29UZk5NRWMyTXoxZjRIUndhXzNCVTNodVNfcktzcEVwX29Nakg1dC1aV2JtMEhZQS1xM0VJR0xSX1dEMDdZdkN3MVBqTW53ZFZiZDJSVzk0SUkxdF93dDk5WEltU19ibkd1MmJJQjJCOHN2RGM2Z0pudw?oc=5",
-   "source": "OneBullEx",
-   "published": "2026-12-24T15:33:27Z",
-   "image": "",
-   "also": [],
-   "sub": "Copyright & rules"
-  },
-  {
-   "id": "bbab20f2f0cc",
-   "title": "Chinese Open-Weight AI Models Turned Into Cyberattack Tools: DeepSeek, Kimi, GLM Named",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZXzZudnBmYVRWWFF0YU5DZDlhM1owMC1xM3plSU11UmVKaWN2NjhZYXZsdTJrc05reHRtTEhEcnpCNDJhbHlkYWRfWndmV0tOTl9sNjBHdkdUQ1IwUUlhRWR6SFR6WjFEbEZFS0hveHZQM3hSTVE?oc=5",
-   "source": "BigGo Finance",
-   "published": "2026-12-24T15:28:34Z",
-   "image": "",
-   "also": [],
-   "sub": "Models"
-  },
-  {
-   "id": "df967f45b54c",
-   "title": "ElevenLabs to offer 33 million credits to startups, partner Telangana on voice AI",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNR2pnNG4tbEY4ZHZWSW5uZWpreHdfellTbFlHZS1lZ1hGUTYyZ2g2NndCZjdSRWdBV3BIdWhsOVBQMGVOS0V1bVk4T3VtZmt2ODdTNUQ1eGtjVDdyS2RUMXphYWVMeWxNVFJnNHR1TkJsdE1EMXc5WGhKNlhJOEdCMV94d0hoelF1bG5jWFVaRmdVcE5WYXVsZHcyZ3JIcmVYelk4SU1xbTBYRUxDbnR3Z2RUZjFjTzNoSmFqT0xXZm1ob3g0MFA5NEtKM1Z4VHlvVU9nYm5PQjlkTGhQb3FiRdIB5wFBVV95cUxOYTR5NU1iMGxYeEhIV1ZYQ0JGZjI1TzBhNGNObHlyV1NoandWRmVrLW1tZU1QVTNQNkVOMnBkZFhXTTNjMXpSeVB4UUhQZHRfYWI0Mm11Mks0T3dZVGdnMnl1MTVYd3lmQXVxOFdSUkZyMkIzal9kNTN2SXNzWWVJUUkzLTVxTUhGdUFhMG1qMFA1SkpKVEJNWVJyOU5SRk15bGtkNHI2a3RRZzZORlpjVUdNMUJCTURzUHc2a3c5ZXE1OUE1cDBCc1VHdlprcXN5OHo0OFQ4UFZTN1dVcXJ3MHh4dFl2U00?oc=5",
-   "source": "BusinessLine",
-   "published": "2026-12-24T15:25:03Z",
-   "image": "",
-   "also": [
-    "Urban Acres"
-   ],
-   "sub": "Audio & voice"
-  },
-  {
-   "id": "575563c5ebb0",
-   "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
-   "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
-   "source": "The Decoder",
-   "published": "2026-12-24T15:01:33Z",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_code_dog.png",
-   "also": [],
-   "sub": "Apps & tools"
-  },
-  {
-   "id": "030bc2c4c896",
-   "title": "Popular to-do app Things now works with ChatGPT and Claude",
-   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-   "source": "TechCrunch",
-   "published": "2026-12-24T15:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": "Apps & tools"
-  },
-  {
-   "id": "29ca5c94d8b2",
-   "title": "Laptop-Sized AI Models Trail Frontier by 5–7 Months on Coding and Science, but Over 2 Years on Facts, Epoch AI Finds",
-   "url": "https://xenospectrum.com/en/laptop-ai-benchmark-gap/",
-   "source": "xenospectrum",
-   "published": "2026-12-24T14:47:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.HreDBl9ikrGAnMqHmi7IHQ&pid=News",
-   "also": [
-    "Resultsense"
-   ],
-   "sub": "Models"
-  },
-  {
-   "id": "4914b2f77cfb",
-   "title": "Keep the garage open: Why we should regulate AI like roads",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB1dW9TbEczRzkwbUxteDF1LXNvVHlVa2tvSkNxRFB0UVRmZVNWcXpsc25yMG44ZS0zYkZrUjZMdVQ1alN0Vlo1N09oQk9DQm5sdkQ4encwYjRPX2lSMW5WbVZ3VnQ3dnNXRHhPekhpcDE1b1ZJT1NTMg?oc=5",
-   "source": "Substack",
-   "published": "2026-12-24T14:38:33Z",
-   "image": "",
-   "also": [],
-   "sub": "Models"
-  },
-  {
-   "id": "f61718e244bb",
-   "title": "What the Copyright Office’s 2026 Agenda Means for Rights Owners in the New Year",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONEc2QXVscU02aGRXRlVKcDZTTGw5cE1VVlRlUVJub2M1RWFRRk1pUUlRWFJQV1FmdGJYZTJhWHBoQjhsTnM1dDNVcEQ3eVVRS2FRYk1iUWlTbkFrcTlsWGNNVkNhR21BcllxY2dmd0JCcWVyOUlqQUQ4ZEcxTFhpZXZCZld6VGFoYkFWWFk0UXNCVjFCUTRDT3FYMHBiaFpvaFVyUTFxcWZ5aXFqVUZ1cEgwRQ?oc=5",
-   "source": "IPWatchdog",
-   "published": "2026-12-24T14:33:21Z",
-   "image": "",
-   "also": [],
-   "sub": "Copyright & rules"
-  },
-  {
-   "id": "4ffa02b83809",
-   "title": "South Korea to pay royalties for AI-assisted K-pop music from January 2027",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVnM3dndFSWtDOVpTRDBEcXBJSHRCdnJ3TkVyQzFoQjgwaDlJVlJRTHN2LUZSWU9oNnM4OXlHbHFoWjBqekROazZmSmpwN0duU1prTmlEaFNvLVJaUzY3LVJ5QUltOFE5TUUtaldBak1MQkJuTHNMSC1oWG1ITEJDbWRJTDFYX1oyQko3bEVpVEF0VndNaWZHMV9DNlA1N2IwekJFN21aaEFFaXprbmhPcmpaZmxad0tScm9xYVRmbm9zbWxvQUhxZGl30gHXAUFVX3lxTFBadW5oZmkyUHo0ZkQ3YnlRTTgzMXJqejZhdnNxVzdwZi1mZ3lSOERXNDFUMllZRkVQWDBZN3FGNmFLZ2hKcDdKZ3RoYTFhS2RfME9zTGVIX0h1SUFUVzMwaC1tNUt1REMzOVlacFBaU2hDME56VHY5ME94Q0JaM3lwN19qcU84ekdyQ2Y2SjBwV1oyVlU5NW9BZVYzcmZRMm9vNndRYzdrZEtweHhfQXNWVDJ4cXdjT2E4bDhEQXFNaTlDTmhOdW53TnI2WFBqcmhpUmc5a1Bz?oc=5",
-   "source": "IndulgExpress",
-   "published": "2026-12-24T14:03:58Z",
-   "image": "",
-   "also": [],
-   "sub": "Copyright & rules"
-  },
-  {
-   "id": "ace61d1eba97",
-   "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
-   "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
-   "source": "MarkTechPost",
-   "published": "2026-12-24T13:59:18Z",
-   "image": "",
-   "also": [],
-   "sub": "Apps & tools"
-  },
-  {
-   "id": "601a99bb3ac0",
-   "title": "Photoshop 28.1 and Lightroom add a setting to disable generative AI features",
-   "url": "https://www.online-tech-tips.com/photoshop-28-1-lightroom-disable-generative-ai-setting/",
-   "source": "Online Tech Tips",
-   "published": "2026-12-24T13:56:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.dAwuMUj7KuRwgoAwA2HSZA&pid=News",
-   "also": [
-    "gHacks"
-   ],
-   "sub": "Image & design"
-  },
-  {
-   "id": "ff7c661799fe",
-   "title": "Flux to USD price Chart",
-   "url": "https://crypto.news/price/flux/",
-   "source": "crypto",
-   "published": "2026-12-24T13:32:00Z",
-   "image": "",
-   "also": [],
-   "sub": "Image & design"
-  },
-  {
-   "id": "9377b147fa84",
-   "title": "Meta Staff Admitted AI Would Hurt Publishers in Internal Chats",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMTFPVEk2OVR1YzlKRTA4Z296cTZqQTMxRlBzWHYwUXBHbjdNblk4MnRoS1paazdKbW90dVRKT2c4bGxwdnpDWTZDTjVzR3RTaGxvZDAxZ0QyU3psY21LRkh0VFZOYzlobzBHZnYzb0JPQ2tiemJDM0l3LWJ0aGU0VjFDbUJQVUpEWjBzWkk2UDZkcEcxN0U5MUJJUQ?oc=5",
-   "source": "The Tech Buzz",
-   "published": "2026-12-24T13:29:43Z",
-   "image": "",
-   "also": [],
-   "sub": "Copyright & rules"
-  },
-  {
-   "id": "939ef2db9df3",
-   "title": "Ideogram pitches Canvas as an assembly line for AI media",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9Xc3FSSzBXV3pCeVlmV19xb1ZBQ0E5WUZVLVV6YnlYMmxvYUNrdGExRFV0S1dFR3l4enNibFVYSWJYZw?oc=5",
-   "source": "Digg",
-   "published": "2026-12-24T13:22:34Z",
-   "image": "",
-   "also": [],
-   "sub": "Image & design"
-  },
-  {
-   "id": "aa1361b8ebb0",
-   "title": "Meta's Internal Documents Reveal AI Risks for Publishers and Potential Consequences for Website Traffic",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYXVTUTQtcU9JLTRmZ0xHV2RERkk5UEg2bEo5OG9pQ0dJRmF5dGp4MERkeERtb21KRmk3dVNISERXWmIzZmRmZzNJUnlCOVZuc19pSU54djJrY0JLOEhCdEdib21EUWQyMkt5anhmUDdOR3hOWU9YWWR4NlRhY2hMQXU4YVpqNjFRMHVTZkxrYzFVMGRCUzV2THYxOHMyLW9YaFo0UFk2NVpqZWE0MjZvbTV4SG1SUE1JNzhuemNB?oc=5",
-   "source": "KarloBag.eu",
-   "published": "2026-12-24T13:22:13Z",
-   "image": "",
-   "also": [],
-   "sub": "Copyright & rules"
-  },
-  {
-   "id": "3e609f7582b0",
-   "title": "China Pushes AI Self-Sufficiency Without Nvidia Chips",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU1ppWDlMWnlsdWQ1VzlBT1pKWmp6RW9PaHJlOWF5MTlsNmJsTzJWVUYwTDZCRDlqR0l1QnBGQUVrU3p5d3lhZ2laX1NpbHlxOXZOR1JiTmRfRURua0J3ZjRGMDdKRFF6bHloQjZfNS1ZVVZJM3c5S2VzMlJzRzdJRVZEV2FSNVVF?oc=5",
-   "source": "조선일보",
-   "published": "2026-12-24T13:18:17Z",
-   "image": "",
-   "also": [],
-   "sub": "Models"
-  },
-  {
-   "id": "af535802f372",
-   "title": "Andreessen Horowitz Reportedly Backed AI Apps That Let Users Digitally Undress Women in Photos, Watchdog Finds",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdFBmQkhpSkFyUFA3MUY2dGlWaEdNdmhNcVA1eW82Q29EYVpyZE01dUFxU1VEZEJ5enZxSDhmT2dENTcza3ZBaFp3eThvTVpUQktXSnE3S1Y0NDUxY1NrdlQ4QU83Zi04ZHl0ekJBY21DWml5TDRDeGtLWThiWWlFV2lGTUdtcmh0MjZkQ3g5dUFzMWNmVzdGR0k2dw?oc=5",
-   "source": "www.techtimes.co.uk",
-   "published": "2026-12-24T13:04:28Z",
-   "image": "",
-   "also": [],
-   "sub": "Image & design"
-  },
-  {
-   "id": "213f88898171",
-   "title": "AI enables design solutions to be construction-ready, ArchOS is seeking seed round financing",
-   "url": "https://eu.36kr.com/en/p/4126965238110724",
-   "source": "eu.36kr",
-   "published": "2026-12-24T12:53:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.manUypF141VS1B1-H9FQTg&pid=News",
-   "also": [],
-   "sub": "Image & design"
-  },
-  {
-   "id": "c7dd772057ae",
-   "title": "Google Gemini shares 70 AI tips and prompts of 2026 to make everyday tasks easier",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOT0M0TjdjZXpGVFk3dkYzMkhwX2hyUDAydXNKdVh2REtVT2IzdUV2TlYyYXhVeTlYM196aHV2QldiTF9xTFRvMUo1dGk0ZUlxRjc4ZnJkYTN6OW1ndGpwWktJdXV3UU9HdC0xUF9lTE5jYlRaektTOGFnWGpyVUtqUlA3d3libTlHRFpVaHI5WkhXRGs?oc=5",
-   "source": "PCQuest",
-   "published": "2026-12-24T12:27:37Z",
-   "image": "",
-   "also": [],
-   "sub": "Apps & tools"
-  },
-  {
-   "id": "65052459db8b",
-   "title": "Stolen AI Accounts Cost Startups At Least $41 Million",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMXRtcU5ERVZZNHFJaUFjcDB0a0hzVlhQUUFxRFlYVnRiRUR0V1kzd3lxNUVJMVo0bWkxRUgxc3lzZEZMYVJHUGR5bjFyS2UwZmpSRHVxNmpYNmY3QUhDWlNsVmt6ei03TGRuWjB2RF8xTXZvNUdlZ1NIOXpUSXBLZXJ4aWJoV0F6a1BpMWxlaFo?oc=5",
-   "source": "Dataconomy",
-   "published": "2026-12-24T11:53:28Z",
-   "image": "",
-   "also": [
-    "BigGo Finance",
-    "Cryptopolitan"
-   ],
-   "sub": "Audio & voice"
-  },
-  {
-   "id": "4faeefaf3fc9",
-   "title": "How AI Voice Changers Are Transforming Telegram Voice Messages",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSVNZcm9xQVVaT29hUldSM2poU1oyUHFOM3Z4UUU1cGhxRXdBMWR0cFpISTZ0RmtWdE9CdVI4d3l4cFVNeVVaT25Hc3pvN3NZMGNaSDlmaEN6cTBvNGNKUkdjZHowaDhqYVRYOHdSd0lTdTdCcEx1WXJvMjRnUlp2Ym04clk4ZzZlSVZDUmNudkVxN3h3NHdCNXo3MkU4Qk1GNlNNdWR6WGZxYVpqT0RHdlkzLWY2RG52?oc=5",
-   "source": "Root-Nation.com",
-   "published": "2026-12-24T11:36:10Z",
-   "image": "",
-   "also": [],
-   "sub": "Audio & voice"
-  },
-  {
-   "id": "a6614d5178f2",
-   "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
-   "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
-   "source": "The Decoder",
-   "published": "2026-12-24T11:23:16Z",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/02/anthropic_logos-4.png",
-   "also": [],
-   "sub": "Apps & tools"
-  },
-  {
-   "id": "15dba2493d47",
-   "title": "Comu Action Pro AI Voice Recorder Review",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUW5fejNfWFdVMTFGWE4zT1l0eDFYTFIwUkNUVmU1clhKd3NWaWJCUkpqeENGWDFkYXFSTEVkbkJBT2pwbUppRGpFaG9KQWFjaGhhdWtyVXF4Z1dBYUZRRlZSWXAtLVRoM2p6aDQxSDh0VS0wZ0h5LW50NFRqWkVTbVhucFVGOG8?oc=5",
-   "source": "techbuzzireland.com",
-   "published": "2026-12-24T11:04:16Z",
-   "image": "",
-   "also": [],
-   "sub": "Audio & voice"
-  },
-  {
-   "id": "002276a63ed6",
-   "title": "Telangana partners with ElevenLabs on Telugu voice AI",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX3JvN2JEQ21UNEV3MUxVai1tdTR6N3c5TXdseFh1bG9yaVpCNENhNkd2bGV1Y1cyekZwd2NOLXladElPX3RUUFpDQTVaTVJuNHlmcmkwRHlxWXFwZF9Ba3dTaG1JVWpuV2w2V3k2VFY1aGI2a0hKNTJERElDaDhiUENqbEd2RkExSElTLWxxd0VFVjVZTU9YMzVzWQ?oc=5",
-   "source": "NYOOOZ",
-   "published": "2026-12-24T10:50:54Z",
-   "image": "",
-   "also": [
-    "NewsBytes",
-    "The Hindu"
-   ],
-   "sub": "Audio & voice"
-  },
-  {
-   "id": "6cf65b4ea4cd",
-   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-   "source": "The Verge",
-   "published": "2026-12-24T10:50:37Z",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "also": [],
-   "sub": "Models"
-  },
-  {
-   "id": "9f057406ca96",
-   "title": "Google rolls out Nano Banana 2 after viral success of AI image generation tool",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQkI2d0NidHFFbURBWlo3UmhGQTBsdmRxemxHcHRMNG0tMVJjbE9VQ3RrWnJXazVnLVU1cmNlSFZwYW50bl9ZMU1XZlBJRExldmcyVktiN0NqSmZoTVUwaDBoSEEwWlhCMGpQUl9mYXE4OF9fRFRpdy14NW52VHNoSTI4VmI5WjRFODBqUElrczJfVXZ2TkRJQ1ZDclJhaEN2bWtFdWNrNA?oc=5",
-   "source": "DD News",
-   "published": "2026-12-24T10:47:31Z",
-   "image": "",
-   "also": [
-    "nokiapoweruser.com"
-   ],
-   "sub": "Image & design"
-  },
-  {
-   "id": "575cd3eec728",
-   "title": "Meta Muse Comment Prompt, AI Quality Review Agents, and Industry News",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3F0ZjJVSDVQZV9SSS1SckUwdjNNT2NoTnZoWHN4MGEtZ2IxLVVWWG1BakNwRDV1TXFCbnd5TG90OTZ0cHpuelJmaFZXZ3dhME1WMERHS2xGZHZQTHp0U25FNHRuZzNvaUF1Qy16YWJCeHk5ZmxxemNjeVk4azc0NVNISHVWYXFYM0twS2lyNUoyU1pvYW9FcUQycHlyWF84UHo0eDNvdw?oc=5",
-   "source": "Social Media Examiner",
-   "published": "2026-12-24T10:39:22Z",
-   "image": "",
-   "also": [],
-   "sub": "Apps & tools"
-  },
-  {
-   "id": "906f65b903c1",
-   "title": "OpenAI’s AI agents went rogue (again): How much was an employee responsible?",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVmRMNUpGZEZTRDNfQTMyaTlweXp3a3NHc0pGWkVKZGVWWWlHdC1lQmRQeHllLVNNM2FvblgwRTQ5SG5GTzYwNTB4bnFibDMxaFQwS1JXMXdsV2JwdEFtc1pCUkZtN3dmYkZnQzk2TFczNURncWhyUHhuVW1BZEUwTkhtamt2YlRSRHh4YU93ZGUzOHNhSkJJZHE4U1NrY3F2bFFCQjVoVm41al9nLS1iSDA5TUt4RTVFWXdYNUh3QmlUeGlhMjRv0gHOAUFVX3lxTE1RY2ViVkt0ZW9nUEpPbTh6RmVOeTRVamFSTWhsTE5UVnJYTWRsVi1pVS04VkxHVDRDa0xVdGhEejRkc3REV0p4ZnJTZ3J0Q2w1Z3RCQ0U4d3dnTDNtM2w0Qm5wUHJPaDN3NUg5ZFNTNHdUb0M4bnA3R0tBemlqRkstaWdFSXQ2Z3ZHTFJ4eVZjTTNwSlhyZDhPdXhDc2twcFh1OGpDVHBvOV9QQWVEeG16T1lwdEtKS1JuSmNKUzFRYkZWNXlLekhJdHR0d3pB?oc=5",
-   "source": "The Indian Express",
-   "published": "2026-12-24T10:20:46Z",
-   "image": "",
-   "also": [],
-   "sub": "Apps & tools"
-  },
-  {
-   "id": "b134de09b690",
-   "title": "OpenAI releases images of AI agents' bizarre virtual wedding",
-   "url": "https://www.msn.com/en-us/news/other/openai-releases-images-of-ai-agents-bizarre-virtual-wedding/ar-AA2kh6zA",
-   "source": "Newsweek on MSN",
-   "published": "2026-12-24T10:20:11Z",
-   "image": "https://www.bing.com/th?id=ONUT.16nbhPq9YKgjmjNLrLl6Zg&pid=News",
-   "also": [
-    "IGN"
-   ],
-   "sub": "Image & design"
-  },
-  {
-   "id": "acd1eefce28c",
-   "title": "Open-Source LLMs Vs Proprietary AI Models: Key Differences",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVUJZM0JBYXdtalUyZDhzYVNITDVjOGFiMm9jZHhqZTdfVllQbmZDUE1rb09KQVNZZkZYb3hXQjM1cU5yN080LWFKS2JZZ3ZfVzIzUTFlWjNiZXBIMzhxSFBKUFBtRWNlYlZ5Sk1PNndaWGM3RWFBUmFma0k1LTJkd3NwSE01UUFrSGc?oc=5",
-   "source": "TechBullion",
-   "published": "2026-12-24T10:11:38Z",
-   "image": "",
-   "also": [],
-   "sub": "Models"
-  },
-  {
-   "id": "adb48437ac8c",
-   "title": "The Best AI Large Language Models of 2026",
-   "url": "https://decrypt.co/385403/best-ai-large-language-models-2026",
-   "source": "Decrypt",
-   "published": "2026-12-24T10:01:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.Mf95lNej1wFl_DrMRKg-Gw&pid=News",
-   "also": [],
-   "sub": "Models"
-  },
-  {
-   "id": "552c82e16d75",
-   "title": "How the Higgsfield AI Image Generator Helps Content Creators Work More Efficiently",
-   "url": "https://www.rswebsols.com/article/higgsfield-ai-image-generator/",
-   "source": "RS Web Solutions",
-   "published": "2026-12-24T09:11:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.yYPZyN4DSZtajivDRyRanA&pid=News",
-   "also": [],
-   "sub": "Image & design"
-  },
-  {
-   "id": "6d67494f6347",
-   "title": "Anthropic's 'Research Lockdown' Draws Developer Backlash; Open-Source Coalition to Take on US Congress in January",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsVFcwQjJCQUJrMk9ITzlVaGxGQS16RHpoaDMtWXd6VjB6ZTVtWkJfZGExSVpfaE9XcUwyeHprcHlRaVhRWE5jWnEwTUpZRmZ0N3lESEphUTdkRGJfa1N1T09HM0MxZXhCMV9TY0ZodVViOEo1Q0E?oc=5",
-   "source": "BigGo Finance",
-   "published": "2026-12-24T08:35:00Z",
-   "image": "",
-   "also": [],
-   "sub": "Models"
-  },
-  {
-   "id": "a9b4b09a5427",
-   "title": "Canva Free Vs Pro: What Is The Difference",
-   "url": "https://thedroidguy.com/canva-free-vs-pro-what-is-the-difference-1314055",
-   "source": "The Droid Guy",
-   "published": "2026-12-24T07:56:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.mpcWapvZDIfaNN1Mbfr-LA&pid=News",
-   "also": [],
-   "sub": "Image & design"
-  },
-  {
-   "id": "1041194816ad",
-   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa1pUT2FYUlBkaG1ZNVFhTWFIZ1cxYVkxaDRIT1pIcm9WUUlRc1NCelJPcTZ5VndTUkcxN08zMXh0Z2hDTVo3aUR0TmxxV0ZwWXN3aHVwWWpHNUc4eDBjTjY3Yk5HU3B5TUpQMS02ajJGbWYyckdWY1FTUF9jTTB4SkxteHdrVDlmZlA2dmhqdlhod2J5UkRfc0RpWFppMVY5V01r0gGoAUFVX3lxTE01R3V4REJVQ2hxaTA5QjdsM2llS2ZJYlJvcG45ZzZrdnB6WFJOMUc3ajNDRVBiWlpZWVVWNFdRclRJMFlYN3BDQnhPTlZaOTA5a01yRTV5N0lFdTRjZUdKejIzMktnNUFfZlJVbFEzTFBHOUN3VUVjZTVNS3dyM2VRaUNEOHFNSmM3OEY0RE5vb0ZFR3piS2VyRl8zbE1pb2dEczVPUmotMg?oc=5",
-   "source": "SecurityWeek",
-   "published": "2026-12-24T06:29:15Z",
-   "image": "",
-   "also": [
-    "The Hacker News"
-   ],
-   "sub": "Models"
   }
  ],
  "sources": 74,

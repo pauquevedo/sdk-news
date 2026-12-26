@@ -1,9 +1,51 @@
 {
  "id": "pub-us",
  "title": "Publishers · US",
- "generated": "2026-12-25T05:21:09Z",
+ "generated": "2026-12-26T09:36:22Z",
  "max_age_h": 48,
  "highlights": [
+  {
+   "id": "7b04aec8872a",
+   "title": "The creators of the failed Thick As Thieves have released the game’s source code",
+   "url": "https://gameworldobserver.com/2026/12/25/the-creators-of-the-failed-thick-as-thieves-have-released-the-games-source-code",
+   "source": "Game World Observer",
+   "published": "2026-12-25T14:00:50Z",
+   "image": "https://gameworldobserver.com/wp-content/uploads/2026/12/Thick-As-Thieves-768x432.jpg",
+   "also": [
+    "App2Top"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "0442b81b208b",
+   "title": "Spending on generative AI apps doubles to 36.2 million USD in 2026",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaE5mVkRxYkhPZTY5cTdHQ20zelFYTlplYS02cm8tbXdTVTZSS1ItMTdSeS1HTWdOcUhjby1DTWR2VEN2ZmRyazhqTjFfTkxPb01lOE1qejhzUF9rb0JMS3VHMThBUHhHRFhZcjl2V3lwQnAxR1VDYVpDUUhKc2VsSkFoczlBT1VndWEtWW43Q0YtNGplVDI3bzFscVZjTDY0RlRpVjVvTQ?oc=5",
+   "source": "Báo VietNamNet",
+   "published": "2026-12-26T06:03:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "27919dfde696",
+   "title": "MrBeast reveals lifetime earnings of his Squid Game video, and it’s more than expected",
+   "url": "https://thecurrent.pk/mrbeast-reveals-lifetime-earnings-of-his-squid-game-video-and-its-more-than-expected/",
+   "source": "The Current Pk",
+   "published": "2026-12-26T00:37:00Z",
+   "image": "https://thecurrent.pk/wp-content/uploads/2026/12/FEATURE-IMAGE-UPD-70.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "d71414d46e06",
+   "title": "Singular: Trends in Mobile Game Marketing in Q3'26 | GameDev Reports is powered by Mellow",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2RydktCWWJNTTlWN2ZzQmJGQXBsWjkyX2RGbzQxeEZfNUpwVU53S24tNl9BRktwYnJTcGZOTDV4dW9YWHVhX1RYZTBtNlRPREExLUVsSThodGJyT0kxY1R1dzMzQXk5Wkh4S1MzUFRGRzFuaHJfMWdwbzhpb3QyZUJnal9wems5S3c?oc=5",
+   "source": "Substack",
+   "published": "2026-12-25T14:31:02Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "bee3de297fc2",
    "title": "Moon Active enters sort puzzle genre with Sort Perfect",
@@ -11,30 +53,48 @@
    "source": "PocketGamer.biz",
    "published": "2026-12-24T10:30:00Z",
    "image": "https://media.pocketgamer.biz/images/142849/90566/sort-perfect_l660.jpg",
-   "also": [
-    "Pocket Gamer.biz"
-   ],
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "161a5ce6c2e8",
+   "title": "Romer joins Y Combinator with plans to make open-source multiplayer PurrNet free for game devs",
+   "url": "https://gamesbeat.com/romer-joins-y-combinator-with-plans-to-make-open-source-multiplayer-purrnet-free-for-game-devs/",
+   "source": "GamesBeat",
+   "published": "2026-12-25T18:00:00Z",
+   "image": "https://gamesbeat.com/wp-content/uploads/2026/12/PurrNet-Meet-the-Team-1-1024x576.jpg",
+   "also": [],
    "sub": ""
   },
   {
-   "id": "ef08cab8df49",
-   "title": "Gundam Blitz Order Opens Pre-Registrations",
-   "url": "https://www.enduins.com/news/gundam-blitz-order-opens-pre-registrations",
-   "source": "enduins",
-   "published": "2026-12-24T16:00:00Z",
-   "image": "https://www.enduins.com/wp-content/uploads/2026/12/01-2.jpg",
-   "also": [
-    "opencritic"
-   ],
+   "id": "9ed1c9415bf2",
+   "title": "Pakistan app downloads near 3.8 billion as astrology grows",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZXJVYjd0a25hNWxwWWJlWGRxUHBOall1WEctcEtoTENiWm4zR2tMQy1RY2MzUFhTTElOR1JGMFVmX1M2Rmg0Wm84UFV2OTdBY1BFNlltT3Q2SDJjeWtCX2ZMbHBiaTFXTWtfeVRFbzljd194bW9sb3hpUWZIdXlzWW1JeXZ5WFZ0?oc=5",
+   "source": "Pkrevenue.com",
+   "published": "2026-12-25T11:22:23Z",
+   "image": "",
+   "also": [],
    "sub": ""
   },
   {
-   "id": "797ccbfe7c65",
-   "title": "All I Want For Christmas Is Parental Control Over Streaming Ads",
-   "url": "https://www.adexchanger.com/on-tv-and-video/all-i-want-for-christmas-is-parental-control-over-streaming-ads/",
-   "source": "AdExchanger",
-   "published": "2026-12-24T05:35:11Z",
-   "image": "https://www.adexchanger.com/wp-content/uploads/2026/05/jared-collett-headshot.png",
+   "id": "85ba547a8878",
+   "title": "Kakao Games to acquire a stake in LINE Games, the publisher of UNDECEMBER",
+   "url": "https://app2top.com/news/kakao-games-to-acquire-a-stake-in-line-games-the-publisher-of-undecember-300583.html",
+   "source": "App2Top",
+   "published": "2026-12-25T09:44:32Z",
+   "image": "https://app2top.com/wp-content/uploads/2026/12/UNDECEMBER-The-Farside-768x432.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "f2a31cb2392e",
+   "title": "The Public Council under the FSB has called for the regulation of video games—all in the name of national security",
+   "url": "https://app2top.com/news/the-public-council-under-the-fsb-has-called-for-the-regulation-of-video-games-all-in-the-name-of-national-security-300562.html",
+   "source": "App2Top",
+   "published": "2026-12-25T05:58:47Z",
+   "image": "https://app2top.com/wp-content/uploads/2026/12/vojna-mirov-sibir--768x405.jpg",
    "also": [],
    "sub": ""
   },
@@ -49,18 +109,6 @@
    "sub": ""
   },
   {
-   "id": "211f387c5f46",
-   "title": "Top Mobile Marketing Reads of 2026",
-   "url": "https://www.mobilemarketingreads.com/top-mobile-marketing-reads-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=top-mobile-marketing-reads-of-2026",
-   "source": "Mobile Marketing Reads",
-   "published": "2026-12-24T07:32:33Z",
-   "image": "https://www.mobilemarketingreads.com/wp-content/uploads/2026/12/mmr-top-reads-2026-featured.webp",
-   "also": [],
-   "sub": ""
-  }
- ],
- "feed": [
-  {
    "id": "30bf2532c881",
    "title": "How to Gift an iPhone App for Christmas: Step-by-Step Guide",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQlpmckNuZkJiZmJxNHIzcEd4MjV6WUIteGdRYkRySzZ5RmsyNjdjU0pBeXR5cENHZG1lcGQ3SzFPZWdXMThkSnJQTmd4R1BBMXlxWElUUXQ1b21yMGpLT3FmWlpmZjZqTGFRX1BsNmo1RG8xLWRCR3RFSnl3a0VaOFlJZmI2b2E3TkFZdlNVR1l6dHBnU1cySTlyQlk?oc=5",
@@ -71,12 +119,42 @@
    "sub": ""
   },
   {
+   "id": "840039c7e4f3",
+   "title": "“The trend of replacing professions is evident, and it will only intensify,” says Alexander Shursha from SunStrike on the results of 2026",
+   "url": "https://app2top.com/itogi-2026/the-trend-of-replacing-professions-is-evident-and-it-will-only-intensify-says-alexander-shursha-from-sunstrike-on-the-results-of-2026-300559.html",
+   "source": "App2Top",
+   "published": "2026-12-24T16:38:37Z",
+   "image": "https://app2top.com/wp-content/uploads/2026/12/Bez-nazvaniya-7-1-768x403.png",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "7b3066abe327",
    "title": "The US, Japan and China make most of the world's games. Most players live somewhere else",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeFNUaDBOQlpXa2pwaXVXSVkyZnBqbFNlN2VGNlA0N2xua3B4VEVVS3luYW01bUpRcjlTNmw0QXo3SEZaaU9DTExXTk5vbkJKbUI0elVQZUI1anI0NFFzOE5MamxNNEMzU3loSVg3N1UybXZ1bDNOSm5ZaC1uRE9GbWRyb0E4aGs?oc=5",
    "source": "TalkEsport",
    "published": "2026-12-24T16:23:09Z",
    "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "4f2d5622da81",
+   "title": "“The number of computer game publishers has increased,” Alena Linnik from APRIORI on the results of 2026",
+   "url": "https://app2top.com/itogi-2026/the-number-of-computer-game-publishers-has-increased-alena-linnik-from-apriori-on-the-results-of-2026-300556.html",
+   "source": "App2Top",
+   "published": "2026-12-24T16:19:38Z",
+   "image": "https://app2top.com/wp-content/uploads/2026/12/Linnik-s-elochkoj-768x403.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "f9e4f0e3ea26",
+   "title": "Which mobile apps topped Pakistan's download charts in 2026?",
+   "url": "https://arynews.tv/which-mobile-apps-topped-pakistans-download-charts-in-2026",
+   "source": "ARY News",
+   "published": "2026-12-24T16:00:00Z",
+   "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/social-media-.jpg?imageMogr2/format/avif^/gravity/center/crop/1200x675format/avif",
    "also": [],
    "sub": ""
   },
@@ -118,226 +196,14 @@
    "published": "2026-12-24T10:15:00Z",
    "image": "https://media.pocketgamer.biz/images/142225/90564/roblox_l660.jpg",
    "also": [
-    "TechCrunch",
-    "GamesBeat"
+    "TechCrunch"
    ],
-   "sub": ""
-  },
-  {
-   "id": "0a3e7bb83b53",
-   "title": "Roblox has settled a lawsuit with the Texas authorities",
-   "url": "https://app2top.com/news/roblox-has-settled-a-lawsuit-with-the-texas-authorities-300512.html",
-   "source": "App2Top",
-   "published": "2026-12-24T06:43:03Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/tehas-768x403.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "3e2363faba96",
-   "title": "Explore a casino mobile app for fast, convenient play on the go",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbWF3bkR0bVJQQTdQWlVTR1l2ZGlWbkRGSWZ5RkdOM0Itc3JPQnlVSlhnNVZyWW80NFlpdWN0SXBzUldDamxMQTk5UHUwRHctdVAxMkhlT3lLZFl0dnBzSlNQbFZKR2ttV1k1X196VjJxbTBpY2tVMU1GS0FrdFgzNmZLTFdNemZ6WXo4c1lEZXpzVGtDRGFXSjZ0SkowMVZUV3dGQzl5NEgxQQ?oc=5",
-   "source": "veryinutilpeople.it",
-   "published": "2026-12-24T05:23:50Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "42391b6d36b3",
-   "title": "Digiday’s guide to what’s in and out for publishers in 2027",
-   "url": "https://digiday.com/media/digidays-guide-to-whats-in-and-out-for-publishers-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "source": "Digiday",
-   "published": "2026-12-24T05:01:00Z",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/12/Intro-Banner.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "335ff7b11e16",
-   "title": "Vietnamese spending on AI apps doubles to $36M in 2026",
-   "url": "https://e.vnexpress.net/news/tech/vietnam-innovation/vietnamese-spending-on-ai-apps-doubles-to-36m-in-2026-5159790.html",
-   "source": "VnExpress International",
-   "published": "2026-12-24T03:07:00Z",
-   "image": "https://vcdn1-english.vnecdn.net/2026/12/24/wm1wm1lq1798043751260717980440-5274-9735-1798100998.png?w=680&h=0&q=100&dpr=1&fit=crop&s=aBVqsjoqG3DokSHUgQ6_hQ",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "8e790f3c6c9d",
-   "title": "It didn’t take long, but Fox is already shoving ads into Roku",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLVhFZU14WUVhd2FLWlNOcURkNW9SNzFNRHhOay1fd3FfTWhabFBwdGw1YTNaM1BnRTRpeGZjZVJ5YzF3cW9nczRMTHhhMTRmODEtV01NY1N2WVlZSzBaVmFYaDc2aGJ6VUM5VXVlbHRqTUFCVTJRX1dJdmtMRjFCTzE2NW5iSXExQmRtZlFndw?oc=5",
-   "source": "MakeUseOf",
-   "published": "2026-12-24T00:09:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "f4e85a4f234b",
-   "title": "Final Fantasy Resonance's producer snuck a beloved recurring character into the game late in development",
-   "url": "https://www.polygon.com/final-fantasy-resonance-recurring-character-gilgamesh/",
-   "source": "Polygon",
-   "published": "2026-12-23T23:59:00Z",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/final-fantasy-resonance-future-of-final-fantasy.jpg?w=1600&h=900&fit=crop",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "e2b94102e571",
-   "title": "AR Advertising - Denmark",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sUzA4ZDd2d1lFZVZ0elV6M0lkWlBmZEZLZVRXVGVHaDA3X21tUEVQNmZsdW1FZEVGODNyYmNvV1NCNmN3aHhaOEFoVjRHeDA1Yk5OUmp0TmVlMGFPQk42VVBvRzVyd1FjUnJwalA3UzFjU2tIMndn?oc=5",
-   "source": "Statista",
-   "published": "2026-12-23T23:19:18Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "1910668dd6ee",
-   "title": "ClawCrazy Brings Real Arcade Prizes to Mobile Gamers, From NeeDoh to Pokémon",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeEtKblppUFFYb1c3bXBaWGcxNzlCcm8taUNaV3pZWUlNbWVCT2VkZjJhWmR4b2JneHpnUjg0b1BXZFEwTS1BYTU0TjFhMWxUU1oydGRQNEcxSFd0b0cxWmUxU3pDcUFuRTViSDJUcERraUxhRV9rUXBuU2kweFQzSW5OTWJxUTFpWVltNk9Bd1pNc1EzVUZiYUNrQWdUNGZHWUVwSWlUbjV2UQ?oc=5",
-   "source": "Gamezebo",
-   "published": "2026-12-23T21:22:36Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "7648da0690e3",
-   "title": "Sunflower hit a $1M run rate in 10 months, but Koby Conrad wants to make the app free",
-   "url": "https://www.revenuecat.com/blog/growth/koby-conrad-sunflower-sub-club-podcast-2026",
-   "source": "RevenueCat",
-   "published": "2026-12-23T19:29:13Z",
-   "image": "https://cdn.sanity.io/images/c3qnx9b0/production/f4ed9b4c0bc592e12095e9aa21f15c329878fc48-1600x840.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "999f1a8575a6",
-   "title": "nWay Shuts Down: Power Rangers Games End December 31",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa0NtTHRYcXBpeVd2WkwtNG9VWVJFY0lteEJpbWhCRmZnQVZCUWFrN0tKTFE4Uy1GVURhRzlFVjJ2NVZqU2tJUVJMUXpDYWxscmY4ajlnM0c4YlVab3lhVzNZS2Vta3B4RVQxV3NuY3AxV0syTXYwUEpnTVVsbmRNRg?oc=5",
-   "source": "TechnoSports Media Group",
-   "published": "2026-12-23T17:50:28Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "cef69b6174d6",
-   "title": "The AdTech Interoperability Challenge: Why Advertising Platforms Still Struggle to Share Data Seamlessly",
-   "url": "https://agencyreporter.com/adtech-interoperability-advertising-platforms/",
-   "source": "Agency Reporter",
-   "published": "2026-12-23T16:00:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.mA7LFE0Ji_c--3zz4n0p2A&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "6b1f9fdbecf6",
-   "title": "The Results of 2026 on VK Play: More Games and Developers, and Among the Bestsellers — “Gostomel Warriors”",
-   "url": "https://app2top.com/news/the-results-of-2026-on-vk-play-more-games-and-developers-and-among-the-bestsellers-gostomel-warriors-300490.html",
-   "source": "App2Top",
-   "published": "2026-12-23T14:18:16Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/vk-play-768x433.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "7cd8cc4098bd",
-   "title": "The Russian music label SP Rights Services has set its sights on the gaming industry",
-   "url": "https://app2top.com/news/the-russian-music-label-sp-rights-services-has-set-its-sights-on-the-gaming-industry-300485.html",
-   "source": "App2Top",
-   "published": "2026-12-23T13:09:54Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/muzy-ka-768x431.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "4237d618214f",
-   "title": "Akamai delivers nearly 2 exabytes of GTA VI downloads amid more than 1,000 cyberattacks on Rockstar",
-   "url": "https://gamesbeat.com/akamai-delivers-nearly-2-exabytes-of-gta-vi-downloads-amid-more-than-1000-cyberattacks-on-rockstar/",
-   "source": "GamesBeat",
-   "published": "2026-12-23T13:03:23Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "5173b7d8ecc0",
-   "title": "Roblox CEO David Baszucki hits back at FTC lawsuit",
-   "url": "https://www.pocketgamer.biz/roblox-ceo-david-baszucki-hits-back-at-ftc-lawsuit/",
-   "source": "PocketGamer.biz",
-   "published": "2026-12-23T12:28:00Z",
-   "image": "https://media.pocketgamer.biz/images/142225/90559/roblox_l660.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "39d871e19415",
-   "title": "The developers of “Kujlevka” and “The Celt” — now publishers",
-   "url": "https://app2top.com/news/the-developers-of-kujlevka-and-the-celt-now-publishers-300480.html",
-   "source": "App2Top",
-   "published": "2026-12-23T12:18:53Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/klet--768x432.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "fc140d504bee",
-   "title": "Claude Skills for App Marketing: 10 Picks",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TdzNBRDlfbjJKb2ZBVHBHbnVPN0dZcUR0cG9BX2xjOEg1bDVLOUF5XzlMMTJzeV9ZSUVMRE5uaFlmSlZoaUVraG4wRGJKQnJ4MTl3NGR4amtnUnp2WmlrbU0tYUs1VC1hMzNlZWduVjZIUQ?oc=5",
-   "source": "Priori Data",
-   "published": "2026-12-23T12:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "297c039253cf",
-   "title": "Devolver Digital partners with Entity to bring games to web browsers",
-   "url": "https://www.pocketgamer.biz/devolver-digital-partners-with-entity-to-bring-games-to-web-browsers/",
-   "source": "PocketGamer.biz",
-   "published": "2026-12-23T11:14:00Z",
-   "image": "https://media.pocketgamer.biz/images/142836/90557/devolver-digital-partners-with-entity-to-bring-games-to-web-browsers_l660.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "0e325ea8223a",
-   "title": "Dardo Studios acquires game art community Polycount",
-   "url": "https://www.pocketgamer.biz/dardo-studios-acquires-game-art-community-polycount/",
-   "source": "PocketGamer.biz",
-   "published": "2026-12-23T11:10:00Z",
-   "image": "https://media.pocketgamer.biz/images/142837/90558/dardo-studios_l660.jpg",
-   "also": [
-    "Pocket Gamer.biz"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "7dbe8583f0cd",
-   "title": "Liquid Trade App Referral Code 2027 \"CLAIM\" – Step-by-Step Account Setup and Platform Introduction",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQanhOeHVJaTNqTWgtSE01TjJrYlhKMGtZekc2Q2k2NktCcWJJc2hYNzE0Q1VEMmpndGVQcDhQb0ZZX21hRElXWkN4eXRLaURNUWdDTkQ3ZkJ0b3FCcHZhRDRpbnBzcDluM056LWhHN2JqWDdDMmoyTElLdEVTUEJXM2xQOXFWRUo3WVJ2YzAycVdsanZyTnExTzBZZ2h3VmJnQWN6Yg?oc=5",
-   "source": "Steady",
-   "published": "2026-12-23T09:43:27Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "a1abda7f7164",
-   "title": "Do game subscription platforms owe developers more? | Opinion",
-   "url": "https://www.gamesindustry.biz/do-game-subscription-platforms-owe-developers-more-opinion",
-   "source": "GamesIndustry.biz",
-   "published": "2026-12-23T09:00:00Z",
-   "image": "https://assetsio.gnwcdn.com/GAme-Pass-Standard.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "also": [],
    "sub": ""
   }
  ],
  "sources": 56,
  "sources_failed": [
+  "AdTechRadar",
   "Gamigion",
   "Lancaric"
  ]

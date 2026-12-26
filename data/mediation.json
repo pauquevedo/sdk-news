@@ -1,12 +1,13 @@
 {
  "id": "mediation",
  "title": "Mediation",
- "generated": "2026-12-25T05:21:09Z",
+ "generated": "2026-12-26T09:36:22Z",
  "max_age_h": 48,
  "highlights": [],
  "feed": [],
  "sources": 61,
  "sources_failed": [
+  "AdTechRadar",
   "Gamigion",
   "Lancaric"
  ]

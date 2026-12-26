@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T05:26:41Z",
+ "generated": "2026-12-26T09:46:33Z",
  "new_days": 14,
  "news": [
   {
@@ -269,21 +269,6 @@
    "image": "https://v3b.fal.media/files/b/0ab667f0/C7fudTaL4uEx32xrkMmyz.jpg",
    "note": "PixVerse V7 generates videos from text prompts describing scenes, subject actions, and camera movements, with durations of 3–60 seconds, resolutions up to 2K, and optional audio ge",
    "source": "fal.ai"
-  },
-  {
-   "name": "Mirelo SFX 2.1",
-   "lab": "Mirelo AI",
-   "kind": "Audio",
-   "tasks": [
-    "text to audio",
-    "video to audio",
-    "video to video"
-   ],
-   "when": "2026-12-11",
-   "link": "https://fal.ai/models/mirelo-ai/sfx2.1/text-to-audio",
-   "image": "https://v3b.fal.media/files/b/0ab5fd03/6PjbgSrSEoFDobtYdGl1S.jpg",
-   "note": "Generates stereo sound effects and ambience from a text description, up to 600 seconds long, with up to 4 variations per request. Mono at /mono.",
-   "source": "fal.ai"
   }
  ],
  "rows": [
@@ -426,6 +411,19 @@
    "source": "fal.ai"
   },
   {
+   "name": "Descript Lip Sync v2.5",
+   "lab": "Descript",
+   "kind": "Video",
+   "tasks": [
+    "video to video"
+   ],
+   "when": "2026-12-08",
+   "link": "https://fal.ai/models/descript/lipsync/v2.5",
+   "image": "https://v3b.fal.media/files/b/0ab5a62a/3F6KZDAMrLnXQGlIHrcSh.jpg",
+   "note": "Synchronizes the mouth movements of a single visible speaker in a video to replacement speech audio, with configurable handling for mismatched audio and video lengths.",
+   "source": "fal.ai"
+  },
+  {
    "name": "HappyWan Prime US",
    "lab": "Alibaba",
    "kind": "Video",
@@ -438,19 +436,6 @@
    "link": "https://fal.ai/models/alibaba/happy-wan/us/prime/text-to-video",
    "image": "https://v3b.fal.media/files/b/0ab56139/mjGxziCCfZ7qzslZayFgD.jpg",
    "note": "HappyWan Prime US generates video from text prompts with optional audio, configurable resolution, duration, and aspect ratio. Inference runs in the US region.",
-   "source": "fal.ai"
-  },
-  {
-   "name": "Descript Lip Sync v2.5",
-   "lab": "Descript",
-   "kind": "Video",
-   "tasks": [
-    "video to video"
-   ],
-   "when": "2026-12-08",
-   "link": "https://fal.ai/models/descript/lipsync/v2.5",
-   "image": "https://v3b.fal.media/files/b/0ab5a62a/3F6KZDAMrLnXQGlIHrcSh.jpg",
-   "note": "Synchronizes the mouth movements of a single visible speaker in a video to replacement speech audio, with configurable handling for mismatched audio and video lengths.",
    "source": "fal.ai"
   },
   {

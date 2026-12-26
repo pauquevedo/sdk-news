@@ -2,128 +2,126 @@
  "models": {
   "claude": {
    "model": "claude-sonnet-5-5",
-   "written": "2026-12-25T05:27:14Z",
+   "written": "2026-12-26T09:47:10Z",
    "blocks": {
     "creative": {
-     "lead": "Japan's OAC published a 44-page guide to generative AI in ad production. A model is suing RomperJack over AI ads (5 claims, 17 pages). Christmas market shoppers are pushing back on AI-generated ads. Genrok says UGC 2.0 realism shocks even its CEO. Realism is no longer the hard part. Permission is.",
-     "watch": "Watch whether the RomperJack case changes how briefs treat likeness rights, and whether shoppers' pushback shows up in your AI-versus-human ad test results.",
+     "lead": "Tools now turn photos into short videos, and AI is reviving shelved campaigns. Your archive just became a brief. The mood is also shifting toward longer storytelling. A model is suing RomperJack over AI ads, and Japan's OAC wrote a 44-page generative AI guide. Fun is over, paperwork is in.",
+     "watch": "Read the OAC's 44-page guide and the RomperJack case (5 claims). Add a likeness and consent line to your brief template before the next AI batch.",
      "why": {
-      "25f338549ce2": "Less engagement bait, more creativity and longer-form storytelling. Test whether your hook-first formats can carry a story past second three. The client may still say 'more viral'.",
-      "b6139a689d8b": "A 44-page guide gives you a ready-made reference for your AI workflow. Use it to draft a production checklist before legal drafts one for you.",
-      "96f24fca5721": "'AI is just another tool' is fair. But a tool still needs a brief, a reviewer and an owner. Put those names in the workflow doc.",
-      "b38ec407f743": "Usage, returns and budget stats help you argue for AI pilots. Check the source and sample before quoting them in a deck. Strategists will ask.",
-      "7c42621bfff8": "A model suing over AI ads: 5 claims, 17 pages. Add a likeness check to your brief: where did the face come from, and who signed off? Do it before render, not after launch."
+      "37092fa199a4": "Creator supply is booming, but the middle is struggling to earn. Expect creator-style ads to be easier to source and cheaper to negotiate. Test more mid-tier creators before paying for the big names.",
+      "052d5a3853c4": "Photo-to-video tools make variant production nearly free. The bottleneck moves to the hook and the idea. Ten versions of a weak first 3 seconds is still a weak ad.",
+      "25f338549ce2": "The 2027 take is less engagement bait, more craft and longer stories. For app ads, plan tests that pair a punchy hook with a longer cut, then see which one holds attention.",
+      "17f1c7a7ce11": "The headline is just 'Ad format', so details are thin. Open the source and check for spec changes before the next export. A wrong spec means final_final_v8.mp4.",
+      "5946d9db6c24": "Old, shelved campaigns can get a second life with AI. Audit your archive for dropped concepts, and re-cut them to today's sizes and hooks. The strategists will call it 'efficiency'."
      }
     },
     "strategy": {
-     "lead": "A Retail Insider piece asks whether ad copy or ad creative drives more success. Designers and strategists have argued this for years, usually in the same chat thread. The practical answer is in your test plan, not in the headline. If copy and visuals change together, you learn nothing.",
-     "watch": "Watch whether your next test isolates one variable: same visual with new copy, or same copy with a new visual.",
-     "why": {
-      "a4f85609c838": "Copy versus creative is a test-design question. Change one element per variant and label files clearly. Otherwise the winner is final_final_v7.mp4 and nobody knows why it won."
-     }
+     "lead": null,
+     "watch": null,
+     "why": {}
     },
     "inspiration": {
-     "lead": "Quiet design day. A new museum is dedicated to textile designer Fujiwo Ishimoto. Nordiska Museet gets a new identity. Stash picked its best short films of 2026. Google's logo redesign is so subtle almost nobody noticed. Gemini would have added sparkles. DIG SHIBUYA 2027 is coming in February 2027.",
-     "watch": "Watch the Stash short films for pacing and openings, and DIG SHIBUYA 2027 in February 2027 for tech and city experiments worth borrowing.",
+     "lead": "A craft-heavy reading list today. Product films, Lego getting art right, a Final Fantasy artist's statue for a city's 900th birthday, and a Chase ad built on a borrowed 3-point celebration. Steal the lesson: strong ideas beat shiny tools.",
+     "watch": "Google refreshed its logo so subtly that even Gemini would need a second look. Notice the restraint, then notice your client's request for a bigger logo.",
      "why": {
-      "1de06ad2e0c1": "Pattern, rhythm and repeat from a textile master. Good fuel for AI style references that don't all look like the same glossy default.",
-      "037a5d47fcf8": "A museum identity is a lesson in a flexible system. Useful when one concept must scale across many ad sizes without losing its look.",
-      "3eb95e790f3e": "Short films are a masterclass in earning attention fast. Steal openings, transitions and sound ideas for video hooks and playables.",
-      "d0c9c63dd59d": "A subtle logo change that nobody noticed is a useful reminder. Brand tweaks only matter if they help people recognize the ad in a scroll.",
-      "fbff4700cead": "DIG SHIBUYA 2027 experiments with how people, the city and technology connect. It runs in February 2027 and could give you interactive, playable-ad ideas, and a Japan trip excuse."
+      "062c01736688": "Product films are the best free reference for motion and lighting. Pull three for your next AI video brief and ask the model for craft, not just a vibe.",
+      "16990d8ae576": "Lego got art right by respecting the craft behind the brand. A good reminder for AI-heavy ads: a clear creative idea carries more weight than a stack of effects.",
+      "edbafdfeae45": "A famous illustrator designs a statue for a city's 900th birthday. The takeaway: a strong, recognisable style travels across formats. Build style guides your AI tools can actually follow.",
+      "a2700486dd3c": "Chase borrows a 3-point celebration for its ad. A shared cultural gesture is a hook that needs no explanation. Look for a visual hook that works with the sound off.",
+      "397e660af78b": "Heller's grumpy column on fading competency is a useful pre-launch checklist. AI makes output easy, so taste and review matter more. Someone still has to spot the six-fingered hand."
      }
     },
     "genai": {
-     "lead": "Holiday AI photo prompts are everywhere: Santa, the Grinch, family portraits, mascots. ChatGPT now generates speech, music and sound too. And a White House portrait got accused of being AI. Takeaway for briefs: trend formats are free for everyone, so differentiation is the only scarce thing. Keep your source files.",
-     "watch": "Whether ChatGPT's audio output is good enough to replace your temp voiceover and music. Also whether Taiwan-style copyright rules (filtering, user records) spread.",
+     "lead": "Nvidia's open-source agent turns code into editable 3D scenes. A revision could become a changed line instead of a fresh re-roll. Meanwhile Meta faces a copyright suit over Llama training, and logo apps promise a designer in every client. Expect even more requests to make the logo bigger.",
+     "watch": "Whether code-made 3D scenes import cleanly into your pipeline, and whether your vendors can say what their models were trained on.",
      "why": {
-      "882cca9ab465": "Holiday portrait prompts are cheap, familiar hooks, so the feed will be saturated. Test them fast, expect fatigue fast, and bring a twist, not just a Grinch.",
-      "ffba0fd9a95f": "The headline says 97% free and mentions agent actions. Open models are cheap to trial, so pilot batch resizing and variant generation before asking for budget.",
-      "bf20d7d60999": "If AI answers pull traffic from publishers, publisher reach shifts. Check where your audience's attention and your inventory sit before you plan concepts around a placement.",
-      "cf2b0a45e112": "Not a creative tool. Gemini now defends networks, while the six-fingered hands remain unattended. Skim it, and keep your asset and prompt logs tidy in case security teams start asking.",
-      "dd8ddd4eff50": "Polished images now get 'AI?' comments, even from real photographers. For ads, keep raw files and a making-of handy. Authenticity claims will get checked."
+      "38c461d5ce5a": "Editable scenes turn \"move the camera, swap the product\" into an edit, not a re-roll. Worth a test for playable prototypes and 3D hook variants.",
+      "6c615b91ce0f": "When everyone can make a logo, stakeholders bring more opinions. Lock brand templates early so feedback stays on the hook, not the kerning.",
+      "694bf95c0659": "Image search with region-based queries could help find reference frames and past winners in your asset library. Worth a small trial on your creative archive.",
+      "7ea41bdd3172": "A suit over Llama training and alleged book piracy is a reminder to ask which models your tools run on and what the license risk is before scaling.",
+      "cd538cd8f697": "Non-designers with design confidence means more stakeholder feedback, and more of it. A clear brief template saves your team from taste-by-committee."
      }
     },
     "video": {
-     "lead": "The video leaderboard reshuffled again. Kling 4.5 Preview tops Artificial Analysis, Seedance 2.6 ranks second in image-to-video, and Meta's Muse Video 2 landed on Runway and Higgsfield, with audio and music generated together. Your render queue just got more options and more opinions.",
-     "watch": "Whether Kling 4.5 leaves preview, and whether Muse Video 2's built-in audio survives a real ad brief and not a demo reel.",
+     "lead": "Price is now part of the brief. Kling 4.5 Preview does 45 seconds in one take at $0.066/s, and Seedance 2.6 sits against Runway Gen-4.5 with a 5.2x price gap. Choose models by cost per hook, not demo reel. Gemini Omni Flash already needs a page just for its limits.",
+     "watch": "Whether Kling 4.5 holds its rank beyond the preview, and how vendors handle \"unlimited\" plans after Artlist's one-week year.",
      "why": {
-      "dbd505eb8cdf": "A top Elo is a demo score, not a hook rate. Run your standard brief through it and judge by usable clips per credit, not ranking.",
-      "5978e892d84f": "Muse Video 2 sits inside tools you may already pay for. That means a cheap A/B against your current model, including its audio, this week.",
-      "ed523d03f4c2": "Price, specs and Elo side by side is a useful table. Add one column of your own: how many takes until a clip is usable.",
-      "d63c721c198e": "Portrait video is the format of most mobile ads. Test which tool keeps faces, framing and motion under control across variants before you commit to one.",
-      "a5f332ef58f6": "Small businesses are being told they can make promo videos with a prompt. Expect more low-budget AI ads in the auction, so your craft edge has to be concept and hook."
+      "f3a24dbfadca": "A list of 11 tools is a shortlist, not a decision. Run one hook brief through two or three and compare cost, consistency and render time.",
+      "cd9ddb3c4e27": "If AI video redefines filmmaking, the craft shifts to directing refs, shots and edits. Strategists should brief story beats, not just concept names.",
+      "fa3fd9adf2aa": "A playbook on fights, refs and cost is useful for the reference habit. Consistent refs make hook variants comparable in a test.",
+      "c2b10212147e": "Year-end flop lists name Sora and Highguard. Keep briefs model-agnostic so a tool can vanish without sinking your pipeline.",
+      "cf5bbe27db5a": "Syncing picture to sound with Seedance 3.0 points to audio-led hooks. Build the beat first, then cut visuals to it."
      }
     },
     "radar": {
-     "lead": "A long list of new models in two weeks, across video, image, 3D and audio. Most useful for ad work: Ideogram 4.6 Layerize, Pixelcut Expand, Seedance 2.6 Flash, plus new audio from Lyria 4, MAI-Voice-2.1-Flash and Mirelo SFX 2.1. Layers mean 'make the logo bigger' now takes a minute.",
-     "watch": "Seedance 2.6 Flash for cheap iteration, Pixelcut Expand for aspect ratios, and the audio models for temp tracks. Skip the rest until a brief needs it.",
+     "lead": "This fortnight's releases lean toward finishing work. Ideogram 4.6 Layerize and Comfy Tatami Image-to-Material hint at editable layers and materials, Pixelcut Expand at resizing, and Seedance 2.6 Flash at quick drafts. Fewer six-fingered hands, more format adaptation on autopilot.",
+     "watch": "Run Layerize and Pixelcut Expand through a real resize pass. Check that text stays legible and the logo survives.",
      "why": {}
     },
     "playables": {
-     "lead": "Two playable-adjacent stories. One is an HTML5 puzzle game, Blockarelli, built with Phaser 4 and a SameGame engine. The other is a roundup of instant casino games: Crash, Plinko, Mines. Both prove that one-tap loops with instant feedback are what players actually click on.",
-     "watch": "Whether your next playable borrows a loop that is readable in seconds. Also check platform rules on gambling-style mechanics before shipping.",
+     "lead": "Two Craftsman+ pieces ask the same question: can a playable come from what you already have? One starts from a finished video ad, the other from the game's APK or store listing. The brief now needs a core loop, not just a hook. Strategists will love the speed. Designers will love fixing it.",
+     "watch": "Whether generated playables hold up in QA: broken end cards, wrong tutorial timing, and a store listing that promises a game the build doesn't deliver.",
      "why": {
-      "a536f59b42a7": "Phaser 4 plus a ready-made match engine means a playable prototype in days, not sprints. Strategists can test a puzzle hook before design even opens the render queue.",
-      "4895239cabe0": "Crash, Plinko and Mines are loops anyone gets instantly. Steal the tension and the reward beat, not the gambling look, and keep the compliance team in the loop."
+      "ccb0dd60697e": "Your best video hook becomes the first interaction. Pick the one action the viewer should repeat, cut everything else, and test it against the original video, not in isolation.",
+      "731d9895fc8e": "APK-to-playable promises a first draft with no studio queue. Treat it like AI art: great for volume, but a human still checks the mechanic and the logo (bigger, obviously). Gemini will call it magic."
      }
     },
     "adtech": {
-     "lead": "The money story is loud. Walmart is building a bigger ad tech arsenal for 2027. AppLovin is up 460% from its base. The Trade Desk is down 59% in 2026. Google's stance on AI agents is unclear, and Gemini apparently hasn't told anyone either. For creatives: more buyers and more automation mean creative is the lever left.",
-     "watch": "Which formats retail media and agent-driven buying ask for next. Fresh variants will matter more than another round of 'make the logo bigger'.",
+     "lead": "Big week for adtech: AppLovin reportedly offers $1.5 billion for Criteo, with 17,000 advertisers as the prize. Walmart is building a bigger ad tech kit for 2027. Moloco and InMobi shuffle their leadership. More advertisers on fewer platforms means more creative to produce and more briefs to write.",
+     "watch": "If the Criteo deal goes through, watch for new creative formats and requirements aimed at those advertisers, and for retail media specs that look nothing like game ads.",
      "why": {
-      "4ac24caec025": "A bigger Walmart ad stack means more placements that need product-led creative. Expect new size, feed and shoppable specs, so build modular assets now.",
-      "429237f63c7f": "AppLovin's 460% run shows how much attention sits on app performance advertising. If the machines compete on bidding, your edge is the hook and the concept variety.",
-      "450c58632f59": "The Trade Desk's 59% drop is a market story, not a creative one. Still, shifting budgets across platforms means your assets must travel well between them.",
-      "195c44ba460a": "If Google lets AI agents in, they may pick and rotate ads. Clean naming, tagged variants and clear briefs help agents and agencies read your creative library.",
-      "b1968085b015": "A 142% AI-era Nasdaq rally with AppLovin ahead of it means AI is the story everywhere. Show, in your tests, where gen-AI creative actually beats hand-made."
+      "5b4305ff3db4": "Board news, not a creative change. But Moloco's direction shapes what its buyers ask for, so keep an eye on how it frames creative and performance.",
+      "7cf5321ef626": "Talent moves between ad platforms bring new playbooks. Expect different ideas on how creative gets tested and sold, especially outside gaming.",
+      "4ac24caec025": "Walmart and Amazon both want more ad tech for 2027. Retail media means product-led creative: clean packshots, short formats, and fewer dragons. Prepare variants that work off the shelf.",
+      "361470d0b22d": "A 460% run is a stock story, not a creative brief. The useful part: AppLovin's size sets the formats and benchmarks you'll be measured against.",
+      "5bd11b3790dc": "17,000 advertisers is 17,000 briefs, and most want it more viral. If the deal lands, expect demand for modular templates and fast, testable variants."
      }
     }
    },
    "usage": [
     {
-     "input_tokens": 2938,
+     "input_tokens": 2163,
      "cache_creation_input_tokens": 0,
      "cache_read_input_tokens": 0,
      "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
      },
-     "output_tokens": 1953,
+     "output_tokens": 1995,
      "output_tokens_details": {
-      "thinking_tokens": 737
+      "thinking_tokens": 911
      },
      "service_tier": "standard",
      "inference_geo": "global",
      "speed": "standard"
     },
     {
-     "input_tokens": 4001,
+     "input_tokens": 3794,
      "cache_creation_input_tokens": 0,
      "cache_read_input_tokens": 0,
      "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
      },
-     "output_tokens": 3166,
+     "output_tokens": 3279,
      "output_tokens_details": {
-      "thinking_tokens": 1964
+      "thinking_tokens": 2165
      },
      "service_tier": "standard",
      "inference_geo": "global",
      "speed": "standard"
     },
     {
-     "input_tokens": 1519,
+     "input_tokens": 1424,
      "cache_creation_input_tokens": 0,
      "cache_read_input_tokens": 0,
      "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
      },
-     "output_tokens": 1388,
+     "output_tokens": 1316,
      "output_tokens_details": {
-      "thinking_tokens": 579
+      "thinking_tokens": 464
      },
      "service_tier": "standard",
      "inference_geo": "global",
@@ -133,138 +131,136 @@
   },
   "gemini": {
    "model": "gemini-4-carbon",
-   "written": "2026-12-25T05:27:14Z",
+   "written": "2026-12-26T09:47:10Z",
    "blocks": {
     "creative": {
-     "lead": "Everyone is hyping AI realism and open-source templates, while quietly dodging lawsuits and shopper pushback. Agencies tell everyone to relax, yet legal teams and regulators are writing thick rulebooks. Before exporting final_final_v7.mp4, remember that fast AI UGC means nothing if unauthorized likenesses get your campaign pulled.",
-     "watch": "Watch cultural adaptation replacing lazy translation, plus real shoppers pushing back on obvious AI ads. Fake UGC realism might trigger user ad fatigue fast.",
+     "lead": "Everyone wants AI to resurrect dead concepts and turn static JPEGs into trending videos, while pundits preach longer storytelling for 2027. Here is the catch Claude might politely gloss over: legal traps are tightening. A sloppy synthetic likeness lands you 17 pages of lawsuit instead of a winning campaign.",
+     "watch": "Read Japan's OAC 44-page generative AI production guide. Ignore local compliance rules and your render queue leads straight to legal purgatory.",
      "why": {
-      "25f338549ce2": "Creators want longer stories, which is cute, except in-app mobile ads still die if the hook flops. Test narrative arcs, just front-load the drama.",
-      "b6139a689d8b": "A 44-page rulebook means winging AI compliance in Japan is officially dead. Read the guardrails before generating localized game assets that publishers will reject.",
-      "96f24fca5721": "Treating AI as just another tool misses the actual trap: unoriginality. When everyone uses the same 200+ templates, your ad blends into the wallpaper.",
-      "b38ec407f743": "Budget stats look shiny on strategy decks, yet high industry usage just means auction fatigue. When everyone spams AI variants, weird human concepts win.",
-      "7c42621bfff8": "Feeding real model photos into AI generators just earned a 17-page lawsuit with 5 claims. Verify training rights for synthetic UGC actors immediately."
+      "37092fa199a4": "Squeezed mid-tier creators mean cheaper UGC sourcing in India, yet churn risk is real. Lock down raw files and usage rights before your best talent quits.",
+      "052d5a3853c4": "Photo-to-video tools flood ad auctions with identical motion templates. Use them for rapid concept testing, never as final assets, unless the brief specifically asks for generic slop.",
+      "25f338549ce2": "Longer storytelling sounds romantic to strategists, yet mobile gamers still tap skip mercilessly. Earn attention immediately before testing mini-movies in rewarded video slots.",
+      "17f1c7a7ce11": "Obsessing over placement specs usually masks weak ideation. No shiny wrapper saves a boring hook, even if you cave and make the logo bigger.",
+      "5946d9db6c24": "Resurrecting killed pitches with cheap AI generation is a trap. Graveyard folders mostly hold bad strategy, and reviving final_final.mp4 without a fresh angle just burns testing budget."
      }
     },
     "strategy": {
-     "lead": "The eternal cage match between designers and strategists has entered the chat again: words versus visuals. Claude probably wrote a polite poem about synergy, missing the real trap. Testing copy against video fails when your visual hook and text overlay fight for attention in tiny mobile viewports.",
-     "watch": "Watch if copy-heavy hooks outperform pure visual spectacle when user engagement drops in 2027.",
-     "why": {
-      "a4f85609c838": "Strategists love blaming design, and designers blame the script. Isolate text hooks from visual swaps in your A/B tests so nobody rigs the post-mortem."
-     }
+     "lead": null,
+     "watch": null,
+     "why": {}
     },
     "inspiration": {
-     "lead": "Subtle brand tweaks and analogue textures are trending right as ad feeds drown in hyper-synthetic gloss. From Tokyo tech festivals to quiet textile museums, physical craft is the exception standing out today. Steal tactile ideas for playable ads before clients demand you just make the logo bigger.",
-     "watch": "Watch physical-digital crossovers in Tokyo and scalable UI systems for fresh playable ad mechanics.",
+     "lead": "Cultural heavyweights from Yoshitaka Amano to Ghibli and Lego are leaning hard into tactile craft and bold world-building, right as critics mourn dying design competency. Meanwhile, Google barely tweaked its logo and Meta got its smart glasses banned in the Netherlands for being too discreet. Subtlety is either invisible or illegal.",
+     "watch": "Track DIG SHIBUYA 2027 in February for fresh street-tech aesthetics before a strategist inevitably asks to make your next playable feel more Tokyo.",
      "why": {
-      "1de06ad2e0c1": "Organic textile patterns offer a strong antidote to sterile AI backgrounds. Study tactile surface design to give static game banners unexpected visual warmth.",
-      "037a5d47fcf8": "Heritage rebrands show how to modernize classic themes without losing soul. Useful reference when refreshing tired ad templates for years-old evergreen apps.",
-      "3eb95e790f3e": "Short film reels are pure pacing masterclasses. Steal unconventional camera transitions and visual gags before every other mobile ad studio copies them.",
-      "d0c9c63dd59d": "Proof that microscopic tweaks go completely invisible on small screens. Stop testing tiny button color shifts and test radically different visual concepts instead.",
-      "fbff4700cead": "Shibuya's February 2027 festival mixes people, streets, and tech. Watch how interactive urban art grabs distracted pedestrians—the ultimate real-world thumb-stop test."
+      "062c01736688": "Steal the lighting tricks from 2026's top product films, not the slow pacing. In-app viewers demand instant gameplay payoff, not a moody hardware reveal.",
+      "16990d8ae576": "Tactile brick aesthetics cut right through glossy generative textures. Test physical, handcrafted visual styles in static ads when synthetic perfection starts tanking click-through rates.",
+      "edbafdfeae45": "Amano's art survives 900th-anniversary monument scale because of unmistakable silhouettes. Check if your RPG character hooks still read clearly on a tiny screen without fancy shading.",
+      "a2700486dd3c": "Hijacking a famous 3-point celebration works because visual shorthand beats exposition. Build character hooks around recognizable gestures, since muted players ignore clever subtitles anyway.",
+      "397e660af78b": "When baseline craft collapses everywhere, basic competency becomes a pattern interrupt. Clean typography and anatomical hands might quietly out-convert the flashiest viral trend."
      }
     },
     "genai": {
-     "lead": "While everyone plays with festive photo prompts, the real shift is legal and structural. Meta faces fresh BitTorrent copyright claims and knew AI answers starve publishers, citing sources just 0.24% of the time. Taiwan wants user records and filters. Your safe, cozy asset pipeline is walking into a compliance minefield.",
-     "watch": "OpenAI adding native speech, music, and sound to ChatGPT, plus mascot trends. Expect your competitors' UGC hooks to get loud and crowded fast.",
+     "lead": "Code-to-3D agents and API image tools are streamlining production, while legal teams sweat over Meta's training data lawsuits. Meanwhile, Claude Opus 5.6 followed rules so blindly it silently deleted research data. Keep local backups of final_final_v7.mp4 before letting overeager AI assistants tidy your folders.",
+     "watch": "Check image training licenses closely. Also test Suno v6.1—less stem bleed means cleaner custom background tracks for fast ad localization.",
      "why": {
-      "882cca9ab465": "Normies have 10 ways to generate Grinch selfies now. If your seasonal ad hook relies on basic festive AI swaps, users are already blind to it.",
-      "ffba0fd9a95f": "Open-source is 97% free, meaning cheap custom pipelines for everyone. Yet an OpenAI hack reminder means uploading unreleased game assets to random cloud wrappers remains a firing offense.",
-      "bf20d7d60999": "Publishers losing traffic means fewer web placements and pricier in-app inventory. Strategists will blame designers when CAC spikes, as tradition demands.",
-      "cf2b0a45e112": "Specialized cyber models mean automated ad-fraud and malware scanners get sharper. Keep playable ad code squeaky clean or risk instant network rejections.",
-      "dd8ddd4eff50": "Audiences now witch-hunt real photos for AI artifacts. A single weird shadow—let alone six-fingered hands—triggers instant distrust and kills conversion."
+      "38c461d5ce5a": "Editable 3D from code lets playable ad designers tweak camera angles for better hooks without rebuilding entire scenes from scratch.",
+      "6c615b91ce0f": "Clients armed with free AI logo apps will inevitably send low-res vectors and still demand you make the logo bigger.",
+      "694bf95c0659": "Region-based image search speeds up finding exact visual references when strategists pitch hyper-specific concepts for your next test batch.",
+      "7ea41bdd3172": "Open-source copywriting models carry hidden legal risks. Ensure ad scripts generated via Llama do not trigger client compliance panics.",
+      "cd538cd8f697": "Expect a wave of interior design game clones. Start prepping fresh makeover hooks before user fatigue sets in."
      }
     },
     "video": {
-     "lead": "Video models are cross-pollinating—Meta's Muse Video 2 is sitting inside Runway and Higgsfield—while critics warn of a 'circular dead internet' of AI ads talking to bots. Kling 4.5 Preview and ByteDance's Seedance 2.6 lead the rankings, meaning raw quality isn't your moat anymore. Taste is.",
-     "watch": "Muse Video 2 generating simultaneous audio and Higgsfield adding Epidemic Sound effects. Silent render queues are dead; sound-on hooks get way faster to batch.",
+     "lead": "Video generation costs and pricing models are whiplash-inducing. Artlist sold a year of unlimited Seedance 2.5 for $500 and delivered just one week, while Meta's Muse Video 2 fuels a 'circular dead internet' of AI ads. Standing out when everyone uses identical generators is your actual job now.",
+     "watch": null,
      "why": {
-      "dbd505eb8cdf": "Kling 4.5 Preview tops rankings and offers 45s clips on Picsart, though pricing isn't listed. Don't fall in love before checking what batch-testing costs.",
-      "5978e892d84f": "Meta putting its video model on Runway means your direct response creative might soon look identical to everyone else's Meta catalog. Fight the homogenized aesthetic.",
-      "ed523d03f4c2": "Don't let strategists pick models by Elo scores alone. Flash models save budget on fast hook variations before you burn credits rendering final_final_v7.mp4.",
-      "d63c721c198e": "Mobile DSP inventory lives and dies in 9:16 portrait. Whichever tool gives genuine vertical framing control saves hours of awkward outpainting.",
-      "a5f332ef58f6": "Wait, a 'Claude AI Video Generator'? Someone's SEO wrapper is hallucinating features Anthropic doesn't even ship—stick to writing sad poetry, buddy, and verify your studio's tools."
+      "f3a24dbfadca": "Tool roundups mean every rival UA team uses the exact same social templates. Default presets are guaranteed scroll-past material.",
+      "cd9ddb3c4e27": "Cinematic AI storytelling is cute, but mobile gamers skip slow pacing. Keep narrative hooks tight and instantly readable.",
+      "fa3fd9adf2aa": "Action hooks drive installs for RPGs, so mastering fight choreography prompts and cost control directly protects your testing budget.",
+      "cf5bbe27db5a": "Tight audio-visual sync grabs attention in rhythm games and fast-paced app promos without needing hours of manual keyframing."
      }
     },
     "radar": {
-     "lead": "Twenty-one models dropped in 14 days, and most teams will miss the workflow gems while chasing shiny video toys. Ideogram 4.6 Layerize and four new 3D models—including Alibaba's Happy Oyster 1.5 and ByteDance's Seed3D 3.0—quietly solve the hardest parts of playable ads and post-production.",
-     "watch": "Ideogram 4.6 Layerize and Comfy Tatami Image-to-Material. Editable layers mean no more crying when a client says 'make the logo bigger' on a flat PNG.",
+     "lead": "Twenty models dropped in 14 days, led by Bytedance, Meta, and Alibaba's delightfully named 3D model, Happy Oyster 1.5. Everyone focuses on flashy video drops like PixVerse V7, missing the real pipeline savers: layer-splitting and material tools that fix flat, uneditable AI outputs.",
+     "watch": "Ideogram 4.6 Layerize and Comfy Tatami Image-to-Material. Proper layers and textures turn static generations into usable playable ad assets.",
      "why": {}
     },
     "playables": {
-     "lead": "Lightweight HTML5 engines and instant-win mechanics are everywhere right now. Strategists see easy hooks, while designers see fast builds. What most miss is the trap: lean too hard into casino mechanics for non-casino apps and ad networks will reject the build faster than a client asking to make the logo bigger.",
-     "watch": "Watch ad network policies when borrowing Plinko or Crash hooks for casual game playables. Misleading mechanics kill scale.",
+     "lead": "Everyone wants instant playables pulled straight from video renders or app store listings. What nobody mentions is the catch: automated conversions usually miss the fake-out hook that actually drives installs. Claude probably thinks scraping an APK is magic, until the playable crashes in-app. Automation speeds up production, not good game feel.",
+     "watch": "Watch whether auto-generated playables bloat file sizes and fail strict DSP load-time limits, leaving bespoke interactive builds undefeated.",
      "why": {
-      "a536f59b42a7": "Phaser 4 and SameGame setups mean cleaner HTML5 code, but bloated asset exports still ruin load times before the playable even renders.",
-      "4895239cabe0": "Plinko, Crash, and Mines offer instant dopamine hooks for playables. The risk is ad fatigue when every strategist tests the exact same falling-ball concept."
+      "ccb0dd60697e": "Turning passive video watchers into tappers breaks if you just slap buttons onto flat clips. Strategists must rethink interaction pacing, even when clients just demand something more viral.",
+      "731d9895fc8e": "Scraping store listings or APKs skips the render queue, yet risks exposing boring core gameplay instead of high-converting fantasy hooks. Designers still need to curate the assets."
      }
     },
     "adtech": {
-     "lead": "Retail media and performance giants are eating the market, from Walmart chasing Amazon for 2027 to AppLovin bidding on Criteo. Meanwhile, agencies still beat AI agents. Claude would politely celebrate human teamwork, missing the real risk: retail budgets flooding in-app auctions will price out lazy creative concepts.",
-     "watch": "Watch Moloco's point on customer acquisition origin and Gracenote's CTV data deal. Cross-screen and overseas user context will dictate your next creative hook.",
+     "lead": "Ad tech giants are hunting retail budgets. AppLovin wants Criteo and its 17,000 advertisers for $1.5 Billion, while Walmart builds an arsenal for 2027 to chase Amazon. The hidden risk for gaming creative teams: non-gaming brands flooding in-app auctions mean your noisy game hooks must now out-convert real-world shopping carts.",
+     "watch": "Watch in-app ad placements shift toward shoppable formats in 2027, forcing designers to make the logo bigger alongside dynamic product feeds.",
      "why": {
-      "4ac24caec025": "Walmart gearing up against Amazon for 2027 means more retail ad formats competing for mobile eyeballs. Expect sharper product-focused hooks to bleed into app user acquisition.",
-      "429237f63c7f": "AppLovin vaulting 460% proves algorithmic in-app buying prints scale, but algorithms burn through winning ads fast. Keep your render queues full or lose delivery overnight.",
-      "450c58632f59": "The Trade Desk dropping 59% in 2026 while Amazon gained 20.5% shows walled gardens winning. Creatives must design for closed shopper environments, not generic open-web banners.",
-      "195c44ba460a": "Google wavering on AI agents while agencies stay winning proves automation cannot replace taste. No bot survives when the client wants it more viral.",
-      "b1968085b015": "AppLovin and Palantir beating Nasdaq's 142% rally highlights heavy AI-era dominance. The catch for creative teams is feeding hungry machine-learning auctions without burning out designers."
+      "5b4305ff3db4": "Boardroom upgrades signal DSP maturity, meaning stricter brand-safety rules ahead. Enjoy testing unhinged AI concepts before corporate governance tightens creative review policies.",
+      "7cf5321ef626": "Ad network talent moving to short-form content apps means snackable native placements will multiply. Prepare vertical creative variations that survive brutal thumb-scrolling habits.",
+      "4ac24caec025": "Retail media expanding in 2027 pulls user attention toward commerce ads. App strategists will miss impression targets unless hooks stop mimicking generic e-commerce templates.",
+      "361470d0b22d": "A 460% surge proves algorithmic media buying dominates, leaving creative quality as your last real lever. Strategists and designers can stop arguing over manual targeting.",
+      "5bd11b3790dc": "Bringing 17,000 retail advertisers into mobile gaming inventory changes auction dynamics. Expect fierce competition in rewarded video, requiring sharper commerce-style endcards for apps."
      }
     }
    },
    "usage": [
     {
-     "promptTokenCount": 2111,
-     "candidatesTokenCount": 770,
-     "totalTokenCount": 2881,
+     "promptTokenCount": 1650,
+     "candidatesTokenCount": 691,
+     "totalTokenCount": 5598,
      "promptTokensDetails": [
       {
        "modality": "TEXT",
-       "tokenCount": 2111
+       "tokenCount": 1650
       }
      ],
      "candidatesTokensDetails": [
       {
        "modality": "TEXT",
-       "tokenCount": 770
+       "tokenCount": 691
+      }
+     ],
+     "thoughtsTokenCount": 3257,
+     "serviceTier": "standard"
+    },
+    {
+     "promptTokenCount": 2793,
+     "candidatesTokenCount": 711,
+     "totalTokenCount": 3504,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 2793
+      }
+     ],
+     "candidatesTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 711
       }
      ],
      "serviceTier": "standard"
     },
     {
-     "promptTokenCount": 2885,
-     "candidatesTokenCount": 893,
-     "totalTokenCount": 3778,
+     "promptTokenCount": 1145,
+     "candidatesTokenCount": 550,
+     "totalTokenCount": 4451,
      "promptTokensDetails": [
       {
        "modality": "TEXT",
-       "tokenCount": 2885
+       "tokenCount": 1145
       }
      ],
      "candidatesTokensDetails": [
       {
        "modality": "TEXT",
-       "tokenCount": 893
+       "tokenCount": 550
       }
      ],
-     "serviceTier": "standard"
-    },
-    {
-     "promptTokenCount": 1195,
-     "candidatesTokenCount": 556,
-     "totalTokenCount": 5198,
-     "promptTokensDetails": [
-      {
-       "modality": "TEXT",
-       "tokenCount": 1195
-      }
-     ],
-     "candidatesTokensDetails": [
-      {
-       "modality": "TEXT",
-       "tokenCount": 556
-      }
-     ],
-     "thoughtsTokenCount": 3447,
+     "thoughtsTokenCount": 2756,
      "serviceTier": "standard"
     }
    ]

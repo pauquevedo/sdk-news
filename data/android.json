@@ -1,7 +1,7 @@
 {
  "id": "android",
  "title": "Android",
- "generated": "2026-12-25T05:21:09Z",
+ "generated": "2026-12-26T09:36:22Z",
  "max_age_h": 48,
  "highlights": [
   {
@@ -15,25 +15,55 @@
    "sub": ""
   },
   {
-   "id": "ce64100d5f1d",
-   "title": "Android 18 Beta 2 Out Now for Pixel: Key Features & Details",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uV3VpVC0yMEtUMGlOWHRVeUdBa1ZmRGhMeVBRdERaczJWek1VQU5za3ZsVEpkWHhlZF9sdzc1RktvNFo1THRMYUR0Nl9UQXdJdXRNNy1BR3I0d19LUktBUVZZNlFTUXFHOUxYTk5meDljdDdycGNUSUNB?oc=5",
-   "source": "Technowize",
-   "published": "2026-12-24T15:45:27Z",
+   "id": "a24b806d0dfc",
+   "title": "Android 18 Beta 2 gives some Pixel users app icon parity with iOS",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSlM0QUF2M2hzdnRDZmZNdTd1QkptTGVVbjlvR0l0MlVWM01MYnEwRWo1a1k1RDdtZnlzc0U2MVBOc0FJNXQ1V2hIUm1lbnFEYzZRSXgydlpZS0pWekk1RXVXNWRVbllCMkpwYXN0UVE2UnB5aG9aOHZoYVFSdWJwY0kxelVWUk9IYWhEa0NoOWM5ZkY5dFJrS1prd1pfRDVpeHVyTmJUUnFkLXhYWWJSajVTR2V6MDI5c1V2OGJB?oc=5",
+   "source": "PhoneArena",
+   "published": "2026-12-26T08:22:16Z",
    "image": "",
    "also": [],
    "sub": ""
   },
   {
-   "id": "d34f90bf11a9",
-   "title": "Android 18 Could Bring Seamless Switching Between Devices With Google's Fast Switch",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZFV4VEtGLVVmVFJzdFJPaTZQRGoyZU5MT2tkVDMxdHNYdHlCcGNmckRuMlhtSFJ4ZEEybHRlNE05YXl5T2d4eHB3X1Fid01OWkZsX3JJSUNlVXlrbTVaaEFDSXYzWjg0SV9fclRUaTRyYlVpN2l6MGZSeVdlUE02UkJoSEFnT2V1MF9BUE5ITGUwTU5teXoxOUtDRXRxU3Y5SkNaUTdEeTVJR1JlUGNhajhGc3c3M0dnZjBaWnRnSWo2ZllJeEhN?oc=5",
-   "source": "Android Headlines",
-   "published": "2026-12-23T20:52:53Z",
+   "id": "d135eb4380fb",
+   "title": "India: Hijacked Google Play Console of Pushed a Predatory Loan App to 170,000 Installs · Ministry of Cyber Affairs",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9CZ2NGMHdRTXNjTFFDNktTQ3cwd1hxN3ZzVTdsSmktSEllTmhEU3ZwbjJwX3d1RVpINTZJ?oc=5",
+   "source": "Howl.link",
+   "published": "2026-12-26T04:15:36Z",
    "image": "",
-   "also": [
-    "NeoTeo"
-   ],
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e3207d855c1f",
+   "title": "Solana Developers Propose a 50% Increase in Transaction Size",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12MV9jMEZLcXYtZlM0eVIxeHd3aVhUemlURXYxRTdGMGptV0VTdzA3Mi1XaXcyb2lQcF9fdmZLSHZteVh5ZjE3RVNsWGtHUXJnR3doWXQ4QUpvZEcxcWFaQ1ZJcEtVY3VpYi1lVm1HRGtqVkV5OGlXY0o5ZkRhQQ?oc=5",
+   "source": "Kriptofoni",
+   "published": "2026-12-25T17:20:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e1130a0f9718",
+   "title": "Android 18 Is Here, and These Hidden Features Could Make Your Phone Feel Brand New",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zaUItZVpubWVnbWxNRDRzZ2VCRGtWZkNoSzJHTE9oN1ljQV9Jal9qZW5pdmF5b1NVNU1MaFJ6djZ6R3hwVFp1WWhVeWFWRWhyaXVLTHNZNFFsVVl4?oc=5",
+   "source": "Flickonclick",
+   "published": "2026-12-25T05:30:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "5c69ee90baad",
+   "title": "Android 18 early preview: What to expect for the next update",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcE11bmw0UHZBS2kyNWYtMGZxUDBoX3BDYVRVX29NSFlPeko0b3ZEU0dUNGhVbTFSRjhZQ3JLU0VBTG1XelNDZ0ExYThXZHkzcWgwamR0SmFFRTU5bWE1V2tCT0wzTU82OEt1eWtZMFQ1YzlWWFlPczdLOHpxejhpalZXZ0c5N002WklURWMzSlFOSEdXcTAzWVppTE43Yl9BQ2o1dGtMX0lnNHk3OUt0VGlKZXpYaU520gG_AUFVX3lxTE5HUTVCclBBaE56bElBcG5Ic2M4T3M5TkUySVlTeEhqSkgwYVQ4MG45QzFXOXQwUmtCb0VObTNpUUNQdnQ2MEs0c0ZjYmdKQ2ZBRGUwZ1FRYWJjeUhIOXJlb2lfQ0dZMVhwTEduZUdzZm1xSDBtVkdBRXdDYmFPc2RKRlhnZHRGZzVkNUVsX05zZ0Q4UHoyUUxxTks3SlhtS2tULTV1YnZDcWI5YUthckNOLTlZSU5oV3RsbjlfclFz?oc=5",
+   "source": "The Financial Express",
+   "published": "2026-12-25T02:16:18Z",
+   "image": "",
+   "also": [],
    "sub": ""
   },
   {
@@ -47,17 +77,15 @@
    "sub": ""
   },
   {
-   "id": "5c69ee90baad",
-   "title": "Android 18 early preview: What to expect for the next update",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcE11bmw0UHZBS2kyNWYtMGZxUDBoX3BDYVRVX29NSFlPeko0b3ZEU0dUNGhVbTFSRjhZQ3JLU0VBTG1XelNDZ0ExYThXZHkzcWgwamR0SmFFRTU5bWE1V2tCT0wzTU82OEt1eWtZMFQ1YzlWWFlPczdLOHpxejhpalZXZ0c5N002WklURWMzSlFOSEdXcTAzWVppTE43Yl9BQ2o1dGtMX0lnNHk3OUt0VGlKZXpYaU520gG_AUFVX3lxTE5HUTVCclBBaE56bElBcG5Ic2M4T3M5TkUySVlTeEhqSkgwYVQ4MG45QzFXOXQwUmtCb0VObTNpUUNQdnQ2MEs0c0ZjYmdKQ2ZBRGUwZ1FRYWJjeUhIOXJlb2lfQ0dZMVhwTEduZUdzZm1xSDBtVkdBRXdDYmFPc2RKRlhnZHRGZzVkNUVsX05zZ0Q4UHoyUUxxTks3SlhtS2tULTV1YnZDcWI5YUthckNOLTlZSU5oV3RsbjlfclFz?oc=5",
-   "source": "The Financial Express",
-   "published": "2026-12-25T02:16:18Z",
+   "id": "ce64100d5f1d",
+   "title": "Android 18 Beta 2 Out Now for Pixel: Key Features & Details",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uV3VpVC0yMEtUMGlOWHRVeUdBa1ZmRGhMeVBRdERaczJWek1VQU5za3ZsVEpkWHhlZF9sdzc1RktvNFo1THRMYUR0Nl9UQXdJdXRNNy1BR3I0d19LUktBUVZZNlFTUXFHOUxYTk5meDljdDdycGNUSUNB?oc=5",
+   "source": "Technowize",
+   "published": "2026-12-24T15:45:27Z",
    "image": "",
    "also": [],
    "sub": ""
-  }
- ],
- "feed": [
+  },
   {
    "id": "7284dbd767f7",
    "title": "Beware of Platform Types in Kotlin",
@@ -125,66 +153,6 @@
    "source": "Kotlin releases",
    "published": "2026-12-24T09:59:36Z",
    "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "a0c93fef73a6",
-   "title": "Aether runs Android apps on Macs without an emulator, with its first beta supporting 14 applications",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ1NJaFRwZnpxMTU2Nm9oR3hFRFI5bGNFZVFIRUYwN2FQTy1NRmsweHpKdXFHa2NjUm52cHI1cC1HRG0xQ3VnMDV4TzgwMExOTnJyMm5mNjlXdXRBbHdTcGRHNmhobE42N1RsQ2lFS3J2d214ZVR1T0JIblltMG90a1dJZTRXX3V5NTJPa05EMUgxS3BVNHd4LWpXbUxUTnFSOVZlUmNsTEVYNkc3V3pIWmlfdTNtT1hFaFpoSUp3?oc=5",
-   "source": "KarloBag.eu",
-   "published": "2026-12-24T04:08:09Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "f39a1a894f1a",
-   "title": "build-2.5.20-dev-9346",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9346",
-   "source": "Kotlin releases",
-   "published": "2026-12-24T01:16:13Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "b916bba14315",
-   "title": "Loudoun County Faces Fourth Lawsuit From Data Center Developers: Report",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcFQ3Y01nSVZ1SGxlTUdGbkNndjRGN0VzWE9sbUZ4elZMNXlfaVhhSHBiYWtiUVB3WUNDckFDRUtlRFdfdEJHcmxVOXI5bjBJUGRyZURZajBlOUc4Q1huc2kzY1BKUjJmQ1lDRThlVV9LVzlQRXlSM3Y5aE1BeVExSjUyZjZhTzF1clhob0V2LThJMUpzanJfZ0V6eDhWb2E2RUV4aEdvS3gyd1Z0aHlZWDlR0gG6AUFVX3lxTE9mLVZOSlJpQmNRLWYxcG9JdFFXb0VxWmZYSnFmM09wQWlHeDdmVkNJRVFtN2REZ2pDMkV1SHBhUlFZcVFYSTU5a3VlMlBjLUNTUmZZd0RIcS1hQlZVZDQxWFhNbWNoN0RNQXFnUmV4T05qaE1McFpwc3M2aGpDZG5odk9rUGNDTzhYdW8xYWNWSmNfY2REbE9HLUc5WFo4ZF9FdWx3VTN5SXVhWU9rdm9FdS1KenlMNFlzUQ?oc=5",
-   "source": "Patch",
-   "published": "2026-12-23T20:20:30Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "454e14459dbd",
-   "title": "Android 18 Beta 2 rolls out to Pixels with bug fixes, 9to5Google reports",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5Rbnc5X2xCdmR6NDZTQ09fYXpZb2RVTTgtSS04eG5QMGpoYXJnUHJtekxDck9YYVI1d1owN1dCYmlucWl6?oc=5",
-   "source": "Digg",
-   "published": "2026-12-23T19:35:27Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "ed8895dd9f11",
-   "title": "Android 18: Features, release date, supported devices, and everything else we know",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KbzFNOG1YTGoyX2EtSF9UZGRJX0RHNXZDNTdXQURxdHM0SDBoMnA3WHpYSEtnRUVycEVNd0F4WEFWLTg3QWFXRHpuMlhITi14WnNjQkh5T0Jfa1h1YjdMUWt3?oc=5",
-   "source": "Android Authority",
-   "published": "2026-12-23T16:05:00Z",
-   "image": "https://www.androidauthority.com/wp-content/uploads/2024/02/Android-statue-at-MWC-2024.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "87ad446bfed3",
-   "title": "New Galaxy S23 FE One UI 9 beta builds suggest Android 17 is still on course (Update: It’s live)",
-   "url": "https://www.androidauthority.com/samsung-galaxy-s23-fe-one-ui-9-beta-builds-3749611/",
-   "source": "Android Authority",
-   "published": "2026-12-23T11:42:44Z",
-   "image": "https://www.androidauthority.com/wp-content/uploads/2023/11/Galaxy-S23-FE-6.jpg",
    "also": [],
    "sub": ""
   }

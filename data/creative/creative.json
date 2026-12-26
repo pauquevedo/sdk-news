@@ -1,9 +1,29 @@
 {
  "id": "creative",
  "title": "Creative",
- "generated": "2026-12-25T05:25:43Z",
+ "generated": "2026-12-26T09:45:31Z",
  "max_age_h": 48,
  "highlights": [
+  {
+   "id": "37092fa199a4",
+   "title": "The middle is hurting: India’s creator boom hits a monetisation bottleneck",
+   "url": "https://www.exchange4media.com/influence-zone-news/the-middle-is-hurting-indias-creator-boom-hits-a-monetisation-bottleneck-161691.html",
+   "source": "exchange4media",
+   "published": "2026-12-26T01:05:00Z",
+   "image": "https://exchange4media.gumlet.io/news-photo/static-images/logo-new.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "052d5a3853c4",
+   "title": "EveryGen AI Short Studio: turn photos into trending short videos",
+   "url": "https://www.salon24.pl/u/everygenai/1546185,everygen-ai-short-studio-turn-photos-into-trending-short-videos",
+   "source": "Salon24",
+   "published": "2026-12-25T16:01:00Z",
+   "image": "https://s.salon24.pl/gfx/logo_fb_og-4.jpg",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "25f338549ce2",
    "title": "The creator economy’s 2027 hot takes: less engagement, more creativity and longer-form storytelling",
@@ -15,11 +35,53 @@
    "sub": ""
   },
   {
-   "id": "b6139a689d8b",
-   "title": "Japan’s OAC publishes 44-page guide to generative AI in advertising production",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlbDlJRGlaa3lESnpTQnRqTEhWcTdYREdIb21Ka29TckZIVzg4SW4wNWVHSk12QWs5a3hBR041TElUM3JuajJJQlRwUEFxM3ZqN1FjcmVZdFFpYVBoUzNfZ3Y0OE9QSWlXR0dFMzVZbzNOSno2N1VmMERn?oc=5",
-   "source": "PTTL.gr",
-   "published": "2026-12-24T12:15:54Z",
+   "id": "17f1c7a7ce11",
+   "title": "Ad format",
+   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE8yT2RfaDlleElFY2lyOTZfUWcwUUNicEk0czZnOEY4eUdNUGZucGx2aHpTNU1MS0JxV3N0ak1KTEI?oc=5",
+   "source": "PPC Land",
+   "published": "2026-12-25T21:01:30Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "5946d9db6c24",
+   "title": "AI gives shelved campaigns a second chance",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCMzIyZ3VhU3czNE9SdHFnSkplQW1BWGpiYXdNb244YjFrYnR5S1Y1MW8xZTl6N0UzenlWeDRITHZ5WnBmU3l2YVBSbkRsNmdUSVpYeVMxMUdBcjM3bzJiNkl2WUZ2bDg?oc=5",
+   "source": "CTech",
+   "published": "2026-12-25T08:14:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "ae7128c3cda1",
+   "title": "Prop designer reveals how Home Alone could have achieved one of its most iconic scenes",
+   "url": "https://www.creativebloq.com/news/prop-designer-reveals-how-home-alone-could-have-achieved-one-of-its-most-iconic-scenes",
+   "source": "Creative Bloq",
+   "published": "2026-12-25T14:00:00Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/8wGLpFsWkQ3GpwmBLWdPre-1920-80.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "2ce2725427f4",
+   "title": "Cha Spruce Appointed Executive Creative Director, Social Lead at Droga5 New York",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVdCdTIxek9kVm5HdnlQYlBvZ2RHSDFVTEVqdWRKNjVZLVZGdkQyMGR0M0V1Q1h5OUhUZXBLY2k1dWJsWEZSNXdDUkFsT21EQUtXX1RzandodDZLQmtFeFdlVm9uUHlVaDY4LWFuSEhOdnpxYjgxMzJUTF9TTzB3RHFNSG5QMVpEanJ1NzZiVFZzdEdqb05GTng5SkdQbDlE?oc=5",
+   "source": "https://hrtoday.in/",
+   "published": "2026-12-25T06:49:17Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "7c42621bfff8",
+   "title": "Model Sues RomperJack Over AI Ads: 5 Claims, 17 Pages",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS3ByOVl3dzUyT3IzMnFDZElFVEtyT1Z1U3FGbFNmVFNPczBGMFZsUWR6eVp1RFVxOUlfX25KTGlnOXdlQlpVRmNMa2Nvd3pGTXZncDJYeEw3VG5nOU9YMTVYQ1RVWTdESlVZbmlqUUx3N05IN0xoU0VrWGdRUFV3WVJJRTBGa1hPVU5NQjdfUnpaUQ?oc=5",
+   "source": "shattered.io",
+   "published": "2026-12-24T15:03:30Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -35,224 +97,12 @@
    "sub": ""
   },
   {
-   "id": "b38ec407f743",
-   "title": "Generative AI in marketing statistics for 2026: usage, returns, and budgets",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMnZCVG0wV2lEeG1QVkFra3pyTWdhNDlzYjJWNjRyYlA3cndrVXM5aVAydWFaZlZYWlFBQVc5a09uQ3VGQnpJcEV4Si1tNl9CVjVDaDI5RFBpX05QazQ2bkhJRmgxc0F5TVVuTnY0R0FQZWJJdE9ZdWZrdzdTVU9GTmxEWQ?oc=5",
-   "source": "Hostinger",
-   "published": "2026-12-24T11:00:54Z",
+   "id": "b6139a689d8b",
+   "title": "Japan’s OAC publishes 44-page guide to generative AI in advertising production",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlbDlJRGlaa3lESnpTQnRqTEhWcTdYREdIb21Ka29TckZIVzg4SW4wNWVHSk12QWs5a3hBR041TElUM3JuajJJQlRwUEFxM3ZqN1FjcmVZdFFpYVBoUzNfZ3Y0OE9QSWlXR0dFMzVZbzNOSno2N1VmMERn?oc=5",
+   "source": "PTTL.gr",
+   "published": "2026-12-24T12:15:54Z",
    "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "7c42621bfff8",
-   "title": "Model Sues RomperJack Over AI Ads: 5 Claims, 17 Pages",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS3ByOVl3dzUyT3IzMnFDZElFVEtyT1Z1U3FGbFNmVFNPczBGMFZsUWR6eVp1RFVxOUlfX25KTGlnOXdlQlpVRmNMa2Nvd3pGTXZncDJYeEw3VG5nOU9YMTVYQ1RVWTdESlVZbmlqUUx3N05IN0xoU0VrWGdRUFV3WVJJRTBGa1hPVU5NQjdfUnpaUQ?oc=5",
-   "source": "shattered.io",
-   "published": "2026-12-24T15:03:30Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  }
- ],
- "feed": [
-  {
-   "id": "9888f1d044f4",
-   "title": "The Regional Language Creative Shift: How Brands Are Moving Beyond Translation Towards Cultural Adaptation",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZlJKTGZ0UGFwMzVvdXdnc1A2RkZtRDUzQlJkM3h4UTNacm9xNVdZa1NTSTNPMDI0UU81cVlHUktFWVZOUG9tSUNoVThCZmVyTEM0X0t5dG9JeFV5ZFZub1haRXBRRk1kSF9CRF9mWnpJc0RCVG45RW5rMXNMakR1MWUwZw?oc=5",
-   "source": "Agency Reporter",
-   "published": "2026-12-24T07:03:48Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "40fa0b8ed54e",
-   "title": "TikTok Shop looks back on 2026 and sees creators everywhere",
-   "url": "https://digiday.com/marketing/tiktok-shop-looks-back-on-2026-and-sees-creators-everywhere/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "source": "Digiday",
-   "published": "2026-12-24T05:01:00Z",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2025/07/tiktok-jeans-digiday.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "71085bc5c13a",
-   "title": "Digiday+ Research: How content formats shape creator campaign performance",
-   "url": "https://digiday.com/marketing/digiday-research-how-content-formats-shape-creator-campaign-performance/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "source": "Digiday",
-   "published": "2026-12-24T05:01:00Z",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/10/creator-revenue-digiday.webp",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "94b0eb55d653",
-   "title": "The creator economy’s winners and losers of 2026",
-   "url": "https://digiday.com/media/the-creator-economys-winners-and-losers-of-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "source": "Digiday",
-   "published": "2026-12-24T05:01:00Z",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2025/05/robot-thumbs-up-digiday.webp",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "8bf3a9e36c47",
-   "title": "The creator economy is still wrestling with the fallout of YouTube’s redefined “view”",
-   "url": "https://www.tubefilter.com/2026/12/23/public-views-inflation-youtube-marketing/",
-   "source": "Tubefilter",
-   "published": "2026-12-24T00:37:06Z",
-   "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/music-listening-getty-1920x1131-1.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "36b1b9afd608",
-   "title": "Walmart is putting creators to work for major retail brands",
-   "url": "https://www.tubefilter.com/2026/12/23/walmart-creator-for-advertisers-retail-network/",
-   "source": "Tubefilter",
-   "published": "2026-12-23T23:03:30Z",
-   "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/walmart-creator.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "2ce2725427f4",
-   "title": "Cha Spruce Appointed Executive Creative Director, Social Lead at Droga5 New York",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVdCdTIxek9kVm5HdnlQYlBvZ2RHSDFVTEVqdWRKNjVZLVZGdkQyMGR0M0V1Q1h5OUhUZXBLY2k1dWJsWEZSNXdDUkFsT21EQUtXX1RzandodDZLQmtFeFdlVm9uUHlVaDY4LWFuSEhOdnpxYjgxMzJUTF9TTzB3RHFNSG5QMVpEanJ1NzZiVFZzdEdqb05GTng5SkdQbDlE?oc=5",
-   "source": "https://hrtoday.in/",
-   "published": "2026-12-23T22:44:37Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "fab1e72aacf7",
-   "title": "Genrok CEO on UGC 2.0 Release: ‘We’ve Reached a Level of Realism That Even Shocks Me’",
-   "url": "https://www.usatoday.com/press-release/story/63360/genrok-ceo-on-ugc-2-0-release-weve-reached-a-level-of-realism-that-even-shocks-me/",
-   "source": "USA TODAY",
-   "published": "2026-12-23T18:01:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.c80k49korixHKnplBFNiTw&w=640&h=360&c=14",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "29db9ec30cd5",
-   "title": "PrizePicks - Bad Santa with Druski | PrizePicks Christmas Commercial — LBB",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSTUVGMm1OejZaRnBHWG15Y1JXYlZ1aXRWUHRhMkR0dVhnMmVVUjQwS29PdGhJTEU0ZVc4a0dXRDY5WlZQdi1ibA?oc=5",
-   "source": "LBB - Little Black Book",
-   "published": "2026-12-23T16:46:25Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "40e70c09ad5b",
-   "title": "Race to Identify the Visual Puns Hyping Peugeot’s E-208 GTi",
-   "url": "https://musebyclios.com/advertising/race-to-identify-the-visual-puns-hyping-peugeots-e-208-gti/?utm_source=rss&utm_medium=rss&utm_campaign=race-to-identify-the-visual-puns-hyping-peugeots-e-208-gti",
-   "source": "Muse by Clios",
-   "published": "2026-12-23T14:30:00Z",
-   "image": "https://cdn.musebyclios.com/wp-content/uploads/2026/12/22094456/p2.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "e722c0f7dbb0",
-   "title": "OpenDesign Launches OpenTV with 200+ Templates to Expand Its Open-Source AI Creative Suite",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMzFmZmNJdWprVEFMZ1J2WkNMMnRrRWJUemU5WlpPa0lMdmIyZWIxRnllWU1tQ3l5ZFU1Y2pfS05PVTJEUTc1UnN6dHVVM1pNc1lCWmtqV1JELXVyN1JOVy1TVVBWTXF1bEZSLUtBbkV4cE5GS3k0NXJKMXc1azdGN0lUcUk4Um1abDllZG9STFg2dnNpSDB1bG9kY1lPT0JLMkl3NHY0d2x3T1QzVXJ5di1Bc3VfMHJnc212RTFPZkdQa0JabU40WjFjcjlaOEYyVE9nMDhqTTZocjNpdUw1NUVqeWJ0QUloQUQySms2MGdpeXlURXfSAfsBQVVfeXFMTUhzWFM1Zkk5aTIwZ2JYUVVLZ3pKY0FWblluR20wMmJhQ0p5Q3hEMFVaZlBQVm1neXlPUzVuaTR5WlV2TlExaWZEeFk5NkF1RW9pSXRSd0x6c1NFVS1LZFVrNVRZMVA0MjBWOWU5SUlRU1N1MW5QVHh5aDZjWjk3eXhGaWdFNHBTVUNSaGFha3IyLTJ4MlI0djUtdlV3MktYWEcxQXV6WFB4MndkMlFXSnBXNU1SRzZMWndJZTY3R25BanRCSnQ3TXBkZ09CT1laWkY1UVBLdXdoRTlva1J4bnFQeW53b2ZwR1RsbENYc0UwVlFPc19pRFI3QUk?oc=5",
-   "source": "The Manila Times",
-   "published": "2026-12-23T14:06:26Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "18bc94efeffe",
-   "title": "Model Sues Fashion Company for Allegedly Turning His Photos into AI-Generated Ads",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV2NrNnBXWV9BdjdBd2EwaFpBZGVrb0J6ZFNGZ0tIdkRGVzZkdzBDLUw4cTU4a2daNDNFYXktOTBjMmVaVnZXZlBHUmFrSVZMWFZUMThqd3J0T0t5RjY0Z0dNdHg2QlNvYzdhcXVFSDh5R0Mtd0FUUVUxVHBLeDJsOTcwU1cwd01ITkw2MjFsUm5pUlVJaXgzaUZFUGxIY0VRdHR2M2pYZ203cVpzWURYWkpiMDFMdw?oc=5",
-   "source": "PetaPixel",
-   "published": "2026-12-23T14:00:47Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "58bd4beff098",
-   "title": "What 2026 got wrong (and what it got right), according to creatives",
-   "url": "https://www.creativebloq.com/features/what-2026-got-wrong-and-what-it-got-right-according-to-creatives",
-   "source": "Creative Bloq",
-   "published": "2026-12-23T13:57:20Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/GEV4XFYYJscaS2GUy7XKX-1920-80.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "b1a27f0cc4bc",
-   "title": "5 Questions Creatives Face in 2027, and How to Find Answers",
-   "url": "https://musebyclios.com/musings/5-questions-creatives-face-in-2027-and-how-to-find-answers/?utm_source=rss&utm_medium=rss&utm_campaign=5-questions-creatives-face-in-2027-and-how-to-find-answers",
-   "source": "Muse by Clios",
-   "published": "2026-12-23T13:30:00Z",
-   "image": "https://cdn.musebyclios.com/wp-content/uploads/2026/12/22103334/buddha-elemental-3d-.jpeg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "c1c6f68a6663",
-   "title": "Christmas Market Shoppers Push Back on AI-Generated Ads",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd2dZMktTZzg2M1lpWWpOMUNRWmV2b1pKVHd1U1hyRjNVUUxLdGZhWDE4UHgwVWdMVDJScklPNlNXSGp6SUJZT19NQ19UN19kU1RqU3BDUUxmSkNRMXJoWTMtMkhrbF9UWTZWX2ZQVlRYT01MeHVrVzdvNWJDTkZoUFBHZw?oc=5",
-   "source": "Emergent",
-   "published": "2026-12-23T12:52:05Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "957b8d28bc2d",
-   "title": "2027 Predictions: Creators and Media Converge?",
-   "url": "https://www.exchangewire.com/blog/2026/12/23/2027-predictions-creators-and-media-converge/",
-   "source": "ExchangeWire",
-   "published": "2026-12-23T11:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "d01e0ed5b2da",
-   "title": "2027's creative tech trends won’t just be about AI",
-   "url": "https://www.creativebloq.com/news/thankfully-2027s-creative-tech-trends-wont-just-be-about-ai",
-   "source": "Creative Bloq",
-   "published": "2026-12-23T11:00:00Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/4XDph9dJfZ2gh8Z3Y8NjAn-1920-80.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "fee9345b0e86",
-   "title": "Meta Launches AI Ad Tools With In-Chat Checkout at Ad Week 2026",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9IajFJdmhQN2lwd1hmWXBMWUN4MzZXVWhJcWlZRVhhaG55eGFvRnQ5aDRueHdVOTVNclpEdTREVldWaUozTHB6U1dtbFl3NHVHODJrYk5QRm1tR3FyY2VuVU5mdTc3RjQwYmRVMFp5TW9Idk1hdWxfUi1EejB6dw?oc=5",
-   "source": "TechJuice",
-   "published": "2026-12-23T10:58:32Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "16f96495b031",
-   "title": "Adobe Launches CX Enterprise Coworker and Creative Plugins in ChatGPT -",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZlZGVHdWR0hIajRKeVlKNy04Y09yMVQtN1VmaFVBdnd0czI1WWw3d1ZXb0J5bVc4cjFJbFE2SDRkTGtSUURZNHJqMmpCY09KaVdOd0tGZ3pIajlGcG9BTGdSMnltWUwyTW5SRmJfMGV6bldEZW8xWTFjTjZ2MDBFRkU2SzBpOTNLSjQzdmRSd01FZ3R2TzV1a2JqaGNJTHB5OGZEMFB6V2tfQ3d6SGVKRkpjSkNWQQ?oc=5",
-   "source": "Enterprise Times",
-   "published": "2026-12-23T09:01:01Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "080c0c30a147",
-   "title": "2026 was the year the logo took a back seat in brand design",
-   "url": "https://www.creativebloq.com/news/2026-was-the-year-the-logo-took-a-back-seat-in-brand-design",
-   "source": "Creative Bloq",
-   "published": "2026-12-23T09:00:00Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/mhFF2CSZWxpDk7KFxjEr44-1920-80.jpg",
    "also": [],
    "sub": ""
   }

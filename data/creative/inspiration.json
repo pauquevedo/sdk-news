@@ -1,46 +1,98 @@
 {
  "id": "inspiration",
  "title": "Inspiration",
- "generated": "2026-12-25T05:25:43Z",
+ "generated": "2026-12-26T09:45:31Z",
  "max_age_h": 48,
  "highlights": [
   {
-   "id": "1de06ad2e0c1",
-   "title": "Discover the ‘ilo’ of Textile Designer & Artist Fujiwo Ishimoto at a New Design Museum Dedicated to His Work",
-   "url": "https://spoon-tamago.com/fujiwo-ishimoto-design-museum-dedicated/?utm_source=rss&utm_medium=rss&utm_campaign=fujiwo-ishimoto-design-museum-dedicated",
-   "source": "Spoon & Tamago",
-   "published": "2026-12-23T19:55:56Z",
-   "image": "https://spoon-tamago.com/wp-content/uploads/2026/12/fujiwo-ishimoto-design-museum-6-200x150.jpeg",
-   "also": [],
-   "sub": "Japan"
-  },
-  {
-   "id": "037a5d47fcf8",
-   "title": "Nordiska Museet Brand Identity by Bold Scandinavia",
-   "url": "https://abduzeedo.com/nordiska-museet-brand-identity-bold-scandinavia/",
-   "source": "Abduzeedo",
-   "published": "2026-12-24T19:58:26Z",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_nordiska-museet-bold-scandinavia.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "3eb95e790f3e",
-   "title": "Best of Stash 2026: Short Films!",
-   "url": "https://www.stashmedia.tv/best-of-stash-2026-short-films/",
+   "id": "062c01736688",
+   "title": "Best of Stash 2026: Product Films!",
+   "url": "https://www.stashmedia.tv/best-of-stash-2026-product-films/",
    "source": "Stash",
-   "published": "2026-12-24T09:15:07Z",
-   "image": "https://www.stashmedia.tv/wp-content/uploads/Best-of-Stash-2025-SHORT-FILMS-_-STASH-MAGZINE6.jpg",
+   "published": "2026-12-25T07:49:01Z",
+   "image": "https://www.stashmedia.tv/wp-content/uploads/Best-of-Stash-2025-SHORT-FILMS-_-STASH-MAGZINE8.jpg",
    "also": [],
    "sub": "Motion"
   },
   {
-   "id": "d0c9c63dd59d",
-   "title": "The Google logo redesign is so subtle that almost nobody noticed",
-   "url": "https://www.creativebloq.com/news/google-wins-the-award-for-2026s-most-subtle-logo-redesign",
-   "source": "Creative Bloq",
-   "published": "2026-12-24T09:00:00Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/PwdGjvJU36buVZNaP3haP6-1920-80.jpg",
+   "id": "16990d8ae576",
+   "title": "This was the year Lego got art right",
+   "url": "https://www.fastcompany.com/91652163/this-was-the-year-lego-got-art-right?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+   "source": "Fast Company",
+   "published": "2026-12-25T11:00:00Z",
+   "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91652163-lego-wall-art-trend.jpg",
+   "also": [],
+   "sub": "Design"
+  },
+  {
+   "id": "edbafdfeae45",
+   "title": "Final Fantasy’s Yoshitaka Amano designs statue to commemorate Japanese city’s 900th birthday",
+   "url": "https://soranews24.com/2026/12/26/final-fantasys-yoshitaka-amano-designs-statue-to-commemorate-japanese-citys-900th-birthday/",
+   "source": "SoraNews24",
+   "published": "2026-12-25T15:00:23Z",
+   "image": "https://soranews24.com/wp-content/uploads/sites/3/2026/12/11_ecf4a5.jpg",
+   "also": [],
+   "sub": "Japan"
+  },
+  {
+   "id": "a2700486dd3c",
+   "title": "Chase Lets Quinta Brunson Steal Jalen Brunson’s 3-Point Celebration",
+   "url": "https://www.adweek.com/creativity/chase-lets-quinta-brunson-steal-jalen-brunsons-3-point-celebration/",
+   "source": "Adweek",
+   "published": "2026-12-25T08:00:00Z",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/ChaseFreedomDec25.png?w=600&h=315&crop=1",
+   "also": [],
+   "sub": "Campaigns"
+  },
+  {
+   "id": "397e660af78b",
+   "title": "The Daily Heller: When Competency is Going, Going, Gone (Bah Humbug Edition)",
+   "url": "https://www.printmag.com/daily-heller/the-daily-heller-competency-going-going-gone/",
+   "source": "PRINT",
+   "published": "2026-12-25T12:00:00Z",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2024/06/Losing-all-computer-tool-competency-11-2.jpg?resize=1000%2C611&quality=89&ssl=1",
+   "also": [],
+   "sub": "Design"
+  }
+ ],
+ "feed": [
+  {
+   "id": "2d4787b9cdee",
+   "title": "IKEA Gets A Little Wild With 2027 Design Trends And A Juicy Color Of The Year",
+   "url": "http://www.designtaxi.com/news/427490/IKEA-Gets-A-Little-Wild-With-2027-Design-Trends-And-A-Juicy-Color-Of-The-Year/",
+   "source": "DesignTAXI",
+   "published": "2026-12-25T12:40:56Z",
+   "image": "https://designtaxi.com/userfiles/news/thumbnail/427490.jpg",
+   "also": [],
+   "sub": "Design"
+  },
+  {
+   "id": "5bbff5e2e72a",
+   "title": "Google Refreshes Its Logo After Over A Decade In Blink-And-You’ll-Miss-It Change",
+   "url": "http://www.designtaxi.com/news/427489/Google-Refreshes-Its-Logo-After-Over-A-Decade-In-Blink-And-You-ll-Miss-It-Change/",
+   "source": "DesignTAXI",
+   "published": "2026-12-25T12:39:33Z",
+   "image": "https://designtaxi.com/userfiles/news/thumbnail/427489.jpg",
+   "also": [],
+   "sub": "Design"
+  },
+  {
+   "id": "95614fa605a5",
+   "title": "Meta Banned From Selling Smart Glasses In The Netherlands Over Discreet Design",
+   "url": "https://community.designtaxi.com/topic/54884-meta-banned-from-selling-smart-glasses-in-the-netherlands-over-discreet-design/",
+   "source": "DesignTAXI",
+   "published": "2026-12-25T12:37:47Z",
+   "image": "https://designtaxi.com/userfiles/forum-topic-news/thumbnail/7340/7340-w450.jpg",
+   "also": [],
+   "sub": "Design"
+  },
+  {
+   "id": "4026afda1c6b",
+   "title": "inside a french chapel, wooden automata set silk in motion to reveal the invisible language of air",
+   "url": "https://www.designboom.com/art/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage/",
+   "source": "designboom",
+   "published": "2026-12-25T09:07:34Z",
+   "image": "https://www.designboom.com/wp-content/uploads/2026/12/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage-designboom-700-500x400-22b08q85r556.jpg",
    "also": [],
    "sub": "Design"
   },
@@ -53,18 +105,6 @@
    "image": "https://www.japandesign.ne.jp/wp/wp-content/uploads/2026/12/131142-21-d5c15400f05c71bb42812749da38d8a1-3900x2600-1-840x560.webp",
    "also": [],
    "sub": "Japan"
-  }
- ],
- "feed": [
-  {
-   "id": "e9ef0f79cd69",
-   "title": "Graphic Design: U.I.WD. Adapts the Analogue Technical Sheet",
-   "url": "https://abduzeedo.com/graphic-design-uiwd-adapts-analogue-technical-sheet/",
-   "source": "Abduzeedo",
-   "published": "2026-12-25T04:01:31Z",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_why-u-i-wd-based-archive-s-brand-identity.jpg",
-   "also": [],
-   "sub": "Design"
   },
   {
    "id": "fc4688f72b13",
@@ -97,36 +137,6 @@
    "sub": "Japan"
   },
   {
-   "id": "7cb30f56ff98",
-   "title": "Nike Digital Design System: Scalable UI/UX Craft by Instrument",
-   "url": "https://abduzeedo.com/nike-digital-design-system-scalable-uiux-craft-instrument/",
-   "source": "Abduzeedo",
-   "published": "2026-12-24T22:03:41Z",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_nike-digital-design-system-www-instrument-com.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "d353de3c9d19",
-   "title": "Impossible Toronto Editorial Design by Blok Design",
-   "url": "https://abduzeedo.com/impossible-toronto-editorial-design-blok-design/",
-   "source": "Abduzeedo",
-   "published": "2026-12-24T19:58:36Z",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_impossible-toronto-on-the-courtyard-blok-design.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "c3fbad439f28",
-   "title": "Jurabein: Illustrated Packaging Design by Studio Pistache",
-   "url": "https://abduzeedo.com/jurabein-illustrated-packaging-design-studio-pistache/",
-   "source": "Abduzeedo",
-   "published": "2026-12-24T19:01:27Z",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_jurabein-packaging-world.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
    "id": "f50e62fce883",
    "title": "Ghibli theme park reveals Nausicaa of the Valley of the Wind expansion will go beyond the anime",
    "url": "https://soranews24.com/2026/12/25/ghibli-theme-park-reveals-nausicaa-of-the-valley-of-the-wind-expansion-will-go-beyond-the-anime/",
@@ -147,6 +157,16 @@
    "sub": "Japan"
   },
   {
+   "id": "6b18cca36a43",
+   "title": "The Daily Heller: A Gift From Brad Holland",
+   "url": "https://www.printmag.com/daily-heller/the-daily-heller-a-gift-from-brad-holland/",
+   "source": "PRINT",
+   "published": "2026-12-24T12:00:00Z",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2025/12/0826355587.jpg?resize=740%2C993&quality=89&ssl=1",
+   "also": [],
+   "sub": "Design"
+  },
+  {
    "id": "3a610746a3d3",
    "title": "2026 was a great year for design documentaries",
    "url": "https://www.fastcompany.com/91647564/2026-best-design-documentaries-film-television?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
@@ -155,220 +175,8 @@
    "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91647564-eoy-design-films-and-shows.jpg",
    "also": [],
    "sub": "Design"
-  },
-  {
-   "id": "87037216f153",
-   "title": "Kaj Franck Brings Timeless Finnish Design to Tokyo Opera City in January 2027",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM2NwUjQ3NEhPc3otekcyV1B1NHhjOVpkbVA4QmR6UzZPRUtjWnlWUWs4RTJMRXZuSF93NllvcjdaMGZGWGpUMXN5RnM0bGJYRHFPNXFfRlZDOXp0VGpxZEhZcnZid2pRZ2Rjel92SjNjZXZjYl85T0ZrT29fcXEtNlE5eExodk1QODkyX0d0MFY5Zw?oc=5",
-   "source": "stupidDOPE",
-   "published": "2026-12-24T08:02:49Z",
-   "image": "",
-   "also": [],
-   "sub": "Japan"
-  },
-  {
-   "id": "d514eeb77787",
-   "title": "BEAMS x Champion THE CLASSIC LOGO Collection: January 9, 2027 Release Details",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdmJZY3hmb3BpWndKWWI5eFFZMW9XMDRVRFZDT21pbjlWNXhySGpFdy1ZNVR6UE5GcEt6SWgxQ05QTXpCbU11TThLLUUxWnlZaHRDeUgyQjVzSmxYc0JOcENId2dIS05za3NYcFFnUUJvUmNVLW5GcVM0aXNMNjRQa2pBejdaejM5Ynpv?oc=5",
-   "source": "stupidDOPE",
-   "published": "2026-12-24T06:57:49Z",
-   "image": "",
-   "also": [],
-   "sub": "Japan"
-  },
-  {
-   "id": "b123bb84e53f",
-   "title": "「こぐまちゃん と しろくまちゃん」展",
-   "url": "https://www.japandesign.ne.jp/event/kogumachan-playmuseum/",
-   "source": "JDN",
-   "published": "2026-12-24T06:55:52Z",
-   "image": "https://www.japandesign.ne.jp/wp/wp-content/uploads/2026/12/7a46f5f8f31a836f90f0a1a63685c8a9-448x560.jpg",
-   "also": [],
-   "sub": "Japan"
-  },
-  {
-   "id": "258b4cef3fe7",
-   "title": "Appetite Creative - Appetite Creative – Packaging That Plays Back — LBB",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtcC1YNlZrQnczY1JLRWdtMjdHNlFUdGlaNm5MTXk4NmtWeks3WEhiS3JvbHRiQ3I1V0YxMVpQbXVqR0gyR3lxSA?oc=5",
-   "source": "LBB - Little Black Book",
-   "published": "2026-12-24T05:46:53Z",
-   "image": "",
-   "also": [],
-   "sub": "Japan"
-  },
-  {
-   "id": "7ad8fca3bc40",
-   "title": "Still need a gift? 6 digital presents for film buffs, font nerds and art lovers",
-   "url": "https://www.creativebloq.com/deals/still-need-a-gift-6-digital-presents-for-film-buffs-font-nerds-and-art-lovers",
-   "source": "Creative Bloq",
-   "published": "2026-12-23T18:00:00Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/bMhPu2b8FjeFuRsnZCdiY-1920-80.png",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "4753085a59d9",
-   "title": "Studio Ghibli adds new Spirited Away Tape Cutter to its anime shop in Japan",
-   "url": "https://soranews24.com/2026/12/24/studio-ghibli-adds-new-spirited-away-tape-cutter-to-its-anime-shop-in-japan/",
-   "source": "SoraNews24",
-   "published": "2026-12-23T17:30:02Z",
-   "image": "https://soranews24.com/wp-content/uploads/sites/3/2026/12/Studio-Ghibli-anime-shop-Japan-Spirited-Away-tape-Cutter-Boh-Mouse-and-Flybird-Yubaba-washi-stationery-Donguri-Kyowakoku-merchandise-goods-news-1-1.jpg",
-   "also": [],
-   "sub": "Japan"
-  },
-  {
-   "id": "a8d9d7e3c684",
-   "title": "Pinaffo & Pluvinage Transform a Chapel into a Transmission Hub of Air and Color",
-   "url": "https://www.thisiscolossal.com/2026/12/pinaffo-pluvinage-fanion-locomotion-kinetic-installation/",
-   "source": "Colossal",
-   "published": "2026-12-23T17:20:00Z",
-   "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/pinaffo-6.gif",
-   "also": [],
-   "sub": "Art"
-  },
-  {
-   "id": "0b40faead0a2",
-   "title": "#AskNewser: What Is It Like for Journalists to Work During the Holidays?",
-   "url": "https://www.adweek.com/tvnewser/asknewser-what-is-it-like-for-journalists-to-work-during-the-holidays/",
-   "source": "Adweek",
-   "published": "2026-12-23T16:09:48Z",
-   "image": "",
-   "also": [],
-   "sub": "Campaigns"
-  },
-  {
-   "id": "892c28332050",
-   "title": "Alireza Moradpour | Nourison “Holiday Mess”",
-   "url": "https://motionographer.com/quickie/alireza-moradpour-nourison-holiday-mess/",
-   "source": "Motionographer",
-   "published": "2026-12-23T15:47:50Z",
-   "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/alireza-moradpour-nourison-holiday-mess-house.jpg?fit=700%2C394&quality=89&ssl=1",
-   "also": [],
-   "sub": "Motion"
-  },
-  {
-   "id": "a3abe1668f10",
-   "title": "Our Favorite Stories of 2026",
-   "url": "https://www.thisiscolossal.com/2026/12/our-favorite-stories-of-2026/",
-   "source": "Colossal",
-   "published": "2026-12-23T15:14:15Z",
-   "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/07/popup.gif",
-   "also": [],
-   "sub": "Art"
-  },
-  {
-   "id": "b47ba09beecc",
-   "title": "Eye-Catching Product Designs Spotted in 2026",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUE5xY3dUMDV2OWtFNE1Fa1JxTHpJZEtENzM3QjJRckhWRXYyTC00Mi1KdVBYTVZXZDhxVm5GeXNrWHNMUUVKMmxIS0VyS05BOEZnSWpzRmRaTDVZYmJqNkdPZ3llTTd5ZkpjOWtvLXhNOVljWW1ZVHUzUlhfZVhBUHRqZ3J4QlE?oc=5",
-   "source": "Core77",
-   "published": "2026-12-23T15:03:20Z",
-   "image": "",
-   "also": [],
-   "sub": "Japan"
-  },
-  {
-   "id": "d1124bcf475e",
-   "title": "Final Fantasy Chocobo Drive-In eatery coming to Tokyo with 25,000 yen (US$157) beef skewer set",
-   "url": "https://soranews24.com/2026/12/24/final-fantasy-chocobo-drive-in-eatery-coming-to-tokyo-with-25000-yen-us157-beef-skewer-set/",
-   "source": "SoraNews24",
-   "published": "2026-12-23T15:00:02Z",
-   "image": "https://soranews24.com/wp-content/uploads/sites/3/2026/12/2_1e893a.jpg",
-   "also": [],
-   "sub": "Japan"
-  },
-  {
-   "id": "1ca9bcebef8a",
-   "title": "\"Cold and muted\" Zelda trailer leaves fans divided",
-   "url": "https://www.creativebloq.com/news/cold-and-muted-zelda-trailer-leaves-fans-divided",
-   "source": "Creative Bloq",
-   "published": "2026-12-23T14:35:32Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/y8jcpkNUXnRsxFvdtiW7VY-1920-80.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "aca8c6b0ccba",
-   "title": "It’s Not Too Late: The DIELINE Awards 2027 Winter Rate Now Runs Through January 8",
-   "url": "https://thedieline.com/dieline-awards-2027-winter-rate-extended-january-8/",
-   "source": "Dieline",
-   "published": "2026-12-23T14:00:00Z",
-   "image": "https://thedieline.com/wp-content/uploads/2026/12/DA27-JAN8-blog-its-not-too-late-jin-jin.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "3a8038f12ac2",
-   "title": "2026 in Review: 5 Lessons From the World’s Leading CMOs",
-   "url": "https://www.adweek.com/brand-marketing/2026-in-review-5-lessons-from-the-worlds-leading-cmos/",
-   "source": "Adweek",
-   "published": "2026-12-23T13:31:48Z",
-   "image": "",
-   "also": [],
-   "sub": "Campaigns"
-  },
-  {
-   "id": "aba1d23ffd52",
-   "title": "Columns had a very bad year. Thank Trump",
-   "url": "https://www.fastcompany.com/91661284/columns-had-a-very-bad-year-thank-trump?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-   "source": "Fast Company",
-   "published": "2026-12-23T11:30:00Z",
-   "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91661284-year-of-the-column.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "4026afda1c6b",
-   "title": "inside a french chapel, wooden automata set silk in motion to reveal the invisible language of air",
-   "url": "https://www.designboom.com/art/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage/",
-   "source": "designboom",
-   "published": "2026-12-23T11:07:34Z",
-   "image": "https://www.designboom.com/wp-content/uploads/2026/12/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage-designboom-700-500x400-22b08q85r556.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "252c2c30e235",
-   "title": "5 innovative characters you need to know—and love",
-   "url": "https://www.fastcompany.com/91661273/five-innovative-characters-jen-bucci-alice-walton-connor-blakley-tor-myhren-fei-fei-li?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-   "source": "Fast Company",
-   "published": "2026-12-23T10:00:00Z",
-   "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91661273-eoy-profiles.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "3be5714c9f8e",
-   "title": "How to make origami stars (just in time for Christmas!)",
-   "url": "https://www.creativebloq.com/how-to/how-to-make-origami-stars",
-   "source": "Creative Bloq",
-   "published": "2026-12-23T10:00:00Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/AoiwJSSKJcVqmrt2c8VCbN-1920-80.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "fa82a936112e",
-   "title": "not a club for insiders: how hong kong design centre opens design to everyone",
-   "url": "https://www.designboom.com/design/hong-kong-design-centre-opens-design-to-everyone-interview/",
-   "source": "designboom",
-   "published": "2026-12-23T09:30:24Z",
-   "image": "https://www.designboom.com/wp-content/uploads/2026/12/hong-kong-design-centre-designboom-700-1-500x400-22b08q85r109.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "4c2d11dcbabc",
-   "title": "Bought or Earned? How Brands Got Into AI Answers in 2026",
-   "url": "https://www.adweek.com/media/how-brands-bought-their-way-into-ai-answers-in-2026/",
-   "source": "Adweek",
-   "published": "2026-12-23T06:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": "Campaigns"
   }
  ],
  "sources": 22,
- "sources_failed": [
-  "PRINT"
- ]
+ "sources_failed": []
 }

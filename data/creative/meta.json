@@ -1,23 +1,23 @@
 {
- "edition": "2026-12-25",
- "generated": "2026-12-25T05:29:15Z",
+ "edition": "2026-12-26",
+ "generated": "2026-12-26T09:49:33Z",
  "sources": 286,
  "blocks": {
   "creative": {
    "highlights": 5,
-   "feed": 20
+   "feed": 5
   },
   "genai": {
    "highlights": 5,
    "feed": 60
   },
   "strategy": {
-   "highlights": 1,
+   "highlights": 0,
    "feed": 0
   },
   "video": {
    "highlights": 5,
-   "feed": 25
+   "feed": 19
   },
   "playables": {
    "highlights": 2,
@@ -29,7 +29,7 @@
   },
   "inspiration": {
    "highlights": 5,
-   "feed": 31
+   "feed": 12
   }
  }
 }

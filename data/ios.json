@@ -1,9 +1,33 @@
 {
  "id": "ios",
  "title": "iOS",
- "generated": "2026-12-25T05:21:09Z",
+ "generated": "2026-12-26T09:36:22Z",
  "max_age_h": 48,
  "highlights": [
+  {
+   "id": "c10bc4786da4",
+   "title": "A Revolution in App Store Subscriptions: Apple Announces Unprecedented Features for Users and Developers at WWDC 2026",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUVBmUGhVNHRxbTJJUmpMRDQxVkNnM3FzdDVBWEFZektzYkNHaGppbUxyX2lCVm5yTkNHVDdOMTVEX3lfYzdmdUIzMUltT1BQUlVrbGlqUHBnMm1nak5QUUNxWXBBaFhkRlZjdVV4YllxSmZUUHNmNloxVVZSNTRGaWVpRjN0bTZhN210cm9VSkh5c2VzeWlJX3ZwbC1SYlJRaHdtbnFQQmQ3cm82aTNrRkVqYzVvdEdGZk1PVWM4dTFoWndqVGxQa1VrOHlsZVZLSE5zbjdIYkw4cjctY2l6eU9ZRkFUNmVvdTd5R2E4bE8tMFRfZURUSjNGMA?oc=5",
+   "source": "آي-فون إسلام",
+   "published": "2026-12-25T16:49:33Z",
+   "image": "",
+   "also": [
+    "Apple"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "e1d4c25707eb",
+   "title": "iOS 27 adds Sync Immediately option to push new photos to iCloud faster",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOemFOWnRHZk9nQldHa3FQRHJGSVVhOWMzc0FJX1ktTk5vd18tRjBxb0JxVk9Ua0RobDFiSkQ3elZZZ0F6TTNpZW9ERGg4d3NRRUJRMXYydXJrS21tUTNFc2YwbTViVUY5SWZ5aFlIaU9JbHVTMGcxRUhiVzU3NER3bmRGQVg1R1FEWWh1RVlJVmNKeU5NWGU3UV8xTmVhc28?oc=5",
+   "source": "Arageek",
+   "published": "2026-12-25T18:06:34Z",
+   "image": "",
+   "also": [
+    "Gadget Hacks"
+   ],
+   "sub": ""
+  },
   {
    "id": "9a0f58203b9a",
    "title": "MailTwin 1.8",
@@ -15,15 +39,85 @@
    "sub": ""
   },
   {
+   "id": "94fc36858f5c",
+   "title": "[Pitch] Error traces: where was this error thrown, and how did it get here?",
+   "url": "https://forums.swift.org/t/pitch-error-traces-where-was-this-error-thrown-and-how-did-it-get-here/91990",
+   "source": "Swift Forums",
+   "published": "2026-12-25T17:28:20Z",
+   "image": "https://global.discourse-cdn.com/swift/original/1X/0a90dde98a223f5841eeca49d89dc9f57592e8d6.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a511ff6bdaa1",
+   "title": "Xcode",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE80aElnVDlBTHQ2R1BnMUdja2tuaEZqT25UTEdwTmk2ZFZxUEpxMnpBNm9CN0RjVEM5NmFr?oc=5",
+   "source": "PPC Land",
+   "published": "2026-12-25T10:46:25Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "ae6792486e34",
+   "title": "What the App Store reveals about how people spent Christmas Day",
+   "url": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/",
+   "source": "9to5Mac",
+   "published": "2026-12-26T03:14:29Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/app-store-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "578bdd0526e4",
+   "title": "Apple Photos App Redesign Leaks In iOS 27 Code",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMS1vSmpBb3NRN2xXcU9CQTFLZklVMW1aQ0VaS0ROUmFqSkp4VkwtMnBGcmlMNEg3ZkFGejV3cGZqVWRGX2tERldrdXVYOG5rWFR4UjVuQ0FmS0tDVWpyT2YxOFYtTXFqS3p1RU5XSXBFeDdHWk01RklyMGZYZzBQRHREWDVJUnZY?oc=5",
+   "source": "Ubergizmo",
+   "published": "2026-12-25T16:00:54Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "60697d12e6a6",
+   "title": "5 Ways Apple's Accessibility Features Have Updated With iOS 27",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNzk1SDFlTlFtS2VpYkVhbFY1RHF3UkZzakQyLVF3ckRyVTFmaUw0dlItUkhCZEp3ampBb0h4OEFXLWZ1Q2YwRWdZRTVJQUhDWGY5OFpvV0RCTUwwTGFWR1NMNVFFREhOektuVmlDcDlKNXRwRlp5Z0NSaUQyR1plMFNQcHBKNnNZc2c?oc=5",
+   "source": "Engadget",
+   "published": "2026-12-25T13:15:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "70a1174e2b30",
+   "title": "New iPhone Setup: 12 Things to Do First (iOS 27.3.1)",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWWVQQ2EwUjZnaDZ0NlloZzNQcHBlLU01enZ5alBpbXpfVEh4YUZwLUxVSmhkOGpaLVd3SUhmV3prQ0NRSUZNN3VFTEJKdWRiaktGd1ZPbVRQZHpCNHBfVm1DYy1wYXJMNVFydUxCRDVTWmJjUWI4SEhXZ1NwQVBXalpxbEVoRXQz?oc=5",
+   "source": "shattered.io",
+   "published": "2026-12-25T10:18:34Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "eb1ad1e2aa6b",
+   "title": "Got a new iPhone for Christmas? Check out these 5 iOS 27 settings first",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYkY1QzE3QUlGaUZHa0UzTGo3OUU0ZmhkZDZMcmpydU5mMEVTY3lRcUc5VnlnTEQyMmNpcDNPYXpNVXB4V0g0Vk5leEVrRFcwSUdZTS1sd0pFUHk1TnBodm5VeEdDVW9nUjVtdTh6ZjFINXI4LTlWcXJGak1mUmR4QTNtbWY2Yk5vNXVWeGdXbTJEaFNXMXVYVGZfVHhVU0lIOWpsTXJOZkdjdEhfT2VIXw?oc=5",
+   "source": "Tom's Guide",
+   "published": "2026-12-25T07:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "acb590a4a1c7",
    "title": "iOS 27.4 to iOS 28: When to expect Apple’s iPhone updates in 2027",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSWN1dTRKTlpCZnV5TU9DQUpidzhERk1tTEdQTHJ6RGpXVnBqQW1jOEZmbXVZQUNaZUFqbmV4Mm12RDlMTGthV2VkdXRVY25wSW9SX0lSdXRCWnJXMGNQdjBaajBxdWxRYmhTSFBnSThRdzJYUFQybXFmQkZqaTAxc3hnbktVd01rQkFKNVNHa3NILTlQRHhFbXdwUi10eUVDUnlWeVd5QWpmaGN3S0s40gG0AUFVX3lxTE5OQXg1aWZUbWdncE9lOUQtdmNLZC1QSHRtbUMxMVRKRWlVck05LWFRTzhza1RCTW03SFZpSzRkNEc5eWtZVmJQT0J1WE1iMzlGcTl5b05EY1FRR0QxLVBUUWg1cnd0aUpORjg5Q0lOMWgybGw4LXdTTWoxYk1pU2RXOUtOYzBzS09VV2JaZ0ZjUUJxX2pyTEprS1BDQ1JrNnd5Y3BjUi1lZHk4bFdnNHg2TVlaUw?oc=5",
    "source": "The Apple Post",
    "published": "2026-12-24T22:03:07Z",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ios-27-4-icon-dark-fi.jpg?quality=82&strip=all&w=1600",
-   "also": [
-    "9to5Mac"
-   ],
+   "image": "",
+   "also": [],
    "sub": ""
   },
   {
@@ -33,42 +127,6 @@
    "source": "9to5Mac",
    "published": "2026-12-24T21:04:00Z",
    "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/ios-27-photos-app-icon-fi-purple.jpg?quality=82&strip=all&w=1600",
-   "also": [
-    "Tom's Guide"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "909c3fc57719",
-   "title": "Age assurance frameworks and updates",
-   "url": "https://developer.apple.com/news/age-assurance-frameworks-and-updates",
-   "source": "Apple Developer",
-   "published": "2026-12-23T17:00:45Z",
-   "image": "https://devimages-cdn.apple.com/wwdc-services/articles/images/651B2B1D-AA2B-4525-8545-80C08DC9EE60/1024.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "bc72020b19bf",
-   "title": "Apple South Korea App Store Fine – $15.5M and New Rules",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTy1mQU9ZaFVOcVV5ZW5rMXJTMklOR19wbjNNaV9rbjQ5R3plSDZ1LTFTVDlsZDRzZnJOeFNwM1pqQzRwSVdpbU40VHpaOWxad2hFVnFSUTUzTkNxR1Z3YnRxTFQwZFhyX1pwd2pEX0VWVjZlM2pCNFdIMlhURW9ieFFNQXpkSVV4U0hrQWhqYw?oc=5",
-   "source": "Meteora Web",
-   "published": "2026-12-23T14:36:31Z",
-   "image": "",
-   "also": [
-    "The Mac Observer"
-   ],
-   "sub": ""
-  }
- ],
- "feed": [
-  {
-   "id": "880dbf9d32f1",
-   "title": "How to Sync iCloud Photos Immediately on iPhone (iOS 27)",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZWoxRzAzYlFNUGVTT25nYjlYNlBOTUxtUzlROFVyenJoMVlBTEFxTEJQQzlhR3ZBQnl6aGVfdFkxS3VLTVVROEF2OE0yNWVhcU5BcHJGVDVyeEpTTUJFVWtwZ0hRUTY1S1VUMGIzaHpFZjFKMzk3LWhYQ3NDaVJraWdQdEtYYUVMSnVHV3BIUlpULWhpcXJj?oc=5",
-   "source": "Gadget Hacks",
-   "published": "2026-12-24T21:25:00Z",
-   "image": "",
    "also": [],
    "sub": ""
   },
@@ -99,9 +157,7 @@
    "source": "Forbes",
    "published": "2026-12-24T17:35:52Z",
    "image": "",
-   "also": [
-    "qz.com"
-   ],
+   "also": [],
    "sub": ""
   },
   {
@@ -130,170 +186,6 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlFzRTdWbzFTNFdId2d2VmdQT1lKcVBNYXBkVlhKUEpFay15UmoyeVBkYTR4b21HbENBVkliT1V3VG0zdzdGYThJT1hWOXdQeEROaDlEWml6RWhOYkQwbDZHV1pDWTh0MGkxMUhhVDZEMkdlWlRycjFfU1VPaTY0c1dXU3pybmtPMmwyQWdVaThuZmR1UGtyVGMxRWEzNVplTmNMaHg2UkFwdHB3eGE3eDlYRDQ?oc=5",
    "source": "news.lavx.hu",
    "published": "2026-12-24T12:55:23Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "a5d2e4c493b7",
-   "title": "Pectin installs macOS 27.2.1 on a $200 Raspberry Pi 5 with one command",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeUlPM3hGalRLbUF0OVJNVUpHR3BrMXo0Vy1VZk11YmZRM0tUbGtmdzZLS1hCZDg4VENnb3FvSVE5c1NTYjJLYnY0MVlXVWM2bW4zQl9aQ25pS0twZGhmei12Zl9fc2tYeDlKblc4MmNMa1hqTzBfQTJyZ0pNSXdkRk0xRzRRd0ZpVHdreHU5cWk3RVd2TV9yUFhoT2t3clk?oc=5",
-   "source": "news.lavx.hu",
-   "published": "2026-12-24T07:04:31Z",
-   "image": "",
-   "also": [
-    "Notebookcheck"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "7026bf0dfb0c",
-   "title": "Apple Finally Introduces \"Siri Recap\" in iOS 27.4 and watchOS 27.4 Betas",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSHhLSGRhNTllNkk5NWE4RTNwV1BuVnhfX2dGQklQWl9NdGh0SjVQSjlFU3kzcUZiT1p2VlRNQ1gzazltdlZjc2JyMDJoYms5TnptMHgza1pBQUxxSEFncnRkeXlVS2lHNThFSFQ3MERhZG8wLXkzM3R5dzNaeTFteFFFek9TRl9zUEtwSW95b09HdVFPUzJB?oc=5",
-   "source": "Hypebeast",
-   "published": "2026-12-24T03:24:11Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "748795396ac2",
-   "title": "Google's apksim Opens Android Apps on a Mac in a Second. It's Built for Developers, Not Your App Library",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCTUhyUWI4Y05EM3NDOWRrbDhfMU4yenBoNThmb3haOUlHV0tMWE1qbW9qd1Fzcl9rZ2FsUDkwa2Z4SlNGMkh0SVZhU3hMQ3FaUVhZWHdCUzQ?oc=5",
-   "source": "Memeburn",
-   "published": "2026-12-24T01:52:04Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "48bd29ffbe3e",
-   "title": "[Pitch] Remove `nonisolated` inference on witnesses from protocol requirements",
-   "url": "https://forums.swift.org/t/pitch-remove-nonisolated-inference-on-witnesses-from-protocol-requirements/91943",
-   "source": "Swift Forums",
-   "published": "2026-12-23T19:52:22Z",
-   "image": "https://global.discourse-cdn.com/swift/original/1X/0a90dde98a223f5841eeca49d89dc9f57592e8d6.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "3a5bfefd0270",
-   "title": "[Pitch] Infer isolated conformances by default",
-   "url": "https://forums.swift.org/t/pitch-infer-isolated-conformances-by-default/91942",
-   "source": "Swift Forums",
-   "published": "2026-12-23T19:47:19Z",
-   "image": "https://global.discourse-cdn.com/swift/original/1X/0a90dde98a223f5841eeca49d89dc9f57592e8d6.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "c10bc4786da4",
-   "title": "A Revolution in App Store Subscriptions: Apple Announces Unprecedented Features for Users and Developers at WWDC 2026",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUVBmUGhVNHRxbTJJUmpMRDQxVkNnM3FzdDVBWEFZektzYkNHaGppbUxyX2lCVm5yTkNHVDdOMTVEX3lfYzdmdUIzMUltT1BQUlVrbGlqUHBnMm1nak5QUUNxWXBBaFhkRlZjdVV4YllxSmZUUHNmNloxVVZSNTRGaWVpRjN0bTZhN210cm9VSkh5c2VzeWlJX3ZwbC1SYlJRaHdtbnFQQmQ3cm82aTNrRkVqYzVvdEdGZk1PVWM4dTFoWndqVGxQa1VrOHlsZVZLSE5zbjdIYkw4cjctY2l6eU9ZRkFUNmVvdTd5R2E4bE8tMFRfZURUSjNGMA?oc=5",
-   "source": "آي-فون إسلام",
-   "published": "2026-12-23T19:32:21Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "a889b5901b0a",
-   "title": "Why macOS 27.3 has a scary new warning for Logitech mouse and keyboard users",
-   "url": "https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/",
-   "source": "9to5Mac",
-   "published": "2026-12-23T19:05:42Z",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Logi-MX-Keys.webp?w=1600",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "f2b18f1ab3f6",
-   "title": "iOS 27 gave AirPods Pro a convenient new setting, here’s how to use it",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa0Z4X0hHekVmeUFwSlVYSlFTRGtLLW40cXYtMW55V0k4ak54SW02Zno4a0dMSGhjdFo4UUxUOHBuNFZDNExya3hlem03djFpSDJiT1BGcmxFM2Q4dHVoV3drblJrRU9lVDRsMDdnV25kb3dfQnA2d2xLdXZ4QmNoNG5yXzVRQnU5WGNYTHlpaEc2OUM1eXJGTlZqQ0hDbE0?oc=5",
-   "source": "9to5Mac",
-   "published": "2026-12-23T18:58:00Z",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/04/airpods-pro-3-upside-down.jpg?quality=82&strip=all&w=1600",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "5718149ba693",
-   "title": "iOS 27.3.1 Fixes Flaw Tied to ‘Sophisticated’ Attack",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYzhrTThFa0lCd190VEpDY1hPZU42WXBDdEZNODZEOC1tZHlUaW9fckc3OHNmR3puYTM0MGJTNnlmZW1rMC1nZWdBSnp3TUN3Q0lFNWUtWXBZSXJmZmF4a2pXOWtnNzI3UFl3aW5pNnM5d0VheWhkMFNvbXFVVS0wNzZqX1FpLVNlaXVMTW5NYlE3TWNt?oc=5",
-   "source": "shattered.io",
-   "published": "2026-12-23T16:33:27Z",
-   "image": "",
-   "also": [
-    "CNET"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "5faa3b703d27",
-   "title": "iOS 27 Connectivity Assist Can Bypass Microsoft Defender Web Protection: Disable Both Settings",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbGI0cTRRb2UzeG9mV293aEdkSm1yWGtVakx6dkhIU3NxcVBnMzlmRTROaVhsTUdNOVVvMGpna2VEclRvTkRsMGdDangyVGtpZXZSTjR4dFN4TGo3U2lqSDlxdnZRa3VJdzNYdE11RjRRekR5Q2JXX28tSjNtNWNKLWllSWhOVGgxX0xWUV9QUDl6aVpQQUU3X3ZFaFRNZWJOY2Jlb3pjQUFMa0JhZjRsdWpsNUxXaVdzZHFPeXdpeW1paG04UjlyVmRNVVYxZTJndUNF?oc=5",
-   "source": "Windows Forum",
-   "published": "2026-12-23T16:22:10Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "d5ca84e908bf",
-   "title": "How to Install Git on macOS",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4bEw0VDdDcGc1ZWgycThuY1Y4QTl5Z2ZiQ2RHdlRfdWlBSzhEQ2dBUGtZZTN4VHpibExheFVraE5rMDB1b0M1Z1dOZ1FsLXVydTUxbjFZdUVaQnVqMzVwUUVmWlI?oc=5",
-   "source": "Technobezz",
-   "published": "2026-12-23T16:20:02Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "4211c90c2336",
-   "title": "Microsoft warns of an iOS 27 bug that lets websites bypass your defenses",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeFB3MHFfT0Fmbkd1X0REbUhyNzJDUTJDaHJmM2tMd3RvZHJLdXZqaVNFUVViUE5ZdHVkNHltZHpPSEFFY0xQV2Exb3B4emZ5XzNITHlyaktHNmdENHJYb3QwWE55M2h5MkNlZWpQbDhtU2hPT2kyR19NUnR1a2NDeDVjZnA2czdjSEw5LWs1TWJWNGhSQm5DY0I4aF9WNUN1?oc=5",
-   "source": "How-To Geek",
-   "published": "2026-12-23T15:50:54Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "6eacfcf58e0c",
-   "title": "Security Bite Podcast: Breaking into macOS security in 2027, with Stuart Ashenbrenner (Part 2)",
-   "url": "https://9to5mac.com/2026/12/23/security-bite-podcast-breaking-into-macos-security-in-2027-with-stuart-ashenbrenner-part-2/",
-   "source": "9to5Mac",
-   "published": "2026-12-23T15:19:47Z",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/sb-lg-27-dark.webp?w=1500",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "fe322d8bddf5",
-   "title": "Apple's iOS 27.3.1 update raises questions about targeted attacks",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4bnhSVmEtd3RURmlNY1BVNklIYWhCaXliTDdIX21ZeWIzV0hSb2dkMnk4N0VtcGZPQ21JQXoyY0VQWnkxUVgtTWp2NUdfWGpBQ2RiaVdBT2FXM214VkNqeWpfNjhHYm1vSXBzcWsyYUpIUllONUhiTW9seVduZw?oc=5",
-   "source": "qz.com",
-   "published": "2026-12-23T14:51:41Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "871f7d83d762",
-   "title": "Devin AI Lands on iPhone and iPad: What Changes for Developers",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUX2pRNjg1SGxuR1BIdnc3T1Bja0VfMWR4Yy01SGJTRjNmWkF0SXJQYnNCYlhpcVRkNmhGUlhHbHpwRHI0Mk9FVDVabXB2Um9iM1VKYmpESk5nLVVjZjByRkpGYngtQXJScnlRSFJCN1F3VVdaWG1GVnpLOFY2YU0?oc=5",
-   "source": "TechRepublic",
-   "published": "2026-12-23T14:27:04Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "e8576f0350c4",
-   "title": "How to Use the Same Phone Number on Two iPhones With iOS 27",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTHc4ZkZ4S1IyX2o3TUhqQjBMeG40b0hMYnlGbVZtckxkMi1lMllEMFRTNm9LRnNfQVRsbGxjUml1d1AwXzRYZmhyNWQ2VE90Z2RfNFUwd1BXcmhQMG1GN0s2aGJHdlhHWGMtTEdNNEVqOUVFdE83TmFyOTlvZlZIZUgyZTJLWHlxUEQta1dWWkRMUFQxdGJVRg?oc=5",
-   "source": "The Mac Observer",
-   "published": "2026-12-23T14:04:32Z",
    "image": "",
    "also": [],
    "sub": ""
