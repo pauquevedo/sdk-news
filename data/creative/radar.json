@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T09:46:33Z",
+ "generated": "2026-12-27T10:03:53Z",
  "new_days": 14,
  "news": [
   {
@@ -411,19 +411,6 @@
    "source": "fal.ai"
   },
   {
-   "name": "Descript Lip Sync v2.5",
-   "lab": "Descript",
-   "kind": "Video",
-   "tasks": [
-    "video to video"
-   ],
-   "when": "2026-12-08",
-   "link": "https://fal.ai/models/descript/lipsync/v2.5",
-   "image": "https://v3b.fal.media/files/b/0ab5a62a/3F6KZDAMrLnXQGlIHrcSh.jpg",
-   "note": "Synchronizes the mouth movements of a single visible speaker in a video to replacement speech audio, with configurable handling for mismatched audio and video lengths.",
-   "source": "fal.ai"
-  },
-  {
    "name": "HappyWan Prime US",
    "lab": "Alibaba",
    "kind": "Video",
@@ -436,6 +423,19 @@
    "link": "https://fal.ai/models/alibaba/happy-wan/us/prime/text-to-video",
    "image": "https://v3b.fal.media/files/b/0ab56139/mjGxziCCfZ7qzslZayFgD.jpg",
    "note": "HappyWan Prime US generates video from text prompts with optional audio, configurable resolution, duration, and aspect ratio. Inference runs in the US region.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Descript Lip Sync v2.5",
+   "lab": "Descript",
+   "kind": "Video",
+   "tasks": [
+    "video to video"
+   ],
+   "when": "2026-12-08",
+   "link": "https://fal.ai/models/descript/lipsync/v2.5",
+   "image": "https://v3b.fal.media/files/b/0ab5a62a/3F6KZDAMrLnXQGlIHrcSh.jpg",
+   "note": "Synchronizes the mouth movements of a single visible speaker in a video to replacement speech audio, with configurable handling for mismatched audio and video lengths.",
    "source": "fal.ai"
   },
   {
@@ -1019,19 +1019,6 @@
    "source": "fal.ai"
   },
   {
-   "name": "Recraft Vectorize Pro",
-   "lab": "Recraft",
-   "kind": "Image",
-   "tasks": [
-    "image editing"
-   ],
-   "when": "2026-11-14",
-   "link": "https://fal.ai/models/recraft/vectorize/pro",
-   "image": "https://v3b.fal.media/files/b/0ab270bd/oTuamnuG02YxLqVKYlEtK.jpg",
-   "note": "Recraft Vectorize Pro converts raster images into editable SVG vectors, preserving sharp corners, straight lines, and smooth curves.",
-   "source": "fal.ai"
-  },
-  {
    "name": "Recraft V4.1 Flash V2",
    "lab": "Recraft",
    "kind": "Image",
@@ -1042,6 +1029,19 @@
    "link": "https://fal.ai/models/recraft/v4.1/flash/v2/text-to-image",
    "image": "https://v3b.fal.media/files/b/0ab270b6/hlBeC3_fh5Ue5LqqkAye7.jpg",
    "note": "Recraft V4.1 Flash V2 generates raster images from text prompts, including photography, illustrations, and mixed-media compositions, with controls for image size, color palette, an",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Recraft Vectorize Pro",
+   "lab": "Recraft",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-11-14",
+   "link": "https://fal.ai/models/recraft/vectorize/pro",
+   "image": "https://v3b.fal.media/files/b/0ab270bd/oTuamnuG02YxLqVKYlEtK.jpg",
+   "note": "Recraft Vectorize Pro converts raster images into editable SVG vectors, preserving sharp corners, straight lines, and smooth curves.",
    "source": "fal.ai"
   },
   {
