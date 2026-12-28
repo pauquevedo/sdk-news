@@ -1,80 +1,192 @@
 {
  "id": "tech",
  "title": "Tech",
- "generated": "2026-12-27T09:58:15Z",
+ "generated": "2026-12-28T05:21:00Z",
  "max_age_h": 48,
  "highlights": [
   {
-   "id": "da26f317f9e3",
-   "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
-   "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "id": "6b0d52b74f17",
+   "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
+   "url": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Mobile",
    "source": "InfoQ",
-   "published": "2026-12-26T10:00:00Z",
-   "image": "https://res.infoq.com/news/2026/12/cloudflare-infire-rust-inference/en/headerimage/claude-code-creator-workflow-1798278977502.jpeg",
+   "published": "2026-12-27T19:00:00Z",
+   "image": "https://res.infoq.com/news/2026/12/android-cli-skills-updates/en/headerimage/google-agetn-distraction-1798396090425.jpeg",
    "also": [],
    "sub": ""
   },
   {
-   "id": "936ec27989c7",
-   "title": "Rust’s LLM policy doesn’t work",
-   "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
-   "source": "Lobsters",
-   "published": "2026-12-27T08:19:01Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "a7f60aba24dc",
-   "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
-   "url": "https://latent.space/p/goodfire-2/",
-   "source": "Latent Space",
-   "published": "2026-12-26T23:44:20Z",
-   "image": "https://i.ytimg.com/vi/ftEec0Ein6E/maxresdefault.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "96a83aa05499",
-   "title": "Kafka Rebalancing Can Add 4.5 Million Messages of Lag During a Deploy",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcGhKRG1zLWJWbzN4WndiNjV4Z1Q1ZEF0WGg2MkJJVXlYX0Y3Tms0U055eFpnTUI1dDBaOXA4WllmWE5PVjNTLV9vOTBtVTFpVmg1TV9UcVoxVmVoQXRrcHJ3TEl2WllaTUlIZFBkX3pVRGZIMXk4aFJ2dVFZMXpGXzg0Ym1INUFsTldnWjVwYk9OcGtoRzhqYkZXRW1OcFk?oc=5",
+   "id": "26e62910ae53",
+   "title": "Transactional outbox pattern closes the database-Kafka dual-write gap",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUUt4V0pyZ2prbzlMRjQzUi1YQ2dyYVd0bXVLYmtxdDBxNUl6cF9MMHgxWnN1dHRNY2ZFNnlxanJEU0paU2p5cVV0Q0VuaEh6T0tSQkVxU0FxWlFUbG9TVTNGMDYtZzJkMmRSa2ZHNnZyZHhVNXphVFRkTEFkMFI3Y09IRGJjcUVUOWlwSlV1SWd3SzhBN3hKa1FJeGZ2WUk?oc=5",
    "source": "news.lavx.hu",
-   "published": "2026-12-27T01:31:21Z",
+   "published": "2026-12-28T01:47:59Z",
    "image": "",
    "also": [],
    "sub": ""
   },
   {
-   "id": "e2180f204ad3",
-   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-   "source": "Hacker News",
-   "published": "2026-12-26T20:01:22Z",
-   "image": "https://dam-prod.media.mit.edu/thumb/2026/07/20/Screenshot%202026-07-20%20at%2010.03.11PM.png.1400x1400.png",
-   "also": [
-    "Lobsters"
-   ],
+   "id": "577c5aa62caf",
+   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+   "source": "Simon Willison",
+   "published": "2026-12-27T10:05:56Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "0653e150aeda",
+   "title": "ClickHouse 26.12 Stable Released",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IZS10enNORnFvbkswRkhLbHpJZ2dMSkxGUEREQXNkUG1rRzZpS2RaRHJJM2EzbDhRUGxTUGdUMzlaSjZOcjdoMWhSYTBFamFqaldIblRxTUFxUWtPSkU0UVc2eUMyUF90Zi1pelM4Zk8xOEFy?oc=5",
+   "source": "App Developer Magazine",
+   "published": "2026-12-27T22:30:24Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "82ec12b427ab",
+   "title": "Alexey's favorite features of 2026",
+   "url": "https://clickhouse.com/blog/alexey-favorite-features-2026",
+   "source": "ClickHouse",
+   "published": "2026-12-28T00:00:00Z",
+   "image": "https://clickhouse.com/_next/image?url=%2Fuploads%2Falexey_favorite_features_2026_banner_0a43c8bd16.jpg&w=1200&h=630&q=75",
+   "also": [],
    "sub": ""
   }
  ],
  "feed": [
   {
-   "id": "6b6087b6c5ad",
-   "title": "Self-study - CMU Intro to Database Systems Project 2 BPlusTree",
-   "url": "https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/",
+   "id": "7ef0fda18596",
+   "title": "30 years on Linux, and where I'm going from there",
+   "url": "https://chronicles.mad-scientist.club/tales/xxx/",
    "source": "Lobsters",
-   "published": "2026-12-27T09:41:57Z",
-   "image": "https://abhinavomprakash.com/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E",
+   "published": "2026-12-28T05:02:39Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
   {
-   "id": "53fdb9ebe7e8",
-   "title": "Asahi Linux Progress Report: Linux 7.4",
-   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+   "id": "8956b4df8673",
+   "title": "Former Giants coach Mike Kafka has become Lions' secret weapon",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcWxLbjBrVzV4NXVXMDlpTF9Cck1mMVBFdnNHdzFUWHlycjBhdG5rSVBEWWJkeUlhSl9lZER2RU5ZaTZ3VnF5RTA0RllqTjR0Sm5iMXJYSGZnX2duamtDRzU3VUFYWUozU1pEM2xDOGdRelBPYUdPXzB4ZE5NOTkzZHF5bWNiZV96TmVyS2RrdzFBVHF1QjJsVjFPalpibVRkNVA4THRKU2hzbGY2VmhYa2Vzenl0QnZPWUpFSVNnWVhwMmJSdi04NlkxcEJiY09TOGc?oc=5",
+   "source": "The Detroit News",
+   "published": "2026-12-28T05:01:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e3f931ae6bf3",
+   "title": "cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot",
+   "url": "https://cargo-portable.netlify.app/",
    "source": "Lobsters",
-   "published": "2026-12-27T09:33:17Z",
-   "image": "https://asahilinux.org/img/AsahiLinux_logomark_256px.png",
+   "published": "2026-12-28T03:42:03Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "5837efec41d7",
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "source": "Hacker News",
+   "published": "2026-12-28T02:32:15Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "f49520fe9865",
+   "title": "From Graphics to AI, Epic and Unity Race to Speed Up Game Development",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ERXVVUzNmMDVxazM5NEJfVnVWMHRzNWVfYTBXY0FmekppNnhqalZ1UlM3MTFqNk5fOFQwTTRTU3ZoZ2JjRGk1OGdMZkYyQ2syUUFEWmZJR2lGNzJNS3E0TDgwSXQxSlZneDJvOEVvbFPSAXRBVV95cUxNa2lqMndUaW5SSk5vSThFMVVNbm1rR1JiTWtLdUJveXFLUFJzTndkT2M3dV9DcmFHQTk1M2UycENYS0d3YVBJNlhFdFdvQ1lybFNDYjdyVXVGWXRZVEM1MFF1ZnRwWTFjU3R5Y3J3dHU2SVEzaA?oc=5",
+   "source": "IT조선",
+   "published": "2026-12-28T02:18:03Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "9622b49c6e40",
+   "title": "M4 Max on Linux: up to 2.8× the battery life",
+   "url": "https://axxzywastaken.github.io/aurora-feed/",
+   "source": "Hacker News",
+   "published": "2026-12-28T00:56:44Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "25161bf0ca6f",
+   "title": "Vistara: Making CXL Real",
+   "url": "https://assets.kad8.com/vistara_camera_ready.pdf",
+   "source": "Lobsters",
+   "published": "2026-12-27T21:23:09Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c15c34ef0fca",
+   "title": "Dither Programming Language",
+   "url": "https://dither-lang.netlify.app/",
+   "source": "Lobsters",
+   "published": "2026-12-27T21:14:02Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "21c0b61adaeb",
+   "title": "New stool test detects 90% of colorectal cancer cases",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "source": "Hacker News",
+   "published": "2026-12-27T18:46:34Z",
+   "image": "https://www.sciencedaily.com/images/1920/colon-cancer.webp",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "53084d857203",
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "url": "http://chunkofcoal.com/posts/gpu-json/",
+   "source": "Hacker News",
+   "published": "2026-12-27T16:51:00Z",
+   "image": "",
+   "also": [
+    "Lobsters"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "71aef398ebb3",
+   "title": "Publishing Git repos with a static site generator",
+   "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+   "source": "Simon Willison",
+   "published": "2026-12-27T12:25:25Z",
+   "image": "",
+   "also": [
+    "Lobsters"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "865e9b7a1706",
+   "title": "Endings and Beginnings",
+   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "source": "Simon Willison",
+   "published": "2026-12-27T11:54:04Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "69e5f10003ae",
+   "title": "Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
+   "url": "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "published": "2026-12-27T11:18:00Z",
+   "image": "https://res.infoq.com/news/2026/12/bend-formal-autoresearch-loops/en/headerimage/generatedHeaderImage-1798356344545.jpg",
    "also": [],
    "sub": ""
   },
@@ -89,32 +201,12 @@
    "sub": ""
   },
   {
-   "id": "788c572fcab8",
-   "title": "The Agent Experience Playbook: 10 Ways to Get Your Dev Tool Picked by AI",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3RTZ3ZVeDgyOVBGaE9YMGF3UDJaYm1taUczbTBCUGs1dUE0RnphX2M2RHctTnNYZWVqcndCQ0hwbnNPZmNqX1RWTjZwd2FpelRMRWZYZFFhUTJ2RHVtUlk1SS1LYk15RnRJd3NmejhwOU84TVNlYWxSbjhFbkl6Yld0Mkk4VDZEQmgtb1JKb1VBZFFneFhGaThCcVJTbWpJaTlraXJOSE85MjZKcy1J?oc=5",
-   "source": "Security Boulevard",
-   "published": "2026-12-27T05:50:21Z",
+   "id": "96a83aa05499",
+   "title": "Kafka Rebalancing Can Add 4.5 Million Messages of Lag During a Deploy",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcGhKRG1zLWJWbzN4WndiNjV4Z1Q1ZEF0WGg2MkJJVXlYX0Y3Tms0U055eFpnTUI1dDBaOXA4WllmWE5PVjNTLV9vOTBtVTFpVmg1TV9UcVoxVmVoQXRrcHJ3TEl2WllaTUlIZFBkX3pVRGZIMXk4aFJ2dVFZMXpGXzg0Ym1INUFsTldnWjVwYk9OcGtoRzhqYkZXRW1OcFk?oc=5",
+   "source": "news.lavx.hu",
+   "published": "2026-12-27T01:31:21Z",
    "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "e206bb37fc23",
-   "title": "[sic] is by humans, for humans and about humans - statement of purpose",
-   "url": "https://sic.pm/about/purpose/",
-   "source": "Lobsters",
-   "published": "2026-12-27T01:47:06Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "08948c92f42a",
-   "title": "News/Merry Christmas 2026! NEVER SEEN",
-   "url": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
-   "source": "Lobsters",
-   "published": "2026-12-27T01:05:41Z",
-   "image": "https://files.hiddenpalace.org/8/8d/Hp_logo_square.png",
    "also": [],
    "sub": ""
   },
@@ -129,12 +221,32 @@
    "sub": ""
   },
   {
+   "id": "a7f60aba24dc",
+   "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+   "url": "https://latent.space/p/goodfire-2/",
+   "source": "Latent Space",
+   "published": "2026-12-26T23:44:20Z",
+   "image": "https://i.ytimg.com/vi/ftEec0Ein6E/maxresdefault.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "531e17f77996",
    "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
    "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
    "source": "InfoQ",
    "published": "2026-12-26T20:19:00Z",
    "image": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "0959a996eb59",
+   "title": "Google Cloud builds supply chain AI with ADK and MCP",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQnVuNUk0bngyeGZDb2h3cnlEc2RWZ2dRMDhTU1pRM0lDRlc4V1BPQV9CWk5hRkZ2b0I2bFdCdTNJQjBxOURjY2VnOFBzQkZ5NGEtZ2kzUUxBb1c1bDdBSHNZa3dscVVackVxRl9FZ2xGeGZDc093c2JZYjlDNVktemRRUmJHblo1RzlJ?oc=5",
+   "source": "OpenTools",
+   "published": "2026-12-26T18:10:57Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -159,32 +271,12 @@
    "sub": ""
   },
   {
-   "id": "a9af9ae6594c",
-   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "source": "Hacker News",
-   "published": "2026-12-26T16:19:19Z",
-   "image": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "8c0905a30650",
    "title": "Perplexity’s AI agents audit its code every morning — session switching is now 37% faster",
    "url": "https://thenewstack.io/perplexity-agents-faster-sessions/",
    "source": "The New Stack",
    "published": "2026-12-26T15:00:00Z",
    "image": "https://cdn.thenewstack.io/media/2026/12/f5e03689-getty-images-gqt9thjodyc-unsplash-1024x559.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "c0e7367c6d10",
-   "title": "The bitter lesson of biology: Compute doesn’t always win",
-   "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-   "source": "Hacker News",
-   "published": "2026-12-26T14:51:39Z",
-   "image": "",
    "also": [],
    "sub": ""
   },
@@ -209,141 +301,11 @@
    "sub": ""
   },
   {
-   "id": "08ca2ffa0a4c",
-   "title": "Tern, an open-source terminal built for the coding-agent era, arrives as its maker joins fal",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOW1mN1paLUdFTVFUVlp4eUQ1YVFGMnpXTGRWODZtMUxLTjVCM0xaWXN4bjZPWnk2UDNEU3Foc0RFYzI3aW9yTUg2dThXM0JIVERrYVdYa0Z1Szl6cERXTjVMa3NESGZFS09DbmZPUEJFd0x5eEp1cUhMZTdkSWU3ZmQ1S2lyRFNZdTktaUdNWnVZRlVNZ1BCem5B?oc=5",
-   "source": "CEO Economy",
-   "published": "2026-12-26T12:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "10f80487094a",
    "title": "Zenless Zone Zero Teases Kafka in a Honkai: Star Rail Crossover",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWmc1NnduTEFUYk9KT2RuV0tkYWxYQzhFanpRZ000RFlkbDZicFVDbFJuTVJtWTlRMXZuZndFc1NoRnRTOFZGOGxyUW93Njl0SkFWTXMzLTdUT2NrZGFYZy1sYVQ5WXVMUkVlbmZkeU5zV1k3dlJTRXE3U3R1WHVvX3lLMkh0MUVa?oc=5",
    "source": "Happy Gamer",
    "published": "2026-12-26T10:23:25Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "277414a50300",
-   "title": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
-   "url": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "published": "2026-12-26T07:07:00Z",
-   "image": "https://res.infoq.com/news/2026/12/cloudflare-radar-2026/en/headerimage/hCloudflare2026-1798266198109.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "af8d9a3bc99e",
-   "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-   "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-   "source": "Hacker News",
-   "published": "2026-12-26T06:07:48Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "dd8a7e0f9141",
-   "title": "Quoting Sholto Douglas, Anthropic",
-   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-   "source": "Simon Willison",
-   "published": "2026-12-26T05:10:47Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "2edff40fa807",
-   "title": "Microsoft’s WinUI Framework Faces Growing Criticism as AI Coding Tools and Rust Challenge Windows Development + Video",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4wUTRyMUhISkJ6U0VjNWtKekZ3azkyNEVaSEFhbmZlRWFRb0ZsYzhiMFlhallPM3BtcTlB?oc=5",
-   "source": "Howl.link",
-   "published": "2026-12-26T02:25:46Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "fb15889a611c",
-   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-   "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-   "source": "Hacker News",
-   "published": "2026-12-26T00:31:37Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "a0fa0e446367",
-   "title": "Postgres lock queues can freeze production during routine migrations",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVWhFUzB1TnRHblViei1QNXR6OGJxd19iY3lvOVVJNy1uQy0wN3pwVmNGVjNXeGk0blc3dG9aNHFKOFB0OVpjMlJfZk52REVBNzc4VU4waHlCX1VmblVyUzdBMWVhdjdtVlJ2TEJrcmR5M05iUnhMV0xrendyZ3dZSnpoUmRnMkZvWVVmMXhHT0loT1hiMVJDTWVpbmYzZw?oc=5",
-   "source": "news.lavx.hu",
-   "published": "2026-12-25T23:01:05Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "e2b659153088",
-   "title": "Apache Kafka, a complete beginner's guide to topics and consumers",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aOXM3Y2NTcXdlem54U3VoS29JYnFyMHJESXpxdEgyNDh5R2FHRGhpRG1QZE5kemczUjhKTzBwMTloRDVLMm1CckhtQVpyc0dIUjRhTzdUWWdFZHN2NnNtN2E5QWRSWjBBOU1Ed3Bna2toa1ZzNWlpcTBCaw?oc=5",
-   "source": "Pasquale Pillitteri",
-   "published": "2026-12-25T21:11:03Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "c13d0ef006cc",
-   "title": "An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead",
-   "url": "https://thenewstack.io/ruby-ai-agent-debugger/",
-   "source": "The New Stack",
-   "published": "2026-12-25T20:09:27Z",
-   "image": "https://cdn.thenewstack.io/media/2026/12/5db329e1-alex-shuper-qsunqxc4age-unsplash-1024x576.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "09e612ff4060",
-   "title": "Xbox CTO blames out-of-sync cloud servers for December 22 sign-in outage",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV2lHSTRMRGJVbllrbnVmZFc5TmNRdWpSRmM0dEU2dFJJTkRsdjdRLTlReksyM1pCRlFGU3FON2JXUl83WWZjZVYzSW1VV1luMTVJY3dZMllQaWVEWnFJanlWMlFDQWk1TkJuSEZlV1R6c05SVzdPb19XbXJsdWFUb0JWeTRZdC00aWVZR3loQ1AwNG5HTy0wdmhLaENiNW9UZUFRNVN5cXpEZw?oc=5",
-   "source": "The Escapist",
-   "published": "2026-12-25T19:25:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "480531be33c7",
-   "title": "Earendil, the team behind Pi, thinks coding agents are too lonely",
-   "url": "https://thenewstack.io/pi-roam-agent-multiplayer/",
-   "source": "The New Stack",
-   "published": "2026-12-25T16:16:42Z",
-   "image": "https://cdn.thenewstack.io/media/2026/12/25f183b8-screenshot-tool-20261225112757-1024x576.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "e0030dd62824",
-   "title": "Pelican brass band Christmas carols",
-   "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
-   "source": "Simon Willison",
-   "published": "2026-12-25T15:45:33Z",
-   "image": "https://static.simonwillison.net/static/2026/pelican-carols.webp",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "ed83923066fc",
-   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-   "source": "Simon Willison",
-   "published": "2026-12-25T11:31:54Z",
    "image": "",
    "also": [],
    "sub": ""

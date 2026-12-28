@@ -1,15 +1,25 @@
 {
  "id": "android",
  "title": "Android",
- "generated": "2026-12-27T09:58:15Z",
+ "generated": "2026-12-28T05:21:00Z",
  "max_age_h": 48,
  "highlights": [
   {
+   "id": "ea98ffd9cf91",
+   "title": "Android Weekly Issue #759",
+   "url": "https://androidweekly.net/issues/issue-759/rss.xml",
+   "source": "Android Weekly",
+   "published": "2026-12-27T13:47:49Z",
+   "image": "https://androidweekly.net/system/images/6b3028/583c93bc078200c77d/square_Bildschirmfoto_2026-12-27_um_14.47.32.png",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "39f239bffe1b",
-   "title": "Run Google Play Apps in Chrome Beta in 3 Steps",
+   "title": "Try Google Apps in Beta: 3 Steps for Chrome on Android",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWEY1Z1J0ektja2NuT1ZKQUFSRmp3NG9zaVAzeUxCTE9heEZQQVpJclAzbV90U0NWRkZTaWtjNi1TUU1VTVN5UWhXUTY4d1JMSWJEbl9ZaGZQLTFkdnlra0d0WlcycFd6Rk5OUDVyOTczdk0td3UwREhKUFR6a05DMXBHbHZTTm1xbkNn?oc=5",
    "source": "shattered.io",
-   "published": "2026-12-27T00:17:34Z",
+   "published": "2026-12-27T00:18:43Z",
    "image": "",
    "also": [
     "Pasquale Pillitteri"
@@ -27,11 +37,53 @@
    "sub": ""
   },
   {
-   "id": "a24b806d0dfc",
-   "title": "Android 18 Beta 2 gives some Pixel users app icon parity with iOS",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSlM0QUF2M2hzdnRDZmZNdTd1QkptTGVVbjlvR0l0MlVWM01MYnEwRWo1a1k1RDdtZnlzc0U2MVBOc0FJNXQ1V2hIUm1lbnFEYzZRSXgydlpZS0pWekk1RXVXNWRVbllCMkpwYXN0UVE2UnB5aG9aOHZoYVFSdWJwY0kxelVWUk9IYWhEa0NoOWM5ZkY5dFJrS1prd1pfRDVpeHVyTmJUUnFkLXhYWWJSajVTR2V6MDI5c1V2OGJB?oc=5",
-   "source": "PhoneArena",
-   "published": "2026-12-26T05:48:13Z",
+   "id": "4290896f96ed",
+   "title": "Google invests $1m in developer training in Nigeria, others",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcjI1dHZmUnROa3ZPU2hrUGlQeVJIWDdwb0RsNXNLa2VKOUk4WWVLRmRNU1FIRFk1X1owX2Y1YVFQZzU3Z3NoM0VvVWtEc1d3S0htVjU4VGdJTF9VT0ZPUzdUVmFTTVJMOGh0bkZmeE9VN2N0ZkZrR21kQjJYSVRlY3NmRXAyZkVy?oc=5",
+   "source": "Daily Trust",
+   "published": "2026-12-28T05:05:54Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e56c6b9f0958",
+   "title": "Android 18 Could Let You Use Two Phones With One Number",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXSlZkbVl4X0wxcU8yWGxVYVBzcWtBd09WYUUzWGsyU0Z4X19ZN0VXbmtHUG5EZFhhVjg1S29PODFycHE3aklrYlVhSUxwZkJuME9zc3FWb1czbnc2X0ZKZUtGQ3VsLUhuZ1lnclRENFFuWTJINnhNN2x3?oc=5",
+   "source": "TelecomTalk",
+   "published": "2026-12-28T02:32:47Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "c687f6666dd6",
+   "title": "How Can Shazam Recognize a Song When You Missed the Beginning?",
+   "url": "https://proandroiddev.com/how-can-shazam-recognize-a-song-when-you-missed-the-beginning-f0b89ad64bf7?source=rss----c72404660798---4",
+   "source": "ProAndroidDev",
+   "published": "2026-12-27T16:31:39Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*yymEiB_0GszdPBjr6rCjAg.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a7058a5c23a0",
+   "title": "okhttp-httpengine alpha01: Catch Silent OkHttp Fallbacks",
+   "url": "https://proandroiddev.com/okhttp-httpengine-alpha01-catch-silent-okhttp-fallbacks-23522ec813fc?source=rss----c72404660798---4",
+   "source": "ProAndroidDev",
+   "published": "2026-12-27T16:30:06Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*JdcPHbDpA6S759WB_dmscg.jpeg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "fafcd9e0cf2a",
+   "title": "Google Play Memory Limits 2027: What Android Developers Must Fix Before 15 February",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX2xhMzZBaDhvb3J4Yy0wNVREZ0RKSk5yX3Q5YTBpRXdDOXdWUW0yZ0pGQ3RQWWttcVNORFAxYXU0VHZwVUhUWVBuaGI4N2dQdTFzWVd3Z3RKU204eUhXa2ZPOERMOEp2aEo2U00xaEEySVZxZ2FNQll5RFVpNDRFLVVDNnZTQS1mc1l3eHpKRlJvZ05aano5UmtaemdldDloOGhPQmlabFM2RGVVaVlBOTFBNkhaWE1lRnc?oc=5",
+   "source": "All Result Net",
+   "published": "2026-12-27T00:48:44Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -47,28 +99,6 @@
    "sub": ""
   },
   {
-   "id": "844a2d12d8ca",
-   "title": "Android 18 Is Getting These 85+ New Features: Full Tracker",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvVnBMaWk3VFZQY2NZUk9VOXJuRC1YOVI5MXlJN3FXWUs0MGE3RFJfRlYxYlBIWVJwNDZPVjZwOVFMeURHeENHU1A2a053eEJyemROcHR3UjdkVGVmZmFoUDdtQW56QQ?oc=5",
-   "source": "nokiapoweruser.com",
-   "published": "2026-12-26T05:11:38Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  }
- ],
- "feed": [
-  {
-   "id": "fafcd9e0cf2a",
-   "title": "Google Play Memory Limits 2027: What Android Developers Must Fix Before 15 February",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX2xhMzZBaDhvb3J4Yy0wNVREZ0RKSk5yX3Q5YTBpRXdDOXdWUW0yZ0pGQ3RQWWttcVNORFAxYXU0VHZwVUhUWVBuaGI4N2dQdTFzWVd3Z3RKU204eUhXa2ZPOERMOEp2aEo2U00xaEEySVZxZ2FNQll5RFVpNDRFLVVDNnZTQS1mc1l3eHpKRlJvZ05aano5UmtaemdldDloOGhPQmlabFM2RGVVaVlBOTFBNkhaWE1lRnc?oc=5",
-   "source": "All Result Net",
-   "published": "2026-12-27T00:48:44Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "059636558bb0",
    "title": "Guardrailing Mobile AI Agents in Kotlin: PII Redaction and Tool Fencing",
    "url": "https://proandroiddev.com/guardrailing-mobile-ai-agents-in-kotlin-pii-redaction-and-tool-fencing-0d432d7eeffd?source=rss----c72404660798---4",
@@ -79,11 +109,31 @@
    "sub": ""
   },
   {
-   "id": "e3207d855c1f",
-   "title": "Solana Developers Propose a 50% Increase in Transaction Size",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12MV9jMEZLcXYtZlM0eVIxeHd3aVhUemlURXYxRTdGMGptV0VTdzA3Mi1XaXcyb2lQcF9fdmZLSHZteVh5ZjE3RVNsWGtHUXJnR3doWXQ4QUpvZEcxcWFaQ1ZJcEtVY3VpYi1lVm1HRGtqVkV5OGlXY0o5ZkRhQQ?oc=5",
-   "source": "Kriptofoni",
-   "published": "2026-12-25T17:20:00Z",
+   "id": "25374bdd83e0",
+   "title": "Android's best notification feature is useless when developers refuse to play along",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWW1GYm5pblFhNGNDdmxxNlpqOXFyaVloOHcyako3TExTclBrMDhxb19OLXNDcm9Ra2tVU0RtLXJ1UWs4blNRT25tWlI1bzNrM3NRVDVHemZ4aHhwREhMeWZpTng1OVBFc2JZSWpISzF0dTAzTHMtQUptcWE1Y2p3bDdWVE1Gb25hQ09vREpRQWpxbFNYZm1pT2pyQ1hQd2RReldj?oc=5",
+   "source": "Android Police",
+   "published": "2026-12-26T11:30:10Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a4c5ad1d6601",
+   "title": "Google Play Rolls Out $1M Indie Games Fund To Support African Game Developers",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5DZHNVd2FCY1J6VmI5MEFHd3VJZGw2VFh4aFVJelg3a2loMHAySEh1OENydDREWXdqZFEtQnFKM3VfZ3pBUEdwSlk3THBpSHh2MUR2bGxhY0s5bXpMQUVtOG5YZVlYZ2pBWURNdURJejFfYmV4M1BMSEJiZ01Rdw?oc=5",
+   "source": "Tech Build Africa",
+   "published": "2026-12-26T07:47:58Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a24b806d0dfc",
+   "title": "Android 18 Beta 2 gives some Pixel users app icon parity with iOS",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSlM0QUF2M2hzdnRDZmZNdTd1QkptTGVVbjlvR0l0MlVWM01MYnEwRWo1a1k1RDdtZnlzc0U2MVBOc0FJNXQ1V2hIUm1lbnFEYzZRSXgydlpZS0pWekk1RXVXNWRVbllCMkpwYXN0UVE2UnB5aG9aOHZoYVFSdWJwY0kxelVWUk9IYWhEa0NoOWM5ZkY5dFJrS1prd1pfRDVpeHVyTmJUUnFkLXhYWWJSajVTR2V6MDI5c1V2OGJB?oc=5",
+   "source": "PhoneArena",
+   "published": "2026-12-26T05:48:13Z",
    "image": "",
    "also": [],
    "sub": ""

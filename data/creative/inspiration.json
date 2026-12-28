@@ -1,9 +1,19 @@
 {
  "id": "inspiration",
  "title": "Inspiration",
- "generated": "2026-12-27T10:03:11Z",
+ "generated": "2026-12-28T05:25:50Z",
  "max_age_h": 48,
  "highlights": [
+  {
+   "id": "881bbb54214d",
+   "title": "Beautifully Disturbing: A sabukaru Guide to Peculiar Animation",
+   "url": "https://sabukaru.online/articles/beautifully-disturbing-a-sabukaru-guide-to-peculiar-animation",
+   "source": "sabukaru",
+   "published": "2026-12-27T19:30:00Z",
+   "image": "https://images.squarespace-cdn.com/content/v1/57825361440243db4a4b7830/1795182141768-TC6HFLEVYU4PJDKKBZUQ/Puparia.jpg?format=1500w",
+   "also": [],
+   "sub": "Japan"
+  },
   {
    "id": "cdd3737f22ef",
    "title": "Best of Stash 2026: Advertising!",
@@ -15,14 +25,14 @@
    "sub": "Motion"
   },
   {
-   "id": "0dd32277f4da",
-   "title": "Ford Mustang GTD Motion Design by ManvsMachine",
-   "url": "https://abduzeedo.com/ford-mustang-gtd-motion-design-manvsmachine/",
-   "source": "Abduzeedo",
-   "published": "2026-12-26T17:26:08Z",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_ford-mustang-gtd-manvsmachine.jpg",
+   "id": "24b7d9dcaa5b",
+   "title": "Spirited Away’s many bathhouse gods have become many cool Studio Ghibli figures [Photos]",
+   "url": "https://soranews24.com/2026/12/28/spirited-aways-many-bathhouse-gods-have-become-many-cool-studio-ghibli-figures-photos/",
+   "source": "SoraNews24",
+   "published": "2026-12-28T04:00:59Z",
+   "image": "https://soranews24.com/wp-content/uploads/sites/3/2026/12/22_edc950.jpg",
    "also": [],
-   "sub": "Design"
+   "sub": "Japan"
   },
   {
    "id": "2703f611bd78",
@@ -35,6 +45,18 @@
    "sub": "Design"
   },
   {
+   "id": "4e9101ade0ce",
+   "title": "vertical aluminum turntable by ruka studio transforms spinning records into kinetic art",
+   "url": "https://www.designboom.com/technology/vertical-aluminum-turntable-ruka-studio-records-td-1/",
+   "source": "designboom",
+   "published": "2026-12-26T21:35:56Z",
+   "image": "https://www.designboom.com/wp-content/uploads/2026/12/td-1-turntable-ruka-studio-designboom-05-1-500x400-22b08q85r968.jpg",
+   "also": [],
+   "sub": "Design"
+  }
+ ],
+ "feed": [
+  {
    "id": "52ca102dc8be",
    "title": "Jump manga platform awards serialization to generative AI-art “indie” series, prompting backlash",
    "url": "https://soranews24.com/2026/12/27/jump-manga-platform-awards-serialization-to-generative-ai-art-indie-series-prompting-backlash/",
@@ -43,68 +65,6 @@
    "image": "https://soranews24.com/wp-content/uploads/sites/3/2026/12/21_e5b64b.jpg",
    "also": [],
    "sub": "Japan"
-  },
-  {
-   "id": "16990d8ae576",
-   "title": "This was the year Lego got art right",
-   "url": "https://www.fastcompany.com/91652163/this-was-the-year-lego-got-art-right?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-   "source": "Fast Company",
-   "published": "2026-12-25T11:00:00Z",
-   "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91652163-lego-wall-art-trend.jpg",
-   "also": [],
-   "sub": "Design"
-  }
- ],
- "feed": [
-  {
-   "id": "cf543b2d6cdb",
-   "title": "Sanity Media Library: Product Design by Bakken & Bæck",
-   "url": "https://abduzeedo.com/sanity-media-library-product-design-bakken-baeck/",
-   "source": "Abduzeedo",
-   "published": "2026-12-27T04:05:14Z",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_sanity-bakken-baeck.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "4e5c1e535d38",
-   "title": "Piropo Hot Sauce: Expressive Packaging Design by Oveja & Remi",
-   "url": "https://abduzeedo.com/piropo-hot-sauce-expressive-packaging-design-oveja-remi/",
-   "source": "Abduzeedo",
-   "published": "2026-12-27T01:01:07Z",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_piropo-hot-sauce-packaging-oveja-remi.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "3789e6e97dd6",
-   "title": "Editorial Design: ECAL and ArtCenter's Typographic Atlas",
-   "url": "https://abduzeedo.com/editorial-design-ecal-and-artcenters-typographic-atlas/",
-   "source": "Abduzeedo",
-   "published": "2026-12-26T22:01:59Z",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_ecal-tour-typographic-atlas-lands-states-type01.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "4e9101ade0ce",
-   "title": "vertical aluminum turntable by ruka studio transforms spinning records into kinetic art",
-   "url": "https://www.designboom.com/technology/vertical-aluminum-turntable-ruka-studio-records-td-1/",
-   "source": "designboom",
-   "published": "2026-12-26T21:35:56Z",
-   "image": "https://www.designboom.com/wp-content/uploads/2026/12/td-1-turntable-ruka-studio-designboom-700-500x400-22b08q85r687.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "43d81c163095",
-   "title": ".raw’s Racing-Inspired Brand Identity for Tunel Studio",
-   "url": "https://abduzeedo.com/raws-racing-inspired-brand-identity-tunel-studio/",
-   "source": "Abduzeedo",
-   "published": "2026-12-26T19:01:44Z",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_raw-s-identity-tunel-studio-inspired-by-racing-road-signage.jpg",
-   "also": [],
-   "sub": "Design"
   },
   {
    "id": "f73b9ab4a7af",
@@ -125,58 +85,10 @@
    "image": "https://cdn.mos.cms.futurecdn.net/yDeVMjAfjs2qbjtipRhd2M-1920-80.jpg",
    "also": [],
    "sub": "Design"
-  },
-  {
-   "id": "edbafdfeae45",
-   "title": "Final Fantasy’s Yoshitaka Amano designs statue to commemorate Japanese city’s 900th birthday",
-   "url": "https://soranews24.com/2026/12/26/final-fantasys-yoshitaka-amano-designs-statue-to-commemorate-japanese-citys-900th-birthday/",
-   "source": "SoraNews24",
-   "published": "2026-12-25T15:00:23Z",
-   "image": "https://soranews24.com/wp-content/uploads/sites/3/2026/12/11_ecf4a5.jpg",
-   "also": [],
-   "sub": "Japan"
-  },
-  {
-   "id": "2d4787b9cdee",
-   "title": "IKEA Gets A Little Wild With 2027 Design Trends And A Juicy Color Of The Year",
-   "url": "http://www.designtaxi.com/news/427490/IKEA-Gets-A-Little-Wild-With-2027-Design-Trends-And-A-Juicy-Color-Of-The-Year/",
-   "source": "DesignTAXI",
-   "published": "2026-12-25T12:40:56Z",
-   "image": "https://designtaxi.com/userfiles/news/thumbnail/427490.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "5bbff5e2e72a",
-   "title": "Google Refreshes Its Logo After Over A Decade In Blink-And-You’ll-Miss-It Change",
-   "url": "http://www.designtaxi.com/news/427489/Google-Refreshes-Its-Logo-After-Over-A-Decade-In-Blink-And-You-ll-Miss-It-Change/",
-   "source": "DesignTAXI",
-   "published": "2026-12-25T12:39:33Z",
-   "image": "https://designtaxi.com/userfiles/news/thumbnail/427489.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "95614fa605a5",
-   "title": "Meta Banned From Selling Smart Glasses In The Netherlands Over Discreet Design",
-   "url": "https://community.designtaxi.com/topic/54884-meta-banned-from-selling-smart-glasses-in-the-netherlands-over-discreet-design/",
-   "source": "DesignTAXI",
-   "published": "2026-12-25T12:37:47Z",
-   "image": "https://designtaxi.com/userfiles/forum-topic-news/thumbnail/7340/7340-w450.jpg",
-   "also": [],
-   "sub": "Design"
-  },
-  {
-   "id": "397e660af78b",
-   "title": "The Daily Heller: When Competency is Going, Going, Gone (Bah Humbug Edition)",
-   "url": "https://www.printmag.com/daily-heller/the-daily-heller-competency-going-going-gone/",
-   "source": "PRINT",
-   "published": "2026-12-25T12:00:00Z",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2024/06/Losing-all-computer-tool-competency-11-2.jpg?resize=1000%2C611&quality=89&ssl=1",
-   "also": [],
-   "sub": "Design"
   }
  ],
  "sources": 22,
- "sources_failed": []
+ "sources_failed": [
+  "PRINT"
+ ]
 }

@@ -1,26 +1,123 @@
 {
  "id": "pub-us",
  "title": "Publishers · US",
- "generated": "2026-12-27T09:58:15Z",
+ "generated": "2026-12-28T05:21:00Z",
  "max_age_h": 48,
  "highlights": [
   {
-   "id": "5ff3a5eb1183",
-   "title": "Canucks Forward Arshdeep Bains Leaves Game Against Calgary Due To Apparent Injury",
-   "url": "https://sports.yahoo.com/nhl/articles/canucks-forward-arshdeep-bains-leaves-051519909.html",
-   "source": "Yahoo Sports",
-   "published": "2026-12-26T21:15:00Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/8e6748ca992906f87d41800a31ac43d817501aeb3d8b1ce3a8b35681607722bd/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_vancouver_canucks_articles_867%2F3d9247499bdc83fe3569d4816e875cad.jpg",
+   "id": "4b7f3d9583e9",
+   "title": "ByteDance's Overseas Short Drama App PineDrama Breaks into Top Five of US Free Entertainment Chart, Downloads Top 100 Million",
+   "url": "https://panews.io/articles/01a2ba79-25c2-76d8-b0c4-fbec54b0107d",
+   "source": "panews.io",
+   "published": "2026-12-27T18:27:00Z",
+   "image": "https://image.panewslab.com/images/logo1.jpg",
+   "also": [
+    "AI Weekly"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "4d1a5c806052",
+   "title": "xQc Claims YouTube Is Scamming MrBeast After His Squid Game Video Earns $3 Million",
+   "url": "https://sports.ndtv.com/us/us-streamers/xqc-claims-youtube-is-scamming-mrbeast-after-his-squid-game-video-earns-3-million-12518127",
+   "source": "NDTV Sports",
+   "published": "2026-12-27T06:46:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.hiMndSPD5SjKhU5avQn1zQ&w=640&h=360&c=14",
+   "also": [
+    "Hindustan Times on MSN",
+    "International Business Times UK"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "5ad98b24a9e8",
+   "title": "A timeline of the major deals between publishers and AI tech companies in 2026",
+   "url": "https://digiday.com/media/a-timeline-of-the-major-deals-between-publishers-and-ai-tech-companies-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Digiday",
+   "published": "2026-12-28T05:01:00Z",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2025/11/google-ai-deal-digiday.jpg",
    "also": [],
    "sub": ""
   },
   {
-   "id": "65d4e658459f",
-   "title": "MrBeast Reveals $3.7M Estimated Revenue From 'Squid Game' Video After 1 Billion Views Since Release",
-   "url": "https://www.ibtimes.co.uk/mrbeast-squid-game-recreation-youtube-revenue-1841036",
-   "source": "International Business Times UK",
-   "published": "2026-12-26T07:27:00Z",
-   "image": "https://d.ibtimes.co.uk/en/full/1852741/mrbeast-squid-game.png",
+   "id": "53e9df626f4f",
+   "title": "PC game revenue projected to surpass console in 10 years",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00MXNNYm80UmNSRk5iZkxqRjFlZmtTdkxKMW1uUTVUaHllcWZKWVpoVjdBZnMzOTBpbEF3T1NUUDdyMTV6ak5GaFByQnhtNlVZNHhsa25PRVlRbm13?oc=5",
+   "source": "게임메카",
+   "published": "2026-12-28T00:00:29Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "0104056583cb",
+   "title": "Tired of doomscrolling? Try these apps instead",
+   "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+   "source": "TechCrunch",
+   "published": "2026-12-27T22:00:00Z",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2149461717.jpg?resize=1200,900",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "9db347087bf4",
+   "title": "The cat paywall samples: subscription app for Android, iOS, KMP, Flutter, and React Native",
+   "url": "https://www.revenuecat.com/blog/engineering/cat-paywall-samples",
+   "source": "RevenueCat",
+   "published": "2026-12-28T05:03:22Z",
+   "image": "https://cdn.sanity.io/images/c3qnx9b0/production/0f89def1873d917d61c448ee7e32c92e0097ff28-1600x850.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c399c2ee412b",
+   "title": "Meta's Q5 guide for game makers landed two days after Q5 began",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaWQ5elVTQTBIYmJTSUpPbEdsZDFJZE9OemZuLVlRa1pCR1BXa2t0dXYwNTdIUVFVZUVSMGxYTmpYRFIwYnBQdVpnQ095UEJfMmFyUF81RDhrQUJ2NlBxR2hRaFRzdzZpMHJ6dmVZMnMyeF9HLV9WOFVZcVJFYlBwZ2tJaTNGUQ?oc=5",
+   "source": "PPC Land",
+   "published": "2026-12-27T21:31:55Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "8062decb901d",
+   "title": "The rise of the grey gamers | Best of 2026",
+   "url": "https://www.gamesindustry.biz/the-rise-of-the-grey-gamers-best-of-2026",
+   "source": "GamesIndustry.biz",
+   "published": "2026-12-27T16:12:00Z",
+   "image": "https://assetsio.gnwcdn.com/old-man-snake.png?width=690&quality=85&format=jpg&auto=webp",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "991109615d43",
+   "title": "GTA VI has flowers, feelings and a female lead. Some gamers are furious",
+   "url": "https://www.sbs.com.au/news/article/gta-vi-exposes-gaming-industrys-gender-divide/8cvw2niuo",
+   "source": "SBS",
+   "published": "2026-12-27T07:42:00Z",
+   "image": "https://assets.sbs.com.au/dims4/default/bdf0d68/2147483647/strip/true/crop/1920x1080+0+0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Faa%2F27%2F070b7d9a418f9806c2c261f99e78%2Fgfx-211226-gta-6-header.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "467ca9c5e5a5",
+   "title": "8 Best Sonic Designs in the Games, Ranked",
+   "url": "https://collider.com/best-sonic-video-game-designs/",
+   "source": "Collider",
+   "published": "2026-12-27T05:18:00Z",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/sonic-running-yellow-background.jpg?w=1600&h=900&fit=crop",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "dc2fea3849d6",
+   "title": "25 Gaming Memes That Are Too Real These Days",
+   "url": "https://www.yahoo.com/lifestyle/family-relationships/articles/25-gaming-memes-too-real-130000866.html",
+   "source": "Yahoo",
+   "published": "2026-12-27T05:00:00Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/0f6d3b6ac2ffda028e195c24634b50312388018aa1792ab787424cf10a2e30e3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fknow_your_meme_909%2Fdb1ca2eccc9d526e212efc5affe4ff0a.jpg",
    "also": [],
    "sub": ""
   },
@@ -31,58 +128,6 @@
    "source": "clouddosage",
    "published": "2026-12-26T12:04:00Z",
    "image": "https://clouddosage.com/wp-content/uploads/2026/12/cloud-gaming-more-than-a-gaming-business-feature.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "d71414d46e06",
-   "title": "Singular: Trends in Mobile Game Marketing in Q3'26 | GameDev Reports is powered by Mellow",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2RydktCWWJNTTlWN2ZzQmJGQXBsWjkyX2RGbzQxeEZfNUpwVU53S24tNl9BRktwYnJTcGZOTDV4dW9YWHVhX1RYZTBtNlRPREExLUVsSThodGJyT0kxY1R1dzMzQXk5Wkh4S1MzUFRGRzFuaHJfMWdwbzhpb3QyZUJnal9wems5S3c?oc=5",
-   "source": "Substack",
-   "published": "2026-12-25T14:31:02Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "639b5ca22721",
-   "title": "Spending on generative AI apps doubles to 36.2 million USD in 2026",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSTd6SUk2a2dadjZESGJhbzBuTEVab2lHUnRyODR0a0xyMTItdVZZT0JXMDc3SE51cnQydUZGZnFNNEZobDJ0Y20tNEFnSnBqakJCWEZQNmdUTUVoSTBRU081aXVUMzl4VzZlTklSVFU5SkVNLW83LXhSbkFfdFZVbXRIbkNMVjhrdUhIbG1Nakw2elc0cWVmTVVrTVdwRkUzZmFNMUpTUEZQQQ?oc=5",
-   "source": "Vietnam+ (VietnamPlus)",
-   "published": "2026-12-25T23:09:23Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  }
- ],
- "feed": [
-  {
-   "id": "161a5ce6c2e8",
-   "title": "Romer joins Y Combinator with plans to make open-source multiplayer PurrNet free for game devs",
-   "url": "https://gamesbeat.com/romer-joins-y-combinator-with-plans-to-make-open-source-multiplayer-purrnet-free-for-game-devs/",
-   "source": "GamesBeat",
-   "published": "2026-12-25T18:00:00Z",
-   "image": "https://gamesbeat.com/wp-content/uploads/2026/12/PurrNet-Meet-the-Team-1-1024x576.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "7b04aec8872a",
-   "title": "The creators of the failed Thick As Thieves have released the game’s source code",
-   "url": "https://gameworldobserver.com/2026/12/25/the-creators-of-the-failed-thick-as-thieves-have-released-the-games-source-code",
-   "source": "Game World Observer",
-   "published": "2026-12-25T14:00:50Z",
-   "image": "https://gameworldobserver.com/wp-content/uploads/2026/12/Thick-As-Thieves-768x432.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "9ed1c9415bf2",
-   "title": "Pakistan app downloads near 3.8 billion as astrology grows",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZXJVYjd0a25hNWxwWWJlWGRxUHBOall1WEctcEtoTENiWm4zR2tMQy1RY2MzUFhTTElOR1JGMFVmX1M2Rmg0Wm84UFV2OTdBY1BFNlltT3Q2SDJjeWtCX2ZMbHBiaTFXTWtfeVRFbzljd194bW9sb3hpUWZIdXlzWW1JeXZ5WFZ0?oc=5",
-   "source": "Pkrevenue.com",
-   "published": "2026-12-25T11:22:23Z",
-   "image": "",
    "also": [],
    "sub": ""
   }

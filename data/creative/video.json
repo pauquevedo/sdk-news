@@ -1,9 +1,29 @@
 {
  "id": "video",
  "title": "Video",
- "generated": "2026-12-27T10:03:11Z",
+ "generated": "2026-12-28T05:25:50Z",
  "max_age_h": 48,
  "highlights": [
+  {
+   "id": "28930feb060c",
+   "title": "If You Want to Make AI Anime, Watch This (Kling 4.5 + GPT-6.3)",
+   "url": "https://www.youtube.com/watch?v=ndE20AW6TRQ",
+   "source": "Tao Prompts",
+   "published": "2026-12-27T18:58:54Z",
+   "image": "https://www.youtube.com/v/ndE20AW6TRQ?version=3",
+   "also": [],
+   "sub": "How-to"
+  },
+  {
+   "id": "0a6796721d91",
+   "title": "First-Gen AI Video Unicorns Trapped in Low-End Assembly-Line Grunt Work: Failing to Outcompete Seedance and Industry Leaders",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKS3c4Q1ZDYWxxbFExdVdRLXVKbk1yV2Z3Wi1VbXdZZTVQX04wZHFHSGZ6RGFOdXBrMmNRTnd5eG1sUUU0OXZza25vckhvNWJISmw0?oc=5",
+   "source": "36Kr",
+   "published": "2026-12-28T01:21:46Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "6882f975a5b4",
    "title": "10 Best AI Video Generators, Tested & Compared by Price",
@@ -17,6 +37,38 @@
    "sub": "How-to"
   },
   {
+   "id": "e35639193479",
+   "title": "Higgsfield Launches Genkai Video-to-Anime Tool",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWWstTzBmVFRTNEl0TnRZV3NvOEI5cGtmdV9vNmtYNXdRazJtem5SaUJxWHhCMFAtYklzTGVmUmZvTnY5blV6TUkzV0VvRkJ6ZnpYWnZNMU5wRVBBN0tiSlBlRkdDazlpbDJDTTZ5bmJrZU1hODU4V1p4WmJpTWFncTV3?oc=5",
+   "source": "remio",
+   "published": "2026-12-28T05:21:13Z",
+   "image": "",
+   "also": [],
+   "sub": "Releases"
+  },
+  {
+   "id": "9f9cd04930f0",
+   "title": "OpenAI Ends Sora App as Anthropic Repairs Claude",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMHdGbG93TnhEdzVza1dOYUV6T2doY3MyZ3BtQjJYeTQ3c09BQXY3ckotX3c2NHQ3RGplcm9IOWtNM2MtSXVtaEEyNVFEeExzYWFlYndzcFRZcDduNHBoUlRMQnV5bnV4SUNVUDFtb1ZIWlQ2YlVoYS1LS210R0tFcDdVM2Vxdw?oc=5",
+   "source": "JournalArta",
+   "published": "2026-12-27T11:09:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "e4e4b9e3d512",
+   "title": "AI films threaten Nollywood’s business model",
+   "url": "https://www.msn.com/en-xl/money/general/ai-films-threaten-nollywood-s-business-model/ar-AA2kr7y6",
+   "source": "The Punch on MSN",
+   "published": "2026-12-27T17:01:09Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "df5cc33f4894",
    "title": "Five AI Video Tests for Independent Artists Before HappyWan Arrives",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd1drcHJqMkMzWERIei1jZXAxZnFERTdXSmtFV3RLSnp3QUM3eEtqWTl0Ukh5UmlZckJzZ24zcHF3czM4ZHJaMGQzemVTajlYNzJtbklDeGFyQ2hVbEw0LXJtS3RfeXUtQVJWdTc5QTduSERvSDF2Z2FrZnFFNFN6eUFDUVNBVkY4OGowMjhZUmtUcDhsNWVOY1dBN29Rb0JobkVKcjZmZjliYzRHMDNUdw?oc=5",
@@ -27,48 +79,46 @@
    "sub": "Releases"
   },
   {
-   "id": "f8f13ec04fe8",
-   "title": "2026’s 5 Biggest AI Flops: Sora Lasted 8 Months",
-   "url": "https://shattered.io/biggest-ai-flops-2026-sora-eight-months-atlas-aug-9-dec-27/",
-   "source": "shattered.io",
-   "published": "2026-12-26T16:00:00Z",
-   "image": "https://shattered.io/wp-content/uploads/2026/12/biggest-ai-flops-2026-sora-eight-months-atlas-aug-9-dec-27-img13.webp",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "4142625faba2",
-   "title": "Why Detectors Trained on GANs Miss Sora and Veo Videos",
-   "url": "https://hackernoon.com/why-detectors-trained-on-gans-miss-sora-and-veo-videos",
-   "source": "HackerNoon",
-   "published": "2026-12-25T16:01:00Z",
-   "image": "https://hackernoon.imgix.net/images/0oqeZzlRgIZmZtmsLWEO43qIKfy2-dq93b1f.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "cd9ddb3c4e27",
-   "title": "AI video redefines \"filmmaking\"",
-   "url": "http://eu.36kr.com/en/p/4127449659022088",
-   "source": "eu.36kr",
-   "published": "2026-12-25T10:52:00Z",
-   "image": "https://img.36krcdn.com/hsossms/20261225/v2_f6eb992013e643cca02447b4ff21feae@46958@ai_oswg950368oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+   "id": "c40f6a06f445",
+   "title": "Best AI Learning Video Generators for Employee Training and Online Courses",
+   "url": "https://www.newsx.com/uncategorized/best-ai-learning-video-generators-301280/",
+   "source": "NewsX",
+   "published": "2026-12-27T02:46:00Z",
+   "image": "https://raw.githubusercontent.com/zhanhy2015-dot/editorial-media-cdn/main/2026-12/leadde-adsy-w2w4/DEC-AD-W2-06/01-best-ai-learning-video-generators-colossyan.jpg",
    "also": [
-    "36Kr"
+    "Dailyhunt"
    ],
    "sub": ""
-  }
- ],
- "feed": [
+  },
   {
-   "id": "c6d234ac29ab",
-   "title": "Single-Prompt Video Generators: Higgsfield Introduces A New AI Video Creation Tool",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84MVBhVGllVnJlZFZKcGo1dXMzb0Rfd2d1Rkl4cm9iNmc5eDQxc1p2WE9KcFhrdEZKNHREa1VzTUhjVGpDYU9STXFMN1pVWTR1ZE91NDM5dUllSjRVaVpjMmg2bHl6T0JwVFNHZm9WZTNmcTA?oc=5",
-   "source": "Trend Hunter",
-   "published": "2026-12-26T22:17:00Z",
+   "id": "a9c3086fc786",
+   "title": "The State of AI Video Generation in Late 2026: Tools, Costs and Workflows, Tested for $18",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZEd4RmxzYUpRX2RZclRvcUhlSVBhZS1CMEtZNjQ2bGFaLXcwY09aMGl3UlByd2dtLXZmR0xibFZ1YWdUTG81WVhibW9MN2VBSUgzMnRVWmxZdDRHNmJGb2NHMkZWXzJxb25oVnBKbjFWeS1ic2hGTWxXZ0ZMZFpRS243OUVNeHFWN3FWRm0zQUZ6S0tzUUN3Xy1BVEwzc0JnV0w2clBySDVPa1FWTHc?oc=5",
+   "source": "HackerNoon",
+   "published": "2026-12-27T01:29:12Z",
    "image": "",
    "also": [],
-   "sub": "Releases"
+   "sub": "How-to"
+  },
+  {
+   "id": "688d698d47b5",
+   "title": "From Sora to GPT-4o, the biggest AI tools and features we said goodbye to in 2026",
+   "url": "https://www.msn.com/en-us/news/other/from-sora-to-gpt-4o-the-biggest-ai-tools-and-features-we-said-goodbye-to-in-2026/ar-AA2koUAw",
+   "source": "Tom's Guide on MSN",
+   "published": "2026-12-27T00:30:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.o2WzhozpCnch-LjTuVHewQ&w=640&h=360&c=14",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "54c59c2ef3b2",
+   "title": "Seedance 2.6 vs HappyWan Price Per Second Checked",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOU9PYkdsOGdlU3J2TTJYdjdVOUx4NVpyNFRkS05fRmFoRl9xSHlIOWVJQ3BYZzFocThFam9BaHJ3THRkRHNoM2xod3M1ZUtjdS1HSmE0cG9zTHhxaFNRY2hzTVVXX0wwQzd6VUJxS0FyMFhLSl9rUk5jWGI0RUl4RGlvWWJnSHM5VTNTTEFpWXZoSGFoNjZNdnNGYmVhQ2RSWnBhVlAyTlNNWm0wbEduU0RYbjF2Zw?oc=5",
+   "source": "explainx.ai",
+   "published": "2026-12-27T00:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": "How-to"
   },
   {
    "id": "fb4bd4722542",
@@ -81,14 +131,34 @@
    "sub": ""
   },
   {
-   "id": "c7812ef49513",
-   "title": "The State of AI Video Generation in Late 2026: Tools, Costs and Workflows, Tested for $18",
-   "url": "https://hackernoon.com/the-state-of-ai-video-generation-in-late-2026-tools-costs-and-workflows-tested-for-$18",
+   "id": "9e5803d3b3b0",
+   "title": "The HackerNoon Newsletter: Why Detectors Trained on GANs Miss Sora and Veo Videos (12/26/2026)",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1lNTlqdHBIamJGZjQ2eUpwZFBMSnVNdmtTVnNyMWwxYUpRM2E3QWlCOFRFVDhuODhvVjlZZzctMXQ2d3ltUEZMMEQtVW85LTd5bGlJTDI5dw?oc=5",
    "source": "HackerNoon",
-   "published": "2026-12-26T16:00:00Z",
-   "image": "https://hackernoon.imgix.net/images/bI3BzyBanbVxEZqmLV7jRnw6d9o2-y183ecr.jpeg",
+   "published": "2026-12-26T16:13:59Z",
+   "image": "",
    "also": [],
-   "sub": "How-to"
+   "sub": ""
+  },
+  {
+   "id": "f8f13ec04fe8",
+   "title": "2026’s 5 Biggest AI Flops: Sora Lasted 8 Months",
+   "url": "https://shattered.io/biggest-ai-flops-2026-sora-eight-months-atlas-aug-9-dec-27/",
+   "source": "shattered.io",
+   "published": "2026-12-26T16:00:00Z",
+   "image": "https://shattered.io/wp-content/uploads/2026/12/biggest-ai-flops-2026-sora-eight-months-atlas-aug-9-dec-27-img13.webp",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "31b2df84a5c9",
+   "title": "What Is Veo 3? Google’s New AI Video Model Will Ruin Hollywood",
+   "url": "https://www.imdb.com/news/ni65295982/",
+   "source": "imdb.com",
+   "published": "2026-12-26T16:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
   },
   {
    "id": "a038d1620890",
@@ -121,32 +191,12 @@
    "sub": ""
   },
   {
-   "id": "418456a38a7f",
+   "id": "34ed9b86b0ca",
    "title": "Claude Opus 5.6 and Higgsfield MCP have created a realistic first-person fighter flight simulator.",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZWFLTnFLdk9zaEtYdnNuUnVzSzVaSUMyVnRoZlF5dzMxSURnMnNsT0N4TnlFazNFX3preXdyamR1RFRXSjNPMVc1Yy1qN3hSY0VfUjF0NzRaZGYyNGVtN3hRTkViUWZtaEFIYnNmWnYzY01qbVdtMFNaQkNXcjVJaFV6aldOV0dwOHVUaWlFd1UtWlB1TVJTeW1vb0JrMEt6d0hvUmcwT3VDX2o2aEJ6Q3daMV9PMGNiN2dnWWRsQk5aRjV6YzhaMXFrMkh3cXVra2c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQd0ZqbjVpNmd6UHpMNC0tMmJZdkg3VHpqbWQ5ak5TTzNFNDlUSGhVdlpzQ01JbnU5VmpPSEZ4WUZ6NWdzNENiMzF6bkdzbTUyX3ZpdGhTSkQtYVhfQ3F6V2RuY3dDcW5la3hMbjhWUllxRjJpWDRWTVgyRF8wbmR2OEJVQ21uRjBYOEh3X0YyalFDZk5CTUR5Y1Jxd3IzZnZITV9kRXFzajNfZEo5U3ZuVVNCb2hCZ1JKcG1JSmlrOUFZWWVsQUlRcTUwcVF1SFNSZ1hNa2h3SUpMSEk1S1JHZ0QyUGxPbmxGaFpfc0EtOW83Sm8?oc=5",
    "source": "GameGPU",
    "published": "2026-12-26T11:04:50Z",
    "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "3eced9ee04dd",
-   "title": "Muse Video 2 and the New Era of AI Filmmaking- From Imagination to the Screen",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd0IyNmdSWjJWNzc4OXRQdmdoTC1VYkRsQ0p3c0ItbXF4QkR1TVU2N3lMX25XcURFN1ZnWGFiTEdBLS1rZmlHMzdlY3JIUEZFTGloY0FfNEdET2ZpcTB2NWdCVEw3N2xKaVhqTmk5UkxOTDBJbE1mYXFXR01ybTVvdVpsZHc2a25BTnZObzA4Z000c3BjWVl0UUpBZWs1UTRUd1dQbGU5cl8zUDBB?oc=5",
-   "source": "Nerdbot",
-   "published": "2026-12-26T10:31:28Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "2316c7032699",
-   "title": "Gavin Newsom’s Press Office Posts Weird AI Video of Him Replacing Trump in Home Alone 2 Hotel Cameo, Even Though He Signed Deepfake Crackdowns",
-   "url": "https://www.thegatewaypundit.com/2026/12/gavin-newsoms-press-office-posts-weird-ai-video/",
-   "source": "The Gateway Pundit",
-   "published": "2026-12-26T10:00:00Z",
-   "image": "https://www.thegatewaypundit.com/wp-content/uploads/2026/12/r-2026-12-26t133843.669-1200x630.jpg",
    "also": [],
    "sub": ""
   },
@@ -176,88 +226,16 @@
    "url": "https://www.nepalitelecom.com/2026/12/why-creators-use-advanced-ai-video-generation-for-multi-scene-storytelling.html",
    "source": "NepaliTelecom",
    "published": "2026-12-26T06:39:00Z",
-   "image": "https://www.nepalitelecom.com/wp-content/uploads/2026/12/Dreamina-AI-Seedance-2.0-video-editor.jpg",
+   "image": "https://www.bing.com/th?id=ONUT.yP9rShoWDwmYNaE3GYLFAA&pid=News",
    "also": [],
    "sub": ""
   },
   {
-   "id": "c2b10212147e",
-   "title": "2026 tech year-ender: Sora, Highguard and flops that vanished",
-   "url": "https://english.mathrubhumi.com/technology/anti-rewind-tech-graveyard-2026-flops-year-ender-d73klowd",
-   "source": "Mathrubhumi English",
-   "published": "2026-12-25T21:03:00Z",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w0ngrcvmvkm3w8i10q/0/year-ender-2026-png.jpeg?$p=f162f31&f=16%3A9&w=1200&q=1",
-   "also": [
-    "Dailyhunt"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "3673da01f4a0",
-   "title": "OpenAI Sora Lawsuit: YouTube Creator Refiles Complaint",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRUtlNm1zMGhjeUUyQWNWUjBVNVUyZWs5UC1mV1NLMU5zcVhvSWY1MWtaOFcyVUU2d0JXdGJNcTg1QmwxeWNYMU4wMTdQVnJCSHVGb25xUlZ4LTdDWHJWdzQ1aUc5Zmt3eV90VXlrcDljZzloT0JGMEQ2VEN1N0Fnd1dTMlNDeE43RXR6SWMweDVCZw?oc=5",
-   "source": "openclassactions.com",
-   "published": "2026-12-25T18:46:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "055c9fb05166",
-   "title": "Relo – AI Video Maker for Product Launches, Screen Walkthroughs & Chat-Based Editing",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONF9DeGJWTnJQYkVjNWllM3pvT0hSMk8xQnZzelJpcmluMWtKZktfejFtT096WktiREpDUnF0VWxjLTZ5c1VFaEFPbjQ5VnZUODY3eXNBVzdkTU5YTzF3cG0xNDN2bUJIQndnaXN2OFRMU0RjSVdCSXVNalhsSDhKdzZCbThoMDVCUHgzNWRydEttamZGOVJlMU9zMHVyYXlKTlp5Wg?oc=5",
-   "source": "quasa.io",
-   "published": "2026-12-25T17:40:54Z",
-   "image": "",
-   "also": [],
-   "sub": "Releases"
-  },
-  {
-   "id": "ea40de8a49f8",
-   "title": "From Viral Trends to Original Content: How Creators Use AI Video Effects",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ1VsSjJJRjJYNG0zQnRqZlRWWG1jc1Rya2ItWmVsc2U2SFQ4NHBYLTcxMWRZbkhNaUZZOExFY0VYWXRWU1phOU4xZFhtZFhTdTMtdXJlT1ZYTkdWd1gzRlJjRW8yX3BUSi03RUFtZ2dlMjRIbTZ3Sk5LRzlGaUNsN0wtRllHS3ZBWEc3ZUcwMFJFMFY5NGZrLVFadkp3R0JrRkY3bkZqb0Z0eTBhTlNqM0FnYW1wUVhK?oc=5",
-   "source": "Big News Network.com",
-   "published": "2026-12-25T17:07:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "08e1b365de03",
-   "title": "Flick – AI Filmmaking Platform, Storyboarding & Timeline Editing",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeVEtSmRMYnpIaVMxV01ZSzhpOE85bkZGV3drMG5Cd291TjFwdHE1b1Z1UUktbDBacXJVbzdGMlNUZkM5QnNsTGZTS0JxcnJXTlRSSEdndFgtVnl5dUxqYlJEc2FBQzdXWkVsRTdVZFFhNXlTSjBYTXFvZHZHYlpJa0dqaUVKSzRBQ0E?oc=5",
-   "source": "Quasa.io",
-   "published": "2026-12-25T16:28:03Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "aeb376e26139",
-   "title": "Kling 4.5 Preview Benchmarks: #1 on AA, #4 on DesignArena",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84aDJNSnRGWUxGY2FGUVA2S1B3VmFOTWY5cnhlclFxTTVhTGpncnJJUnRaZlViaTRmRngyTlVJWmZ3Tmwzbm9UTXMtbDNfNGFaSVltdmlFSWV0MktuUHZrY0VxZWpHQjUzRFE?oc=5",
-   "source": "OrcaRouter",
-   "published": "2026-12-25T12:33:20Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "c01d0e6e35b1",
-   "title": "Kling 4.5 Preview Review: 45 Seconds in One Take at $0.066/s",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BaXhrZDJLbklRdGlPTDVpUjlQQVAzQXF6R0FqRFR2YkdKZUlFSnptQkw1aU1Fa05rNzFoVVJlY1hRUUlwMzZTZ2NWRF9jNDdfOWQ0V0ZtcEhXRjJfM0Y1UTNxcjJoQQ?oc=5",
-   "source": "OrcaRouter",
-   "published": "2026-12-25T12:33:15Z",
-   "image": "",
-   "also": [],
-   "sub": "How-to"
-  },
-  {
-   "id": "e48c231fcad1",
-   "title": "Camsistency Targets Inconsistent AI Video Views",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU1pQYnhNcDJfTm9zc0tKSWRiVmZJMFBpYnlCb0k5QXJBMzB0bnpSVHBSSTMwT1R0ZUIxUmVDeGRPaUVUeFdkdzVDeHhLMExuZTRrUlFMclIzYlZKN0g1R1czRVdaMGZGNm5LbHV3dTFEakQyNmhiZXZaMzhYSHpMN09NSQ?oc=5",
-   "source": "remio",
-   "published": "2026-12-25T12:05:58Z",
+   "id": "e8982475a58f",
+   "title": "TikTok Expands AI Video Generation Tools in Symphony Ad Suite",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLV9oVzM5a3RwSUFlbFhrUXpNaUJuX3ItbmQ2LXQyaE5aT1pfTVg2M0xUbGFzRjFVaF9GV3VrNkhMa09JR0JyeGx3cktfaEdsdnY4T3JkdC1QSjVEU29TTlhLOUtUSTQ2M0RzVEU3S2E3WHZNMzdLOWF1SW1MSkY0ZTJBN051SXlMNHo4X25UbTBfbUg0VVB3bktiMVlOMTBtQVE?oc=5",
+   "source": "TechJuice",
+   "published": "2026-12-26T06:22:07Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -265,7 +243,10 @@
  ],
  "sources": 67,
  "sources_failed": [
+  "AI Filmmaking Academy",
   "Import AI",
+  "MattVidPro",
+  "Sebastian Kamph",
   "VentureBeat"
  ]
 }

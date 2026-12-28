@@ -1,16 +1,88 @@
 {
  "id": "dsps",
  "title": "DSPs & networks",
- "generated": "2026-12-27T09:58:15Z",
+ "generated": "2026-12-28T05:21:00Z",
  "max_age_h": 48,
  "highlights": [
   {
-   "id": "1de16444a0fc",
-   "title": "Donald Trump is a gilded, singular, cancerous specimen",
-   "url": "https://www.msn.com/en-us/news/other/donald-trump-is-a-gilded-singular-cancerous-specimen/vi-AA2kokzA",
-   "source": "Amazon S3 on MSN",
-   "published": "2026-12-26T15:02:45Z",
-   "image": "https://www.bing.com/th?id=ONUT.T45qznji9F3D3ej_HnLOmA&w=640&h=360&c=14",
+   "id": "75b8ecffa95b",
+   "title": "Top 10 Best Programmatic Advertising Platforms In India In 2027",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd01YdTZUNHlKa3FjcXJfdjBuenpuSDVCcWVsanBhRGJkUVdvVUcwSFFkdmFQZ0pUbnVYeU9VMXVXeGI5bzlOdWJ3MXo2T3owb3FOa3UwZEc2WVdxMjh1RndOOVRaZHRDeHlsbDMwandzX3VObHVFdUt5V3N4WGJUZEZ3ZEk5ekxEMjFuLXdmaUtZcE9FUnZja2ctTzRfVzZU?oc=5",
+   "source": "Inventiva",
+   "published": "2026-12-28T02:44:40Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "146977eafcfb",
+   "title": "Avalanche Adjust Lineup Against Ducks as 2 Veterans Near Return",
+   "url": "https://www.msn.com/en-us/news/other/avalanche-adjust-lineup-against-ducks-as-2-veterans-near-return/ar-AA2kr1e8",
+   "source": "Sports Illustrated on MSN",
+   "published": "2026-12-27T15:00:02Z",
+   "image": "https://www.bing.com/th?id=ORMS.96deec7af9bacf6426fe66cd8039edf3&w=640&h=360&c=14",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "85bd6709a7d1",
+   "title": "‘Refuses to adjust’: Former Steelers Super Bowl champion blasts Mike McCarthy",
+   "url": "https://sports.yahoo.com/nfl/articles/refuses-adjust-former-steelers-super-195029673.html",
+   "source": "Yahoo Sports",
+   "published": "2026-12-27T11:50:00Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/2c371bcd3985e4c05f00d775be311e24c325878c5545caf0780d46164499ae6f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_comeback_288%2F0ab5fced1cfda0d4aaee6afcce76584f.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "50f20ef220d0",
+   "title": "What Changed in App Attribution in 2026, and What to Check Before 2027",
+   "url": "https://www.airbridge.io/en/blog/app-attribution-2026-changes",
+   "source": "Airbridge",
+   "published": "2026-12-28T05:20:03Z",
+   "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/app-attribution-2026-changes-banner-1796288893509.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "44874963722e",
+   "title": "333 Used Nissan Magnite Cars in India",
+   "url": "https://www.cardekho.com/used-nissan-magnite+cars",
+   "source": "CarDekho",
+   "published": "2026-12-26T16:00:00Z",
+   "image": "https://stimg.cardekho.com/pwa/img/Desktop-logo.svg",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "08d6bbdac323",
+   "title": "What Still Works When Users Deny ATT? SKAdNetwork, AdAttributionKit and AdServices Explained",
+   "url": "https://www.airbridge.io/en/blog/what-works-without-att-consent",
+   "source": "Airbridge",
+   "published": "2026-12-28T05:20:03Z",
+   "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/what-works-without-att-consent-banner-1796289025048.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "fa107e9ad5d0",
+   "title": "Do Any Mobile Attribution Platforms Offer a Real Free Trial?",
+   "url": "https://www.airbridge.io/en/blog/mmp-free-trial",
+   "source": "Airbridge",
+   "published": "2026-12-28T05:20:03Z",
+   "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/mmp-free-trial-blog-banner2x-1793860261329.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "9e7e6a59f30b",
+   "title": "Retail Media Challenges Google And Meta Dominance As India Digital Advertising Market Expands In FY26",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOXlYczhhclZGQk9QZlExT0tOX00zVThZZlZ3NTBoZkpoeXJQODRiRFhXbXhvb0czeERkczl4QmlQUVBPZ1lpa0RHTldqZnVBRHNsbHAxaGxxenlGbUJXd3lYdE5xTG5yQ2ZvWTRzX2x1eS1wZkZZQTBDMzVBcDVqQkZscGpudzM0MVNRUWhuMEZaTmtMV2JlMVF2azNpa0JNR1J2X3dVTWlsWGkxS1c3S01zVG9ZWkx5Y0stNXFldGROZHdWTTdCb283Yw?oc=5",
+   "source": "Mena FN",
+   "published": "2026-12-27T11:00:11Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -25,94 +97,12 @@
    "sub": ""
   },
   {
-   "id": "50f20ef220d0",
-   "title": "What Changed in App Attribution in 2026, and What to Check Before 2027",
-   "url": "https://www.airbridge.io/en/blog/app-attribution-2026-changes",
-   "source": "Airbridge",
-   "published": "2026-12-27T09:41:47Z",
-   "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/app-attribution-2026-changes-banner-1796288893509.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "ffe805c956ae",
-   "title": "How to Read Turf Firmness From the First Tee (and Adjust Your Game Plan)",
-   "url": "https://www.yardbarker.com/golf/articles/how_to_read_turf_firmness_from_the_first_tee_and_adjust_your_game_plan/s1_17730_44763653",
-   "source": "Yardbarker",
-   "published": "2026-12-26T02:39:00Z",
-   "image": "https://www.yardbarker.com/media/a/7/a74d4d136f5a31c07959f854efdc4c53cbc37a4d/thumb_16x9/imago1061006429h-mxoe6itw-1098x720.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "35f7799fd749",
    "title": "YouTube's Next Decade: Intent, Connected TV & Commerce | Gunjan Soni",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU1l0UUptMlc5ZUZFcVRhUk9KbU9yOUhRVEhnS2VDOWk1M3dRUnpla3V4ZHNXR0dsOVM4djRmbVplVEt5WktubVJEcjR5TVZOaHduRnpvN1BvcnBvUm54cnM0SUZBNDBEQlpoVXlGMUFQTzBpREVEaTlESXlWSHpiWC1Ia2U2Mk1NZ1pGWTR5UUYzU1FjVXFXaFBJb2FlSUxHdnZZeERJWTBpN3pBRW1XaWlpdi1WM0hnaTNwb1RUWnhFZw?oc=5",
    "source": "Storyboard18",
    "published": "2026-12-26T08:30:00Z",
    "image": "",
-   "also": [],
-   "sub": ""
-  }
- ],
- "feed": [
-  {
-   "id": "08d6bbdac323",
-   "title": "What Still Works When Users Deny ATT? SKAdNetwork, AdAttributionKit and AdServices Explained",
-   "url": "https://www.airbridge.io/en/blog/what-works-without-att-consent",
-   "source": "Airbridge",
-   "published": "2026-12-27T09:41:47Z",
-   "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/what-works-without-att-consent-banner-1796289025048.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "fa107e9ad5d0",
-   "title": "Do Any Mobile Attribution Platforms Offer a Real Free Trial?",
-   "url": "https://www.airbridge.io/en/blog/mmp-free-trial",
-   "source": "Airbridge",
-   "published": "2026-12-27T09:41:47Z",
-   "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/mmp-free-trial-blog-banner2x-1793860261329.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "2a3bbd23d3c1",
-   "title": "1.7 Billion Weekly AI Shopping Prompts Shift Ad Spend to AI and Retail Media — The Times of Innovation",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1UdjBJeV9hbnhyX0pCLUlFR1ExN1VqT2hrZVV4RFdaR0ZkckdQU0VJN2FnbFNBc1BJVHVr?oc=5",
-   "source": "Howl.link",
-   "published": "2026-12-26T00:28:13Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "f25ad834ff84",
-   "title": "Nissan Magnite vs Volkswagen Polo",
-   "url": "https://www.zigwheels.com/compare-cars/nissan-magnite-vs-volkswagen-polo",
-   "source": "ZigWheels",
-   "published": "2026-12-25T20:56:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "fa65786263a4",
-   "title": "Advertisers Shift Budgets Toward AI Conversations and Retail Media",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVFVTYUhSRkVGTU1JYnRXWU5XZmV2eHdSQzR1eUhLX2Y4RjRFZ2pfY2ZfY3JBOHF4WHZvZ1NkVVBaVjFnSndqS3JMYXpCUXJFd0pLZDEwSVJDczAtSHl1Nk1PbmVqZ0xMU0FnNGtiTnZYQjdXNm5ONDNtdU05QjJtdl9hV1lyWkZ4RjdWcTBjWGVwb2RpUEtJQ1VITWVRUQ?oc=5",
-   "source": "MarkHub24",
-   "published": "2026-12-25T16:09:56Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "5e59e099fada",
-   "title": "Phantoms’ European players adjust to USHL",
-   "url": "https://www.tribtoday.com/sports/local-sports/2026/12/phantoms-european-players-adjust-to-ushl/",
-   "source": "Tribune Chronicle",
-   "published": "2026-12-25T16:01:00Z",
-   "image": "https://ogden_images.s3.amazonaws.com/www.tribtoday.com/images/2026/12/24184224/BY77371.jpg",
    "also": [],
    "sub": ""
   }

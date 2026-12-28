@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T10:03:53Z",
+ "generated": "2026-12-28T05:26:29Z",
  "new_days": 14,
  "news": [
   {
@@ -16,19 +16,6 @@
    "source": "fal.ai"
   },
   {
-   "name": "Ideogram 4.6 Layerize",
-   "lab": "Ideogram",
-   "kind": "Image",
-   "tasks": [
-    "image editing"
-   ],
-   "when": "2026-12-22",
-   "link": "https://fal.ai/models/ideogram/v4.6/layerize",
-   "image": "https://v3b.fal.media/files/b/0ab76c86/KbOEMOT5RmbIKT5ISpEre.jpg",
-   "note": "Ideogram 4.6 Layerize separates a flat image into a background and individual object layers at 1K or 2K, with optional text guidance and positioning data for recompositing the laye",
-   "source": "fal.ai"
-  },
-  {
    "name": "VEED Fabric 2.0",
    "lab": "Veed",
    "kind": "Video",
@@ -39,6 +26,19 @@
    "link": "https://fal.ai/models/veed/fabric-2.0",
    "image": "https://v3b.fal.media/files/b/0ab77942/qbxmOV0tCoDZI91qIkDRj.jpg",
    "note": "VEED Fabric 2.0 is an image-to-video API that turns any image into a talking video, up to 5 minutes long.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Ideogram 4.6 Layerize",
+   "lab": "Ideogram",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-12-22",
+   "link": "https://fal.ai/models/ideogram/v4.6/layerize",
+   "image": "https://v3b.fal.media/files/b/0ab76c86/KbOEMOT5RmbIKT5ISpEre.jpg",
+   "note": "Ideogram 4.6 Layerize separates a flat image into a background and individual object layers at 1K or 2K, with optional text guidance and positioning data for recompositing the laye",
    "source": "fal.ai"
   },
   {
@@ -411,6 +411,19 @@
    "source": "fal.ai"
   },
   {
+   "name": "Descript Lip Sync v2.5",
+   "lab": "Descript",
+   "kind": "Video",
+   "tasks": [
+    "video to video"
+   ],
+   "when": "2026-12-08",
+   "link": "https://fal.ai/models/descript/lipsync/v2.5",
+   "image": "https://v3b.fal.media/files/b/0ab5a62a/3F6KZDAMrLnXQGlIHrcSh.jpg",
+   "note": "Synchronizes the mouth movements of a single visible speaker in a video to replacement speech audio, with configurable handling for mismatched audio and video lengths.",
+   "source": "fal.ai"
+  },
+  {
    "name": "HappyWan Prime US",
    "lab": "Alibaba",
    "kind": "Video",
@@ -423,19 +436,6 @@
    "link": "https://fal.ai/models/alibaba/happy-wan/us/prime/text-to-video",
    "image": "https://v3b.fal.media/files/b/0ab56139/mjGxziCCfZ7qzslZayFgD.jpg",
    "note": "HappyWan Prime US generates video from text prompts with optional audio, configurable resolution, duration, and aspect ratio. Inference runs in the US region.",
-   "source": "fal.ai"
-  },
-  {
-   "name": "Descript Lip Sync v2.5",
-   "lab": "Descript",
-   "kind": "Video",
-   "tasks": [
-    "video to video"
-   ],
-   "when": "2026-12-08",
-   "link": "https://fal.ai/models/descript/lipsync/v2.5",
-   "image": "https://v3b.fal.media/files/b/0ab5a62a/3F6KZDAMrLnXQGlIHrcSh.jpg",
-   "note": "Synchronizes the mouth movements of a single visible speaker in a video to replacement speech audio, with configurable handling for mismatched audio and video lengths.",
    "source": "fal.ai"
   },
   {
@@ -1019,19 +1019,6 @@
    "source": "fal.ai"
   },
   {
-   "name": "Recraft V4.1 Flash V2",
-   "lab": "Recraft",
-   "kind": "Image",
-   "tasks": [
-    "text to image"
-   ],
-   "when": "2026-11-14",
-   "link": "https://fal.ai/models/recraft/v4.1/flash/v2/text-to-image",
-   "image": "https://v3b.fal.media/files/b/0ab270b6/hlBeC3_fh5Ue5LqqkAye7.jpg",
-   "note": "Recraft V4.1 Flash V2 generates raster images from text prompts, including photography, illustrations, and mixed-media compositions, with controls for image size, color palette, an",
-   "source": "fal.ai"
-  },
-  {
    "name": "Recraft Vectorize Pro",
    "lab": "Recraft",
    "kind": "Image",
@@ -1042,6 +1029,19 @@
    "link": "https://fal.ai/models/recraft/vectorize/pro",
    "image": "https://v3b.fal.media/files/b/0ab270bd/oTuamnuG02YxLqVKYlEtK.jpg",
    "note": "Recraft Vectorize Pro converts raster images into editable SVG vectors, preserving sharp corners, straight lines, and smooth curves.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Recraft V4.1 Flash V2",
+   "lab": "Recraft",
+   "kind": "Image",
+   "tasks": [
+    "text to image"
+   ],
+   "when": "2026-11-14",
+   "link": "https://fal.ai/models/recraft/v4.1/flash/v2/text-to-image",
+   "image": "https://v3b.fal.media/files/b/0ab270b6/hlBeC3_fh5Ue5LqqkAye7.jpg",
+   "note": "Recraft V4.1 Flash V2 generates raster images from text prompts, including photography, illustrations, and mixed-media compositions, with controls for image size, color palette, an",
    "source": "fal.ai"
   },
   {
@@ -2446,14 +2446,6 @@
    }
   },
   {
-   "lab": "Ideogram",
-   "Image": {
-    "name": "Ideogram 4.6 Layerize",
-    "when": "2026-12-22",
-    "link": "https://fal.ai/models/ideogram/v4.6/layerize"
-   }
-  },
-  {
    "lab": "Veed",
    "Video": {
     "name": "VEED Fabric 2.0",
@@ -2464,6 +2456,14 @@
     "name": "VEED Clean Audio",
     "when": "2026-09-21",
     "link": "https://fal.ai/models/veed/clean-audio"
+   }
+  },
+  {
+   "lab": "Ideogram",
+   "Image": {
+    "name": "Ideogram 4.6 Layerize",
+    "when": "2026-12-22",
+    "link": "https://fal.ai/models/ideogram/v4.6/layerize"
    }
   },
   {

@@ -1,9 +1,41 @@
 {
  "id": "ios",
  "title": "iOS",
- "generated": "2026-12-27T09:58:15Z",
+ "generated": "2026-12-28T05:21:00Z",
  "max_age_h": 48,
  "highlights": [
+  {
+   "id": "c18e366aebc3",
+   "title": "Public Terminus Exploit Gives Apps Kernel Access on iOS 27 Through Apple Neural Engine Flaw",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0tRjBSNTJFUm5Ec0pkMkV1cDFFX3JqdFdSU1hRVWhlci0tOWxJWmt3YlFSdkNRdXJ4Wncw?oc=5",
+   "source": "Howl.link",
+   "published": "2026-12-27T16:54:26Z",
+   "image": "",
+   "also": [
+    "Gridinsoft"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "6791441578fd",
+   "title": "macOS 27 now runs on a Raspberry Pi 5, and it can even build iPhone apps in Xcode",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ1dhcTJETXBzVjFXRGFuRmt2ZjB6MUZYQ252RzVVQWI3LXAzX1k5emNZa0hxLWw4VXRwOUp5QkR6UzJ3ZDR6d2NRU0RBS1BjWFY1VzVJS2M5QWlSVjlTSi1tZndaS0FyYnlaLVJ6LWlUdmFnUW40dFlRMnBWWTAzUW9adzE?oc=5",
+   "source": "TechSpot",
+   "published": "2026-12-27T14:42:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "bc5d2914d3dd",
+   "title": "iOS 27.4 Release Date and New Features: What iPhone Users Can Expect",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSVV0WDNpODF6RVF5dUkzS2JJUkRYVC1LallhaW9JRld2NWItX0haTUdNNjRDTG9McUp4c085eVFCbjFtRF9zcTgwZHlheHpPN2pjTFhFVGtWWUQzMGY4TlhBZGVFbTk0YkdOdUVrVHdybzRHcVpTb2xfbzRjalVrSkZxZm51NDQybmkxbEhJUkVLM1UzaUo5VkVNMEJURjYyS1dJ?oc=5",
+   "source": "The Mac Observer",
+   "published": "2026-12-27T18:48:59Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "0ad382e034be",
    "title": "App Subscription Management: Apple Adds Group Purchases For App Store Subscriptions",
@@ -11,21 +43,21 @@
    "source": "Trend Hunter",
    "published": "2026-12-26T21:02:15Z",
    "image": "",
-   "also": [
-    "آي-فون إسلام"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "2a954b1a4edd",
-   "title": "Apple Releases iOS 27.3.1, iPadOS 27.3.1, and macOS 27.3.1",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNck5fVVlwYW1BeUd0SEZJeWVXeC1fTTJwV3ZKWHBoWnRUdHc2RDFHR2g0bF9QZFZRaFlxZ1BqWDhpWlBpRkJlNFVPRGplR3U2a0JjdlFnZDVJRHk3OFhGb2NHRTRlZzM4dmR4alQydGhYMGNNOUVtU1RTZno1SVAzSnpBcGR2aVVtVFRubS1EVnlMcmctaDV1cTZ3?oc=5",
-   "source": "Thurrott.com",
-   "published": "2026-12-25T23:41:20Z",
-   "image": "",
    "also": [],
    "sub": ""
   },
+  {
+   "id": "74865eede559",
+   "title": "5 iOS 27 Upgrades For Older iPhones That Make Updating Worth It",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNQko1c1RCRTNzVkpzSkNMNGdpeExDbVpDQk9KaU9rUHl6dEFablhVQm5FMHlUaVpvZHJqa09zRV9BcVNRazRCY0luS3MtY1Uwd1pfWmdEZTVKWlpVSjFMN0p3cTJCN1BodFkxWFRLN0V3QUVKQ0E?oc=5",
+   "source": "Engadget",
+   "published": "2026-12-27T17:02:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
   {
    "id": "7ba88bb086d2",
    "title": "iOS 27.4 could give the iPhone’s Dynamic Island a useful new feature",
@@ -47,18 +79,6 @@
    "sub": ""
   },
   {
-   "id": "94fc36858f5c",
-   "title": "[Pitch] Error traces: where was this error thrown, and how did it get here?",
-   "url": "https://forums.swift.org/t/pitch-error-traces-where-was-this-error-thrown-and-how-did-it-get-here/91990",
-   "source": "Swift Forums",
-   "published": "2026-12-25T17:28:20Z",
-   "image": "https://global.discourse-cdn.com/swift/original/1X/0a90dde98a223f5841eeca49d89dc9f57592e8d6.png",
-   "also": [],
-   "sub": ""
-  }
- ],
- "feed": [
-  {
    "id": "7840a544b686",
    "title": "Top Stories: New Things in iOS 27.3, Apple's 2026 Product of the Year, and More",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95ZWdlOERIMU80VF9WUHZkRXBYWnBZU0lna05lTEctZ0ZnMDBwbHFhUWtSbTNiV043bEV3Y3hNUEkyYTBvNW93bEctMHk1NTlwdHBUcU5vTUxidkF3QmZYcDdmbDdLN05fa3UtTWNITmVSeVNKSGtYQQ?oc=5",
@@ -69,71 +89,21 @@
    "sub": ""
   },
   {
+   "id": "2a954b1a4edd",
+   "title": "Apple Releases iOS 27.3.1, iPadOS 27.3.1, and macOS 27.3.1",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNck5fVVlwYW1BeUd0SEZJeWVXeC1fTTJwV3ZKWHBoWnRUdHc2RDFHR2g0bF9QZFZRaFlxZ1BqWDhpWlBpRkJlNFVPRGplR3U2a0JjdlFnZDVJRHk3OFhGb2NHRTRlZzM4dmR4alQydGhYMGNNOUVtU1RTZno1SVAzSnpBcGR2aVVtVFRubS1EVnlMcmctaDV1cTZ3?oc=5",
+   "source": "Thurrott.com",
+   "published": "2026-12-26T12:17:19Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "5622aacd1cef",
    "title": "I ran iOS 27 on my Samsung Galaxy; 5 Android features pulled me back",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY2hNejZ0NTgtZHpmTkdpZDFxRHBoRHNZRWFzVk12d1N5LTdod1pPaGNOanMtc05uYW1wQXd4TjNGbVBLUm1BeWoxTTlScEtDTEozb3c4QzYxMmU2RDJIN3JsQ2NsazhZaEF0cGl4OHA2amc0b1IyZUF1ZlhfNzdfUnZmWTVZZlJKVVZuR1d3?oc=5",
    "source": "Android Police",
    "published": "2026-12-26T11:00:10Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "ae6792486e34",
-   "title": "What the App Store reveals about how people spent Christmas Day",
-   "url": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/",
-   "source": "9to5Mac",
-   "published": "2026-12-26T03:14:29Z",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/app-store-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "e1d4c25707eb",
-   "title": "iOS 27 adds Sync Immediately option to push new photos to iCloud faster",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOemFOWnRHZk9nQldHa3FQRHJGSVVhOWMzc0FJX1ktTk5vd18tRjBxb0JxVk9Ua0RobDFiSkQ3elZZZ0F6TTNpZW9ERGg4d3NRRUJRMXYydXJrS21tUTNFc2YwbTViVUY5SWZ5aFlIaU9JbHVTMGcxRUhiVzU3NER3bmRGQVg1R1FEWWh1RVlJVmNKeU5NWGU3UV8xTmVhc28?oc=5",
-   "source": "Arageek",
-   "published": "2026-12-25T18:06:34Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "578bdd0526e4",
-   "title": "Apple Photos App Redesign Leaks In iOS 27 Code",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMS1vSmpBb3NRN2xXcU9CQTFLZklVMW1aQ0VaS0ROUmFqSkp4VkwtMnBGcmlMNEg3ZkFGejV3cGZqVWRGX2tERldrdXVYOG5rWFR4UjVuQ0FmS0tDVWpyT2YxOFYtTXFqS3p1RU5XSXBFeDdHWk01RklyMGZYZzBQRHREWDVJUnZY?oc=5",
-   "source": "Ubergizmo",
-   "published": "2026-12-25T16:00:54Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "60697d12e6a6",
-   "title": "5 Ways Apple's Accessibility Features Have Updated With iOS 27",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNzk1SDFlTlFtS2VpYkVhbFY1RHF3UkZzakQyLVF3ckRyVTFmaUw0dlItUkhCZEp3ampBb0h4OEFXLWZ1Q2YwRWdZRTVJQUhDWGY5OFpvV0RCTUwwTGFWR1NMNVFFREhOektuVmlDcDlKNXRwRlp5Z0NSaUQyR1plMFNQcHBKNnNZc2c?oc=5",
-   "source": "Engadget",
-   "published": "2026-12-25T13:15:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "a511ff6bdaa1",
-   "title": "Xcode",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE80aElnVDlBTHQ2R1BnMUdja2tuaEZqT25UTEdwTmk2ZFZxUEpxMnpBNm9CN0RjVEM5NmFr?oc=5",
-   "source": "PPC Land",
-   "published": "2026-12-25T10:46:25Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "70a1174e2b30",
-   "title": "New iPhone Setup: 12 Things to Do First (iOS 27.3.1)",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWWVQQ2EwUjZnaDZ0NlloZzNQcHBlLU01enZ5alBpbXpfVEh4YUZwLUxVSmhkOGpaLVd3SUhmV3prQ0NRSUZNN3VFTEJKdWRiaktGd1ZPbVRQZHpCNHBfVm1DYy1wYXJMNVFydUxCRDVTWmJjUWI4SEhXZ1NwQVBXalpxbEVoRXQz?oc=5",
-   "source": "shattered.io",
-   "published": "2026-12-25T10:18:34Z",
    "image": "",
    "also": [],
    "sub": ""

@@ -1,12 +1,32 @@
 {
- "generated": "2026-12-27T10:04:02Z",
+ "generated": "2026-12-28T05:26:39Z",
  "episodes": [
+  {
+   "show": "The AI Daily Brief",
+   "title": "The 10 Most Important AI Stories of 2026",
+   "published": "2026-12-27T13:06:20Z",
+   "duration": "00:25:38",
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/132348109/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F440690409-44100-2-1932ef3c73e018.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-10-Most-Important-AI-Stories-of-2026-e3v5eod",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
+   "summary": "NLW counts down the 10 most important AI stories of 2026, from the rise of personal agents and Anthropic’s IPO to the showdown between the AI labs and the US government. Along the way, he argues that the biggest change o"
+  },
+  {
+   "show": "Abroad in Japan",
+   "title": "Goodbye to Japan’s Viral Baby Monkey",
+   "published": "2026-12-27T10:50:20Z",
+   "duration": "35:48",
+   "audio": "https://sphinx.acast.com/p/acast/s/abroadinjapan/e/6b30ebfaaaf15fb43bc2017d/media.mp3",
+   "link": "https://shows.acast.com/abroadinjapan/episodes/goodbye-to-japans-viral-baby-monkey",
+   "image": "https://assets.pippa.io/shows/61b9b44c42e856587298577b/1749209248698-433350ca-5121-4a39-8c7e-9e0a7f1a4d86.jpeg",
+   "summary": "Abroad in Japan is the podcast devoted to the most unique country in the world. Subscribe for new podcasts twice a week, every week. Hosted on Acast. See acast.com/privacy for more information."
+  },
   {
    "show": "Latent Space",
    "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
    "published": "2026-12-26T23:44:20Z",
-   "duration": "5552",
-   "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2998b-bd11-710e-ab3f-383c11dfe75a/01a2b4b2-426a-711f-aabc-b571a667791d.mp3",
+   "duration": "4918",
+   "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2998b-bd11-710e-ab3f-383c11dfe75a/01a2b99b-cb87-7b4f-878d-0d63305fe441.mp3",
    "link": "https://latent.space/p/goodfire-2",
    "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/8ccd1bb8-81ef-445a-8c48-139b83d33325/Goodfire-Podcast-Cover.jpg?t=1798325956",
    "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a benchmark and remem"
@@ -210,16 +230,6 @@
    "link": "https://digiday.com/podcasts/the-3-biggest-ai-decisions-marketers-made-in-2026/",
    "image": "https://megaphone-images.spotifycdn.com/podcasts/38117356-c106-11f1-900f-67f16e02cfa2/image/33cfe94b5ba5b33e016edea0f6a20857.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "summary": "This year, marketers had a lot of decisions around AI — whether to spend ad dollars on ads in AI chatbots, whether to allow AI agents to buy media, whether to use AI-generated creative in consumer-facing campaigns.OpenAI"
-  },
-  {
-   "show": "The AI Daily Brief",
-   "title": "Why Anthropic Won't Let You Use Its Most Powerful Claude",
-   "published": "2026-12-21T19:19:24Z",
-   "duration": "00:31:26",
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/131933353/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F440134147-44100-2-419477ce0a01e.mp3",
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-Anthropic-Wont-Let-You-Use-Its-Most-Powerful-Claude-e3uopn9",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
-   "summary": "Anthropic has sparked outrage by announcing new restrictions on Claude's ability to conduct AI research while exempting its own internal models. As calls to boycott Claude spread, NLW examines Anthropic's fears of an unc"
   },
   {
    "show": "On Strategy Showcase",
@@ -790,16 +800,6 @@
    "link": "",
    "image": "https://content.production.cdn.art19.com/images/fd/66/fc/5e/fd66fc5e-265e-497c-8e00-95160ffe4730/c3d55f5a541178a0dc5b7ed0226c2930319457bda6125dbc9d7ba25b3d863d4d72aa1cbb5882bfa6b94def32c1c3c7c25efee4468c2976d514877d884f4bd6d9.jpeg",
    "summary": "Our 264th episode with a summary and discussion of last week's big AI news! Recorded on 12/02/2026 ; sorry I didn't make Friday, there were some editing hiccups! Hosted by Andrey Kurenkov and Jeremie Harris Feel free to "
-  },
-  {
-   "show": "Greyscalegorilla",
-   "title": "Cinema 4D MCP: Did We Make This or Did AI? - Ep. 10",
-   "published": "2026-12-07T20:00:00Z",
-   "duration": "01:31:38",
-   "audio": "https://cdn.simplecast.com/media/audio/transcoded/1677b995-17a2-4fc5-9777-33e746053bc9/c3b5cc13-80e9-43e6-93d2-ee31ac563d6a/episodes/audio/group/5455d119-ec84-4ba0-9dcb-b42db836d535/group-item/d35ba74a-19f2-4015-8e85-bad5c05263e3/128_default_tc.mp3?aid=rss_feed&feed=ayIUyu6l",
-   "link": "https://greyscalegorilla.com",
-   "image": "https://image.simplecastcdn.com/images/a410fd29-ee20-45ed-90c7-e0d45b390509/4181f767-5029-4cff-8363-11ced21dd974/3000x3000/podcast_logo_3000x3000.jpg?aid=rss_feed",
-   "summary": "Let's see whats possible with the Cinema 4D MCP when we let it loose on a real scene. Along the way we get honest about what this means for artists and whether fighting your software was ever really the craft. Plus Cinem"
   }
  ]
 }
