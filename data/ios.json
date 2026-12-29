@@ -1,47 +1,208 @@
 {
  "id": "ios",
  "title": "iOS",
- "generated": "2026-12-28T05:21:00Z",
+ "generated": "2026-12-29T05:21:15Z",
  "max_age_h": 48,
  "highlights": [
   {
-   "id": "c18e366aebc3",
-   "title": "Public Terminus Exploit Gives Apps Kernel Access on iOS 27 Through Apple Neural Engine Flaw",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0tRjBSNTJFUm5Ec0pkMkV1cDFFX3JqdFdSU1hRVWhlci0tOWxJWmt3YlFSdkNRdXJ4Wncw?oc=5",
-   "source": "Howl.link",
-   "published": "2026-12-27T16:54:26Z",
+   "id": "1981ec999ff2",
+   "title": "Can you make an iPhone app without a Mac? Codex can preview one, but installing still needs Xcode",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV3J5LTh0VmpHVUFxME04UmFWdlR0VUJ2NTY2VGRzel9GY3pObUViTjlSMklRRXBjVWFac3dhSDVfU1FxcmRzbHdCLXNGSUwtd0IzMDdyTU1EWDRtdmRsQkRkN1VuQ2xpRGZDWlhfbndMYVJ1SFZfaXd0SzlOOVQ1ajI2T1Z6dm9QZ1BuSHM0YU1PUEZHYV9Ba2NQSGZWVWlZUzN3Rk1Ca1pTR1k?oc=5",
+   "source": "Nacionale",
+   "published": "2026-12-29T02:49:00Z",
    "image": "",
    "also": [
-    "Gridinsoft"
+    "Brief IA",
+    "iPhone in Canada",
+    "The Mac Observer"
    ],
    "sub": ""
   },
   {
-   "id": "6791441578fd",
-   "title": "macOS 27 now runs on a Raspberry Pi 5, and it can even build iPhone apps in Xcode",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ1dhcTJETXBzVjFXRGFuRmt2ZjB6MUZYQ252RzVVQWI3LXAzX1k5emNZa0hxLWw4VXRwOUp5QkR6UzJ3ZDR6d2NRU0RBS1BjWFY1VzVJS2M5QWlSVjlTSi1tZndaS0FyYnlaLVJ6LWlUdmFnUW40dFlRMnBWWTAzUW9adzE?oc=5",
-   "source": "TechSpot",
-   "published": "2026-12-27T14:42:00Z",
+   "id": "9f70eedf3359",
+   "title": "Claude App’s “Umber Finch” Data Collection",
+   "url": "https://mjtsai.com/blog/2026/12/28/claude-apps-umber-finch-data-collection/",
+   "source": "Michael Tsai",
+   "published": "2026-12-28T20:42:48Z",
    "image": "",
    "also": [],
    "sub": ""
   },
   {
-   "id": "bc5d2914d3dd",
-   "title": "iOS 27.4 Release Date and New Features: What iPhone Users Can Expect",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSVV0WDNpODF6RVF5dUkzS2JJUkRYVC1LallhaW9JRld2NWItX0haTUdNNjRDTG9McUp4c085eVFCbjFtRF9zcTgwZHlheHpPN2pjTFhFVGtWWUQzMGY4TlhBZGVFbTk0YkdOdUVrVHdybzRHcVpTb2xfbzRjalVrSkZxZm51NDQybmkxbEhJUkVLM1UzaUo5VkVNMEJURjYyS1dJ?oc=5",
-   "source": "The Mac Observer",
-   "published": "2026-12-27T18:48:59Z",
+   "id": "3c5f7385ae5f",
+   "title": "Apple tested a new iPhone Home Screen for iOS 27, including an undo button",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSlJSSk9xbzU3c2E3dmktNTctT1BsMnh0VlJiX0NXMXk2OS1feDlCNVJNYm1mWElmaV83MHNPTDhnVkpzbXdoSDJnTFRpTWVwYUJfRFpFODBiWEJlanVSV01fZldGd2poN2N5TWJ6SFRNY2cxZVRVR2hmaExxM0lhM3NPWVBfM2xvRkg5RUJRNU9OQ0dmaGwtNXlkNVRPYThrY3phTGZQN0JNMHpLMGZUU0NVX2pQNmJhc0o0Q9IBwgFBVV95cUxNMGkyRjUxcXVJdEtMb0txWWFSQnoyNW9RRnZQcmFQSUFZWVZVSmJRdEg2OGx5TnJTZ080eVZWb09rcktuUHFFcGcyXzhCOXN3eUdLQU95OWhUUDJ3LTllalpxY0ZjQUU2MFNqdmFZV2tnVjR5VTVFaExTTDZQUGFzT0dxM0xaQl9oT1R5QWJSOGs1QUFXTW5EdmVrOGtxNEVQYU16YWRuTFB0cmN4cEtXQVNBSEtnUlRvbUloQVdSYV9Cdw?oc=5",
+   "source": "The Apple Post",
+   "published": "2026-12-28T23:25:45Z",
+   "image": "",
+   "also": [
+    "iClarified",
+    "AppleInsider"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "c3ead7bd6109",
+   "title": "How to streamline your iOS release process (without rewriting your pipeline)",
+   "url": "https://www.runway.team/blog/how-to-streamline-your-ios-release-process-without-rewriting-your-pipeline",
+   "source": "Runway",
+   "published": "2026-12-28T18:33:19Z",
+   "image": "https://cdn.prod.website-files.com/673c92fc0293a3095a860d84/6abeb837dc04a84feaff5e0a_Runway_how%20to%20streamline%20your%20iOS%20release%20process%20without%20rewriting%20everything_blog%20header.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "68ebbe4c3373",
+   "title": "Someone got macOS running on a Raspberry Pi 5, no virtual machine needed",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTzNPQVNpRVpYaENJMHpsYnRaZmkzUGtVVkdobkNFMkVhTDFzdEtVakZzejFuZlpZc05QY1B4Y0tENFBHVGVPRlNKbEZCZkkxVF9HTlYwWTAxTVFCb2t6TVYtS3prZ0RlckVZb09CSjl3TTN4bjdVTTBudHlWTkVqekxuNmJfNUlPUlY0eDNwSnp6aUh6N2ZfWDJvY3BTbjg?oc=5",
+   "source": "MakeUseOf",
+   "published": "2026-12-28T17:44:17Z",
+   "image": "",
+   "also": [
+    "gHacks"
+   ],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "a601734be002",
+   "title": "OpenAI Lets iPhone Users Build Custom Apps: A Major Headache for Apple’s App Review Team",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZUkJMVXVoMHp5WGFaejlBazFuNFpqdkFBOFNSenJRVlUzOHN3TXFmQW9IbVJvTUs0eXkwS1Bzdl9QeHZEbnJuMmxBSTRGb3pVUlVR?oc=5",
+   "source": "36Kr",
+   "published": "2026-12-29T00:13:06Z",
    "image": "",
    "also": [],
    "sub": ""
   },
   {
-   "id": "0ad382e034be",
-   "title": "App Subscription Management: Apple Adds Group Purchases For App Store Subscriptions",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DNVdLcXE5OWp5R2JDR19nclV4TUZBSEZ3VjMzYlVydUk5XzlJSzNmVm5wSEtXZlRCVEVKR1pwejZLeDFNUkFPZzNBLXJ2M0dhSF90R2lmb3JDcS1fUEV1Y2NISm4zOWxIbFFZeTVMSQ?oc=5",
-   "source": "Trend Hunter",
-   "published": "2026-12-26T21:02:15Z",
+   "id": "b1bb18c89829",
+   "title": "iPhone Handoff in iOS 27: How It Works, Pricing, and Carrier Support",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTnVNZmh2bzlOc3Fyd2hYN1JMVTRLRHdvcmpwSHp1RDJaYTE2a0VFMVRQQ2NzeFBpRWFZSkZNVjNNS21GdklVNV9ZMVpBdl9rQzJvRjMwRXRpeEtSanYxOHNwV3BVMmdzODdXSlREdkZ5SDBhRFpNQzFVY0taNkhFRlh0UU1mUTMw?oc=5",
+   "source": "MacRumors",
+   "published": "2026-12-28T23:59:41Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "45e924e1c3bd",
+   "title": "1Password Breach",
+   "url": "https://mjtsai.com/blog/2026/12/28/1password-breach/",
+   "source": "Michael Tsai",
+   "published": "2026-12-28T20:42:01Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "02f75188ee15",
+   "title": "How to approach Continuous Delivery for mobile apps",
+   "url": "https://www.runway.team/blog/how-to-approach-continuous-delivery-for-mobile-apps",
+   "source": "Runway",
+   "published": "2026-12-28T20:17:39Z",
+   "image": "https://cdn.prod.website-files.com/673c92fc0293a3095a860d84/673c92fc0293a3095a86222a_continuous-delivery.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "bcbd2450f366",
+   "title": "Websites can now install PWAs directly from a web page with the Web Install API",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMlZPNEp4NFBCMjNjUXZJaVV2S0ZCSV83Sm9fOVBpNXNIYkkzdHlqTDY2aFNveHZxSWNJS0Rmdl9NcWJkN1g2aFYxLXVGTHlGcGNFOVVpbWx4RjI5YVdYQU1IbUpuZFg2c2piY1FsU1h6SUlGOTVWQUN3SEFaVE9JdTJtVFEyUVZUU1lia2VhbzVCN0lBNUpIblUwb0RhVDZGZDF6RXZuRjRBRHQ1Y0FUeHdkdDE?oc=5",
+   "source": "coywolf.com",
+   "published": "2026-12-28T19:20:30Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "5b671320ef50",
+   "title": "Should you build or buy your mobile release management platform?",
+   "url": "https://www.runway.team/blog/should-you-build-or-buy-your-mobile-release-management-platform",
+   "source": "Runway",
+   "published": "2026-12-28T19:04:16Z",
+   "image": "https://cdn.prod.website-files.com/673c92fc0293a3095a860d84/69e262d1762f938693c5f640_build%20v%20buy%20mobile%20release%20management_header_Runway.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "33b4b2522410",
+   "title": "Mobile app release process best practices: visibility, coordination, and scale",
+   "url": "https://www.runway.team/blog/best-practices-for-evolving-your-mobile-app-release-process",
+   "source": "Runway",
+   "published": "2026-12-28T19:04:16Z",
+   "image": "https://cdn.prod.website-files.com/673c92fc0293a3095a860d84/69b42e6dac038911f8e273e5_Runway_MRM%20Best%20practices_updated%20header.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "34bec07d1e13",
+   "title": "How to manage the mobile release process",
+   "url": "https://www.runway.team/blog/how-to-release-a-mobile-app",
+   "source": "Runway",
+   "published": "2026-12-28T19:04:16Z",
+   "image": "https://cdn.prod.website-files.com/673c92fc0293a3095a860d84/673c92fc0293a3095a861bf1_how-to-release-a-mobile-app.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "296165fae031",
+   "title": "The iOS 27 Home Screen Upgrades You Didn't Get",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQREZaUDRocUZXNk5SVFpPVE5qZWxGOXFDYkRBTTNBbVBDNEI1M0FBSWhRQ0hlc2pJc3ByZ3BMbml6VHVvRFNDSmVCLVJXeGlpMEFseTFNUjlnckM5YTE2N1dacHpwbHdCZlZ5NG9PT04tUTNacVJBdEtYNnI4SzBFOA?oc=5",
+   "source": "MacRumors",
+   "published": "2026-12-28T18:26:01Z",
+   "image": "https://images.macrumors.com/article-new/2026/12/ios-27-home-screen-unreleased.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "7f52b31e6b5b",
+   "title": "Building apps with AI: My biggest lessons of 2026",
+   "url": "https://www.avanderlee.com/ai-development/building-apps-with-ai-lessons-2026/",
+   "source": "SwiftLee",
+   "published": "2026-12-28T11:20:00Z",
+   "image": "https://swiftlee-banners.herokuapp.com/imagegenerator.php?title=Building+apps+with+AI%3A+My+biggest+lessons+of+2026",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "6221d5d6c604",
+   "title": "App Store Accountability Act",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNaFpSMVF0czR2V3FpVmRuRmhqQUo1cThMUHZpcmZycVJDc0RFRGtxUy1NWC1FYlRObFhXOVNoMzMzTmZXT3Z5dGl2aVdwMW1rWlRtLVZYa3NVQQ?oc=5",
+   "source": "PPC Land",
+   "published": "2026-12-28T10:26:56Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "1da30303c7a4",
+   "title": "iOS 27.4 Beta 2 Is Coming Soon: Here's What iPhone Users Can Expect",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aRkM2UTM4N3p0NHpyX3RxYlFCYXdwbThGbGZOcUo1aGJHMTZ2TEk4cG1PNHczTW1hVG12Ty1CbXhBWVJheml6Y1BUdFV2YXNxcWZ0Y3h4SHFEQzA4XzZicFB0MWlxb1UyX3JnSmRSdnhpQQ?oc=5",
+   "source": "WinCentral",
+   "published": "2026-12-28T07:36:46Z",
+   "image": "",
+   "also": [
+    "The Mac Observer"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "c27ab2aa3934",
+   "title": "Senior Apple Developer's Year-End Reflections: GPT-6 Is Eroding the Moat of Traditional Software",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRNGVIUUZRSDhRZnRKaFJLN3ZpeEhSS3kzbU0zRTQxcGdwLXZYVzR1Rlo3bWxFWUVMRkpBbUpyS1dZZVNWVUZjWXVIQVdkVkFGNUdoTzRLREJmMU1MOGY0VzBKV3hZdzVXSFQzelJWRWtzWUZqYnJNWkIzOA?oc=5",
+   "source": "深潮TechFlow",
+   "published": "2026-12-28T03:12:07Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "011e3443e917",
+   "title": "Things 3.26 MCP Beta",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GM2xjakpXNnF4emQ3Y1FDb3EwOUFIQk9IaTc2NktxU0Q2QzhWZVdyaVRCUy1VQ3lVTmpVOU95YVRKQ0pmVnJKVC1iTk9jSXZBZWQ4ZU9LTm9TeGFySlZTN0hDRGw?oc=5",
+   "source": "App Developer Magazine",
+   "published": "2026-12-27T21:30:21Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -55,55 +216,43 @@
    "image": "",
    "also": [],
    "sub": ""
-  }
- ],
- "feed": [
+  },
+  {
+   "id": "676a174e3aa7",
+   "title": "Health Age iOS 27.3, how it works and which iPhones",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kbEFHNm9oazNuUGRfSm5KUS15aE1TYVBDcXBzc1Z6QTJCYW53dVlGaFEzWWlhM1NuSXZFbmtScFpxa1l2RHhjM0NLN3ZxR1VkaWRBVHhPaGNpOWJqb2YxMzVuUzk1b2tZQmwwaS1SRWhDeTBHTGp6WjZFQnI?oc=5",
+   "source": "Meteora Web",
+   "published": "2026-12-27T16:56:22Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "5995fae87613",
+   "title": "Public Terminus Exploit Lets Apps Alter iPhone Kernel Memory on iOS 27.0 to 27.2.1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CU2VKNVkxMGZsbEhNR1pnLXcxdlY1c19xbkxHaDVOZ1dTNWE1UHdyT1FQTTMyYlNuTGh1MVE0YVpCTTFrZjlsQ3pRdTZkVnVPVjZySEJ2bk5YWWppN2prZi1n?oc=5",
+   "source": "Gridinsoft",
+   "published": "2026-12-27T15:37:01Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "6791441578fd",
+   "title": "macOS 27 now runs on a Raspberry Pi 5, and it can even build iPhone apps in Xcode",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ1dhcTJETXBzVjFXRGFuRmt2ZjB6MUZYQ252RzVVQWI3LXAzX1k5emNZa0hxLWw4VXRwOUp5QkR6UzJ3ZDR6d2NRU0RBS1BjWFY1VzVJS2M5QWlSVjlTSi1tZndaS0FyYnlaLVJ6LWlUdmFnUW40dFlRMnBWWTAzUW9adzE?oc=5",
+   "source": "TechSpot",
+   "published": "2026-12-27T14:42:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "7ba88bb086d2",
    "title": "iOS 27.4 could give the iPhone’s Dynamic Island a useful new feature",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamhiOHh6V1c3cm1Zal9tZ2ZTM2JYZEYwbmxKakFTTVptOVFvMkpTbU1YcUF5WnNCdl9zTndBNTd3c1NGRDJqZF9wVzdMeFdaQlVrNjFGekgxNlVSZThaMEM4V240cTlKS085Szduakt1U09RbS1GYjlWM0dfSGgyalRMNTg5ZlhpZmRnQURLeU1TTmY1bUhnNXNvclc3YThTbWtWampZNmxZTFMyZFZvOFd5TWrSAboBQVVfeXFMT2FjdlcxRFR0SHVUSFJ4TXdQVHFZcWlaQ2dJb09IX3NGcGVoZ0Nmc0tzMmkxT2ZzdHcxTlE5NE94SWl6Y3VGZjdlemg3bXh1dWJuUkd4WEs0ZnBlRVJOenFHMnZGYTVRVzFQdE1nSUxfUTdoZW42YzNQX3hoMTBVeVVJODBzUEd0R1J5U1ZsaTZIRXhWU1FhRk8zbXAwcWNNUTBRSmxma2drMnpJaVpfeS1TWVB3UU1qV3d3?oc=5",
    "source": "The Apple Post",
    "published": "2026-12-27T07:29:16Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "f52803ddb144",
-   "title": "The 5 Coolest New iOS 27 Features That Came Out In 2026",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZWxiUEdqb25ndk95ZUhsZzg2ZGlRTmJ2Qmd1TGRtQURQMzNteDV1RVRyci1aVS11cGtlNlREMTE3QldUTkJvU0ZhTlByTmhjc0NqdlZQRW44UTdCbEYtRmZQXzFUMDNzN25zTTdxYTZ3dDRoMUhfaWlfRDI0Z1VmUll3aDU?oc=5",
-   "source": "Engadget",
-   "published": "2026-12-26T20:30:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "7840a544b686",
-   "title": "Top Stories: New Things in iOS 27.3, Apple's 2026 Product of the Year, and More",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95ZWdlOERIMU80VF9WUHZkRXBYWnBZU0lna05lTEctZ0ZnMDBwbHFhUWtSbTNiV043bEV3Y3hNUEkyYTBvNW93bEctMHk1NTlwdHBUcU5vTUxidkF3QmZYcDdmbDdLN05fa3UtTWNITmVSeVNKSGtYQQ?oc=5",
-   "source": "MacRumors",
-   "published": "2026-12-26T14:00:00Z",
-   "image": "https://images.macrumors.com/article-new/2026/12/top-stories-2026-12-26.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "2a954b1a4edd",
-   "title": "Apple Releases iOS 27.3.1, iPadOS 27.3.1, and macOS 27.3.1",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNck5fVVlwYW1BeUd0SEZJeWVXeC1fTTJwV3ZKWHBoWnRUdHc2RDFHR2g0bF9QZFZRaFlxZ1BqWDhpWlBpRkJlNFVPRGplR3U2a0JjdlFnZDVJRHk3OFhGb2NHRTRlZzM4dmR4alQydGhYMGNNOUVtU1RTZno1SVAzSnpBcGR2aVVtVFRubS1EVnlMcmctaDV1cTZ3?oc=5",
-   "source": "Thurrott.com",
-   "published": "2026-12-26T12:17:19Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "5622aacd1cef",
-   "title": "I ran iOS 27 on my Samsung Galaxy; 5 Android features pulled me back",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY2hNejZ0NTgtZHpmTkdpZDFxRHBoRHNZRWFzVk12d1N5LTdod1pPaGNOanMtc05uYW1wQXd4TjNGbVBLUm1BeWoxTTlScEtDTEozb3c4QzYxMmU2RDJIN3JsQ2NsazhZaEF0cGl4OHA2amc0b1IyZUF1ZlhfNzdfUnZmWTVZZlJKVVZuR1d3?oc=5",
-   "source": "Android Police",
-   "published": "2026-12-26T11:00:10Z",
    "image": "",
    "also": [],
    "sub": ""

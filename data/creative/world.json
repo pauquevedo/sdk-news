@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T05:27:01Z",
+ "generated": "2026-12-29T05:27:25Z",
  "cities": [
   {
    "id": "sanfrancisco",
@@ -10,31 +10,31 @@
    "lon": -122.4194,
    "tz": "America/Los_Angeles",
    "weather": {
-    "temp": 10,
+    "temp": 11,
     "feels": 9,
-    "code": 2,
-    "wind": 7,
+    "code": 3,
+    "wind": 10,
     "is_day": 0,
     "days": [
      {
-      "date": "2026-12-27",
-      "code": 45,
-      "max": 12,
-      "min": 7,
-      "rain": 2
-     },
-     {
       "date": "2026-12-28",
-      "code": 65,
-      "max": 14,
-      "min": 9,
-      "rain": 86
+      "code": 73,
+      "max": 13,
+      "min": 10,
+      "rain": 90
      },
      {
       "date": "2026-12-29",
-      "code": 81,
-      "max": 14,
-      "min": 8,
+      "code": 65,
+      "max": 13,
+      "min": 9,
+      "rain": 100
+     },
+     {
+      "date": "2026-12-30",
+      "code": 61,
+      "max": 13,
+      "min": 11,
       "rain": 100
      }
     ]
@@ -50,31 +50,31 @@
    "tz": "Europe/Madrid",
    "weather": {
     "temp": 10,
-    "feels": 7,
-    "code": 0,
+    "feels": 8,
+    "code": 2,
     "wind": 9,
     "is_day": 0,
     "days": [
      {
-      "date": "2026-12-28",
-      "code": 3,
-      "max": 16,
-      "min": 10,
-      "rain": 0
-     },
-     {
       "date": "2026-12-29",
       "code": 3,
-      "max": 14,
+      "max": 15,
       "min": 10,
-      "rain": 8
+      "rain": 15
      },
      {
       "date": "2026-12-30",
       "code": 3,
-      "max": 15,
+      "max": 16,
       "min": 10,
-      "rain": 3
+      "rain": 15
+     },
+     {
+      "date": "2026-12-31",
+      "code": 3,
+      "max": 14,
+      "min": 10,
+      "rain": 0
      }
     ]
    }
@@ -88,32 +88,32 @@
    "lon": 11.582,
    "tz": "Europe/Berlin",
    "weather": {
-    "temp": 5,
-    "feels": 1,
-    "code": 61,
-    "wind": 19,
+    "temp": 6,
+    "feels": 3,
+    "code": 3,
+    "wind": 13,
     "is_day": 0,
     "days": [
-     {
-      "date": "2026-12-28",
-      "code": 80,
-      "max": 8,
-      "min": 4,
-      "rain": 88
-     },
      {
       "date": "2026-12-29",
       "code": 61,
       "max": 8,
-      "min": 4,
-      "rain": 20
+      "min": 5,
+      "rain": 30
      },
      {
       "date": "2026-12-30",
       "code": 3,
       "max": 8,
-      "min": 1,
-      "rain": 0
+      "min": 3,
+      "rain": 3
+     },
+     {
+      "date": "2026-12-31",
+      "code": 61,
+      "max": 7,
+      "min": 2,
+      "rain": 87
      }
     ]
    }
@@ -127,32 +127,32 @@
    "lon": 13.405,
    "tz": "Europe/Berlin",
    "weather": {
-    "temp": 5,
-    "feels": 1,
-    "code": 61,
-    "wind": 16,
+    "temp": 6,
+    "feels": 2,
+    "code": 3,
+    "wind": 19,
     "is_day": 0,
     "days": [
      {
-      "date": "2026-12-28",
-      "code": 80,
-      "max": 9,
-      "min": 4,
-      "rain": 100
-     },
-     {
       "date": "2026-12-29",
-      "code": 80,
+      "code": 61,
       "max": 8,
       "min": 6,
-      "rain": 38
+      "rain": 30
      },
      {
       "date": "2026-12-30",
+      "code": 61,
+      "max": 9,
+      "min": 6,
+      "rain": 95
+     },
+     {
+      "date": "2026-12-31",
       "code": 80,
       "max": 8,
-      "min": 6,
-      "rain": 80
+      "min": 3,
+      "rain": 95
      }
     ]
    }
@@ -166,31 +166,31 @@
    "lon": 116.4074,
    "tz": "Asia/Shanghai",
    "weather": {
-    "temp": 2,
-    "feels": -3,
+    "temp": 3,
+    "feels": -1,
     "code": 0,
-    "wind": 8,
+    "wind": 2,
     "is_day": 1,
     "days": [
      {
-      "date": "2026-12-28",
-      "code": 1,
-      "max": 2,
-      "min": -5,
-      "rain": 0
-     },
-     {
       "date": "2026-12-29",
-      "code": 1,
-      "max": 2,
-      "min": -8,
+      "code": 0,
+      "max": 3,
+      "min": -6,
       "rain": 0
      },
      {
       "date": "2026-12-30",
       "code": 3,
-      "max": 1,
-      "min": -7,
+      "max": 2,
+      "min": -6,
+      "rain": 0
+     },
+     {
+      "date": "2026-12-31",
+      "code": 3,
+      "max": 2,
+      "min": -11,
       "rain": 4
      }
     ]
@@ -205,32 +205,32 @@
    "lon": 120.9842,
    "tz": "Asia/Manila",
    "weather": {
-    "temp": 31,
-    "feels": 35,
-    "code": 53,
-    "wind": 9,
+    "temp": 30,
+    "feels": 36,
+    "code": 51,
+    "wind": 3,
     "is_day": 1,
     "days": [
      {
-      "date": "2026-12-28",
-      "code": 55,
-      "max": 31,
-      "min": 25,
-      "rain": 88
-     },
-     {
       "date": "2026-12-29",
       "code": 51,
-      "max": 32,
+      "max": 31,
       "min": 25,
-      "rain": 39
+      "rain": 24
      },
      {
       "date": "2026-12-30",
       "code": 53,
       "max": 32,
       "min": 25,
-      "rain": 41
+      "rain": 29
+     },
+     {
+      "date": "2026-12-31",
+      "code": 45,
+      "max": 31,
+      "min": 25,
+      "rain": 12
      }
     ]
    }

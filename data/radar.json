@@ -1,6 +1,27 @@
 {
- "generated": "2026-12-28T05:21:35Z",
+ "generated": "2026-12-29T05:21:49Z",
  "news": [
+  {
+   "name": "AppLovin MAX",
+   "platform": "iOS",
+   "version": "13.7.2",
+   "date": "",
+   "source": "Swift Package Manager",
+   "link": "https://github.com/AppLovin/AppLovin-MAX-Swift-Package/tags",
+   "seen": "2026-12-29",
+   "when": "2026-12-29"
+  },
+  {
+   "name": "AppLovin MAX",
+   "platform": "Android",
+   "version": "13.7.2",
+   "date": "2026-12-28",
+   "source": "Maven",
+   "mediation": true,
+   "link": "https://repo1.maven.org/maven2/com/applovin/applovin-sdk/",
+   "seen": "2026-12-28",
+   "when": "2026-12-28"
+  },
   {
    "name": "Mintegral",
    "platform": "Android",
@@ -81,13 +102,13 @@
   {
    "name": "AppLovin MAX",
    "platform": "Android",
-   "version": "13.7.1",
-   "date": "2026-11-27",
+   "version": "13.7.2",
+   "date": "2026-12-28",
    "source": "Maven",
    "mediation": true,
    "link": "https://repo1.maven.org/maven2/com/applovin/applovin-sdk/",
-   "seen": "2026-11-27",
-   "when": "2026-11-27"
+   "seen": "2026-12-28",
+   "when": "2026-12-28"
   },
   {
    "name": "Unity LevelPlay",
@@ -367,12 +388,12 @@
   {
    "name": "AppLovin MAX",
    "platform": "iOS",
-   "version": "13.7.1",
+   "version": "13.7.2",
    "date": "",
    "source": "Swift Package Manager",
    "link": "https://github.com/AppLovin/AppLovin-MAX-Swift-Package/tags",
-   "seen": "",
-   "when": ""
+   "seen": "2026-12-29",
+   "when": "2026-12-29"
   },
   {
    "name": "Google Mobile Ads",

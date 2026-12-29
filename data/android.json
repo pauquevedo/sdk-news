@@ -1,9 +1,29 @@
 {
  "id": "android",
  "title": "Android",
- "generated": "2026-12-28T05:21:00Z",
+ "generated": "2026-12-29T05:21:15Z",
  "max_age_h": 48,
  "highlights": [
+  {
+   "id": "2925b9185e91",
+   "title": "Your Agent Wants to Draw the Screen. Keep the Crayons.",
+   "url": "https://proandroiddev.com/your-agent-wants-to-draw-the-screen-keep-the-crayons-8150c5779c63?source=rss----c72404660798---4",
+   "source": "ProAndroidDev",
+   "published": "2026-12-28T16:56:59Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*qaK3T3NkMGd7jKrSZwgIeQ.jpeg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "8cc32e484f85",
+   "title": "Android Studio Stingray 2 Canary 2 now available",
+   "url": "https://androidstudio.googleblog.com/2026/12/android-studio-stingray-2-canary-2-now.html",
+   "source": "Android Studio",
+   "published": "2026-12-28T14:07:52Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "ea98ffd9cf91",
    "title": "Android Weekly Issue #759",
@@ -15,24 +35,126 @@
    "sub": ""
   },
   {
-   "id": "39f239bffe1b",
-   "title": "Try Google Apps in Beta: 3 Steps for Chrome on Android",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWEY1Z1J0ektja2NuT1ZKQUFSRmp3NG9zaVAzeUxCTE9heEZQQVpJclAzbV90U0NWRkZTaWtjNi1TUU1VTVN5UWhXUTY4d1JMSWJEbl9ZaGZQLTFkdnlra0d0WlcycFd6Rk5OUDVyOTczdk0td3UwREhKUFR6a05DMXBHbHZTTm1xbkNn?oc=5",
-   "source": "shattered.io",
-   "published": "2026-12-27T00:18:43Z",
+   "id": "fe7c9998e825",
+   "title": "Android 18 May Let You Use One Mobile Number Across Two Phones With a New Feature",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdlF5YkVCbjlpaDEwS1B5ZEFaMURCSkZSZWRZQ1hiOXlsSEREaEVpdjgzM29DNklaR055cEd3dVBFcDNoWlhOTzZFOS1sZGdsS29PaS03NHhjUUxaamxWR0J5MmJKV2pPdWVBZWVCbkp6WlB0YzI4Qk9zMkpnSTZxcWdOOVMybzdMSWFlbVpqV2hOMTBSVk9RYUtoc3hnQ1FPSmJBUXp0VVVmcEs5MW9fSURRQzd0RGlTeGpMcElFdDfSAcYBQVVfeXFMT0MwQ0o5RW85SzJrQklXYVl6cFFxRjRTbWNhQWl3bkJjMmo4b3RkeEIwbVdHeURRdnp2cVdqTUVCOU5XWEQzQkFDQTZ0bDlEZVhTeG84THYyMDhtTEZBakpHcHlDQUU3WHc5SVB1eEVGNTlfUnJhWW05SWVDUFZ3ZUp0V1ZUcXllcEZuUnBaZVJ6SlhqeXdOeUhOdC1HZTRTTGMyWDdqUUI5U0doRE5zTlJ3dW1VNUlEcDN3Q3lxNG1oQVQ3SDdn?oc=5",
+   "source": "News18",
+   "published": "2026-12-28T10:15:31Z",
    "image": "",
    "also": [
-    "Pasquale Pillitteri"
+    "TelecomTalk"
    ],
    "sub": ""
   },
   {
-   "id": "6a69c12d2ca5",
-   "title": "Setting Up Claude Code CLI for Android: 3 Real Gotchas Nobody Mentions",
-   "url": "https://proandroiddev.com/setting-up-claude-code-cli-for-android-3-real-gotchas-nobody-mentions-78f0ff2b101b?source=rss----c72404660798---4",
-   "source": "ProAndroidDev",
-   "published": "2026-12-26T15:33:00Z",
-   "image": "https://cdn-images-1.medium.com/max/1024/1*nc3Ip_ZwL84AeCHLbiTzeA.jpeg",
+   "id": "338f974e6eee",
+   "title": "build-2.5.20-dev-9399",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9399",
+   "source": "Kotlin releases",
+   "published": "2026-12-29T01:07:17Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "b5e6be4b1b0d",
+   "title": "build-2.5.20-dev-9396",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9396",
+   "source": "Kotlin releases",
+   "published": "2026-12-28T18:48:16Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "23bc3226d145",
+   "title": "build-2.5.20-dev-9394",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9394",
+   "source": "Kotlin releases",
+   "published": "2026-12-28T17:53:01Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "0ef6b26989e2",
+   "title": "build-2.5.20-dev-9393",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9393",
+   "source": "Kotlin releases",
+   "published": "2026-12-28T17:23:10Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "2540772a7a16",
+   "title": "build-2.5.20-dev-9380",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9380",
+   "source": "Kotlin releases",
+   "published": "2026-12-28T13:22:15Z",
+   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c95415cc8b57",
+   "title": "Android 18 prepares for post-quantum encryption of internet connections",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU1ItUWRWVWtOLWF5WEJyZGdjSmN6TEtCVDdqQVpGWEFpejBueDFPd1IzVVpzS2tzeUN6UENseWhhekQ3NjNBZ3VjR25fX3VTZFhCMHYwT0dYYWp6MHdBd0VEOWZmdmtzckRhb3FkLUt1Z2RLU1lxLWhnejhhZ01vTHh3UlJRNHpudHNYeDJpS0c5UG00VjZtT21hendwTFc3Tmg4SXFsRlMxWGtGOVQtdHRSOUs1UQ?oc=5",
+   "source": "Голос Сокальщини",
+   "published": "2026-12-28T11:48:19Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "ee69351261a3",
+   "title": "Gentle Monster and Warby Parker launch Gemini-powered Android XR glasses",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdTVMM1FuNlZEc2Fvd0U0U1E4Z2drNS11U2tHVGFJUkxSWmJoNjNVMjZ6Q3dxaFpkV2JDSEoydWtwWVEyejJJVzJYT0kxaFVFRXpRMm5pZXlzUndBRFVYVTNnNHZ5XzFJLVJIMDhGTHVFdE9teU1pbTlhQWhFd0REQ2haeEMzdmpoeGxwWnBzMC1wX2kwdnpKRjZTcDlkS1lSb1Y0?oc=5",
+   "source": "TechTimes Vietnam",
+   "published": "2026-12-28T11:45:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "967e260efa12",
+   "title": "Hackers can save your encrypted data and crack it later, but Android 18 could spoil that",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93REJhVGdOTnIwOEIzZzhrVEVJQ0dONE51Z05NQWdLWEdyV2RtYktPVjF4XzdxbmtNMVAwOVVhblFvQkV0YWFKVVdGWEVUYms4dnFTdTB0ZTQ0Ny03UGdEeENNVDQ?oc=5",
+   "source": "Android Police",
+   "published": "2026-12-28T11:00:10Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "ff5d0635b203",
+   "title": "Rabbit R1 ends free AI features, and owners now need a $20 monthly plan or their own API key",
+   "url": "https://www.androidauthority.com/rabbit-r1-free-ai-features-subscription-3750135/",
+   "source": "Android Authority",
+   "published": "2026-12-28T10:32:27Z",
+   "image": "https://www.androidauthority.com/wp-content/uploads/2025/10/Image-of-the-Android-Bot-mascot-on-the-Rabbit-R1.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "d5eac8cec9df",
+   "title": "Google Installs Android Developer Verifier: 24-Hr Delay",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMWIxbEFZUmpCZTJ2eExGcEdwenJwN01XdDRHRFgwUTNFZHdpM1pKaWFPaExBc055dlpQLTlJS1h1SjJEN3lDQzZySzNfbVRBWExRWXJOc2NnUVJfUFNWcFlJMVhxTE1yWUI5MTJKM095WW1ZLU5Ec3c5aFNDdGJVcGdWQnZOY3o3aHhvN3JHN28tQTI4cm1tclFVd09NVm1fWFFXOGw4aGxpQjdCWlg4NVZyN3pqOHp4OFA2Q2V3?oc=5",
+   "source": "PaidFreeDroid",
+   "published": "2026-12-28T09:40:02Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e7d031a18646",
+   "title": "Developer Acquired 99.91% of Supply Before Meme Coin Crashed 80%",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRbnJLY0VsYUkwcldRaFJzcFAyc0hIVjl4NDB4Z0xKdVVoOXl1aUlrTFc5TV9FdWxxV2M0dkRvLXRBRGtfQXltRUI3T3lhOHhXb0QzT3I0NTRsc3lxQzVDOHRGMzdQRGNLMFFBVUk3bkRfVFNmOFc0?oc=5",
+   "source": "Kriptofoni",
+   "published": "2026-12-28T08:42:00Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -41,23 +163,11 @@
    "title": "Google invests $1m in developer training in Nigeria, others",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcjI1dHZmUnROa3ZPU2hrUGlQeVJIWDdwb0RsNXNLa2VKOUk4WWVLRmRNU1FIRFk1X1owX2Y1YVFQZzU3Z3NoM0VvVWtEc1d3S0htVjU4VGdJTF9VT0ZPUzdUVmFTTVJMOGh0bkZmeE9VN2N0ZkZrR21kQjJYSVRlY3NmRXAyZkVy?oc=5",
    "source": "Daily Trust",
-   "published": "2026-12-28T05:05:54Z",
+   "published": "2026-12-28T05:27:58Z",
    "image": "",
    "also": [],
    "sub": ""
   },
-  {
-   "id": "e56c6b9f0958",
-   "title": "Android 18 Could Let You Use Two Phones With One Number",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXSlZkbVl4X0wxcU8yWGxVYVBzcWtBd09WYUUzWGsyU0Z4X19ZN0VXbmtHUG5EZFhhVjg1S29PODFycHE3aklrYlVhSUxwZkJuME9zc3FWb1czbnc2X0ZKZUtGQ3VsLUhuZ1lnclRENFFuWTJINnhNN2x3?oc=5",
-   "source": "TelecomTalk",
-   "published": "2026-12-28T02:32:47Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  }
- ],
- "feed": [
   {
    "id": "c687f6666dd6",
    "title": "How Can Shazam Recognize a Song When You Missed the Beginning?",
@@ -79,61 +189,11 @@
    "sub": ""
   },
   {
-   "id": "fafcd9e0cf2a",
-   "title": "Google Play Memory Limits 2027: What Android Developers Must Fix Before 15 February",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX2xhMzZBaDhvb3J4Yy0wNVREZ0RKSk5yX3Q5YTBpRXdDOXdWUW0yZ0pGQ3RQWWttcVNORFAxYXU0VHZwVUhUWVBuaGI4N2dQdTFzWVd3Z3RKU204eUhXa2ZPOERMOEp2aEo2U00xaEEySVZxZ2FNQll5RFVpNDRFLVVDNnZTQS1mc1l3eHpKRlJvZ05aano5UmtaemdldDloOGhPQmlabFM2RGVVaVlBOTFBNkhaWE1lRnc?oc=5",
-   "source": "All Result Net",
-   "published": "2026-12-27T00:48:44Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "6f6a2d6a1c67",
-   "title": "Android XR",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE94RVV5ZlUzalRaa3ZMamxLS2UweFdhQjdOV1pVOHpfeEZZbEUxQTlJMkJ1aTY4ek1vaE9vT0JUWm95dw?oc=5",
-   "source": "PPC Land",
-   "published": "2026-12-26T18:31:31Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "059636558bb0",
-   "title": "Guardrailing Mobile AI Agents in Kotlin: PII Redaction and Tool Fencing",
-   "url": "https://proandroiddev.com/guardrailing-mobile-ai-agents-in-kotlin-pii-redaction-and-tool-fencing-0d432d7eeffd?source=rss----c72404660798---4",
-   "source": "ProAndroidDev",
-   "published": "2026-12-26T15:53:36Z",
-   "image": "https://cdn-images-1.medium.com/max/1024/1*Y9y__G0gB1k0bVbhk1-Vew.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "25374bdd83e0",
-   "title": "Android's best notification feature is useless when developers refuse to play along",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWW1GYm5pblFhNGNDdmxxNlpqOXFyaVloOHcyako3TExTclBrMDhxb19OLXNDcm9Ra2tVU0RtLXJ1UWs4blNRT25tWlI1bzNrM3NRVDVHemZ4aHhwREhMeWZpTng1OVBFc2JZSWpISzF0dTAzTHMtQUptcWE1Y2p3bDdWVE1Gb25hQ09vREpRQWpxbFNYZm1pT2pyQ1hQd2RReldj?oc=5",
-   "source": "Android Police",
-   "published": "2026-12-26T11:30:10Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "a4c5ad1d6601",
-   "title": "Google Play Rolls Out $1M Indie Games Fund To Support African Game Developers",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5DZHNVd2FCY1J6VmI5MEFHd3VJZGw2VFh4aFVJelg3a2loMHAySEh1OENydDREWXdqZFEtQnFKM3VfZ3pBUEdwSlk3THBpSHh2MUR2bGxhY0s5bXpMQUVtOG5YZVlYZ2pBWURNdURJejFfYmV4M1BMSEJiZ01Rdw?oc=5",
-   "source": "Tech Build Africa",
-   "published": "2026-12-26T07:47:58Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "a24b806d0dfc",
-   "title": "Android 18 Beta 2 gives some Pixel users app icon parity with iOS",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSlM0QUF2M2hzdnRDZmZNdTd1QkptTGVVbjlvR0l0MlVWM01MYnEwRWo1a1k1RDdtZnlzc0U2MVBOc0FJNXQ1V2hIUm1lbnFEYzZRSXgydlpZS0pWekk1RXVXNWRVbllCMkpwYXN0UVE2UnB5aG9aOHZoYVFSdWJwY0kxelVWUk9IYWhEa0NoOWM5ZkY5dFJrS1prd1pfRDVpeHVyTmJUUnFkLXhYWWJSajVTR2V6MDI5c1V2OGJB?oc=5",
-   "source": "PhoneArena",
-   "published": "2026-12-26T05:48:13Z",
+   "id": "ba9b4c4e7f1e",
+   "title": "Android 18: These Samsung models should get the One UI 10",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa1FsZTZaYU1qVGd0dllONXYzal9GVHBxVHJzeWowaDdKTHV6TFl4dUp1aDZ3Z1VEWFJRZVdYTUlRLWNGT2c3dUxJb2htb2lOX0tBTXZkWnNTVmxoaUtyY2NGVnNJZ3ctdFRsQ0NCOXZ6d2VTUThxNTF6NERONVpFQVJfX1NiODVjT3Q1eGpPcWxWWlFOSGZOUWJIZlppZGc4?oc=5",
+   "source": "Teltarif",
+   "published": "2026-12-27T07:00:00Z",
    "image": "",
    "also": [],
    "sub": ""

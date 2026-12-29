@@ -1,32 +1,266 @@
 {
  "id": "pub-us",
  "title": "Publishers · US",
- "generated": "2026-12-28T05:21:00Z",
+ "generated": "2026-12-29T05:21:15Z",
  "max_age_h": 48,
  "highlights": [
   {
-   "id": "4b7f3d9583e9",
-   "title": "ByteDance's Overseas Short Drama App PineDrama Breaks into Top Five of US Free Entertainment Chart, Downloads Top 100 Million",
-   "url": "https://panews.io/articles/01a2ba79-25c2-76d8-b0c4-fbec54b0107d",
-   "source": "panews.io",
-   "published": "2026-12-27T18:27:00Z",
-   "image": "https://image.panewslab.com/images/logo1.jpg",
+   "id": "00919c405e17",
+   "title": "ByteDance's PineDrama app draws an estimated 50 million monthly users",
+   "url": "https://startupfortune.com/bytedances-pinedrama-app-draws-an-estimated-50-million-monthly-users/",
+   "source": "Startup Fortune",
+   "published": "2026-12-28T06:18:00Z",
+   "image": "https://startupfortune.com/wp-content/uploads/2026/12/bytedance-pinedrama-reelshort.jpg",
+   "also": [
+    "aiweekly",
+    "AI Weekly"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "c32af89a55a5",
+   "title": "China’s $10B+ Mini-Game Market is Growing 8x Faster Than Mobile Gaming?!",
+   "url": "https://www.gamigion.com/chinas-10b-mini-game-market-is-growing-8x-faster-than-mobile-gaming/",
+   "source": "Gamigion",
+   "published": "2026-12-28T03:51:20Z",
+   "image": "https://cgames.com/upload/images/2026/12/2b3c5e1c75d7355f.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "3a854072da28",
+   "title": "Chinese AI companion app barred by Apple hits US$1bil valuation",
+   "url": "https://www.msn.com/en-my/technology/tech-companies/chinese-ai-companion-app-barred-by-apple-hits-us-1bil-valuation/ar-AA2kvcNn",
+   "source": "Free Malaysia Today on MSN",
+   "published": "2026-12-28T19:05:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.RJVW59uv9E_rivaHow53-Q&w=640&h=360&c=14",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "5cd8b5d08f29",
+   "title": "Here are the biggest moments in AI for publishers across 2026",
+   "url": "https://digiday.com/media/here-are-the-biggest-moments-in-ai-for-publishers-across-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Digiday",
+   "published": "2026-12-29T05:01:00Z",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c9423546a60c",
+   "title": "This free app shows which Wi-Fi channels your neighbors are crowding",
+   "url": "https://www.msn.com/en-us/technology/software/this-free-app-shows-which-wi-fi-channels-your-neighbors-are-crowding/ar-AA2kw8PV",
+   "source": "BGR on MSN",
+   "published": "2026-12-28T19:47:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.y-JKE9kOi6mOSoZYlfz8gQ&w=640&h=360&c=14",
+   "also": [
+    "BGR"
+   ],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "f901869c86b9",
+   "title": "Anthropic Desktop App Collected User Data In Test To Prevent Claude Reselling",
+   "url": "https://www.theinformation.com/briefings/anthropic-desktop-app-collected-user-data-test-prevent-claude-reselling",
+   "source": "The Information",
+   "published": "2026-12-28T22:59:56Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "0b23b08d87a7",
+   "title": "Can a word-guessing game keep AI under control?",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source": "TechCrunch",
+   "published": "2026-12-28T21:27:00Z",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "0cac0344a61a",
+   "title": "Reports of the death of the day-one purchase are exaggerated | Newzoo research",
+   "url": "https://gamesbeat.com/reports-of-the-death-of-the-day-one-purchase-are-exaggerated-newzoo-research/",
+   "source": "GamesBeat",
+   "published": "2026-12-28T16:12:19Z",
+   "image": "https://gamesbeat.com/wp-content/uploads/2026/11/Newzoo-report.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b683db05a1d6",
+   "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+   "source": "TechCrunch",
+   "published": "2026-12-28T16:00:00Z",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "501e7a2927b3",
+   "title": "CyberAgent bought into Chainsaw Man's studio. Next comes the phone game",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQkVCckhKLWQyV05SX0xFZExZUmZTdEtRQWNhc2JVSHBEbk4wd2FyRzR0LWxDdnpTXzlnTnREaUpaYWQzc2JYMlhvcmNMbC00Wi16T1BRWVBvWkpmdjZjR0tQN1VwZno5X0JZSmVZYnNJX1M2cEt2aGZkdU4tNTVoNnotaHhqRzJUeE9fOW5NYzI?oc=5",
+   "source": "PPC Land",
+   "published": "2026-12-28T15:09:55Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "39d6c6913dcf",
+   "title": "What the UK’s new subscription rules mean for your app",
+   "url": "https://www.revenuecat.com/blog/growth/uk-subscription-rules-2027",
+   "source": "RevenueCat",
+   "published": "2026-12-28T14:19:06Z",
+   "image": "https://cdn.sanity.io/images/c3qnx9b0/production/b2a2f24d7998a76fbb22b67d2a146c8f287ed22d-1600x800.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "3c251ea76b83",
+   "title": "Inaccurate Identity Data: Who Pays The Price",
+   "url": "https://www.adexchanger.com/content-studio/inaccurate-identity-data-who-pays-the-price/",
+   "source": "AdExchanger",
+   "published": "2026-12-28T13:00:29Z",
+   "image": "https://www.adexchanger.com/wp-content/uploads/2026/12/IntentIQ_Roy-Shkedi_headshot.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "9bfaca7fc24d",
+   "title": "Resident Evil Requiem and Returnal actor Jane Perry to speak at PGC London",
+   "url": "https://www.pocketgamer.biz/jane-perry-to-speak-at-pgc-london/",
+   "source": "PocketGamer.biz",
+   "published": "2026-12-28T12:00:00Z",
+   "image": "https://media.pocketgamer.biz/images/142847/90563/jane-perry_l660.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "9ab4b390bfe8",
+   "title": "Five apps William Gallagher uses every day",
+   "url": "https://appleinsider.com/articles/26/12/28/five-apps-william-gallagher-uses-every-day",
+   "source": "AppleInsider",
+   "published": "2026-12-28T11:36:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.MA05CdzyQvvzJl54M3d5ZQ&w=640&h=360&c=14",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c4487e57896c",
+   "title": "Fuse Games head Matt Webster on how Star Wars: Galactic Racer was made using distributed development | Best of 2026",
+   "url": "https://www.gamesindustry.biz/fuse-games-head-matt-webster-on-how-star-wars-galactic-racer-was-made-using-distributed-development-best-of-2026",
+   "source": "GamesIndustry.biz",
+   "published": "2026-12-28T11:01:00Z",
+   "image": "https://assetsio.gnwcdn.com/Star-Wars_-Galactic-Racer-Launch-Screenshot-3.png?width=690&quality=85&format=jpg&auto=webp",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "5b442cebee08",
+   "title": "Cyprus has surpassed other European countries in the number of game studios per capita",
+   "url": "https://app2top.com/news/cyprus-has-surpassed-other-european-countries-in-the-number-of-game-studios-per-capita-300634.html",
+   "source": "App2Top",
+   "published": "2026-12-28T10:54:52Z",
+   "image": "https://app2top.com/wp-content/uploads/2026/12/karta-11-768x403.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "1a861392ff19",
+   "title": "Top MMR Partner Posts of 2026",
+   "url": "https://www.mobilemarketingreads.com/top-mmr-partner-posts-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=top-mmr-partner-posts-of-2026",
+   "source": "Mobile Marketing Reads",
+   "published": "2026-12-28T09:43:15Z",
+   "image": "https://www.mobilemarketingreads.com/wp-content/uploads/2026/12/mmr-top-partner-posts-2026-featured.webp",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "ae918cd91c10",
+   "title": "It seems that the closure of Steel Hunters has led to layoffs at Wargaming’s subsidiary",
+   "url": "https://app2top.com/news/it-seems-that-the-closure-of-steel-hunters-has-led-to-layoffs-at-wargamings-subsidiary-300629.html",
+   "source": "App2Top",
+   "published": "2026-12-28T08:58:25Z",
+   "image": "https://app2top.com/wp-content/uploads/2026/12/Steel-Hunters-768x432.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a09b5bca9f4c",
+   "title": "Sensor Tower Data Indicates Slowdown in App Downloads for Sportsbooks in NFL Weeks 13-15",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONVlBeTJoeWEzdU5kYXlacS1wYUhETWVmekl6TmdpQlJLZ2dkS3Z1Vk9Eb1lYOW9vaEl1OExPaDk0ZFFIUi1oQnVsVWxNYnFiVXBPZ29oN1Nyb1kwcG8tWXRQQ2VDOWU4aU5JWGk2d0E2VmFPOFB1aGRwOE9UUkRLclRTOVo4VmpPLTA5bDJyUGFVS2J6QTEzZVFxVE9ZM0ZPb3oyekVzeEFIU3N6NmY0WTlGeTZSMEIzSDFvd3pJRlI?oc=5",
+   "source": "Gambling News",
+   "published": "2026-12-28T08:47:43Z",
+   "image": "",
    "also": [
     "AI Weekly"
    ],
    "sub": ""
   },
   {
-   "id": "4d1a5c806052",
-   "title": "xQc Claims YouTube Is Scamming MrBeast After His Squid Game Video Earns $3 Million",
-   "url": "https://sports.ndtv.com/us/us-streamers/xqc-claims-youtube-is-scamming-mrbeast-after-his-squid-game-video-earns-3-million-12518127",
-   "source": "NDTV Sports",
-   "published": "2026-12-27T06:46:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.hiMndSPD5SjKhU5avQn1zQ&w=640&h=360&c=14",
-   "also": [
-    "Hindustan Times on MSN",
-    "International Business Times UK"
-   ],
+   "id": "69c4e468b6c6",
+   "title": "12 Gaming Predictions for 2027 (Plus 12 Wild Bets)",
+   "url": "https://www.deconstructoroffun.com/blog/12-gaming-predictions-for-2027",
+   "source": "Deconstructor of Fun",
+   "published": "2026-12-28T08:40:09Z",
+   "image": "https://images.squarespace-cdn.com/content/v1/6983d2b9cde8d50f1d1674c7/1798483501864-SC48Z668Y613JAIU80B0/twig415-thumb.jpg?format=1500w",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "98394b894579",
+   "title": "Meta AI Data Use For Ads Hits Subpoena, Privacy Lawsuit",
+   "url": "https://www.mediapost.com/publications/article/420335/meta-ai-data-use-for-ads-hits-subpoena-privacy-la.html",
+   "source": "MediaPost",
+   "published": "2026-12-28T07:51:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.pKd6Al1eDbW_LplN0UgqFA&pid=News",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "1db9bd69231d",
+   "title": "7 NEW Mobile Games from 28 December, 2026",
+   "url": "https://www.gamigion.com/7-new-mobile-games-from-28-december-2026/",
+   "source": "Gamigion",
+   "published": "2026-12-28T06:50:25Z",
+   "image": "https://www.gamigion.com/wp-content/uploads/2026/12/image-239-1240x930.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "41fdb81e4a8f",
+   "title": "The main events of the weekend (December 26-27)",
+   "url": "https://app2top.com/news/the-main-events-of-the-weekend-december-26-27-300609.html",
+   "source": "App2Top",
+   "published": "2026-12-28T05:39:08Z",
+   "image": "https://app2top.com/wp-content/uploads/2026/12/3-winter-1200h630-1-3-768x403.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "051caa595361",
+   "title": "ByteDance’s PineDrama hits 144M downloads in a year, Sensor Tower estimates",
+   "url": "https://thenextweb.com/news/bytedance-pinedrama-microdramas-144-million-downloads",
+   "source": "The Next Web",
+   "published": "2026-12-28T05:32:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "9db347087bf4",
+   "title": "The cat paywall samples: subscription app for Android, iOS, KMP, Flutter, and React Native",
+   "url": "https://www.revenuecat.com/blog/engineering/cat-paywall-samples",
+   "source": "RevenueCat",
+   "published": "2026-12-28T05:03:22Z",
+   "image": "https://cdn.sanity.io/images/c3qnx9b0/production/0f89def1873d917d61c448ee7e32c92e0097ff28-1600x850.png",
+   "also": [],
    "sub": ""
   },
   {
@@ -35,7 +269,37 @@
    "url": "https://digiday.com/media/a-timeline-of-the-major-deals-between-publishers-and-ai-tech-companies-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
    "source": "Digiday",
    "published": "2026-12-28T05:01:00Z",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2025/11/google-ai-deal-digiday.jpg",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "ffaddc9da822",
+   "title": "GOODROID: 467% Profit Jump. $7M Puzzle Hit. MORE?",
+   "url": "https://www.gamigion.com/goodroid-467-profit-jump-7m-puzzle-hit-more/",
+   "source": "Gamigion",
+   "published": "2026-12-28T04:12:16Z",
+   "image": "https://www.gamigion.com/wp-content/uploads/2026/12/image-237.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "d77dda9ae124",
+   "title": "2026 is one of the worst years for mobile games since the 2022 decline!",
+   "url": "https://www.gamigion.com/2026-is-one-of-the-worst-years-for-mobile-games-since-the-2022-decline/",
+   "source": "Gamigion",
+   "published": "2026-12-28T03:10:27Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "08a4d75c046b",
+   "title": "Demon Slayer -Kimetsu no Yaiba- Mobile: Kengeki Announced",
+   "url": "https://bleedingcool.com/games/demon-slayer-kimetsu-no-yaiba-mobile-kengeki-announced/",
+   "source": "Bleeding Cool",
+   "published": "2026-12-28T01:50:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.XHSKeH1qYdxfnTzco8OZRA&pid=News",
    "also": [],
    "sub": ""
   },
@@ -55,19 +319,7 @@
    "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
    "source": "TechCrunch",
    "published": "2026-12-27T22:00:00Z",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2149461717.jpg?resize=1200,900",
-   "also": [],
-   "sub": ""
-  }
- ],
- "feed": [
-  {
-   "id": "9db347087bf4",
-   "title": "The cat paywall samples: subscription app for Android, iOS, KMP, Flutter, and React Native",
-   "url": "https://www.revenuecat.com/blog/engineering/cat-paywall-samples",
-   "source": "RevenueCat",
-   "published": "2026-12-28T05:03:22Z",
-   "image": "https://cdn.sanity.io/images/c3qnx9b0/production/0f89def1873d917d61c448ee7e32c92e0097ff28-1600x850.png",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -92,49 +344,28 @@
    "sub": ""
   },
   {
-   "id": "991109615d43",
-   "title": "GTA VI has flowers, feelings and a female lead. Some gamers are furious",
-   "url": "https://www.sbs.com.au/news/article/gta-vi-exposes-gaming-industrys-gender-divide/8cvw2niuo",
-   "source": "SBS",
-   "published": "2026-12-27T07:42:00Z",
-   "image": "https://assets.sbs.com.au/dims4/default/bdf0d68/2147483647/strip/true/crop/1920x1080+0+0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Faa%2F27%2F070b7d9a418f9806c2c261f99e78%2Fgfx-211226-gta-6-header.png",
+   "id": "18f11c6103b5",
+   "title": "LoL Esports Manager Shuts Jan. 26, 61 Days After Notice",
+   "url": "https://shattered.io/lol-esports-manager-shutdown-jan-26-tencent-61-days-after-notice-dec-28/",
+   "source": "shattered.io",
+   "published": "2026-12-27T16:00:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.b262C3nxoVVN10dEXaEGrw&pid=News",
    "also": [],
    "sub": ""
   },
   {
-   "id": "467ca9c5e5a5",
-   "title": "8 Best Sonic Designs in the Games, Ranked",
-   "url": "https://collider.com/best-sonic-video-game-designs/",
-   "source": "Collider",
-   "published": "2026-12-27T05:18:00Z",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/sonic-running-yellow-background.jpg?w=1600&h=900&fit=crop",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "dc2fea3849d6",
-   "title": "25 Gaming Memes That Are Too Real These Days",
-   "url": "https://www.yahoo.com/lifestyle/family-relationships/articles/25-gaming-memes-too-real-130000866.html",
-   "source": "Yahoo",
-   "published": "2026-12-27T05:00:00Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/0f6d3b6ac2ffda028e195c24634b50312388018aa1792ab787424cf10a2e30e3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fknow_your_meme_909%2Fdb1ca2eccc9d526e212efc5affe4ff0a.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "7b949a93736c",
-   "title": "Cloud Gaming Is Becoming More Than a Gaming Business",
-   "url": "https://clouddosage.com/cloud-gaming-more-than-a-gaming-business/",
-   "source": "clouddosage",
-   "published": "2026-12-26T12:04:00Z",
-   "image": "https://clouddosage.com/wp-content/uploads/2026/12/cloud-gaming-more-than-a-gaming-business-feature.jpg",
+   "id": "0dda40634ce6",
+   "title": "Mobile Assassin's Creed game is officially unplayable forever from January 12",
+   "url": "https://www.msn.com/en-us/news/other/mobile-assassins-creed-game-is-officially-unplayable-forever-from-january-12/ar-AA2ksPG1",
+   "source": "Screen Rant on MSN",
+   "published": "2026-12-27T14:00:17Z",
+   "image": "https://www.bing.com/th?id=ONUT.w4EkN58y6iIe-z3I1uD7Fg&pid=News",
    "also": [],
    "sub": ""
   }
  ],
  "sources": 56,
  "sources_failed": [
-  "Gamigion",
   "Lancaric"
  ]
 }

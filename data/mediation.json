@@ -1,13 +1,23 @@
 {
  "id": "mediation",
  "title": "Mediation",
- "generated": "2026-12-28T05:21:00Z",
+ "generated": "2026-12-29T05:21:15Z",
  "max_age_h": 48,
- "highlights": [],
+ "highlights": [
+  {
+   "id": "afa89eb9fea2",
+   "title": "Floxis launches ad monetization engine for web, mobile app and CTV publishers",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONDNCSGdsYjBtbHJKQTRtdGNjSTBzOW0yeTY2eEtZb0lLaVlncldYUTVJcF81Mk5hYlRHX2IyWXJKMXVkUXc5QlVqSnFFS3FkVUpjRE41a2NpVWtWQ1JWMWJVSVhoMlZSYnh4NWRZa0RmODN3Y1c1Q1M2QjFoTVQwWFllQlFSaGZObjM5UzVEaFlkVC12UEpNcg?oc=5",
+   "source": "openPR.com",
+   "published": "2026-12-28T11:53:06Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  }
+ ],
  "feed": [],
  "sources": 61,
  "sources_failed": [
-  "Gamigion",
   "Lancaric"
  ]
 }

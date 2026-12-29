@@ -1,7 +1,20 @@
 {
- "generated": "2026-12-28T05:26:29Z",
+ "generated": "2026-12-29T05:26:55Z",
  "new_days": 14,
  "news": [
+  {
+   "name": "Mureka 9.6",
+   "lab": "Mureka",
+   "kind": "Audio",
+   "tasks": [
+    "text to audio"
+   ],
+   "when": "2026-12-24",
+   "link": "https://fal.ai/models/mureka/v9.6/generate/instrumental",
+   "image": "https://v3b.fal.media/files/b/0aaa6193/e-XLyqpAgL2AXHiNGr1Fz.jpg",
+   "note": "Generates up to three instrumental variations without vocals from a text description or a previously uploaded instrumental reference.",
+   "source": "fal.ai"
+  },
   {
    "name": "Comfy Tatami Image-to-Material",
    "lab": "Comfy Org",
@@ -240,35 +253,6 @@
    "image": "",
    "note": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) i",
    "source": "OpenRouter"
-  },
-  {
-   "name": "Kling 4.5 Preview",
-   "lab": "Kling",
-   "kind": "Video",
-   "tasks": [
-    "text to video",
-    "video to video",
-    "image to video"
-   ],
-   "when": "2026-12-14",
-   "link": "https://fal.ai/models/kling/v4.5-preview/text-to-video",
-   "image": "https://v3b.fal.media/files/b/0ab65f11/l9iU2QQNO8KCGyZ2pDRb_.jpg",
-   "note": "Kling 4.5 Preview generates 1080p videos from text prompts, 3 to 45 seconds long, with a 480p Draft Mode that converts to 1080p.",
-   "source": "fal.ai"
-  },
-  {
-   "name": "PixVerse V7",
-   "lab": "Pixverse",
-   "kind": "Video",
-   "tasks": [
-    "text to video",
-    "image to video"
-   ],
-   "when": "2026-12-14",
-   "link": "https://fal.ai/models/pixverse/v7/text-to-video",
-   "image": "https://v3b.fal.media/files/b/0ab667f0/C7fudTaL4uEx32xrkMmyz.jpg",
-   "note": "PixVerse V7 generates videos from text prompts describing scenes, subject actions, and camera movements, with durations of 3–60 seconds, resolutions up to 2K, and optional audio ge",
-   "source": "fal.ai"
   }
  ],
  "rows": [
@@ -411,19 +395,6 @@
    "source": "fal.ai"
   },
   {
-   "name": "Descript Lip Sync v2.5",
-   "lab": "Descript",
-   "kind": "Video",
-   "tasks": [
-    "video to video"
-   ],
-   "when": "2026-12-08",
-   "link": "https://fal.ai/models/descript/lipsync/v2.5",
-   "image": "https://v3b.fal.media/files/b/0ab5a62a/3F6KZDAMrLnXQGlIHrcSh.jpg",
-   "note": "Synchronizes the mouth movements of a single visible speaker in a video to replacement speech audio, with configurable handling for mismatched audio and video lengths.",
-   "source": "fal.ai"
-  },
-  {
    "name": "HappyWan Prime US",
    "lab": "Alibaba",
    "kind": "Video",
@@ -436,6 +407,19 @@
    "link": "https://fal.ai/models/alibaba/happy-wan/us/prime/text-to-video",
    "image": "https://v3b.fal.media/files/b/0ab56139/mjGxziCCfZ7qzslZayFgD.jpg",
    "note": "HappyWan Prime US generates video from text prompts with optional audio, configurable resolution, duration, and aspect ratio. Inference runs in the US region.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Descript Lip Sync v2.5",
+   "lab": "Descript",
+   "kind": "Video",
+   "tasks": [
+    "video to video"
+   ],
+   "when": "2026-12-08",
+   "link": "https://fal.ai/models/descript/lipsync/v2.5",
+   "image": "https://v3b.fal.media/files/b/0ab5a62a/3F6KZDAMrLnXQGlIHrcSh.jpg",
+   "note": "Synchronizes the mouth movements of a single visible speaker in a video to replacement speech audio, with configurable handling for mismatched audio and video lengths.",
    "source": "fal.ai"
   },
   {
@@ -1019,19 +1003,6 @@
    "source": "fal.ai"
   },
   {
-   "name": "Recraft Vectorize Pro",
-   "lab": "Recraft",
-   "kind": "Image",
-   "tasks": [
-    "image editing"
-   ],
-   "when": "2026-11-14",
-   "link": "https://fal.ai/models/recraft/vectorize/pro",
-   "image": "https://v3b.fal.media/files/b/0ab270bd/oTuamnuG02YxLqVKYlEtK.jpg",
-   "note": "Recraft Vectorize Pro converts raster images into editable SVG vectors, preserving sharp corners, straight lines, and smooth curves.",
-   "source": "fal.ai"
-  },
-  {
    "name": "Recraft V4.1 Flash V2",
    "lab": "Recraft",
    "kind": "Image",
@@ -1042,6 +1013,19 @@
    "link": "https://fal.ai/models/recraft/v4.1/flash/v2/text-to-image",
    "image": "https://v3b.fal.media/files/b/0ab270b6/hlBeC3_fh5Ue5LqqkAye7.jpg",
    "note": "Recraft V4.1 Flash V2 generates raster images from text prompts, including photography, illustrations, and mixed-media compositions, with controls for image size, color palette, an",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Recraft Vectorize Pro",
+   "lab": "Recraft",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-11-14",
+   "link": "https://fal.ai/models/recraft/vectorize/pro",
+   "image": "https://v3b.fal.media/files/b/0ab270bd/oTuamnuG02YxLqVKYlEtK.jpg",
+   "note": "Recraft Vectorize Pro converts raster images into editable SVG vectors, preserving sharp corners, straight lines, and smooth curves.",
    "source": "fal.ai"
   },
   {
@@ -1356,6 +1340,19 @@
    "link": "https://fal.ai/models/topaz/upscale/image/creative",
    "image": "https://v3b.fal.media/files/b/0aa5f513/Og4D-4MnoSPwUpoHem_jr.jpg",
    "note": "Professional creative image upscaling powered by Topaz Labs. Bloom 2 reinvents detail with adjustable creativity and color preservation. Best for AI-generated images that need stri",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Mureka 9.6",
+   "lab": "Mureka",
+   "kind": "Audio",
+   "tasks": [
+    "text to audio"
+   ],
+   "when": "2026-12-24",
+   "link": "https://fal.ai/models/mureka/v9.6/generate/instrumental",
+   "image": "https://v3b.fal.media/files/b/0aaa6193/e-XLyqpAgL2AXHiNGr1Fz.jpg",
+   "note": "Generates up to three instrumental variations without vocals from a text description or a previously uploaded instrumental reference.",
    "source": "fal.ai"
   },
   {
@@ -1879,17 +1876,6 @@
    "image": "https://v3b.fal.media/files/b/0a8bf550/lVS8zCathHyxFPybUe2dc_4afab9bbcdfe49379b8e6d3c05970958.jpg",
    "note": "Bring speech to your texts using Qwen3-TTS Custom-Voice model with pre-trained voices or use your custom voice with Qwen3-TTS Clone Voice model",
    "source": "fal.ai"
-  },
-  {
-   "name": "GPT Audio",
-   "lab": "OpenAI",
-   "kind": "Audio",
-   "tasks": [],
-   "when": "2026-01-19",
-   "link": "https://openrouter.ai/openai/gpt-audio",
-   "image": "",
-   "note": "The gpt-audio model is OpenAI's first generally available audio model. The new snapshot features an upgraded decoder for more natural sounding voices and maintains better voice con",
-   "source": "OpenRouter"
   },
   {
    "name": "Happy Oyster 1.5",
@@ -2438,6 +2424,14 @@
  ],
  "labs": [
   {
+   "lab": "Mureka",
+   "Audio": {
+    "name": "Mureka 9.6",
+    "when": "2026-12-24",
+    "link": "https://fal.ai/models/mureka/v9.6/generate/instrumental"
+   }
+  },
+  {
    "lab": "Comfy Org",
    "Image": {
     "name": "Comfy Tatami Image-to-Material",
@@ -2788,21 +2782,13 @@
     "when": "2026-08-02",
     "link": "https://fal.ai/models/minimax/h3/text-to-video/lora"
    }
-  },
-  {
-   "lab": "OpenImagingLab",
-   "Video": {
-    "name": "FlashVSR+",
-    "when": "2026-11-05",
-    "link": "https://fal.ai/models/openimaginglab/flashvsr-plus"
-   }
   }
  ],
  "counts": {
-  "Image": 203,
-  "Video": 166,
-  "3D": 42,
-  "Audio": 72
+  "Audio": 73,
+  "Image": 202,
+  "Video": 165,
+  "3D": 42
  },
  "note": "Dates are the day each model was listed in fal.ai's or OpenRouter's public catalogue."
 }
