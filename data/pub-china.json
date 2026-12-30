@@ -1,39 +1,173 @@
 {
  "id": "pub-china",
  "title": "Publishers · China",
- "generated": "2026-12-29T05:21:15Z",
+ "generated": "2026-12-30T05:21:21Z",
  "max_age_h": 48,
  "highlights": [
   {
-   "id": "c786582eee5f",
-   "title": "Tencent spent $322M on Enflame’s AI chips and services in 11 months",
-   "url": "https://thenextweb.com/news/tencent-enflame-ai-chips-322-million-86-percent-sales",
-   "source": "The Next Web",
-   "published": "2026-12-28T05:52:00Z",
-   "image": "https://cdn.techinasia.com/wp-content/uploads/2026/11/1795575562_1795142581_1793764685_1788401449_1781146163_1749876291_shutterstock_2205727843-scaled-1.jpg",
-   "also": [
-    "Tech in Asia",
-    "SCMP"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "51ed73fa6d6c",
-   "title": "B站又出爆款SLG，心动上线AI游戏平台，魔兽筹拍电视剧 | 陀螺周报",
-   "url": "https://www.youxituoluo.com/535185.html",
-   "source": "Youxituoluo",
-   "published": "2026-12-28T10:05:37Z",
-   "image": "https://res.youxituoluo.com/production/admin/uploads/20261228/17984231625901.png",
+   "id": "ac92fd2e6c2d",
+   "title": "贪玩发威了！《暮光海岛》微信小游戏畅销榜第10，在海岛养蘑菇开荒？",
+   "url": "http://www.gamelook.com.cn/2026/12/609889/",
+   "source": "GameLook",
+   "published": "2026-12-30T01:27:56Z",
+   "image": "https://img.gamelook.com.cn/2026/12/muguanghaidao.jpg",
    "also": [],
    "sub": ""
   },
   {
-   "id": "92887bd18c59",
-   "title": "The body that ran Asian Games esports has been cut off, and all eyes are now on Tencent's role",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQanVZMUtwR0JRR3VtU1lyLUhkMTVGNmQyOHVQYWlUblhRM2ExbnFYQnVkSUVkVUU2Z3BkMkU3b3ZVUFI0aWNoMnpZeWg1RWRXQ3JucVBBS1A2SEw3YVhybnNLbUNydzlyY0wtX01LcUNtbG14YzZEODljSThvekEzRWhLRGVNN25yT0czbnpYdG5YMGYtVkpHVS1MMm01Zjhu?oc=5",
-   "source": "TalkEsport",
-   "published": "2026-12-28T09:04:57Z",
+   "id": "e670b08340f3",
+   "title": "Tencent WorkBuddy builds a slide deck and a 3D game",
+   "url": "https://www.testingcatalog.com/tencent-workbuddy-builds-a-slide-deck-and-a-3d-game/",
+   "source": "TestingCatalog",
+   "published": "2026-12-29T13:33:00Z",
+   "image": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/workbuddy-blog-thumbnail.webp",
+   "also": [
+    "TestingCatalog AI News"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "603bec4d6684",
+   "title": "Tencent Hunyuan's Hypa Lets Coding Agents Control Robots, Lifting Success to 64.7%",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS3lTMHhSOW9BeFloTzhoaU9CVGNfTU9GS1VwZHRwaTk4ZEhYdFYwUHJoZnJjYU1abTI0NTNZZG9zdG1qMUJYWV9vVU5ITkNfVTVaRFc0dkduQVpDa2NkYjhsMUc5RkVSUzlHLVZxZjRXTXVWUjRleGJlSkdsRTBBdFotREl6UEk1anI3QWx3QWs0bDkwS081QjFPOFlsRERBellMZ0dJRlVMNmcxYmc?oc=5",
+   "source": "news.lavx.hu",
+   "published": "2026-12-29T02:30:45Z",
+   "image": "https://cms-image.pandaily.com/1/pick5_tencent_hypa_robot_agent_d928645544.jpg",
+   "also": [
+    "TechnoSports Media Group",
+    "Pandaily"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "0262892142aa",
+   "title": "“羊了个羊”成被执行人，官方回应：游戏正常运营",
+   "url": "https://www.youxituoluo.com/535188.html",
+   "source": "Youxituoluo",
+   "published": "2026-12-29T10:31:28Z",
+   "image": "https://res.youxituoluo.com/production/admin/uploads/20261229/17985113978731.0.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "5e6c2529d835",
+   "title": "ByteDance’s microdrama app PineDrama reaches 50 million monthly users in under a year",
+   "url": "https://technode.com/2026/12/29/bytedances-microdrama-app-pinedrama-reaches-50-million-monthly-users-in-under-a-year/",
+   "source": "TechNode",
+   "published": "2026-12-29T06:18:05Z",
+   "image": "https://i0.wp.com/technode.com/wp-content/uploads/2026/10/cn-cover-361997.png?fit=1024%2C683&ssl=1",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "8c3600f61f1f",
+   "title": "Tencent Cloud AI Gateway Unveils New Version to Govern AI Calls Through a Single Entry Point",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNDhOYWZsWXFoeFU0UXB3MnlsSkhfOGtvbmlJSXBrUFhzaGF4N0plR0lfSldoZ0IzbWJ1d2Ftb2I4NVhtSzNGSGJsQzVnZ2gta2NGMl9sU0FZbTF1S1E1WFhRZFRnbHh5Sk16SGNwX2dMZm8wYzJHZ3RaTDRRWXByM1RtYWF5UVFpcmFPUDJNRFpXN1JfWVVhU2sxaHgxeGZwdWhtTjIwLWtiRWNJdEplM0V3TEZsMVJQT25xNUlVZEVZMUIyRy1TT1dOR2FwaXpxeVc1RmRTd0xHbDZ5?oc=5",
+   "source": "Press Release Hub",
+   "published": "2026-12-30T05:02:34Z",
    "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "7134040e8c04",
+   "title": "开播22年、上海东方有线 “游戏风云”正式停播！一个时代彻底落幕",
+   "url": "http://www.gamelook.com.cn/2026/12/609972/",
+   "source": "GameLook",
+   "published": "2026-12-30T03:31:51Z",
+   "image": "https://img.gamelook.com.cn/2026/12/10001-17.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "cc6568c4d872",
+   "title": "传西山居开启人员优化，新商标曝光，疑似二次元新游戏？",
+   "url": "http://www.gamelook.com.cn/2026/12/609967/",
+   "source": "GameLook",
+   "published": "2026-12-30T03:24:52Z",
+   "image": "https://img.gamelook.com.cn/2026/12/10001-16.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "ed5620ea9fff",
+   "title": "鹰角第二增长曲线！《终末地》一周年团队破千人、新总部9万平，2.0继续开大",
+   "url": "http://www.gamelook.com.cn/2026/12/609923/",
+   "source": "GameLook",
+   "published": "2026-12-30T03:11:42Z",
+   "image": "https://img.gamelook.com.cn/2026/12/YJ1-2.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "378ca6adc7ee",
+   "title": "“用AI做疯狂二创”！米哈游AI创作平台「HoYoArc」亮相，三款游戏随便用",
+   "url": "http://www.gamelook.com.cn/2026/12/609935/",
+   "source": "GameLook",
+   "published": "2026-12-30T03:10:03Z",
+   "image": "https://img.gamelook.com.cn/2026/12/HA1.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "1a74affde6dd",
+   "title": "Lilith Rose Thompson Obituary (2026) - Oliver Springs, TN - Jackson Funeral Home and Cremation",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2RnZ21HVzRXYnctY3BSZDU1Q0xWWXhXMVVJM0l1bWxlMm0wcmNzaGozeE1CR3FYV3pVeXgxMEdiY0hqN3JzX2FCblFHcldkWm9qSUNmZHp1S2tlazVHZTVHSzVmMFhxOUEzRWhvdmRKU0VqcU9EQjNCYl93cnNFaVRfUkM?oc=5",
+   "source": "Legacy | Obituary",
+   "published": "2026-12-29T21:45:50Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c0a8297c039c",
+   "title": "Tamas: Shadowveil is a Chinese folklore-inspired horror extraction game hitting for mobile and PC, gears up for China test",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcE5tRkozM0xPWGVUaGROeE83ZGdBdlcwU2lqYUVNZzNsYWZMM1pDck5qSHNtZFl1RTh2UEtNODdYVzY4QjIzZkxRaHJESWdsbFV4TUhGbnhmX0VPdWljLUlId0lIemVnTkVjcE9naG40WXE4WnpDSXM0YlpfNTI3cGRZVGtNUmRhenowMWNhTkdiaENlNDc3N0x3V3BZWGFYTm9sQU85UVYweTZZUWhTUVVHWElEbXpDUmJRYzBlRzVOYlFQd3dQMXk2VFVxWm5MRzZ3NFZUZFZwQkRYZzk3TktsVW5BZU0?oc=5",
+   "source": "GamingonPhone",
+   "published": "2026-12-29T17:14:33Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "ff578e1991a3",
+   "title": "Garawell Games receives investment from Tencent and Laton Ventures",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZWpIcEFyOGIzRnZ6eHdYS1hpOXVCbzR6RzEwNUVzVVRKajROeGZmX0VMbHVNMWhTeEhGQzVSYjJSSERCSndSYWd4ZzJOTG1qbnZ6Um9QamZCZGRPd2JjYXBiMS04TXNwX1FJY3hxb3ptNE5STDhVeHhYWmNxWmt5cTBoN2o5N2dRc3phN2lfT28tdFZ1ZVBHU0pvcw?oc=5",
+   "source": "PocketGamer.biz",
+   "published": "2026-12-29T15:50:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "9567e9591742",
+   "title": "被Steam“退货”的AI游戏，在等一个自己的“红果”？",
+   "url": "https://www.youxituoluo.com/535189.html",
+   "source": "Youxituoluo",
+   "published": "2026-12-29T10:42:18Z",
+   "image": "https://res.youxituoluo.com/production/admin/uploads/20261229/17985117068871.gif",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b85cff28fcb7",
+   "title": "巴黎背景射擊新作《Armatus》將登 Game Pass 支援雙平台進度同步",
+   "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQNTdrbFdrMFZ5SHJjZVZHd2I1c3FGLUtENHNIRDl6QktrNkJtbmpMOFI1d2QyNHE2cC1uWjZFcVJ6ME5LZXdHdG5aZWhqbktLb0V1WVBZeG52MUFzSWtuRzVVLUtDNGszdWN4cUh4OHpSRWI5aHFjS0dkSEFyV0hlZ0tadG04dEJ1YVVqS1dDSjNOQ19VaGlxcF9BZnBRRWNsUE9WNFNCN1A5VEpKNk9RQ3RQb25GTkx6RnR1UjdTdURBOXVTeDU4azBrM1l1UHVSd0dMSWlCaDlNc091OWZRNTNrWk9Nc1lvME15R0d1NWVrelFNRW1WQWtocHZJUTNEakt6djVuQTNVRkNQeW53cGh1ZmwtTWFHYnlQckZoRWRZOFg3R01lSFg5NTdOWFJrelRjdE05U2EwSnV6RktqZUVZUFZrZElwVTR3eHpKdjZ0d3lCbTlTVGZRVnVEbjMxRXQ4V244WHdXMVBsSHZuVWtpMXpVTV9EZmxjaG9rUQ?oc=5",
+   "source": "商傳媒 - SUN MEDIA",
+   "published": "2026-12-29T07:24:45Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "fb6def88c90e",
+   "title": "Tencent adapts Claude Code and Codex frameworks to control robots",
+   "url": "https://technode.com/2026/12/29/tencent-adapts-claude-code-and-codex-frameworks-to-control-robots/",
+   "source": "TechNode",
+   "published": "2026-12-29T06:19:09Z",
+   "image": "https://i0.wp.com/technode.com/wp-content/uploads/2026/10/feed-20261014-cn-365024.jpg?fit=1024%2C683&ssl=1",
    "also": [],
    "sub": ""
   },
@@ -48,24 +182,24 @@
    "sub": ""
   },
   {
-   "id": "28131d918dd0",
-   "title": "Chinese publishers set a new record — highest-grossing mobile games of 2026 revealed",
-   "url": "https://ixbt.games/en/news/2026/12/27/chinese-publishers-set-a-new-record-highest-grossing-mobile-games-of-2026-revealed.html",
-   "source": "iXBT.games",
-   "published": "2026-12-27T08:00:00Z",
-   "image": "https://media.ixbt.games/1600x900/smart/jpeg/ixbt-images/1848957/f8eff478-969e-4fab-b393-e855cd10cb00.jpg",
-   "also": [],
+   "id": "df920e109a3b",
+   "title": "Tencent buys $322m in AI chips, services from Enflame",
+   "url": "https://www.techinasia.com/chinese-chipmaker-ymtc-enters-review-46b-ipo",
+   "source": "Tech in Asia",
+   "published": "2026-12-29T01:17:42Z",
+   "image": "https://cdn.techinasia.com/wp-content/uploads/2026/11/1795575562_1795142581_1793764685_1788401449_1781146163_1749876291_shutterstock_2205727843-scaled-1.jpg",
+   "also": [
+    "SCMP"
+   ],
    "sub": ""
-  }
- ],
- "feed": [
+  },
   {
-   "id": "2c3482ee4312",
-   "title": "Tencent Hunyuan Releases Hypa, Letting Coding Agents Control Robots Through Five Interfaces",
-   "url": "https://pandaily.com/tencent-hunyuan-hypa-physical-agent-hy4-hypa-robot-control",
-   "source": "Pandaily",
-   "published": "2026-12-29T01:53:18Z",
-   "image": "https://cms-image.pandaily.com/1/pick5_tencent_hypa_robot_agent_d928645544.jpg",
+   "id": "a725557d4f36",
+   "title": "Grasshopper Manufacture announces separation from NetEase as gamers breathe a sigh of relief!",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeF9NdVZfTXV1WDlST2laS1dDcXhHZ1lqTEl3T0djTmdmZ0UyRHN1and5V1FMeHhCd1dseHVDblR3cFlsME5tWVBJcWpNdTZ5Q1dSc1FpWFNmRV9jTFU0MHVkSVV6UVVJNWtwYWpHVjNoZ0Y3b09MenBqWHptdUJIR29fM2FjbFZLWkM2UEJsbndpcDRuS1ZLUXl2b05kRlp5NjItY1VWSlBTYllUU2ZsRDc2ZEotMHVEX002Wmk2WXVuZ9IBxwFBVV95cUxPSTBYd3VjTmlsMWFoVndCdFJ4SndkWnR3cWt3TGxEYkE1bm5MMWlxcTFjUzJYVXhObzhXY0Jqc1ctRWdTMy1OSTB5blRkTDVEQXYxZ3ZPR2ozR2N6dWlmR2QzX08wbkhxc3lGaVp6SW1ZYWtLanRhQi1ZQkF0SWNZdkFFbXNCMXVfWkhqVTVoRXpyTktZTkNTeWZacU9rQVViRWhvSE5PcnN3Y0c0emVUNlNOZUNZVlV5UFBEM3VTeWJlN2RuRWVF?oc=5",
+   "source": "Gaming Age",
+   "published": "2026-12-28T19:35:52Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -84,8 +218,18 @@
    "title": "Lil’ Lilith Fair Portland tickets: Mississippi Studios lists Jan. 9 sold out",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOENxN0FUd0gzVWFqV3FJUzY5SVZlNFpJVEEtRDF0OVhtNnBXNmpxbVBTM1d3V0JLaGRHZ29yb3VDd0NpWm1oTjFEWFpNbU5vamlxc25qaUp2RWxSVnU3ZUJlSl9jZ293bnlYenVYZG44VHZVZmJmS3puYzdjR2xZcXN0SG9vZlh1eUdZYm1uTGxIY0ZUdnlHMFk5R3VsRDhNU2pZLWlB?oc=5",
    "source": "TicketNews",
-   "published": "2026-12-28T09:59:30Z",
+   "published": "2026-12-28T10:20:30Z",
    "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "51ed73fa6d6c",
+   "title": "B站又出爆款SLG，心动上线AI游戏平台，魔兽筹拍电视剧 | 陀螺周报",
+   "url": "https://www.youxituoluo.com/535185.html",
+   "source": "Youxituoluo",
+   "published": "2026-12-28T10:05:37Z",
+   "image": "https://res.youxituoluo.com/production/admin/uploads/20261228/17984231625901.png",
    "also": [],
    "sub": ""
   },
@@ -100,11 +244,31 @@
    "sub": ""
   },
   {
-   "id": "ac80bb9526cf",
-   "title": "League of Legends Esports Manager to Shut Down in China in January 2027",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM3dZVnVoNUlSTEY1RnE5bFRqNzRnazE0Y1hJTXBnYzVObE5pR1Vfd09xRkYtSGRQaTRzeEFFSEcydXk2dnVzYzdpajViYUVXZE5QUlBTM2NsVE1QUFNDbVItbU1RUVRpckZWSklFeHpCYU1IU0dUTnFQZDRRVlo1MTNFVFhOUUtVZ0N2eGpGbzBlSVdtR01aOWhHTGZrZU0?oc=5",
-   "source": "SSBCrack",
-   "published": "2026-12-28T09:02:30Z",
+   "id": "376ec01e12e2",
+   "title": "PC Game Pass 遊戲陣容：完整清單（每日更新）",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PbEE3S1U5dVRDaVpSdlB5YV8xYlFiNWJHU09CSkx6Q29zWHNueV91SlZZT2V1czFkN0w5NVhqeE53b3JhZWpFN3BiNWJOLUtieExqSE45TQ?oc=5",
+   "source": "games.gg",
+   "published": "2026-12-28T09:16:30Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "92887bd18c59",
+   "title": "The body that ran Asian Games esports has been cut off, and all eyes are now on Tencent's role",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQanVZMUtwR0JRR3VtU1lyLUhkMTVGNmQyOHVQYWlUblhRM2ExbnFYQnVkSUVkVUU2Z3BkMkU3b3ZVUFI0aWNoMnpZeWg1RWRXQ3JucVBBS1A2SEw3YVhybnNLbUNydzlyY0wtX01LcUNtbG14YzZEODljSThvekEzRWhLRGVNN25yT0czbnpYdG5YMGYtVkpHVS1MMm01Zjhu?oc=5",
+   "source": "TalkEsport",
+   "published": "2026-12-28T09:04:57Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "f682e306433d",
+   "title": "OneDevStudio 於 27 日在 Google Play 推出《마왕군 인사팀》",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxenhGX2hpXzkzZmdwN1FMczNvWXlvdFhGSmk2RjBoTDRid3ZuT1BScGxUVTJybHRBWFRnLXoteWlYVWFiNlVjd0FLZFlPdHplT1FRTTVOakxJZ2VrSWtESFFCRFlyR2No?oc=5",
+   "source": "Mobile Goddess",
+   "published": "2026-12-28T08:49:10Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -158,92 +322,8 @@
    "image": "",
    "also": [],
    "sub": ""
-  },
-  {
-   "id": "98d879163584",
-   "title": "Tencent Hy4.1 Flash: $0.05 a Task vs Deepseek at $0.40",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTzJraXR6WTRmWkhLT2Z5dVExaUtLempVX1ZoZEhTaE5vNXR4QjJsQkRKUXR6LUNnbkdfUVhCYlZGdlZ0aTI4aGRDcW42ZjVjb1NqNngwN04zQ3oxMGszQjZ3STFUNmgyd0VZWVZzSFlBYm8wcXgwMWtELVRoclVVd211Z0ZOT3p0VlptajNURnFveFE?oc=5",
-   "source": "shattered.io",
-   "published": "2026-12-28T05:38:53Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "7b99f3f8b2fd",
-   "title": "Lilith Games recruits closed beta testers for WonderPaws",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RUlNHN3lOdzRUTE9hUVZKRmJYblNoR29PM3M0N21KbWZRczBkS2Q3d20wTm44N1ZWQWx3T2lsMnFuUGZ4THFSZDlBTG9oblQ0VmZPMjVHcEFSLU9W?oc=5",
-   "source": "게임메카",
-   "published": "2026-12-28T03:39:08Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "12a12dff6324",
-   "title": "HABBY《怪物必須死》入列週報！10款手遊含《雨過天晴少女》！",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ldXVOa0NQY3B1RnJFRHRzMS1mZjJqWGZUc29heGJsaXdUd29aRDVzWlpiRk5Pal9OLTZ4am53X3pOZnlhTWFveGZBelo?oc=5",
-   "source": "JUKSY 街星",
-   "published": "2026-12-27T20:44:07Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "22cbb3040f81",
-   "title": "Tencent's Hy World 3 builds editable 3D worlds, tops Marble with raters",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNzBBM2pQOE1feEt3SnlDMjZMLVNVU2RFNWdGTWUzc29NY0F6SVBpekpKLXZnSWJRclZOb0lYNk9lR2FFaTFUTXQ1U080MXlxQ3RoT0ZNUzlGY2U1OFdhaGkxcnNWTmFEcGFkNTBQX3BUaXdicktLOEt3M3cwYW9UTDhQX21Db2d1Zk51eG5la3RHUzU1?oc=5",
-   "source": "MLQ.ai",
-   "published": "2026-12-27T17:20:02Z",
-   "image": "",
-   "also": [
-    "The Decoder"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "d0daf4a1161d",
-   "title": "HoYoverse’s First Sister Games Collaboration Is Officially In Full Swing",
-   "url": "https://opencritic.com/news/42282/hoyoverse-s-first-sister-games-collaboration-is-officially-in-full-swing",
-   "source": "opencritic",
-   "published": "2026-12-27T16:00:00Z",
-   "image": "https://img.opencritic.com/article/o/F0CZICxebDMYCA4FBRA42Ybfts2Rep4Z.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "2105ab097826",
-   "title": "Xbox Game Pass 所有遊戲陣容",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12cTZGUmpwT1o3RTFPX3htYXZQUEJSVks1OC1JRjhIdE1CdmJ0dk9LOEVmU204UkNuUzBmQ09jUmVMM2I4M1ZaUC0zUHhvYVdlbmxn?oc=5",
-   "source": "games.gg",
-   "published": "2026-12-27T09:16:21Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "376ec01e12e2",
-   "title": "PC Game Pass 遊戲陣容：完整清單（每日更新）",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PbEE3S1U5dVRDaVpSdlB5YV8xYlFiNWJHU09CSkx6Q29zWHNueV91SlZZT2V1czFkN0w5NVhqeE53b3JhZWpFN3BiNWJOLUtieExqSE45TQ?oc=5",
-   "source": "games.gg",
-   "published": "2026-12-27T09:16:17Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "5c03b0657301",
-   "title": "《螢火蟲森林》韓國團隊光線擺放解謎 iOS 版在台灣 App Store 推出 共 1,000 關免費下載",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTkdMZHExRXVfbUpnSGp6eGU1d0VZVlZoX2tFc01jOVM1Y1BMczVDTnJ1eG5laFpYMm1pS3J5ZUw2WHplVHpfckQ5Y3A2dmQxSVRhLUo1UGlXRFFPTVVhUnVWdTJETWJBdmpIZHFDa1I3LURnaUI4Sm1EQUxGRnJ4bg?oc=5",
-   "source": "Ludens Media",
-   "published": "2026-12-27T07:09:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
   }
  ],
  "sources": 28,
- "sources_failed": [
-  "GameLook"
- ]
+ "sources_failed": []
 }

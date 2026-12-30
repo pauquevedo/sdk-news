@@ -1,7 +1,20 @@
 {
- "generated": "2026-12-29T05:26:55Z",
+ "generated": "2026-12-30T05:28:23Z",
  "new_days": 14,
  "news": [
+  {
+   "name": "Mundus",
+   "lab": "Sperid Labs",
+   "kind": "3D",
+   "tasks": [
+    "image to 3D"
+   ],
+   "when": "2026-12-29",
+   "link": "https://fal.ai/models/speridlabs/mundus-dev",
+   "image": "https://v3b.fal.media/files/b/0ab8561f/_GgD-xbufXzljWcnx6AHk.jpg",
+   "note": "Generate a 3D Gaussian splat world from a prompt, up to four photos, or both. Pair a panorama with a prompt to fill in hidden areas. Export as SOG or PLY.",
+   "source": "fal.ai"
+  },
   {
    "name": "Mureka 9.6",
    "lab": "Mureka",
@@ -213,46 +226,6 @@
    "image": "https://v3b.fal.media/files/b/0ab69801/AfCvPDqZeZkDs2vgPPIEk.jpg",
    "note": "Convert 8-bit SDR video to 10-bit with Topaz Labs Hyperion 3 Bit-Depth, removing banding in gradients while keeping the source resolution and SDR (BT.709) color.",
    "source": "fal.ai"
-  },
-  {
-   "name": "Muse Video 2",
-   "lab": "Meta",
-   "kind": "Video",
-   "tasks": [
-    "text to video",
-    "video to video",
-    "image to video"
-   ],
-   "when": "2026-12-15",
-   "link": "https://fal.ai/models/meta/muse-video-2/text-to-video",
-   "image": "https://v3b.fal.media/files/b/0ab69650/zIpDQfyeH3E_u4yv1zcal.jpg",
-   "note": "Muse Video 2 generates videos with audio from text descriptions of scenes, actions, camera movements, and dialogue, with configurable durations from 4 to 30 seconds.",
-   "source": "fal.ai"
-  },
-  {
-   "name": "Muse Image 2",
-   "lab": "Meta",
-   "kind": "Image",
-   "tasks": [
-    "text to image",
-    "image editing"
-   ],
-   "when": "2026-12-15",
-   "link": "https://fal.ai/models/meta/muse-image-2",
-   "image": "https://v3b.fal.media/files/b/0ab692e9/9zii8nrW0X58SZA-L5cfh.jpg",
-   "note": "Muse Image 2 generates photographs, illustrations, posters, diagrams, and graphics with text from written prompts, with customizable output dimensions, aspect ratios, and up to ten",
-   "source": "fal.ai"
-  },
-  {
-   "name": "Lyria 4",
-   "lab": "Google",
-   "kind": "Audio",
-   "tasks": [],
-   "when": "2026-12-15",
-   "link": "https://openrouter.ai/google/lyria-4",
-   "image": "",
-   "note": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) i",
-   "source": "OpenRouter"
   }
  ],
  "rows": [
@@ -395,6 +368,19 @@
    "source": "fal.ai"
   },
   {
+   "name": "Descript Lip Sync v2.5",
+   "lab": "Descript",
+   "kind": "Video",
+   "tasks": [
+    "video to video"
+   ],
+   "when": "2026-12-08",
+   "link": "https://fal.ai/models/descript/lipsync/v2.5",
+   "image": "https://v3b.fal.media/files/b/0ab5a62a/3F6KZDAMrLnXQGlIHrcSh.jpg",
+   "note": "Synchronizes the mouth movements of a single visible speaker in a video to replacement speech audio, with configurable handling for mismatched audio and video lengths.",
+   "source": "fal.ai"
+  },
+  {
    "name": "HappyWan Prime US",
    "lab": "Alibaba",
    "kind": "Video",
@@ -407,19 +393,6 @@
    "link": "https://fal.ai/models/alibaba/happy-wan/us/prime/text-to-video",
    "image": "https://v3b.fal.media/files/b/0ab56139/mjGxziCCfZ7qzslZayFgD.jpg",
    "note": "HappyWan Prime US generates video from text prompts with optional audio, configurable resolution, duration, and aspect ratio. Inference runs in the US region.",
-   "source": "fal.ai"
-  },
-  {
-   "name": "Descript Lip Sync v2.5",
-   "lab": "Descript",
-   "kind": "Video",
-   "tasks": [
-    "video to video"
-   ],
-   "when": "2026-12-08",
-   "link": "https://fal.ai/models/descript/lipsync/v2.5",
-   "image": "https://v3b.fal.media/files/b/0ab5a62a/3F6KZDAMrLnXQGlIHrcSh.jpg",
-   "note": "Synchronizes the mouth movements of a single visible speaker in a video to replacement speech audio, with configurable handling for mismatched audio and video lengths.",
    "source": "fal.ai"
   },
   {
@@ -1003,19 +976,6 @@
    "source": "fal.ai"
   },
   {
-   "name": "Recraft V4.1 Flash V2",
-   "lab": "Recraft",
-   "kind": "Image",
-   "tasks": [
-    "text to image"
-   ],
-   "when": "2026-11-14",
-   "link": "https://fal.ai/models/recraft/v4.1/flash/v2/text-to-image",
-   "image": "https://v3b.fal.media/files/b/0ab270b6/hlBeC3_fh5Ue5LqqkAye7.jpg",
-   "note": "Recraft V4.1 Flash V2 generates raster images from text prompts, including photography, illustrations, and mixed-media compositions, with controls for image size, color palette, an",
-   "source": "fal.ai"
-  },
-  {
    "name": "Recraft Vectorize Pro",
    "lab": "Recraft",
    "kind": "Image",
@@ -1026,6 +986,19 @@
    "link": "https://fal.ai/models/recraft/vectorize/pro",
    "image": "https://v3b.fal.media/files/b/0ab270bd/oTuamnuG02YxLqVKYlEtK.jpg",
    "note": "Recraft Vectorize Pro converts raster images into editable SVG vectors, preserving sharp corners, straight lines, and smooth curves.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Recraft V4.1 Flash V2",
+   "lab": "Recraft",
+   "kind": "Image",
+   "tasks": [
+    "text to image"
+   ],
+   "when": "2026-11-14",
+   "link": "https://fal.ai/models/recraft/v4.1/flash/v2/text-to-image",
+   "image": "https://v3b.fal.media/files/b/0ab270b6/hlBeC3_fh5Ue5LqqkAye7.jpg",
+   "note": "Recraft V4.1 Flash V2 generates raster images from text prompts, including photography, illustrations, and mixed-media compositions, with controls for image size, color palette, an",
    "source": "fal.ai"
   },
   {
@@ -1878,6 +1851,19 @@
    "source": "fal.ai"
   },
   {
+   "name": "Mundus",
+   "lab": "Sperid Labs",
+   "kind": "3D",
+   "tasks": [
+    "image to 3D"
+   ],
+   "when": "2026-12-29",
+   "link": "https://fal.ai/models/speridlabs/mundus-dev",
+   "image": "https://v3b.fal.media/files/b/0ab8561f/_GgD-xbufXzljWcnx6AHk.jpg",
+   "note": "Generate a 3D Gaussian splat world from a prompt, up to four photos, or both. Pair a panorama with a prompt to fill in hidden areas. Export as SOG or PLY.",
+   "source": "fal.ai"
+  },
+  {
    "name": "Happy Oyster 1.5",
    "lab": "Alibaba",
    "kind": "3D",
@@ -2407,22 +2393,22 @@
    "image": "https://v3b.fal.media/files/b/0aa54846/p3ydtPbP_CPp-9oWvXwzk.jpg",
    "note": "Converts triangle meshes into clean quad topology at a target polygon count, animation-ready with no manual retopology.",
    "source": "fal.ai"
-  },
-  {
-   "name": "Hunyuan3D",
-   "lab": "Tencent",
-   "kind": "3D",
-   "tasks": [
-    "image to 3D"
-   ],
-   "when": "2025-03-20",
-   "link": "https://fal.ai/models/fal-ai/hunyuan3d/v2",
-   "image": "https://storage.googleapis.com/falserverless/model_tests/video_models/Hunyuan3D.webp",
-   "note": "Generate 3D models from your images using Hunyuan 3D. A native 3D generative model enabling versatile and high-quality 3D asset creation.",
-   "source": "fal.ai"
   }
  ],
  "labs": [
+  {
+   "lab": "Sperid Labs",
+   "3D": {
+    "name": "Mundus",
+    "when": "2026-12-29",
+    "link": "https://fal.ai/models/speridlabs/mundus-dev"
+   },
+   "Image": {
+    "name": "Iris360",
+    "when": "2026-12-21",
+    "link": "https://fal.ai/models/speridlabs/iris360-dev"
+   }
+  },
   {
    "lab": "Mureka",
    "Audio": {
@@ -2481,19 +2467,6 @@
     "name": "Qwen Image 3",
     "when": "2026-07-21",
     "link": "https://fal.ai/models/alibaba/qwen-image-3/text-to-image"
-   }
-  },
-  {
-   "lab": "Sperid Labs",
-   "Image": {
-    "name": "Iris360",
-    "when": "2026-12-21",
-    "link": "https://fal.ai/models/speridlabs/iris360-dev"
-   },
-   "3D": {
-    "name": "Sperid Labs Idol",
-    "when": "2026-10-30",
-    "link": "https://fal.ai/models/speridlabs/idol"
    }
   },
   {
@@ -2785,10 +2758,10 @@
   }
  ],
  "counts": {
+  "3D": 43,
   "Audio": 73,
   "Image": 202,
-  "Video": 165,
-  "3D": 42
+  "Video": 165
  },
  "note": "Dates are the day each model was listed in fal.ai's or OpenRouter's public catalogue."
 }

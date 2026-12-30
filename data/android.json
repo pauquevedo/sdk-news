@@ -1,16 +1,39 @@
 {
  "id": "android",
  "title": "Android",
- "generated": "2026-12-29T05:21:15Z",
+ "generated": "2026-12-30T05:21:21Z",
  "max_age_h": 48,
  "highlights": [
   {
-   "id": "2925b9185e91",
-   "title": "Your Agent Wants to Draw the Screen. Keep the Crayons.",
-   "url": "https://proandroiddev.com/your-agent-wants-to-draw-the-screen-keep-the-crayons-8150c5779c63?source=rss----c72404660798---4",
+   "id": "50543b9fe20f",
+   "title": "Which Video Should Play When You Stop Halfway Through a Swipe?",
+   "url": "https://proandroiddev.com/which-video-should-play-when-you-stop-halfway-through-a-swipe-bf87bbd27a72?source=rss----c72404660798---4",
    "source": "ProAndroidDev",
-   "published": "2026-12-28T16:56:59Z",
-   "image": "https://cdn-images-1.medium.com/max/1024/1*qaK3T3NkMGd7jKrSZwgIeQ.jpeg",
+   "published": "2026-12-29T15:51:54Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*n5GzPL5zRymHnDgTVJ1VHQ.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "254d59eb8d34",
+   "title": "Android 18 Could Make It Easier to Check Your Phone Battery Level From a Car or Watch",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY2ozZGxRR2IyWkdyNi1OUzcxSkVTTVI1UG9KX3JnTWFzVUdqb0NtQjF0c3VJWmRxTzdEVnpFbXc4Mk9DSjlIMERZVmhiaUE2T1ZwaWRlUXFQZ19QaktvMVJ3WXNScmQwOXhUV1VMNGJkZFBsc0hscE50Nk4tLVp1NUE4dzlIaW5VOHIwbVl1TUtvTzlMUFhoNXNoVDBUdi1KZDZfZmlSWHpwVFdHdzh6NWJvdGp3THI3Rzk1V1RTeGtFVmFNVENSNm80aw?oc=5",
+   "source": "Android Headlines",
+   "published": "2026-12-29T19:38:45Z",
+   "image": "https://www.androidauthority.com/wp-content/uploads/2024/05/google-pixel-8a-tips-battery-percentage-indicator.jpg",
+   "also": [
+    "ShiftDelete.Net",
+    "Android Authority"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "151ecae523cf",
+   "title": "Securing Android's network connections for the quantum era",
+   "url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era",
+   "source": "Android Developers",
+   "published": "2026-12-29T16:14:07Z",
+   "image": "https://developer.android.com/static/blog/assets/Strapi_12_28_26_1_c4a6059682_GxRNt.webp",
    "also": [],
    "sub": ""
   },
@@ -25,76 +48,124 @@
    "sub": ""
   },
   {
-   "id": "ea98ffd9cf91",
-   "title": "Android Weekly Issue #759",
-   "url": "https://androidweekly.net/issues/issue-759/rss.xml",
-   "source": "Android Weekly",
-   "published": "2026-12-27T13:47:49Z",
-   "image": "https://androidweekly.net/system/images/6b3028/583c93bc078200c77d/square_Bildschirmfoto_2026-12-27_um_14.47.32.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "fe7c9998e825",
-   "title": "Android 18 May Let You Use One Mobile Number Across Two Phones With a New Feature",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdlF5YkVCbjlpaDEwS1B5ZEFaMURCSkZSZWRZQ1hiOXlsSEREaEVpdjgzM29DNklaR055cEd3dVBFcDNoWlhOTzZFOS1sZGdsS29PaS03NHhjUUxaamxWR0J5MmJKV2pPdWVBZWVCbkp6WlB0YzI4Qk9zMkpnSTZxcWdOOVMybzdMSWFlbVpqV2hOMTBSVk9RYUtoc3hnQ1FPSmJBUXp0VVVmcEs5MW9fSURRQzd0RGlTeGpMcElFdDfSAcYBQVVfeXFMT0MwQ0o5RW85SzJrQklXYVl6cFFxRjRTbWNhQWl3bkJjMmo4b3RkeEIwbVdHeURRdnp2cVdqTUVCOU5XWEQzQkFDQTZ0bDlEZVhTeG84THYyMDhtTEZBakpHcHlDQUU3WHc5SVB1eEVGNTlfUnJhWW05SWVDUFZ3ZUp0V1ZUcXllcEZuUnBaZVJ6SlhqeXdOeUhOdC1HZTRTTGMyWDdqUUI5U0doRE5zTlJ3dW1VNUlEcDN3Q3lxNG1oQVQ3SDdn?oc=5",
-   "source": "News18",
-   "published": "2026-12-28T10:15:31Z",
+   "id": "d5266b61addf",
+   "title": "LastApp’s App Simulator Enables Browser-Based iOS Testing for Windows Developers",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWjBsbVZHWHNQdlFuNmdjR3hYc003bkU0aFhfeUZfcEwyQ3p0WjJrUm1DUG9PVWdWeW81YmJ6T2t2NVlTM0x3Q0QwUGc2dDRYM1p4UkU0d05lNHFnZDlUWm80ZHpfUUQ1U0R5Z08xSXdNS2pvbDZSSkJ2ZVpHSFh0bE03YUF1bVl5eWlGWkNVbUtlQUMxNFNUX1JpR3lrYUV6SVFOYUNzV3dkeFJJUXgwcUJLeW5Xd3JDOWc?oc=5",
+   "source": "BNO News",
+   "published": "2026-12-30T04:42:07Z",
    "image": "",
-   "also": [
-    "TelecomTalk"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "338f974e6eee",
-   "title": "build-2.5.20-dev-9399",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9399",
-   "source": "Kotlin releases",
-   "published": "2026-12-29T01:07:17Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
    "also": [],
    "sub": ""
   }
  ],
  "feed": [
   {
-   "id": "b5e6be4b1b0d",
-   "title": "build-2.5.20-dev-9396",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9396",
+   "id": "e6c5549fe6ef",
+   "title": "build-2.5.20-dev-9434",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9434",
    "source": "Kotlin releases",
-   "published": "2026-12-28T18:48:16Z",
+   "published": "2026-12-30T01:04:49Z",
    "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
    "also": [],
    "sub": ""
   },
   {
-   "id": "23bc3226d145",
-   "title": "build-2.5.20-dev-9394",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9394",
+   "id": "20dd223327f5",
+   "title": "The Startup Crashes Your Kill Switch Never Sees",
+   "url": "https://proandroiddev.com/the-startup-crashes-your-kill-switch-never-sees-77d004413932?source=rss----c72404660798---4",
+   "source": "ProAndroidDev",
+   "published": "2026-12-30T00:59:10Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*uP6FuNiNj2nR8nYtlKNhpA.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "2ff3f9190b7d",
+   "title": "Android Battery Percentage Over Bluetooth: Cars Read 93% as Full; Report Finds Disabled Beta 2 Code",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcjhVTG91UEM4d05fLVpQeVotTTBOcTRxa0lsM2RYT1VBUWxzeUtyNTJQclFvSWpkQ3VUMFlRWFNZZjcwNW9IaXA0NlE2T3p1RE9Ldy1XU0paQkhvV1dLQmZLanpKUnE1NGgwNmx5WjZEZlJlbElyVk1lSzRKYmJHdmlvQ2RJRkF2eFRIRFFxZDFVSjl0Q1kyTmZFaHVLNnZGZjBCRU92NVpMSnJtbzNEbk13UklnN1IyUzNyOU02R3BHSTg2U1RaOFFocDBXTWtjZTlhdkE1S0F0RXg0QzdMSE9B?oc=5",
+   "source": "Tech Times",
+   "published": "2026-12-30T00:34:18Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "95c736f75bd3",
+   "title": "build-2.5.20-dev-9433",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9433",
    "source": "Kotlin releases",
-   "published": "2026-12-28T17:53:01Z",
+   "published": "2026-12-29T23:43:00Z",
    "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
    "also": [],
    "sub": ""
   },
   {
-   "id": "0ef6b26989e2",
-   "title": "build-2.5.20-dev-9393",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9393",
+   "id": "b530a1affc17",
+   "title": "build-2.5.20-dev-9430",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9430",
    "source": "Kotlin releases",
-   "published": "2026-12-28T17:23:10Z",
+   "published": "2026-12-29T21:02:07Z",
    "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
    "also": [],
    "sub": ""
   },
   {
-   "id": "2540772a7a16",
-   "title": "build-2.5.20-dev-9380",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9380",
+   "id": "6d7ab95b1c43",
+   "title": "build-2.5.20-dev-9427",
+   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9427",
    "source": "Kotlin releases",
-   "published": "2026-12-28T13:22:15Z",
+   "published": "2026-12-29T20:13:06Z",
    "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "fbbb7c66d492",
+   "title": "Testing the Recipe: Unit Testing MVI & Compose",
+   "url": "https://proandroiddev.com/testing-the-recipe-unit-testing-mvi-compose-bf09f34b5add?source=rss----c72404660798---4",
+   "source": "ProAndroidDev",
+   "published": "2026-12-29T15:50:20Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*AJp7gnEhuImwi6GsihXvfQ.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "11e493d2b98b",
+   "title": "Migration Debt: From Fragments/Views to Compose",
+   "url": "https://proandroiddev.com/migration-debt-from-fragments-views-to-compose-241d85d29d7e?source=rss----c72404660798---4",
+   "source": "ProAndroidDev",
+   "published": "2026-12-29T15:48:52Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*cvgiBA6sAii6cQDepkMjDg.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "88a024e153d8",
+   "title": "No Android 18 for Galaxy S23 Ultra, Galaxy A54 and These Samsung Phones",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5meEZCc3llcEtMdkZDc29YQ3R2TzlQWFJQQlA4TVRRRkx3YnZrampSS241V281T0xyeGpyVEd3LUJwTENsczBfSjdSWVQ0S1pLN3NHRGdibG45cF9LRWdhUThqRXhwZHhpZnd6ZXp6NHFoWDd4aHQ1NS1Xbw?oc=5",
+   "source": "RM Update",
+   "published": "2026-12-29T12:30:09Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "2925b9185e91",
+   "title": "Your Agent Wants to Draw the Screen. Keep the Crayons.",
+   "url": "https://proandroiddev.com/your-agent-wants-to-draw-the-screen-keep-the-crayons-8150c5779c63?source=rss----c72404660798---4",
+   "source": "ProAndroidDev",
+   "published": "2026-12-28T16:56:59Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*qaK3T3NkMGd7jKrSZwgIeQ.jpeg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "3d40c549a243",
+   "title": "Google Play Invests $1m to Train Africa's Next Generation of Game Developers",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeGFjaUQ1TlR5dFlVUmpYZFhVWWswX1JLODhsMVVrMVJjTEROMHVTbWREUjZnaWZKdUxvaUdLN3BUNjBWVFZMRHd5M1ZwUE5CeGFHUHJCa1l4X05WM2I5ZXgwZEs3NXBXdzFoQURCTkdzeUZzYlQ4M3JWTjRVWUd3bFpGcXFVd3ZpTHVF?oc=5",
+   "source": "Brand Icon Image",
+   "published": "2026-12-28T12:15:00Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -104,16 +175,6 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU1ItUWRWVWtOLWF5WEJyZGdjSmN6TEtCVDdqQVpGWEFpejBueDFPd1IzVVpzS2tzeUN6UENseWhhekQ3NjNBZ3VjR25fX3VTZFhCMHYwT0dYYWp6MHdBd0VEOWZmdmtzckRhb3FkLUt1Z2RLU1lxLWhnejhhZ01vTHh3UlJRNHpudHNYeDJpS0c5UG00VjZtT21hendwTFc3Tmg4SXFsRlMxWGtGOVQtdHRSOUs1UQ?oc=5",
    "source": "Голос Сокальщини",
    "published": "2026-12-28T11:48:19Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "ee69351261a3",
-   "title": "Gentle Monster and Warby Parker launch Gemini-powered Android XR glasses",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdTVMM1FuNlZEc2Fvd0U0U1E4Z2drNS11U2tHVGFJUkxSWmJoNjNVMjZ6Q3dxaFpkV2JDSEoydWtwWVEyejJJVzJYT0kxaFVFRXpRMm5pZXlzUndBRFVYVTNnNHZ5XzFJLVJIMDhGTHVFdE9teU1pbTlhQWhFd0REQ2haeEMzdmpoeGxwWnBzMC1wX2kwdnpKRjZTcDlkS1lSb1Y0?oc=5",
-   "source": "TechTimes Vietnam",
-   "published": "2026-12-28T11:45:00Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -139,6 +200,16 @@
    "sub": ""
   },
   {
+   "id": "fe7c9998e825",
+   "title": "Android 18 May Let You Use One Mobile Number Across Two Phones With a New Feature",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdlF5YkVCbjlpaDEwS1B5ZEFaMURCSkZSZWRZQ1hiOXlsSEREaEVpdjgzM29DNklaR055cEd3dVBFcDNoWlhOTzZFOS1sZGdsS29PaS03NHhjUUxaamxWR0J5MmJKV2pPdWVBZWVCbkp6WlB0YzI4Qk9zMkpnSTZxcWdOOVMybzdMSWFlbVpqV2hOMTBSVk9RYUtoc3hnQ1FPSmJBUXp0VVVmcEs5MW9fSURRQzd0RGlTeGpMcElFdDfSAcYBQVVfeXFMT0MwQ0o5RW85SzJrQklXYVl6cFFxRjRTbWNhQWl3bkJjMmo4b3RkeEIwbVdHeURRdnp2cVdqTUVCOU5XWEQzQkFDQTZ0bDlEZVhTeG84THYyMDhtTEZBakpHcHlDQUU3WHc5SVB1eEVGNTlfUnJhWW05SWVDUFZ3ZUp0V1ZUcXllcEZuUnBaZVJ6SlhqeXdOeUhOdC1HZTRTTGMyWDdqUUI5U0doRE5zTlJ3dW1VNUlEcDN3Q3lxNG1oQVQ3SDdn?oc=5",
+   "source": "News18",
+   "published": "2026-12-28T10:15:31Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "d5eac8cec9df",
    "title": "Google Installs Android Developer Verifier: 24-Hr Delay",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMWIxbEFZUmpCZTJ2eExGcEdwenJwN01XdDRHRFgwUTNFZHdpM1pKaWFPaExBc055dlpQLTlJS1h1SjJEN3lDQzZySzNfbVRBWExRWXJOc2NnUVJfUFNWcFlJMVhxTE1yWUI5MTJKM095WW1ZLU5Ec3c5aFNDdGJVcGdWQnZOY3o3aHhvN3JHN28tQTI4cm1tclFVd09NVm1fWFFXOGw4aGxpQjdCWlg4NVZyN3pqOHp4OFA2Q2V3?oc=5",
@@ -154,46 +225,6 @@
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRbnJLY0VsYUkwcldRaFJzcFAyc0hIVjl4NDB4Z0xKdVVoOXl1aUlrTFc5TV9FdWxxV2M0dkRvLXRBRGtfQXltRUI3T3lhOHhXb0QzT3I0NTRsc3lxQzVDOHRGMzdQRGNLMFFBVUk3bkRfVFNmOFc0?oc=5",
    "source": "Kriptofoni",
    "published": "2026-12-28T08:42:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "4290896f96ed",
-   "title": "Google invests $1m in developer training in Nigeria, others",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcjI1dHZmUnROa3ZPU2hrUGlQeVJIWDdwb0RsNXNLa2VKOUk4WWVLRmRNU1FIRFk1X1owX2Y1YVFQZzU3Z3NoM0VvVWtEc1d3S0htVjU4VGdJTF9VT0ZPUzdUVmFTTVJMOGh0bkZmeE9VN2N0ZkZrR21kQjJYSVRlY3NmRXAyZkVy?oc=5",
-   "source": "Daily Trust",
-   "published": "2026-12-28T05:27:58Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "c687f6666dd6",
-   "title": "How Can Shazam Recognize a Song When You Missed the Beginning?",
-   "url": "https://proandroiddev.com/how-can-shazam-recognize-a-song-when-you-missed-the-beginning-f0b89ad64bf7?source=rss----c72404660798---4",
-   "source": "ProAndroidDev",
-   "published": "2026-12-27T16:31:39Z",
-   "image": "https://cdn-images-1.medium.com/max/1024/1*yymEiB_0GszdPBjr6rCjAg.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "a7058a5c23a0",
-   "title": "okhttp-httpengine alpha01: Catch Silent OkHttp Fallbacks",
-   "url": "https://proandroiddev.com/okhttp-httpengine-alpha01-catch-silent-okhttp-fallbacks-23522ec813fc?source=rss----c72404660798---4",
-   "source": "ProAndroidDev",
-   "published": "2026-12-27T16:30:06Z",
-   "image": "https://cdn-images-1.medium.com/max/1024/1*JdcPHbDpA6S759WB_dmscg.jpeg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "ba9b4c4e7f1e",
-   "title": "Android 18: These Samsung models should get the One UI 10",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa1FsZTZaYU1qVGd0dllONXYzal9GVHBxVHJzeWowaDdKTHV6TFl4dUp1aDZ3Z1VEWFJRZVdYTUlRLWNGT2c3dUxJb2htb2lOX0tBTXZkWnNTVmxoaUtyY2NGVnNJZ3ctdFRsQ0NCOXZ6d2VTUThxNTF6NERONVpFQVJfX1NiODVjT3Q1eGpPcWxWWlFOSGZOUWJIZlppZGc4?oc=5",
-   "source": "Teltarif",
-   "published": "2026-12-27T07:00:00Z",
    "image": "",
    "also": [],
    "sub": ""

@@ -1,9 +1,41 @@
 {
  "id": "tech",
  "title": "Tech",
- "generated": "2026-12-29T05:21:15Z",
+ "generated": "2026-12-30T05:21:21Z",
  "max_age_h": 48,
  "highlights": [
+  {
+   "id": "d67f36dfc85e",
+   "title": "Unauthorized exfiltration from a testing environment",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "source": "Hacker News",
+   "published": "2026-12-29T14:16:35Z",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg",
+   "also": [
+    "Lobsters"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "6dcb883e8d2b",
+   "title": "Datasette video advent calendar retrospective",
+   "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "source": "Simon Willison",
+   "published": "2026-12-29T20:24:35Z",
+   "image": "https://static.simonwillison.net/static/2026/datasette-advent-grid.webp",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "41fc12d059b3",
+   "title": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
+   "url": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "published": "2026-12-29T06:03:00Z",
+   "image": "https://res.infoq.com/news/2026/12/lightpanda-1-zig-browser/en/headerimage/generatedHeaderImage-1798034716585.jpg",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "9471b3b20c3b",
    "title": "Zenless Zone Zero - Official Kafka Character Demo Trailer",
@@ -18,22 +50,328 @@
    "sub": ""
   },
   {
-   "id": "930ad36c1ab6",
-   "title": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
-   "url": "https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "published": "2026-12-28T12:00:00Z",
-   "image": "https://res.infoq.com/news/2026/12/uber-failover-testing/en/headerimage/generatedHeaderImage-1797945964383.jpg",
+   "id": "91b3eb0864a8",
+   "title": "OpenCode 2.7 changes what AI agents can do even when shell access is blocked",
+   "url": "https://thenewstack.io/opencode-code-mode-api/",
+   "source": "The New Stack",
+   "published": "2026-12-29T17:26:10Z",
+   "image": "https://cdn.thenewstack.io/media/2026/12/19c33d22-milhad-67peepejqic-unsplash-1024x724.jpg",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "7e82406d1d5f",
+   "title": "What are Capability-Based Systems? (2016)",
+   "url": "https://www2.seas.gwu.edu/~parmer/posts/2016-10-31-capability-based-systems.html",
+   "source": "Lobsters",
+   "published": "2026-12-30T04:33:56Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
   {
-   "id": "c3783fcb935d",
-   "title": "Astryx: Building a Design System With the Community",
-   "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
-   "source": "Meta Engineering",
-   "published": "2026-12-28T17:00:17Z",
-   "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Meta-Astryx-image-1b.png",
+   "id": "5f3bfd0ce70c",
+   "title": "String operations are evil (2025)",
+   "url": "https://boppreh.com/strings",
+   "source": "Lobsters",
+   "published": "2026-12-30T03:20:37Z",
+   "image": "https://boppreh.com/preview.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "211ce405fea3",
+   "title": "File descriptors with strings attached",
+   "url": "https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/",
+   "source": "Lobsters",
+   "published": "2026-12-30T02:08:21Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "cf17c55451e1",
+   "title": "I'm Leaving GitHub, Personally",
+   "url": "https://matthewsanabria.com/posts/leaving-github-personally/",
+   "source": "Lobsters",
+   "published": "2026-12-30T01:32:46Z",
+   "image": "https://matthewsanabria.com/posts/leaving-github-personally/feature.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b040620bf0b0",
+   "title": "Quoting Amos Wenger",
+   "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+   "source": "Simon Willison",
+   "published": "2026-12-30T01:19:23Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "465031c9088d",
+   "title": "AI coding agent benchmark shows single instruction rivals structured skills",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbW1Wd3ZfMTNtU3IyQzJ2R1ZLb3Y2NTlLMmxxVDhvOENJQWVrRTBBdnVzeFVPUXhfOHNwRDY5bFBzUGtCSVBFZ1RVMFJaUFlaN3Jaa0UxaXYzYVdJSm5BQ2lCcjNnWm9yN0FleWUwTzJRMldJaFU2dlJCOXMtWVlGQlFiaWU4c3k2X0ZiWjFyUkQ0VVZzMEVzbHVxZ3doOGR5VnRneXVvRWU2elY5ZExoQ2RTMNIBuAFBVV95cUxNOEtDUzhZQkJmQTBUUUx0VXpJUldmX0phdjlxRFpKTjZtdkpOVzk5a1hscEZmY19wMF9RWDVybnc4bi1yZXhsUFdKVEtOWlZHbGx1ellmSUVXNFA2N3ljSXdRZmhfa0xBbTY4cGhXYmNRQ3lJdVpjQXN3VXBuRzBMRFJ0dl9ubkFOd2ZSTndLeHJQdlVuaWthWk1OaG9sVHdvYXRUNXM1Y2FmempLS29NWmpVOU9oQnpI?oc=5",
+   "source": "TechGig",
+   "published": "2026-12-30T01:18:05Z",
+   "image": "",
+   "also": [
+    "The Decoder"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "1c432229f396",
+   "title": "Happy 17th Birthday to Krebsonsecurity.com",
+   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "source": "Hacker News",
+   "published": "2026-12-29T23:33:38Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "4741d69143cd",
+   "title": "Postgres ships annually via a mailing list, about 30 committers, and five-year support",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPakRONjF5UkJyWmh4d0dDcFYzS3JGeDFXN2tiejcwQnpfSEYwV0l2WXR1NHRGX0pwRUd5VTd0ZzZNaUV3bExDU0ktY2xiQWZGS1FXeHlQTnpTY1g2aHQ5WjBLTXBRN2hzVXFhZlZKVVZEUmNveXRoWW9ZOHk3WGJYNVZwSTNQNU9MSUI5ck9FUFcydzJ1bWp1Y2tFS1g0RlV2TmtySjF3Ql9GU0hxNkxiZXF0OA?oc=5",
+   "source": "news.lavx.hu",
+   "published": "2026-12-29T23:18:06Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "acd2a1d935b8",
+   "title": "A single chat request stalled a Node.js health check for 8 seconds — before the AI model was even called",
+   "url": "https://thenewstack.io/vercel-sdk-event-loop/",
+   "source": "The New Stack",
+   "published": "2026-12-29T22:55:45Z",
+   "image": "https://cdn.thenewstack.io/media/2026/12/3bd0c9a4-getty-images-5sjdqfx79oc-unsplash-1024x682.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "48fe7c8261a1",
+   "title": "Why is everyone making the same game?",
+   "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+   "source": "Hacker News",
+   "published": "2026-12-29T22:09:08Z",
+   "image": "https://hkattelu.com/images/mirage/neon-breaker-zh_hu_6cf982bcfb24e77e.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c19e9894d10f",
+   "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+   "url": "https://latent.space/p/dailygram/",
+   "source": "Latent Space",
+   "published": "2026-12-29T21:57:06Z",
+   "image": "https://i.ytimg.com/vi/Qsw8ZwEOick/maxresdefault.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "81e160dd4034",
+   "title": "Ask HN: Best short but information dense books?",
+   "url": "https://news.ycombinator.com/item?id=51109767",
+   "source": "Hacker News",
+   "published": "2026-12-29T20:50:58Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "8aff43deddca",
+   "title": "A 26-year-old glibc bug that gives you root without a password",
+   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "source": "Hacker News",
+   "published": "2026-12-29T20:01:30Z",
+   "image": "https://wakefield.co/og/research-glibc-lpe.png",
+   "also": [
+    "Lobsters"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "d76e741fd005",
+   "title": "How AI Cloud Architects Redefine the CCOE",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zY0F3eFljWU1KS2VJXzI5Z2g5SmJrVEhBLUh0RTlOUkhhQnYtWmxlN1hZeTBBWEhVVGdOd3hZank1ZUwyWGs3TlFNM296aGdTVWZSNnVKZnBLQVpYY1BIc052cUJVN2MycXpBM29scWxBUURJY0c4T1FB?oc=5",
+   "source": "Gartner",
+   "published": "2026-12-29T18:51:10Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e0b3986510e5",
+   "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+   "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+   "source": "Kubernetes",
+   "published": "2026-12-29T18:30:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "13192ffacd3b",
+   "title": "QCon AI New York 2026: The Future of the Engineering Org",
+   "url": "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "published": "2026-12-29T18:06:00Z",
+   "image": "https://res.infoq.com/news/2026/12/future-engineering-org/en/headerimage/generatedHeaderImage-1798560678206.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "3a3a20023562",
+   "title": "Should you still roll your own AI SRE?",
+   "url": "https://thenewstack.io/diy-ai-sre-limits/",
+   "source": "The New Stack",
+   "published": "2026-12-29T17:28:17Z",
+   "image": "https://cdn.thenewstack.io/media/2026/12/6ec7538b-thumbnail-41-1024x576.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "fa11f2ce809d",
+   "title": "Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it",
+   "url": "https://thenewstack.io/claude-opus-vs-fable/",
+   "source": "The New Stack",
+   "published": "2026-12-29T16:30:00Z",
+   "image": "https://cdn.thenewstack.io/media/2026/12/7ebb29ba-anthropic-claude-wide-shot-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "00753872fe9c",
+   "title": "AWS Credential Daemon: What It Means for AI Agent Secrets",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObEZEckhDVlQzNzBDOGMyUS1sSlpRSDE3VnZwSURvek1kN3VaRGI5SE00N3ZzV1FyR3VHVHZaRE94S2xFUjA5QWhzc3hzY09FTVVZVGVrUG93ODB5WUtZMEZlNFVSaVh6UDlvN05pc2RrREZOWWJ0dEdyMmdYRzktRGk1eVJMUU84U0hwbHZVaU4?oc=5",
+   "source": "GitGuardian Blog",
+   "published": "2026-12-29T16:09:47Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e539e505f7e7",
+   "title": "Meet Blood, the new programming language from the company behind OpenCode",
+   "url": "https://thenewstack.io/opencode-blood-web-framework/",
+   "source": "The New Stack",
+   "published": "2026-12-29T16:00:00Z",
+   "image": "https://cdn.thenewstack.io/media/2026/12/41e83a37-screenshot-tool-20261229205148-1024x576.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "76ad3cf618ce",
+   "title": "Kafka (@kafka5): \"Day 41: Kafka Streams Fundamentals\"",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGLW9TREhlamQyZkhDTkp4UWM5aHRjODJhMktNNHM0dDZDN29GNUZscmdQcDY1QlJIR2dLWW5TekZGRm5BSWU0RFdOQ3ptZW54YzE0WDBDb2I?oc=5",
+   "source": "Substack",
+   "published": "2026-12-29T13:30:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c3f1ca21fe5a",
+   "title": "2026: The year AI rewrote the rules of software testing",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUHktRmdKR29VVEMzRk5pN1B5QkhpZTUzZVZPaUFXNVU1MXRyNjFzZUZiVHhEeUZLUVI5UmNXREhvWmQ5bUFYTDlKUlhNcnk2d181NWxVbzhsSEY1THlCT2ZralZhVlJINnVsVEhlM3J5Rkl3aHJLLTlaOXdvamVsMmZLNFFRaVF5YlQwdWlibE5kODhq?oc=5",
+   "source": "QA Financial",
+   "published": "2026-12-29T12:05:22Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c699bb1820dc",
+   "title": "AI Coding Agents Are Changing How Developers Work, From Half-Open Laptops to Smartphone Screens",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONzZhTFZlVERTSDBjdFcxcXV4YXRTQ1VVVkp4ZDMwc1NwT0NCaEl2RUFCSzktbGdiLXFoWVQwZUhmUC1RenJhMnBzdTc0c3l4TW9lcV9WaEZ4WFN0eXVCQ1dHRkZxZ2F3MFlQNnhuZUM1VmJLR0ZCT1RnSFB4OUpMX3hzSXJOZkQwVlI4VFVxeTdRZDM0OTJmeFZzTktnT0FXcWlzeW5OdEJBUVQ5eVgwRnYzZENXLUVqcEpJ?oc=5",
+   "source": "Tekedia",
+   "published": "2026-12-29T11:43:35Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "da51d87934df",
+   "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
+   "url": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "published": "2026-12-29T11:00:00Z",
+   "image": "https://res.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/en/headerimage/header-1798466130294.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e7f23344394e",
+   "title": "A one-line Postgres ALTER can freeze a busy table for a minute",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTE5EcGNDNHNva19sSkV3RDNGTHMtSkU2TzZEY2VLb2o2MVdoTzdRQUJWaUpMUTZ6RDU0VTllNW5uNE81V2ZUdm9Dc2g5VlBsQ0JMdXB3XzI2ZFZLTnN0ZmRyQnhwRldvbk9adzBXeTk1ZEFyVGVnWlliRHh2dVpyZ2xCU1RNZlBaVzhvdVBvU1FKNzJrbGc?oc=5",
+   "source": "news.lavx.hu",
+   "published": "2026-12-29T10:16:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "98f0f716b1a3",
+   "title": "Prisma Compares Managed and Self-Hosted Postgres for Small Teams",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTU0wN0pWZGduR2ptSXlUdlBOd21mLXZweVRaa2UzMFJrc0dibl9temJScnNGOENRUXZJNE5TcFgtYjNTM2xLV3p1Tm1DZFdaa3JqSXFEMzJvcjZ4X0dLcFUxNi1pS2VOQlZXYnh4UVZqSlBtV3V0U0VQUHg4V0VCZWtXR201ZnYzQUtYcHVxYXk2ZXIzaTVLU0pBdkFUdTFVeG0tOVdwbk1IMU1aMXByWDUtNFlFcGpS?oc=5",
+   "source": "AiThority",
+   "published": "2026-12-29T08:53:22Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "3a08ad70fb7c",
+   "title": "ClickHouse Reaches $25B Valuation With $500M Round to Power AI Agents",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSFVrLVh0RGVubUZORTIzckU3UldnVks3Y0laM1IzVVBqUHVua2xZNlBLOXctUDN2eWRhX0Nic1ZvLVh1OC1JZ3JKOHBfQXF3OTJuQmkta09KeWVYeWFtXzB1WVlRUFhZbG1tTWI4cE9hQzZEa1N0SVJYT3Y0dEczeHJTVmVhM0NVOGl3enotR05CTVAwY2t6LTdNOHh4cUgxTFFQdXBCeWo?oc=5",
+   "source": "AI Insider",
+   "published": "2026-12-29T08:52:07Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "897201173434",
+   "title": "New functions you might have missed in 2026",
+   "url": "https://clickhouse.com/blog/new-functions-2026",
+   "source": "ClickHouse",
+   "published": "2026-12-29T07:38:12Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a47400f60751",
+   "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+   "url": "https://latent.space/p/ainews-declaude/",
+   "source": "Latent Space",
+   "published": "2026-12-29T06:27:20Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "8d85b753226b",
+   "title": "Namespace - Developer Cloud Infrastructure",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9sMEpOT3lVd0UtRTNOSmpNeDk2TnhVOXNaVWtlbXloYTN1b1VTWmhUS2NyTjRaVHcwMkhDREZiTzBUYUk?oc=5",
+   "source": "yespress.io",
+   "published": "2026-12-29T06:02:22Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "ccaa5d202e35",
+   "title": "IBM's Bob 2.0 coding agent bakes governance into enterprise AI development",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVUk0YzQ3elVzOV9ZRUh2dDh0LVE2T2RMWGNZMXkwZzd2X1lxUGltNUF1Vm82amFDbjUzY2gyOUN3NjFLNUJ6R1QwNS1mQWctTG8xSWg3X3VjYXJvZXlmdE9GcjBFUmc3UlBSU1gxcG1MS21QSW5qTkRHVnhYMXItb1VMazBjdDNlM0w4WGlRMDBtaEtrYjBHUnp1bzNEUFRCNW1WZTVB?oc=5",
+   "source": "news.lavx.hu",
+   "published": "2026-12-29T05:45:43Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -50,127 +388,13 @@
    "sub": ""
   },
   {
-   "id": "b312e68e8a3c",
-   "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
-   "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
-   "source": "Netflix Tech Blog",
-   "published": "2026-12-28T16:47:45Z",
-   "image": "https://cdn-images-1.medium.com/max/1024/1*_v3FAo4-9mzPW4jx2v6BKA.gif",
-   "also": [],
-   "sub": ""
-  }
- ],
- "feed": [
-  {
-   "id": "897201173434",
-   "title": "New functions you might have missed in 2026",
-   "url": "https://clickhouse.com/blog/new-functions-2026",
-   "source": "ClickHouse",
-   "published": "2026-12-29T03:34:58Z",
-   "image": "https://clickhouse.com/_next/image?url=%2Fuploads%2Fnew_functions_2026_banner_7fd8f1e98a.png&w=1200&h=630&q=75",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "066fa982e30b",
-   "title": "The recovery of the Morris Worm's original source code, after 38 years",
-   "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-   "source": "Lobsters",
-   "published": "2026-12-29T02:54:04Z",
-   "image": "https://static1.squarespace.com/static/5a01100f692ebe0459a1859f/5a01202be2c48324aeddc117/6b2ffabc29f7a7102129a8d5/1798488052596/simulation-1in7-vs-0in7.gif?format=1500w",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "f76234abac8e",
-   "title": "Using Merkle trees as a final line of defense (and a challenge!)",
-   "url": "https://blog.magnolia-ca.eu/signer/",
-   "source": "Lobsters",
-   "published": "2026-12-29T02:09:25Z",
-   "image": "https://blog.magnolia-ca.eu/images/magnolia_signer.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "b76f4a1e6678",
-   "title": "Effective ML Revisited (2011)",
-   "url": "https://blog.janestreet.com/effective-ml-revisited/",
-   "source": "Lobsters",
-   "published": "2026-12-29T01:42:21Z",
-   "image": "https://blog.janestreet.com/static/img/header.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "02098b1a61cb",
-   "title": "Removing a fraud prevention test from Claude",
-   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-   "source": "Hacker News",
-   "published": "2026-12-29T01:18:53Z",
-   "image": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "f2045e9afba3",
-   "title": "ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement",
-   "url": "https://arxiv.org/abs/2612.17672",
-   "source": "Lobsters",
-   "published": "2026-12-29T00:19:08Z",
-   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "b7fd4e6c1bdf",
+   "id": "511d3539a7b7",
    "title": "Circuit Breaker Labs CTO Arul Nigam Says AI Chatbots Need Crash Testing at Scale on Tomorrow, Today",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUzBjbVZWWUUtZGdsbm91SUdYaGRERGxkNHZBLTRLSjBiMUFMSG9QRGtVVFBBVjlfRnBlaHVzQXNuQmxjN0N0LWJiYjRzeGh1b1VqWEJRcVFMQ1FoaDJ3RnUwbW4zQzR2M3NNQzFXTXBLLTBHb045SUJRTGdGT3BQcHlnRzQ4cGh0cGUzbmpWSFdEVWRibEFLTXJTbEc3WUxGYUMtaHNFZDRLTlVhZ0Vhd2xNSnFlSERkbFhwNDN3S3oxTGM4SnluRUZEMTNuZGRVc0hfbERKcjRkTnlFQy1GSTNWN002QQ?oc=5",
-   "source": "IndyStar",
-   "published": "2026-12-28T22:33:04Z",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUnN1U2kydjF1WktRVnF1WXZZX1otSEhxQkdYWU5ubkVSU1piZVlTVFU2Q3lQZmFvS0Rmd2hia3RRNHViR0ppQlExbUNBdTVTLU0yR1JnYUM3X2VIQmJhQUFRMldmenJSRFVNZEFkbEtiZUpXeGhLeUFsQV80TllHTTNiYk92TUpZOUpyS1JCeHlwWlc5eUlWVDVYUFVxQlpKdFNQclYySHBFZWhXb2FJWWVRY21zdnFwSWx2TFVMajFYZzltbmpJRUoxeTZid200MlQ0QkxxZ3d3SW96dE5nWjU3aTZpTHRjUy1tOA?oc=5",
+   "source": "Akron Beacon Journal",
+   "published": "2026-12-28T22:40:03Z",
    "image": "",
    "also": [],
-   "sub": ""
-  },
-  {
-   "id": "b21333ec0de9",
-   "title": "Claude Code’s creator asked AI to prevent 90% of past bugs. It got to 40% overnight.",
-   "url": "https://thenewstack.io/claude-generated-ci-checks/",
-   "source": "The New Stack",
-   "published": "2026-12-28T22:18:29Z",
-   "image": "https://cdn.thenewstack.io/media/2026/12/dda1616d-imkara-visual-euloim1zo1s-unsplash-1024x683.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "6d30b833ec75",
-   "title": "Check if Claude Desktop's hidden device check ran on your computer",
-   "url": "https://github.com/LayoutXML/Umber-Finch-check",
-   "source": "Hacker News",
-   "published": "2026-12-28T20:36:56Z",
-   "image": "https://opengraph.githubassets.com/e81411ce53aa337104c1a87187075f2b3b426cd3a381490384b32456c4fa36b4/LayoutXML/Umber-Finch-check",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "026ab63c0725",
-   "title": "Time to DeClaude",
-   "url": "https://de-claude.net/",
-   "source": "Hacker News",
-   "published": "2026-12-28T20:36:07Z",
-   "image": "https://de-claude.net/art/cover.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "e462367be38a",
-   "title": "Linux man-pages are no longer maintained due to lack of funding",
-   "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-   "source": "Hacker News",
-   "published": "2026-12-28T20:16:25Z",
-   "image": "",
-   "also": [
-    "Lobsters"
-   ],
    "sub": ""
   },
   {
@@ -194,31 +418,11 @@
    "sub": ""
   },
   {
-   "id": "ea947c1ad485",
-   "title": "OpenSSH packed more than a year’s worth of changes into 10 weeks — with help from AI",
-   "url": "https://thenewstack.io/openssh-ai-vulnerability-scanner/",
-   "source": "The New Stack",
-   "published": "2026-12-28T18:44:24Z",
-   "image": "https://cdn.thenewstack.io/media/2026/12/9e53026f-allison-saeng-p41rhm6ivjo-unsplash-1-1024x576.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "e2ce9b12fe2a",
    "title": "Inside WalListener: Open sourcing and technical deep-dive",
    "url": "https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive",
    "source": "ClickHouse",
    "published": "2026-12-28T18:42:51Z",
-   "image": "https://clickhouse.com/_next/image?url=%2Fuploads%2FInside_Wal_Listener_Open_sourcing_and_technical_deep_dive_1dd05baf88.png&w=1200&h=630&q=75",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "bee5b5c04bf7",
-   "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQjJKV1dzcDM5UlVuT0pQYmJPOGhtc2tZd0pFRVRpeHpvZWVidG9aTVZBTmdiMGxlSWNZNGFPRXcxVUNwMXJUaGMyakVNZDdvVl9UbVNXb2JHZklsRjhvQzBXZTZmaG5pZHg2ZERtUWZGTWwwbHhBU2duZUdJLTRsTG9zdl90ZGFLaTNyMEpCb1Vzbm84U3R3OS1TRk0?oc=5",
-   "source": "The Decoder",
-   "published": "2026-12-28T18:41:12Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -234,6 +438,26 @@
    "sub": ""
   },
   {
+   "id": "c3783fcb935d",
+   "title": "Astryx: Building a Design System With the Community",
+   "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+   "source": "Meta Engineering",
+   "published": "2026-12-28T17:00:17Z",
+   "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Meta-Astryx-image-1b.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b312e68e8a3c",
+   "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+   "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+   "source": "Netflix Tech Blog",
+   "published": "2026-12-28T16:47:45Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*_v3FAo4-9mzPW4jx2v6BKA.gif",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "41b034ca2241",
    "title": "How Meta’s Andromeda Evaluates More Than a Billion Ads per Second",
    "url": "https://blog.bytebytego.com/p/how-metas-andromeda-evaluates-more",
@@ -244,32 +468,12 @@
    "sub": ""
   },
   {
-   "id": "55f3299329e6",
-   "title": "Human code review may not survive 2027",
-   "url": "https://thenewstack.io/human-code-review-2027/",
-   "source": "The New Stack",
-   "published": "2026-12-28T16:01:00Z",
-   "image": "https://cdn.thenewstack.io/media/2026/12/d5021721-tai-bui-grcmd1fvucy-unsplash-1024x683.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "fac814d7de66",
    "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
    "url": "https://latent.space/p/ai-media-2026/",
    "source": "Latent Space",
    "published": "2026-12-28T15:00:00Z",
    "image": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/6bf1c04c-84a7-46e5-b024-ebbe787e738e/AI_media_feature_image.png?t=1798036267",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "6b72b90c970e",
-   "title": "The biggest barrier to agentic AI will be security data, not intelligence",
-   "url": "https://thenewstack.io/agentic-ai-security-data/",
-   "source": "The New Stack",
-   "published": "2026-12-28T14:32:00Z",
-   "image": "https://cdn.thenewstack.io/media/2026/12/17c378f9-getty-images-pamzgvziyje-unsplash-1024x683.jpg",
    "also": [],
    "sub": ""
   },
@@ -304,121 +508,11 @@
    "sub": ""
   },
   {
-   "id": "2d6273ce8a51",
-   "title": "Designing AI Interaction to Foster Creativity and Help People Engage with Each Other",
-   "url": "https://www.infoq.com/news/2026/12/design-AI-interaction/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "published": "2026-12-28T11:39:00Z",
-   "image": "https://res.infoq.com/news/2026/12/design-AI-interaction/en/headerimage/header-1798453141241.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "74d050f4c581",
    "title": "Suspected Claude AI Clues Spark Debate Around Stunning Unofficial Final Fantasy VI HD-2D PC Remaster, as Developer Denies Using Any AI in Development",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWW02Sjhab1ZYY0Ntb2tkN1FZclhjWDdHcUxsR1AxbGd4dDdId1ViWGw0UXZSQUVaeFB6bnJ0cHRNNmJQN3RnUVpZLWtzMGZYUlhCcUFhTzFVQVNfZWhqOGUwM2NjZ2VxYjFTNzZucmtrTTNXZ3FlOExLVEU4OC1lUTBZakV6UdIBiwFBVV95cUxNdERBb0VDekJNelJfUkZQRXU0Vm8xLXhBY3gya2NZTlZPa2N0bmdycGcxZl8yQXBpQWpGSWRJbWttZHFidlRIOENiNTNTMW5ZRElpT0Nva01WMzJWVFg5TGdlaHg5RUZkcE5UQVVJdU44eUhYd1Y4OXVLdDJEb3VBbVhEUHlDcWdRakZJ?oc=5",
    "source": "Wccftech",
    "published": "2026-12-28T11:32:15Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "b636af8c42c2",
-   "title": "Article: InfoQ Java Trends Report 2026",
-   "url": "https://www.infoq.com/articles/java-trends-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "published": "2026-12-28T11:00:00Z",
-   "image": "https://res.infoq.com/articles/java-trends-report-2026/en/headerimage/architecture-trends-2026-graph-1797929720938.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "f49520fe9865",
-   "title": "From Graphics to AI, Epic and Unity Race to Speed Up Game Development",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ERXVVUzNmMDVxazM5NEJfVnVWMHRzNWVfYTBXY0FmekppNnhqalZ1UlM3MTFqNk5fOFQwTTRTU3ZoZ2JjRGk1OGdMZkYyQ2syUUFEWmZJR2lGNzJNS3E0TDgwSXQxSlZneDJvOEVvbFPSAXRBVV95cUxNa2lqMndUaW5SSk5vSThFMVVNbm1rR1JiTWtLdUJveXFLUFJzTndkT2M3dV9DcmFHQTk1M2UycENYS0d3YVBJNlhFdFdvQ1lybFNDYjdyVXVGWXRZVEM1MFF1ZnRwWTFjU3R5Y3J3dHU2SVEzaA?oc=5",
-   "source": "IT조선",
-   "published": "2026-12-28T02:18:03Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "26e62910ae53",
-   "title": "Transactional outbox pattern closes the database-Kafka dual-write gap",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUUt4V0pyZ2prbzlMRjQzUi1YQ2dyYVd0bXVLYmtxdDBxNUl6cF9MMHgxWnN1dHRNY2ZFNnlxanJEU0paU2p5cVV0Q0VuaEh6T0tSQkVxU0FxWlFUbG9TVTNGMDYtZzJkMmRSa2ZHNnZyZHhVNXphVFRkTEFkMFI3Y09IRGJjcUVUOWlwSlV1SWd3SzhBN3hKa1FJeGZ2WUk?oc=5",
-   "source": "news.lavx.hu",
-   "published": "2026-12-28T01:47:59Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "82ec12b427ab",
-   "title": "Alexey's favorite features of 2026",
-   "url": "https://clickhouse.com/blog/alexey-favorite-features-2026",
-   "source": "ClickHouse",
-   "published": "2026-12-28T00:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "0653e150aeda",
-   "title": "ClickHouse 26.12 Stable Released",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IZS10enNORnFvbkswRkhLbHpJZ2dMSkxGUEREQXNkUG1rRzZpS2RaRHJJM2EzbDhRUGxTUGdUMzlaSjZOcjdoMWhSYTBFamFqaldIblRxTUFxUWtPSkU0UVc2eUMyUF90Zi1pelM4Zk8xOEFy?oc=5",
-   "source": "App Developer Magazine",
-   "published": "2026-12-27T22:30:24Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "60f3ef0f10e8",
-   "title": "Best of 2026: SpaceXAI’s Grok 4.5 Undercuts Anthropic and OpenAI on Coding Agent Pricing",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFBYZEZhQW11bUNtTlVUbUowRVFrSUdjYkFhX2huNVRxOUI0YnMybXVza0RVMlc2ZWZPZTFFcnFrWXFUWXdKcFVZYURWdHhOZ3dlTjN6Wl9hVDN0UWJyX2wwR3RxZFY1bUE0MW5lbHFiOFlucE9CNDV1YUo4bDdUQi16ZW11ODVZdFZIUmFkeGJ2Um14cUFNbXVXM3h2OUpXeHFnbGhrZTE?oc=5",
-   "source": "DevOps.com",
-   "published": "2026-12-27T20:18:38Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "c4e3288fba78",
-   "title": "The hidden cost of AI, and why observability is the fix",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLVdDN1EyM1RTdEYtLTlOM3BnWWZKZmhhVTZfTU5ITzVPVTBBQnBoY3VrM21WdkpYQzVWZUsxeUg0MUhPaWk5eWdNVFpxVmdqcDI0MWRNa0NCN053VTJQVnlfdFlCT3VOZVpuZzB5R2dyRF9XQmtOdlVRN0tTb0paamN4a09fYWFzcnlVVTdYTW45Ymc2ejU0TTh1TTZKSGIzQ0hnZHdaSEVwYjRGMTR4T1hiSlFzd1FnaXN3X3lQZEY1dzZLSDlEYU1DVGxqcW8?oc=5",
-   "source": "Technology Decisions",
-   "published": "2026-12-27T14:10:07Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "71aef398ebb3",
-   "title": "Publishing Git repos with a static site generator",
-   "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-   "source": "Simon Willison",
-   "published": "2026-12-27T12:25:25Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "865e9b7a1706",
-   "title": "Endings and Beginnings",
-   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-   "source": "Simon Willison",
-   "published": "2026-12-27T11:54:04Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "577c5aa62caf",
-   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-   "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-   "source": "Simon Willison",
-   "published": "2026-12-27T10:05:56Z",
    "image": "",
    "also": [],
    "sub": ""

@@ -1,15 +1,35 @@
 {
  "id": "mediation",
  "title": "Mediation",
- "generated": "2026-12-29T05:21:15Z",
+ "generated": "2026-12-30T05:21:21Z",
  "max_age_h": 48,
  "highlights": [
   {
-   "id": "afa89eb9fea2",
-   "title": "Floxis launches ad monetization engine for web, mobile app and CTV publishers",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONDNCSGdsYjBtbHJKQTRtdGNjSTBzOW0yeTY2eEtZb0lLaVlncldYUTVJcF81Mk5hYlRHX2IyWXJKMXVkUXc5QlVqSnFFS3FkVUpjRE41a2NpVWtWQ1JWMWJVSVhoMlZSYnh4NWRZa0RmODN3Y1c1Q1M2QjFoTVQwWFllQlFSaGZObjM5UzVEaFlkVC12UEpNcg?oc=5",
-   "source": "openPR.com",
-   "published": "2026-12-28T11:53:06Z",
+   "id": "4a73dd7bfe8f",
+   "title": "How mobile games growth evolved in 2026 and what to expect in 2027",
+   "url": "https://www.pocketgamer.biz/how-mobile-games-growth-evolved-in-2026-and-what-to-expect-in-2027/",
+   "source": "PocketGamer.biz",
+   "published": "2026-12-29T11:00:00Z",
+   "image": "https://media.pocketgamer.biz/images/142753/90522/oleg-shlyamovych_l660.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "130dcf3e6681",
+   "title": "Global Expansion Symposium Held in Beijing: Moloco, GatherOne, and TopOn Discuss New Growth Opportunities for Chinese Enterprises",
+   "url": "https://www.financialcontent.com/article/getnews-2026-12-30-global-expansion-symposium-held-in-beijing-moloco-gatherone-and-topon-discuss-new-growth-opportunities-for-chinese-enterprises",
+   "source": "financialcontent",
+   "published": "2026-12-29T16:00:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.bzRgUjcvYmMkJxPCfptUlg&w=640&h=360&c=14",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "1c1e8f366710",
+   "title": "Liang Xiaoling - Founder and CEO, TopOn",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5aSXFBMDdBZmd6aUhXbXhveFRtbjl3STJzQU1CUUxiOGU3cWtId1lULWlDOExEM1ZaaGFsdWEwM29LRGpXNTFDXzFR?oc=5",
+   "source": "yespress.io",
+   "published": "2026-12-28T08:00:00Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -18,6 +38,7 @@
  "feed": [],
  "sources": 61,
  "sources_failed": [
+  "Gamigion",
   "Lancaric"
  ]
 }

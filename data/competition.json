@@ -1,32 +1,37 @@
 {
  "id": "competition",
  "title": "Competition",
- "generated": "2026-12-29T05:21:15Z",
+ "generated": "2026-12-30T05:21:21Z",
  "max_age_h": 48,
  "highlights": [
   {
-   "id": "67fe00c958c0",
-   "title": "AppLovin is up 74.1% in the fourth quarter while Nvidia falls 37.9%",
-   "url": "https://www.openingbelldailynews.com/p/applovin-nvidia-fourth-quarter-dec-28-2026",
-   "source": "openingbelldailynews.com",
-   "published": "2026-12-28T04:46:00Z",
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/c30a6d09-cf73-4450-a825-bf88947cff01/upload_991b2d647978cd40.png?t=1798447648",
-   "also": [
-    "Opening Bell Daily"
-   ],
+   "id": "9911c4896830",
+   "title": "AppLovin xStock (APPx) - $497.50",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlblR0bnB1Um1TaDlSMTBtSEZrTEp3TEhHZThSRWtMYVJ6QjA2XzlmYUpNQWdoM3NLdXNNMTJkS2FPcF9XaDFpVGlWWlV4NWNVUFlESHNkRkN6T2VRdmc?oc=5",
+   "source": "Bleap",
+   "published": "2026-12-29T21:23:00Z",
+   "image": "",
+   "also": [],
    "sub": ""
   },
   {
-   "id": "c0229350ae59",
-   "title": "Inshorts Group Names Former InMobi APAC Revenue Head Gaurav Jain As CRO",
-   "url": "https://www.bwdisrupt.com/article/inshorts-group-names-former-inmobi-apac-revenue-head-gaurav-jain-as-cro-640162",
-   "source": "BW Disrupt",
-   "published": "2026-12-27T13:28:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.dTo1PmtuTSYCmHcYqeIO_g&w=640&h=360&c=14",
-   "also": [
-    "Best Media Info",
-    "BMI"
-   ],
+   "id": "7f69e81fd2f2",
+   "title": "96% of Criteo Votes Clear a Step to AppLovin’s $27.50 Offer",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR1N2YTNydlVBLTFNSTNXRmdKaElKTHZ3NkZnbkpLZVRoMC1uRnZaWHd0TVU5aGpmUlh4dnZCUm80Y0ZCc2phMXJvVGg4X2R2cldRMXFFdjdGZmtUdzdEbjZoZ3FsdDktOFlDVXBxYlp3ampHTWpxMjdVRFpLaldnVEtBeXhRUDN2bkRoQlVpc05MQ3lqV29EY3FYM1h0X3M?oc=5",
+   "source": "FourWeekMBA",
+   "published": "2026-12-29T20:14:02Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "fd2ae6f72b8b",
+   "title": "Moloco cuts pipeline runtimes 65% with Iceberg lakehouse",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX3lTMk5hVWItb1ZDWGlvQ2xFcGlKVTgwRnIyMEFhMjQ0YnZLcUhNUHNBdFJFT0M5NThseTlUVWlHaVNkSXFoMnJQbmg1aTJfSzhmYXlPWmZNQUtmUzBFSUdfekM4RUVzMGJYVG8xMDhhaE56YzlUWWFZcEJNM2ZjNHZXdTNIM1BoUXZaaQ?oc=5",
+   "source": "IT Brief Australia",
+   "published": "2026-12-29T16:00:00Z",
+   "image": "",
+   "also": [],
    "sub": ""
   },
   {
@@ -34,7 +39,39 @@
    "title": "Verve Group Media SE",
    "url": "https://markets.ft.com/data/equities/tearsheet/summary?s=VRVX:GER",
    "source": "Financial Times",
-   "published": "2026-12-28T06:48:00Z",
+   "published": "2026-12-29T07:13:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "86b179ee98d1",
+   "title": "Liftoff App of the Day",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWS1YyVHhIdmV5TkdtMWlxNFRBOURlM2ZNUUUwX0MxaHlmVlMzWVlpZTdfZ2EweXVYZVpRTnV6MUQxdHNWNTBkSVZZWHZxbkZWS1J1b0Z4dFJfY1Q1cnVHdERUcHJzbGM?oc=5",
+   "source": "App Developer Magazine",
+   "published": "2026-12-29T12:00:23Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "82d2c32cd6ef",
+   "title": "Criteo wins 96% vote to become American. AppLovin is waiting",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOekxMZXV4MkJOb3J3SlpKNXVhbWVFR0JHUGtaeF9tLURXTWlsMFBIb0NsbDNMTXNkcnBWN0JwUnRhcTBXai1KeU5BcVEzZGVLak1kcjZMNlY3ektibEk0OU9kb2pGT25aNmhDZmU4bUZyT2pOcUVPY0NoVkhQWW5pYWZ3?oc=5",
+   "source": "PPC Land",
+   "published": "2026-12-29T14:27:51Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e870f7d85823",
+   "title": "AppLovin is up 74.1% in the fourth quarter while Nvidia falls 37.9%",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUGxWZnBlYTlnRXJNcDU3dWJ2Q29KbzZaZllKbjBETG1KeklKN2JmcmF0OVhLNkxTZ29CYXlQaXhlNVIwS1B1ZzBHQlpWMms2YUdEdThlVEVONVAzd1dLZFo1ZUdqcFo1Y1g3RW8zVlBLSHRfM01PdUhxeGViMXpwNTBudHE2eG5X?oc=5",
+   "source": "Opening Bell Daily",
+   "published": "2026-12-28T12:46:14Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -48,21 +85,11 @@
    "image": "",
    "also": [],
    "sub": ""
-  },
-  {
-   "id": "58f06e779c8d",
-   "title": "Rose Marie Pangle Obituary (1940-2026) | Caldwell, OH",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HQlBfTE9zRjktLVNia3VYR2FmaVh6bENxak9IVlA0QlB0ZVZsNmFUNnRLMkhmMHNvTmJUVzM3N0hFU001aW9SUzRHS1FBcmVaczI4RF9pb0ZxZDVuYzBWMVpiTk1OQXI0VXBzZmhocW1PSjNWMjlMczJPdw?oc=5",
-   "source": "Echovita",
-   "published": "2026-12-27T07:49:29Z",
-   "image": "",
-   "also": [],
-   "sub": ""
   }
  ],
- "feed": [],
  "sources": 62,
  "sources_failed": [
+  "Gamigion",
   "Lancaric"
  ]
 }

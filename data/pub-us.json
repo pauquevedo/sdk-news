@@ -1,39 +1,208 @@
 {
  "id": "pub-us",
  "title": "Publishers · US",
- "generated": "2026-12-29T05:21:15Z",
+ "generated": "2026-12-30T05:21:21Z",
  "max_age_h": 48,
  "highlights": [
   {
-   "id": "00919c405e17",
-   "title": "ByteDance's PineDrama app draws an estimated 50 million monthly users",
-   "url": "https://startupfortune.com/bytedances-pinedrama-app-draws-an-estimated-50-million-monthly-users/",
-   "source": "Startup Fortune",
-   "published": "2026-12-28T06:18:00Z",
-   "image": "https://startupfortune.com/wp-content/uploads/2026/12/bytedance-pinedrama-reelshort.jpg",
-   "also": [
-    "aiweekly",
-    "AI Weekly"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "c32af89a55a5",
-   "title": "China’s $10B+ Mini-Game Market is Growing 8x Faster Than Mobile Gaming?!",
-   "url": "https://www.gamigion.com/chinas-10b-mini-game-market-is-growing-8x-faster-than-mobile-gaming/",
-   "source": "Gamigion",
-   "published": "2026-12-28T03:51:20Z",
-   "image": "https://cgames.com/upload/images/2026/12/2b3c5e1c75d7355f.jpg",
+   "id": "d1d854a828cf",
+   "title": "HypeHype returns to its roots as Badland Party and Badland 2 come to Google Play",
+   "url": "https://www.pocketgamer.biz/hypehype-returns-to-its-roots-as-badland-party-comes-to-google-play/",
+   "source": "PocketGamer.biz",
+   "published": "2026-12-29T12:29:00Z",
+   "image": "https://media.pocketgamer.biz/images/142862/90574/badland-party_l660.jpg",
    "also": [],
    "sub": ""
   },
   {
-   "id": "3a854072da28",
-   "title": "Chinese AI companion app barred by Apple hits US$1bil valuation",
-   "url": "https://www.msn.com/en-my/technology/tech-companies/chinese-ai-companion-app-barred-by-apple-hits-us-1bil-valuation/ar-AA2kvcNn",
-   "source": "Free Malaysia Today on MSN",
-   "published": "2026-12-28T19:05:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.RJVW59uv9E_rivaHow53-Q&w=640&h=360&c=14",
+   "id": "292fce8c3300",
+   "title": "Tencent Shuts Down 11-Year-Old Mobile Shooter WeFire as China's Gaming Giant Reshapes Its Global Empire",
+   "url": "https://www.chinatechnews.com/2026/12/30/136247-tencent-shuts-down-11-year-old-mobile-shooter-wefire-as-chinas-gaming-giant-reshapes-its-global-empire",
+   "source": "China Tech News",
+   "published": "2026-12-29T16:00:00Z",
+   "image": "https://www.chinatechnews.com/wp-content/uploads/chinatechnews-logo-1200x675-1.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "fe207aa2f838",
+   "title": "Games of the year: Aniimo",
+   "url": "https://mobilegamer.biz/games-of-the-year-aniimo/",
+   "source": "MobileGamer.biz",
+   "published": "2026-12-29T13:25:29Z",
+   "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/12/aniimo.jpg?fit=1200%2C543&ssl=1",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "ce5507178af9",
+   "title": "Samsung unveils Odyssey gaming monitors for CES 2027",
+   "url": "https://gamesbeat.com/samsung-unveils-odyssey-gaming-monitors-for-ces-2027/",
+   "source": "GamesBeat",
+   "published": "2026-12-30T00:12:00Z",
+   "image": "https://img.us.news.samsung.com/us/wp-content/uploads/2024/09/10140257/samsung-monitors-2.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "cf126be1c1f7",
+   "title": "WEMADE - Games, Worlds and Currency",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5hX3NBdHRoUzNiN1pDdzQ1MUlIUHYtdUg1cXlsVXpGZHFNcXZPaUhOWmIxUWZGYWJ1TWZ1eGoxSQ?oc=5",
+   "source": "yespress.io",
+   "published": "2026-12-30T04:17:35Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "ae1f5a5671eb",
+   "title": "The 10 news stories that defined the video games industry in 2026",
+   "url": "https://gamesbeat.com/the-10-news-stories-that-defined-the-video-games-industry-in-2026/",
+   "source": "GamesBeat",
+   "published": "2026-12-29T23:20:53Z",
+   "image": "https://gamesbeat.com/wp-content/uploads/2026/03/nvidia-dlss-5-geforce-rtx-resident-evil-requiem-comparison-001-on-1024x576.jpeg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "6f5bfead585b",
+   "title": "The five major events that shaped the game industry in 2026",
+   "url": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
+   "source": "Game Developer",
+   "published": "2026-12-29T20:51:23Z",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt72448ea6e57b30e6/6b33e840d9083a1333ed7922/2026events.png?width=720&quality=80&disable=upscale",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "4d39d5b09f06",
+   "title": "Gaming layoffs could hit 20,000 in 2027 | Amir Satvat",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LdFBTWm1fTGkwXzFlSGs0S3Vvd3FpWkkyam5HS29CX3c3M1Y5Tm9veTBkWHFPUmpYX2c4TXlyYzZzQXdOUjU5RU9hUmozVmpNZHhfd01BUVNieUszUmJKbkt3RDFIWXluSDZrUDMxZXVvTmRSY3BaX0FqLVMxQQ?oc=5",
+   "source": "GamesBeat",
+   "published": "2026-12-29T17:17:57Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "087952d65a1b",
+   "title": "Paradox Interactive reportedly mandates generative AI usage in game development",
+   "url": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
+   "source": "Game Developer",
+   "published": "2026-12-29T16:17:28Z",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blte30412a2a8d5a3a5/670012286c8dc3553bd41402/Paradox_Header.png?width=720&quality=80&disable=upscale",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "4f6c00b306bf",
+   "title": "Android Emulator for PC: What to Know About Gaming and App Testing in 2027",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ad3gwVGgyWnVIRHBVS2hfeGxXLWFSLS00VGFJVnJyZ01UN21SWTREbEJUakZ4NzlEalVjOVIzemdLZ1VyRVd4eFFsVFBzTHZpMDZSUzBlTTBHYWp0ajFKTk9DQVpYdGhBa2kw?oc=5",
+   "source": "Aktualita.co",
+   "published": "2026-12-29T15:51:54Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "2d6dd07767c6",
+   "title": "X Updates X Ads MCP to Let AI Agents Run Campaigns",
+   "url": "https://adtechradar.com/2026/12/29/x-ads-mcp-ai-agents/",
+   "source": "AdTechRadar",
+   "published": "2026-12-29T15:28:19Z",
+   "image": "https://i0.wp.com/adtechradar.com/wp-content/uploads/2026/12/D6427CE6-5EC7-481D-95BA-AA7D803876BA-photo-8E6AD809-6100-48EA-973B-CFBEAE9E090A.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e53f56d2a901",
+   "title": "Submissions for France's Pégases Awards close December 31st",
+   "url": "https://www.pocketgamer.biz/submissions-for-frances-pgases-awards-close-december-31st/",
+   "source": "PocketGamer.biz",
+   "published": "2026-12-29T15:27:00Z",
+   "image": "https://media.pocketgamer.biz/images/142865/90576/pgases-awards_l660.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "53d8cc3c275c",
+   "title": "Grading my predictions for gaming in 2026 | The DeanBeat",
+   "url": "https://gamesbeat.com/grading-my-predictions-for-gaming-in-2026-the-deanbeat/",
+   "source": "GamesBeat",
+   "published": "2026-12-29T14:30:00Z",
+   "image": "https://gamesbeat.com/wp-content/uploads/2026/08/GB-Max-White-crop-300x60.webp",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "7ce70a9d047d",
+   "title": "A new app tries to redefine your relationship with phone calls",
+   "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+   "source": "The Verge",
+   "published": "2026-12-29T14:00:00Z",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Catch-Party-Call.png?quality=90&strip=all&crop=0,0,100,100",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a462a5576cb2",
+   "title": "How first-time CTV advertisers can start small and scale in 2027",
+   "url": "https://brandequity.economictimes.indiatimes.com/news/media/how-first-time-ctv-advertisers-can-start-small-and-scale-in-2027/137132674",
+   "source": "ET BrandEquity",
+   "published": "2026-12-29T13:36:00Z",
+   "image": "https://etimg.etb2bimg.com/thumb/msid-137132674,imgsize-70844,width-1200,height=627,overlay-etbrandequity,resizemode-75/media/how-first-time-ctv-advertisers-can-start-small-and-scale-in-2027.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "158ba24d49b6",
+   "title": "The creators at Palworld believe that the fate of AI games on Steam should be determined by the gamers, not Valve",
+   "url": "https://app2top.com/news/the-creators-at-palworld-believe-that-the-fate-of-ai-games-on-steam-should-be-determined-by-the-gamers-not-valve-300684.html",
+   "source": "App2Top",
+   "published": "2026-12-29T09:39:58Z",
+   "image": "https://app2top.com/wp-content/uploads/2026/12/Palworld-768x432.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "36e4b8443c09",
+   "title": "The developers of Metro have been deemed undesirable in Russia",
+   "url": "https://app2top.com/news/the-developers-of-metro-have-been-deemed-undesirable-in-russia-300677.html",
+   "source": "App2Top",
+   "published": "2026-12-29T09:14:54Z",
+   "image": "https://app2top.com/wp-content/uploads/2026/12/metro-768x432.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "dbd3ca96fb16",
+   "title": "An actor sued Rockstar Games for using his likeness without permission",
+   "url": "https://app2top.com/news/an-actor-sued-rockstar-games-for-using-his-likeness-without-permission-300669.html",
+   "source": "App2Top",
+   "published": "2026-12-29T08:10:38Z",
+   "image": "https://app2top.com/wp-content/uploads/2026/12/bubi-ajk-GTA-VI-768x403.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "f6b7093db01e",
+   "title": "AI Companion App Tipsy Chat Reportedly Valued at Over $1B After $30M Round",
+   "url": "https://www.globaldatinginsights.com/news/tipsy-chat-ai-companion-app-1b-valuation-30m-round/",
+   "source": "globaldatinginsights.com",
+   "published": "2026-12-29T06:25:00Z",
+   "image": "https://globaldatinginsights.s3.eu-west-2.amazonaws.com/images/2026/12/tipsy-chat-1b-valuation-30m-round-gdi.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "511e5a5e6610",
+   "title": "Rocapine - Wellness app venture studio",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1VX1lndlBSMGRDMGtzd2pEakFFc3JobzI0dGlkeGFiTW41SU9ybC04eWRKdzBHYkxjU1dCQnJpRWEtQQ?oc=5",
+   "source": "yespress.io",
+   "published": "2026-12-29T05:38:16Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -43,24 +212,20 @@
    "url": "https://digiday.com/media/here-are-the-biggest-moments-in-ai-for-publishers-across-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
    "source": "Digiday",
    "published": "2026-12-29T05:01:00Z",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp",
+   "image": "",
    "also": [],
    "sub": ""
   },
   {
-   "id": "c9423546a60c",
-   "title": "This free app shows which Wi-Fi channels your neighbors are crowding",
-   "url": "https://www.msn.com/en-us/technology/software/this-free-app-shows-which-wi-fi-channels-your-neighbors-are-crowding/ar-AA2kw8PV",
-   "source": "BGR on MSN",
-   "published": "2026-12-28T19:47:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.y-JKE9kOi6mOSoZYlfz8gQ&w=640&h=360&c=14",
-   "also": [
-    "BGR"
-   ],
+   "id": "94f60b375f7e",
+   "title": "These 4 Samsung Galaxy apps are better than Google's",
+   "url": "https://www.howtogeek.com/these-samsung-galaxy-apps-better-than-google/",
+   "source": "How-To Geek",
+   "published": "2026-12-29T01:30:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.CRa4PrKyr0Fklh2gWrfReg&pid=News",
+   "also": [],
    "sub": ""
-  }
- ],
- "feed": [
+  },
   {
    "id": "f901869c86b9",
    "title": "Anthropic Desktop App Collected User Data In Test To Prevent Claude Reselling",
@@ -77,7 +242,39 @@
    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
    "source": "TechCrunch",
    "published": "2026-12-28T21:27:00Z",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "c9423546a60c",
+   "title": "This free app shows which Wi-Fi channels your neighbors are crowding",
+   "url": "https://www.msn.com/en-us/technology/software/this-free-app-shows-which-wi-fi-channels-your-neighbors-are-crowding/ar-AA2kw8PV",
+   "source": "BGR on MSN",
+   "published": "2026-12-28T19:47:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.y-JKE9kOi6mOSoZYlfz8gQ&pid=News",
+   "also": [
+    "BGR"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "3a854072da28",
+   "title": "Chinese AI companion app barred by Apple hits US$1bil valuation",
+   "url": "https://www.msn.com/en-my/technology/tech-companies/chinese-ai-companion-app-barred-by-apple-hits-us-1bil-valuation/ar-AA2kvcNn",
+   "source": "Free Malaysia Today on MSN",
+   "published": "2026-12-28T19:05:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.RJVW59uv9E_rivaHow53-Q&pid=News",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "57df2c7a97c3",
+   "title": "“We assemble a team for a project, rather than inventing a project for the staff,” — Artemiy Bolshakov of Game Art Pioneers on the results of 2026",
+   "url": "https://app2top.com/itogi-2026/we-assemble-a-team-for-a-project-rather-than-inventing-a-project-for-the-staff-artemiy-bolshakov-of-game-art-pioneers-on-the-results-of-2026-300658.html",
+   "source": "App2Top",
+   "published": "2026-12-28T18:00:38Z",
+   "image": "https://app2top.com/wp-content/uploads/2026/12/04-Game-Art-Pioneers-768x403.jpg",
    "also": [],
    "sub": ""
   },
@@ -87,7 +284,7 @@
    "url": "https://gamesbeat.com/reports-of-the-death-of-the-day-one-purchase-are-exaggerated-newzoo-research/",
    "source": "GamesBeat",
    "published": "2026-12-28T16:12:19Z",
-   "image": "https://gamesbeat.com/wp-content/uploads/2026/11/Newzoo-report.jpg",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -97,7 +294,37 @@
    "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
    "source": "TechCrunch",
    "published": "2026-12-28T16:00:00Z",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "84fb80565734",
+   "title": "Minotaurus at a Glance: The Game, the Token and the Community",
+   "url": "https://captainaltcoin.com/minotaurus-at-a-glance-the-game-the-token-and-the-community-2/",
+   "source": "CaptainAltcoin",
+   "published": "2026-12-28T15:59:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.qXuOTdO-yVu7SX3iAWgh6Q&pid=News",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "84ebdd2c4baf",
+   "title": "2027 will be about transforming today’s strengths into tomorrow’s advertising opportunities: Sanjeev Bankira, Applabs",
+   "url": "https://www.medianews4u.com/2027-will-be-about-transforming-todays-strengths-into-tomorrows-advertising-opportunities-sanjeev-bankira-applabs/",
+   "source": "MediaNews4U",
+   "published": "2026-12-28T15:59:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "a309ccd3ba5d",
+   "title": "App Radar alternatives: 11 ASO tools compared",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xMjJOaUJBbVBHOFpEU1l5aERVU0RBUzlJZlFkWmRHZXliWlprSFNmMUNvMzlwWlBjVlJ6cDBTRWhIS1EwMkFpT21IdlN2V05oTzRBRUh6Wkk4QQ?oc=5",
+   "source": "Priori Data",
+   "published": "2026-12-28T15:16:18Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -127,7 +354,7 @@
    "url": "https://www.adexchanger.com/content-studio/inaccurate-identity-data-who-pays-the-price/",
    "source": "AdExchanger",
    "published": "2026-12-28T13:00:29Z",
-   "image": "https://www.adexchanger.com/wp-content/uploads/2026/12/IntentIQ_Roy-Shkedi_headshot.jpg",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -147,7 +374,7 @@
    "url": "https://appleinsider.com/articles/26/12/28/five-apps-william-gallagher-uses-every-day",
    "source": "AppleInsider",
    "published": "2026-12-28T11:36:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.MA05CdzyQvvzJl54M3d5ZQ&w=640&h=360&c=14",
+   "image": "https://www.bing.com/th?id=ONUT.MA05CdzyQvvzJl54M3d5ZQ&pid=News",
    "also": [],
    "sub": ""
   },
@@ -162,32 +389,12 @@
    "sub": ""
   },
   {
-   "id": "5b442cebee08",
-   "title": "Cyprus has surpassed other European countries in the number of game studios per capita",
-   "url": "https://app2top.com/news/cyprus-has-surpassed-other-european-countries-in-the-number-of-game-studios-per-capita-300634.html",
-   "source": "App2Top",
-   "published": "2026-12-28T10:54:52Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/karta-11-768x403.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "1a861392ff19",
    "title": "Top MMR Partner Posts of 2026",
    "url": "https://www.mobilemarketingreads.com/top-mmr-partner-posts-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=top-mmr-partner-posts-of-2026",
    "source": "Mobile Marketing Reads",
    "published": "2026-12-28T09:43:15Z",
-   "image": "https://www.mobilemarketingreads.com/wp-content/uploads/2026/12/mmr-top-partner-posts-2026-featured.webp",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "ae918cd91c10",
-   "title": "It seems that the closure of Steel Hunters has led to layoffs at Wargaming’s subsidiary",
-   "url": "https://app2top.com/news/it-seems-that-the-closure-of-steel-hunters-has-led-to-layoffs-at-wargamings-subsidiary-300629.html",
-   "source": "App2Top",
-   "published": "2026-12-28T08:58:25Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/Steel-Hunters-768x432.jpg",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -198,9 +405,7 @@
    "source": "Gambling News",
    "published": "2026-12-28T08:47:43Z",
    "image": "",
-   "also": [
-    "AI Weekly"
-   ],
+   "also": [],
    "sub": ""
   },
   {
@@ -214,36 +419,6 @@
    "sub": ""
   },
   {
-   "id": "98394b894579",
-   "title": "Meta AI Data Use For Ads Hits Subpoena, Privacy Lawsuit",
-   "url": "https://www.mediapost.com/publications/article/420335/meta-ai-data-use-for-ads-hits-subpoena-privacy-la.html",
-   "source": "MediaPost",
-   "published": "2026-12-28T07:51:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.pKd6Al1eDbW_LplN0UgqFA&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "1db9bd69231d",
-   "title": "7 NEW Mobile Games from 28 December, 2026",
-   "url": "https://www.gamigion.com/7-new-mobile-games-from-28-december-2026/",
-   "source": "Gamigion",
-   "published": "2026-12-28T06:50:25Z",
-   "image": "https://www.gamigion.com/wp-content/uploads/2026/12/image-239-1240x930.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "41fdb81e4a8f",
-   "title": "The main events of the weekend (December 26-27)",
-   "url": "https://app2top.com/news/the-main-events-of-the-weekend-december-26-27-300609.html",
-   "source": "App2Top",
-   "published": "2026-12-28T05:39:08Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/3-winter-1200h630-1-3-768x403.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "051caa595361",
    "title": "ByteDance’s PineDrama hits 144M downloads in a year, Sensor Tower estimates",
    "url": "https://thenextweb.com/news/bytedance-pinedrama-microdramas-144-million-downloads",
@@ -252,120 +427,11 @@
    "image": "",
    "also": [],
    "sub": ""
-  },
-  {
-   "id": "9db347087bf4",
-   "title": "The cat paywall samples: subscription app for Android, iOS, KMP, Flutter, and React Native",
-   "url": "https://www.revenuecat.com/blog/engineering/cat-paywall-samples",
-   "source": "RevenueCat",
-   "published": "2026-12-28T05:03:22Z",
-   "image": "https://cdn.sanity.io/images/c3qnx9b0/production/0f89def1873d917d61c448ee7e32c92e0097ff28-1600x850.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "5ad98b24a9e8",
-   "title": "A timeline of the major deals between publishers and AI tech companies in 2026",
-   "url": "https://digiday.com/media/a-timeline-of-the-major-deals-between-publishers-and-ai-tech-companies-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "source": "Digiday",
-   "published": "2026-12-28T05:01:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "ffaddc9da822",
-   "title": "GOODROID: 467% Profit Jump. $7M Puzzle Hit. MORE?",
-   "url": "https://www.gamigion.com/goodroid-467-profit-jump-7m-puzzle-hit-more/",
-   "source": "Gamigion",
-   "published": "2026-12-28T04:12:16Z",
-   "image": "https://www.gamigion.com/wp-content/uploads/2026/12/image-237.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "d77dda9ae124",
-   "title": "2026 is one of the worst years for mobile games since the 2022 decline!",
-   "url": "https://www.gamigion.com/2026-is-one-of-the-worst-years-for-mobile-games-since-the-2022-decline/",
-   "source": "Gamigion",
-   "published": "2026-12-28T03:10:27Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "08a4d75c046b",
-   "title": "Demon Slayer -Kimetsu no Yaiba- Mobile: Kengeki Announced",
-   "url": "https://bleedingcool.com/games/demon-slayer-kimetsu-no-yaiba-mobile-kengeki-announced/",
-   "source": "Bleeding Cool",
-   "published": "2026-12-28T01:50:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.XHSKeH1qYdxfnTzco8OZRA&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "53e9df626f4f",
-   "title": "PC game revenue projected to surpass console in 10 years",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00MXNNYm80UmNSRk5iZkxqRjFlZmtTdkxKMW1uUTVUaHllcWZKWVpoVjdBZnMzOTBpbEF3T1NUUDdyMTV6ak5GaFByQnhtNlVZNHhsa25PRVlRbm13?oc=5",
-   "source": "게임메카",
-   "published": "2026-12-28T00:00:29Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "0104056583cb",
-   "title": "Tired of doomscrolling? Try these apps instead",
-   "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
-   "source": "TechCrunch",
-   "published": "2026-12-27T22:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "c399c2ee412b",
-   "title": "Meta's Q5 guide for game makers landed two days after Q5 began",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaWQ5elVTQTBIYmJTSUpPbEdsZDFJZE9OemZuLVlRa1pCR1BXa2t0dXYwNTdIUVFVZUVSMGxYTmpYRFIwYnBQdVpnQ095UEJfMmFyUF81RDhrQUJ2NlBxR2hRaFRzdzZpMHJ6dmVZMnMyeF9HLV9WOFVZcVJFYlBwZ2tJaTNGUQ?oc=5",
-   "source": "PPC Land",
-   "published": "2026-12-27T21:31:55Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "8062decb901d",
-   "title": "The rise of the grey gamers | Best of 2026",
-   "url": "https://www.gamesindustry.biz/the-rise-of-the-grey-gamers-best-of-2026",
-   "source": "GamesIndustry.biz",
-   "published": "2026-12-27T16:12:00Z",
-   "image": "https://assetsio.gnwcdn.com/old-man-snake.png?width=690&quality=85&format=jpg&auto=webp",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "18f11c6103b5",
-   "title": "LoL Esports Manager Shuts Jan. 26, 61 Days After Notice",
-   "url": "https://shattered.io/lol-esports-manager-shutdown-jan-26-tencent-61-days-after-notice-dec-28/",
-   "source": "shattered.io",
-   "published": "2026-12-27T16:00:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.b262C3nxoVVN10dEXaEGrw&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "0dda40634ce6",
-   "title": "Mobile Assassin's Creed game is officially unplayable forever from January 12",
-   "url": "https://www.msn.com/en-us/news/other/mobile-assassins-creed-game-is-officially-unplayable-forever-from-january-12/ar-AA2ksPG1",
-   "source": "Screen Rant on MSN",
-   "published": "2026-12-27T14:00:17Z",
-   "image": "https://www.bing.com/th?id=ONUT.w4EkN58y6iIe-z3I1uD7Fg&pid=News",
-   "also": [],
-   "sub": ""
   }
  ],
  "sources": 56,
  "sources_failed": [
+  "Gamigion",
   "Lancaric"
  ]
 }
