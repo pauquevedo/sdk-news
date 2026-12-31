@@ -1,24 +1,88 @@
 {
  "id": "playables",
  "title": "Playables",
- "generated": "2026-12-30T05:27:31Z",
+ "generated": "2026-12-31T05:31:16Z",
  "max_age_h": 48,
  "highlights": [
   {
-   "id": "be000907e643",
-   "title": "Tamatem Acquires Playable Factory to Transform MENA Gaming Ecosystem with AI and Ad Tech",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc1gtRjJsYWtzMWlJbWx1WkNnRjcwcklZckpKQ3FOMGM5S3dxWGxLSXNoQVViMEFQSW9ldmVXYW1CUzdncnNiVzJLcmc1aFk2U1BfblZ0ZVFwemdYeHo4cGZlalU5anZhMC1xM0E1Zll3RmtuSUlYb0ppNkU5aU5FQW9WejZoSmpYSjJFM1NOZkRoYUM3MkpCbzJ0ZVJLWWxZZ3Q3SmxBelE0T2Zwc3N0UE5hZFR4dw?oc=5",
-   "source": "Arageek",
-   "published": "2026-12-28T08:00:00Z",
-   "image": "",
+   "id": "78aff56a55dd",
+   "title": "Who makes playable ads for casual and puzzle games?",
+   "url": "https://craftsmanplus.com/playable-ads-for-casual-and-puzzle-games/",
+   "source": "Craftsman+",
+   "published": "2026-12-30T09:00:00Z",
+   "image": "https://craftsmanplus.com/wp-content/uploads/2026/07/og-share.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "af7b9d65a47e",
+   "title": "How Do You Modernize a 15-Year-Old Live Game Without Rewriting It? SuperCity’s Journey From Flash to HTML5",
+   "url": "https://gamedev.net/news/8207-how-do-you-modernize-a-15-year-old-live-game-without-rewriting-it-supercitys/",
+   "source": "GameDev.net",
+   "published": "2026-12-30T03:32:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.b_HNnXgp8Nvj_RFc-3z6Cg&w=640&h=360&c=14",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e6850b827863",
+   "title": "YouTube Introduces Playables Feature In India: Free-To-Play Games Without Download Hassles",
+   "url": "https://news24online.com/tech/youtube-introduces-playables-feature-in-india-free-to-play-games-without-download-hassles/275214/",
+   "source": "news24online",
+   "published": "2026-12-29T16:00:00Z",
+   "image": "https://news24online.com/wp-content/uploads/2024/05/YouTube-In.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e78e52b324c2",
+   "title": "How much does it cost to make a playable ad, and who can produce them at high volume?",
+   "url": "https://craftsmanplus.com/cost-to-make-a-playable-ad/",
+   "source": "Craftsman+",
+   "published": "2026-12-30T10:00:00Z",
+   "image": "https://craftsmanplus.com/wp-content/uploads/2026/07/og-share.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "5b79beb50caa",
+   "title": "What is a good IPM for playable ads in 2026?",
+   "url": "https://craftsmanplus.com/good-ipm-for-playable-ads/",
+   "source": "Craftsman+",
+   "published": "2026-12-29T10:00:00Z",
+   "image": "https://craftsmanplus.com/wp-content/uploads/2026/07/og-share.png",
    "also": [],
    "sub": ""
   }
  ],
- "feed": [],
+ "feed": [
+  {
+   "id": "6500a73735bb",
+   "title": "How can a commerce or rideshare app offer interactive ads to its advertisers?",
+   "url": "https://craftsmanplus.com/interactive-ads-for-commerce-and-rideshare-apps/",
+   "source": "Craftsman+",
+   "published": "2026-12-30T08:00:00Z",
+   "image": "https://craftsmanplus.com/wp-content/uploads/2026/07/og-share.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "0dd8c2ae05de",
+   "title": "How do you build a playable ad that meets Digital Turbine’s specs?",
+   "url": "https://craftsmanplus.com/digital-turbine-playable-ad-specs/",
+   "source": "Craftsman+",
+   "published": "2026-12-29T09:00:00Z",
+   "image": "https://craftsmanplus.com/wp-content/uploads/2026/07/og-share.png",
+   "also": [],
+   "sub": ""
+  }
+ ],
  "sources": 58,
  "sources_failed": [
+  "Gamigion",
   "Lancaric",
-  "Luna"
+  "Luna",
+  "Naavik",
+  "VideoWeek"
  ]
 }

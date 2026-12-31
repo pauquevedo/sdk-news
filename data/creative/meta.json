@@ -1,35 +1,35 @@
 {
- "edition": "2026-12-30",
- "generated": "2026-12-30T05:32:47Z",
+ "edition": "2026-12-31",
+ "generated": "2026-12-31T05:36:09Z",
  "sources": 286,
  "blocks": {
   "creative": {
    "highlights": 5,
-   "feed": 17
+   "feed": 21
   },
   "genai": {
    "highlights": 5,
    "feed": 60
   },
   "strategy": {
-   "highlights": 5,
-   "feed": 1
+   "highlights": 4,
+   "feed": 0
   },
   "video": {
    "highlights": 5,
-   "feed": 48
+   "feed": 47
   },
   "playables": {
-   "highlights": 1,
-   "feed": 0
+   "highlights": 5,
+   "feed": 2
   },
   "adtech": {
    "highlights": 5,
-   "feed": 13
+   "feed": 24
   },
   "inspiration": {
    "highlights": 5,
-   "feed": 33
+   "feed": 32
   }
  }
 }

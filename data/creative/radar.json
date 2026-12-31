@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T05:28:23Z",
+ "generated": "2026-12-31T05:32:08Z",
  "new_days": 14,
  "news": [
   {
@@ -39,6 +39,20 @@
    "link": "https://fal.ai/models/comfy-org/tatami/image-to-material",
    "image": "https://v3b.fal.media/files/b/0ab783fc/WKyvN7NSIKk9lTLuIo_mi.jpg",
    "note": "Predict PBR materials from images using Comfy's Tatami",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Qwen Image 3.5",
+   "lab": "Alibaba",
+   "kind": "Image",
+   "tasks": [
+    "text to image",
+    "image editing"
+   ],
+   "when": "2026-12-23",
+   "link": "https://fal.ai/models/alibaba/qwen-image-3.5/text-to-image",
+   "image": "https://v3b.fal.media/files/b/0ab793bd/osYMdOjdUE7It1CKyOErx.jpg",
+   "note": "Qwen Image 3.5 generates images from text prompts at resolutions up to 4.2 megapixels. Supports transparent backgrounds, optional prompt expansion, and up to six output images per ",
    "source": "fal.ai"
   },
   {
@@ -186,46 +200,6 @@
    "image": "https://v3b.fal.media/files/b/0ab6d07a/JcYzB-crSF8uBBlcZkSEP.jpg",
    "note": "Pixelcut Expand extends images beyond their original borders, generating surrounding content that continues the scene’s lighting, surfaces, and perspective. It supports independent",
    "source": "fal.ai"
-  },
-  {
-   "name": "Seed3D 3.0",
-   "lab": "Bytedance",
-   "kind": "3D",
-   "tasks": [
-    "image to 3D",
-    "3D to 3D"
-   ],
-   "when": "2026-12-16",
-   "link": "https://fal.ai/models/bytedance/seed3d/v3",
-   "image": "https://v3b.fal.media/files/b/0ab69b72/oFLHrCqUKWyjrmwIZFATN.jpg",
-   "note": "ByteDance Seed3D 3.0 turns one front view, or up to six views, into a textured 3D model with PBR maps, up to 2.5M faces and 8K textures.",
-   "source": "fal.ai"
-  },
-  {
-   "name": "H3 Max Director",
-   "lab": "fal",
-   "kind": "3D",
-   "tasks": [
-    "worlds"
-   ],
-   "when": "2026-12-16",
-   "link": "https://fal.ai/models/minimax/h3-max/director/start-session",
-   "image": "https://v3b.fal.media/files/b/0ab6ad26/9SI2aRDvrxsFCyGe72rou.jpg",
-   "note": "Start Session endpoint for H3 Max Director",
-   "source": "fal.ai"
-  },
-  {
-   "name": "Topaz Bit Depth Video",
-   "lab": "Topaz Labs",
-   "kind": "Video",
-   "tasks": [
-    "video to video"
-   ],
-   "when": "2026-12-16",
-   "link": "https://fal.ai/models/topaz/bit-depth/video",
-   "image": "https://v3b.fal.media/files/b/0ab69801/AfCvPDqZeZkDs2vgPPIEk.jpg",
-   "note": "Convert 8-bit SDR video to 10-bit with Topaz Labs Hyperion 3 Bit-Depth, removing banding in gradients while keeping the source resolution and SDR (BT.709) color.",
-   "source": "fal.ai"
   }
  ],
  "rows": [
@@ -368,19 +342,6 @@
    "source": "fal.ai"
   },
   {
-   "name": "Descript Lip Sync v2.5",
-   "lab": "Descript",
-   "kind": "Video",
-   "tasks": [
-    "video to video"
-   ],
-   "when": "2026-12-08",
-   "link": "https://fal.ai/models/descript/lipsync/v2.5",
-   "image": "https://v3b.fal.media/files/b/0ab5a62a/3F6KZDAMrLnXQGlIHrcSh.jpg",
-   "note": "Synchronizes the mouth movements of a single visible speaker in a video to replacement speech audio, with configurable handling for mismatched audio and video lengths.",
-   "source": "fal.ai"
-  },
-  {
    "name": "HappyWan Prime US",
    "lab": "Alibaba",
    "kind": "Video",
@@ -393,6 +354,19 @@
    "link": "https://fal.ai/models/alibaba/happy-wan/us/prime/text-to-video",
    "image": "https://v3b.fal.media/files/b/0ab56139/mjGxziCCfZ7qzslZayFgD.jpg",
    "note": "HappyWan Prime US generates video from text prompts with optional audio, configurable resolution, duration, and aspect ratio. Inference runs in the US region.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Descript Lip Sync v2.5",
+   "lab": "Descript",
+   "kind": "Video",
+   "tasks": [
+    "video to video"
+   ],
+   "when": "2026-12-08",
+   "link": "https://fal.ai/models/descript/lipsync/v2.5",
+   "image": "https://v3b.fal.media/files/b/0ab5a62a/3F6KZDAMrLnXQGlIHrcSh.jpg",
+   "note": "Synchronizes the mouth movements of a single visible speaker in a video to replacement speech audio, with configurable handling for mismatched audio and video lengths.",
    "source": "fal.ai"
   },
   {
@@ -785,6 +759,20 @@
    "link": "https://fal.ai/models/comfy-org/tatami/image-to-material",
    "image": "https://v3b.fal.media/files/b/0ab783fc/WKyvN7NSIKk9lTLuIo_mi.jpg",
    "note": "Predict PBR materials from images using Comfy's Tatami",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Qwen Image 3.5",
+   "lab": "Alibaba",
+   "kind": "Image",
+   "tasks": [
+    "text to image",
+    "image editing"
+   ],
+   "when": "2026-12-23",
+   "link": "https://fal.ai/models/alibaba/qwen-image-3.5/text-to-image",
+   "image": "https://v3b.fal.media/files/b/0ab793bd/osYMdOjdUE7It1CKyOErx.jpg",
+   "note": "Qwen Image 3.5 generates images from text prompts at resolutions up to 4.2 megapixels. Supports transparent backgrounds, optional prompt expansion, and up to six output images per ",
    "source": "fal.ai"
   },
   {
@@ -1303,19 +1291,6 @@
    "source": "fal.ai"
   },
   {
-   "name": "Topaz Upscale Image",
-   "lab": "Topaz Labs",
-   "kind": "Image",
-   "tasks": [
-    "image editing"
-   ],
-   "when": "2026-08-11",
-   "link": "https://fal.ai/models/topaz/upscale/image/creative",
-   "image": "https://v3b.fal.media/files/b/0aa5f513/Og4D-4MnoSPwUpoHem_jr.jpg",
-   "note": "Professional creative image upscaling powered by Topaz Labs. Bloom 2 reinvents detail with adjustable creativity and color preservation. Best for AI-generated images that need stri",
-   "source": "fal.ai"
-  },
-  {
    "name": "Mureka 9.6",
    "lab": "Mureka",
    "kind": "Audio",
@@ -1345,12 +1320,14 @@
    "name": "Lyria 4",
    "lab": "Google",
    "kind": "Audio",
-   "tasks": [],
-   "when": "2026-12-15",
-   "link": "https://openrouter.ai/google/lyria-4",
-   "image": "",
-   "note": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) i",
-   "source": "OpenRouter"
+   "tasks": [
+    "text to audio"
+   ],
+   "when": "2026-12-16",
+   "link": "https://fal.ai/models/google/lyria-4",
+   "image": "https://v3b.fal.media/files/b/0ab6ac19/HxIbJxmV6kwrk-p7Y9yJY.jpg",
+   "note": "Google DeepMind’s Lyria 4 generates songs and instrumental tracks from text prompts. Prompts can specify tempo, section timing, and lyrics. Tracks run from about 45 seconds to 5 mi",
+   "source": "fal.ai"
   },
   {
    "name": "Mirelo SFX 2.1",
@@ -2426,6 +2403,29 @@
    }
   },
   {
+   "lab": "Alibaba",
+   "Image": {
+    "name": "Qwen Image 3.5",
+    "when": "2026-12-23",
+    "link": "https://fal.ai/models/alibaba/qwen-image-3.5/text-to-image"
+   },
+   "3D": {
+    "name": "Happy Oyster 1.5",
+    "when": "2026-12-22",
+    "link": "https://fal.ai/models/alibaba/happy-oyster-1-5"
+   },
+   "Audio": {
+    "name": "Qwen Audio 3.1 TTS",
+    "when": "2026-12-08",
+    "link": "https://fal.ai/models/alibaba/qwen-audio-3.1-tts/flash"
+   },
+   "Video": {
+    "name": "HappyWan Prime US",
+    "when": "2026-12-08",
+    "link": "https://fal.ai/models/alibaba/happy-wan/us/prime/text-to-video"
+   }
+  },
+  {
    "lab": "Veed",
    "Video": {
     "name": "VEED Fabric 2.0",
@@ -2444,29 +2444,6 @@
     "name": "Ideogram 4.6 Layerize",
     "when": "2026-12-22",
     "link": "https://fal.ai/models/ideogram/v4.6/layerize"
-   }
-  },
-  {
-   "lab": "Alibaba",
-   "3D": {
-    "name": "Happy Oyster 1.5",
-    "when": "2026-12-22",
-    "link": "https://fal.ai/models/alibaba/happy-oyster-1-5"
-   },
-   "Audio": {
-    "name": "Qwen Audio 3.1 TTS",
-    "when": "2026-12-08",
-    "link": "https://fal.ai/models/alibaba/qwen-audio-3.1-tts/flash"
-   },
-   "Video": {
-    "name": "HappyWan Prime US",
-    "when": "2026-12-08",
-    "link": "https://fal.ai/models/alibaba/happy-wan/us/prime/text-to-video"
-   },
-   "Image": {
-    "name": "Qwen Image 3",
-    "when": "2026-07-21",
-    "link": "https://fal.ai/models/alibaba/qwen-image-3/text-to-image"
    }
   },
   {
@@ -2553,24 +2530,11 @@
    }
   },
   {
-   "lab": "Meta",
-   "Video": {
-    "name": "Muse Video 2",
-    "when": "2026-12-15",
-    "link": "https://fal.ai/models/meta/muse-video-2/text-to-video"
-   },
-   "Image": {
-    "name": "Muse Image 2",
-    "when": "2026-12-15",
-    "link": "https://fal.ai/models/meta/muse-image-2"
-   }
-  },
-  {
    "lab": "Google",
    "Audio": {
     "name": "Lyria 4",
-    "when": "2026-12-15",
-    "link": "https://openrouter.ai/google/lyria-4"
+    "when": "2026-12-16",
+    "link": "https://fal.ai/models/google/lyria-4"
    },
    "Image": {
     "name": "Nano Banana 3",
@@ -2581,6 +2545,19 @@
     "name": "Gemini Omni Flash 1.2",
     "when": "2026-11-05",
     "link": "https://fal.ai/models/google/gemini-omni-flash/v1.2/text-to-video"
+   }
+  },
+  {
+   "lab": "Meta",
+   "Video": {
+    "name": "Muse Video 2",
+    "when": "2026-12-15",
+    "link": "https://fal.ai/models/meta/muse-video-2/text-to-video"
+   },
+   "Image": {
+    "name": "Muse Image 2",
+    "when": "2026-12-15",
+    "link": "https://fal.ai/models/meta/muse-image-2"
    }
   },
   {
@@ -2760,7 +2737,7 @@
  "counts": {
   "3D": 43,
   "Audio": 73,
-  "Image": 202,
+  "Image": 203,
   "Video": 165
  },
  "note": "Dates are the day each model was listed in fal.ai's or OpenRouter's public catalogue."

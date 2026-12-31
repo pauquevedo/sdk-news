@@ -1,7 +1,7 @@
 {
  "id": "android",
  "title": "Android",
- "generated": "2026-12-30T05:21:21Z",
+ "generated": "2026-12-31T05:21:09Z",
  "max_age_h": 48,
  "highlights": [
   {
@@ -38,11 +38,11 @@
    "sub": ""
   },
   {
-   "id": "8cc32e484f85",
-   "title": "Android Studio Stingray 2 Canary 2 now available",
-   "url": "https://androidstudio.googleblog.com/2026/12/android-studio-stingray-2-canary-2-now.html",
-   "source": "Android Studio",
-   "published": "2026-12-28T14:07:52Z",
+   "id": "6428c563b670",
+   "title": "Android Developer Verification Hits 4 Countries in 2027",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcHJJZTEyN0tQdE9PaGFtZmd1cFNYY2dBOE1WLVo5cHdMS21PVGFCSVhOaHg2bkpDblN0cFhzR0J3NkZyV0pFVzFyeXZWTWs3LXFHNnNkdnMwTC03RXd2LVpCamdWQTdsVHk1bXZidEtqOHIxQ3prOXgweTlFVUtHYl94Sm9NMnZSWlFLajdhQjZ1U2tySVlBZGlKNA?oc=5",
+   "source": "shattered.io",
+   "published": "2026-12-30T08:35:42Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -59,6 +59,26 @@
   }
  ],
  "feed": [
+  {
+   "id": "b02906fa59f3",
+   "title": "Chrome’s colorful Settings redesign is ready for you to try, no Canary required",
+   "url": "https://www.androidauthority.com/chrome-android-colorful-settings-redesign-flag-3751088/",
+   "source": "Android Authority",
+   "published": "2026-12-30T18:29:05Z",
+   "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/chrome-on-android-settings-redesign.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "1808cf6d902d",
+   "title": "Not just Android 18: Google brings quantum-resistant encryption to Android 12+ phones as well",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVVFvWFJ5RU5IS191REdBVFE2WHBZbEplMUlJY1RobmowQ2oyazZiLUtuS1lEeWJScjNCTlB4VS05V094SGdjVW4yUURrQVN5V0xIMjdCMVpNa2ctV3ZOeXZIS0ZEUUdJWF94Y3g2Y0RpaWp4QTVITTA2WWpuRE9TSTZHY0FRRXhwdlJOMGFB?oc=5",
+   "source": "Android Authority",
+   "published": "2026-12-30T05:59:00Z",
+   "image": "https://www.androidauthority.com/wp-content/uploads/2026/09/Android-phone-showing-app-pairs-on-home-screen-scaled.jpg",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "e6c5549fe6ef",
    "title": "build-2.5.20-dev-9434",
@@ -145,86 +165,6 @@
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5meEZCc3llcEtMdkZDc29YQ3R2TzlQWFJQQlA4TVRRRkx3YnZrampSS241V281T0xyeGpyVEd3LUJwTENsczBfSjdSWVQ0S1pLN3NHRGdibG45cF9LRWdhUThqRXhwZHhpZnd6ZXp6NHFoWDd4aHQ1NS1Xbw?oc=5",
    "source": "RM Update",
    "published": "2026-12-29T12:30:09Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "2925b9185e91",
-   "title": "Your Agent Wants to Draw the Screen. Keep the Crayons.",
-   "url": "https://proandroiddev.com/your-agent-wants-to-draw-the-screen-keep-the-crayons-8150c5779c63?source=rss----c72404660798---4",
-   "source": "ProAndroidDev",
-   "published": "2026-12-28T16:56:59Z",
-   "image": "https://cdn-images-1.medium.com/max/1024/1*qaK3T3NkMGd7jKrSZwgIeQ.jpeg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "3d40c549a243",
-   "title": "Google Play Invests $1m to Train Africa's Next Generation of Game Developers",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeGFjaUQ1TlR5dFlVUmpYZFhVWWswX1JLODhsMVVrMVJjTEROMHVTbWREUjZnaWZKdUxvaUdLN3BUNjBWVFZMRHd5M1ZwUE5CeGFHUHJCa1l4X05WM2I5ZXgwZEs3NXBXdzFoQURCTkdzeUZzYlQ4M3JWTjRVWUd3bFpGcXFVd3ZpTHVF?oc=5",
-   "source": "Brand Icon Image",
-   "published": "2026-12-28T12:15:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "c95415cc8b57",
-   "title": "Android 18 prepares for post-quantum encryption of internet connections",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU1ItUWRWVWtOLWF5WEJyZGdjSmN6TEtCVDdqQVpGWEFpejBueDFPd1IzVVpzS2tzeUN6UENseWhhekQ3NjNBZ3VjR25fX3VTZFhCMHYwT0dYYWp6MHdBd0VEOWZmdmtzckRhb3FkLUt1Z2RLU1lxLWhnejhhZ01vTHh3UlJRNHpudHNYeDJpS0c5UG00VjZtT21hendwTFc3Tmg4SXFsRlMxWGtGOVQtdHRSOUs1UQ?oc=5",
-   "source": "Голос Сокальщини",
-   "published": "2026-12-28T11:48:19Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "967e260efa12",
-   "title": "Hackers can save your encrypted data and crack it later, but Android 18 could spoil that",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93REJhVGdOTnIwOEIzZzhrVEVJQ0dONE51Z05NQWdLWEdyV2RtYktPVjF4XzdxbmtNMVAwOVVhblFvQkV0YWFKVVdGWEVUYms4dnFTdTB0ZTQ0Ny03UGdEeENNVDQ?oc=5",
-   "source": "Android Police",
-   "published": "2026-12-28T11:00:10Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "ff5d0635b203",
-   "title": "Rabbit R1 ends free AI features, and owners now need a $20 monthly plan or their own API key",
-   "url": "https://www.androidauthority.com/rabbit-r1-free-ai-features-subscription-3750135/",
-   "source": "Android Authority",
-   "published": "2026-12-28T10:32:27Z",
-   "image": "https://www.androidauthority.com/wp-content/uploads/2025/10/Image-of-the-Android-Bot-mascot-on-the-Rabbit-R1.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "fe7c9998e825",
-   "title": "Android 18 May Let You Use One Mobile Number Across Two Phones With a New Feature",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdlF5YkVCbjlpaDEwS1B5ZEFaMURCSkZSZWRZQ1hiOXlsSEREaEVpdjgzM29DNklaR055cEd3dVBFcDNoWlhOTzZFOS1sZGdsS29PaS03NHhjUUxaamxWR0J5MmJKV2pPdWVBZWVCbkp6WlB0YzI4Qk9zMkpnSTZxcWdOOVMybzdMSWFlbVpqV2hOMTBSVk9RYUtoc3hnQ1FPSmJBUXp0VVVmcEs5MW9fSURRQzd0RGlTeGpMcElFdDfSAcYBQVVfeXFMT0MwQ0o5RW85SzJrQklXYVl6cFFxRjRTbWNhQWl3bkJjMmo4b3RkeEIwbVdHeURRdnp2cVdqTUVCOU5XWEQzQkFDQTZ0bDlEZVhTeG84THYyMDhtTEZBakpHcHlDQUU3WHc5SVB1eEVGNTlfUnJhWW05SWVDUFZ3ZUp0V1ZUcXllcEZuUnBaZVJ6SlhqeXdOeUhOdC1HZTRTTGMyWDdqUUI5U0doRE5zTlJ3dW1VNUlEcDN3Q3lxNG1oQVQ3SDdn?oc=5",
-   "source": "News18",
-   "published": "2026-12-28T10:15:31Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "d5eac8cec9df",
-   "title": "Google Installs Android Developer Verifier: 24-Hr Delay",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMWIxbEFZUmpCZTJ2eExGcEdwenJwN01XdDRHRFgwUTNFZHdpM1pKaWFPaExBc055dlpQLTlJS1h1SjJEN3lDQzZySzNfbVRBWExRWXJOc2NnUVJfUFNWcFlJMVhxTE1yWUI5MTJKM095WW1ZLU5Ec3c5aFNDdGJVcGdWQnZOY3o3aHhvN3JHN28tQTI4cm1tclFVd09NVm1fWFFXOGw4aGxpQjdCWlg4NVZyN3pqOHp4OFA2Q2V3?oc=5",
-   "source": "PaidFreeDroid",
-   "published": "2026-12-28T09:40:02Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "e7d031a18646",
-   "title": "Developer Acquired 99.91% of Supply Before Meme Coin Crashed 80%",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRbnJLY0VsYUkwcldRaFJzcFAyc0hIVjl4NDB4Z0xKdVVoOXl1aUlrTFc5TV9FdWxxV2M0dkRvLXRBRGtfQXltRUI3T3lhOHhXb0QzT3I0NTRsc3lxQzVDOHRGMzdQRGNLMFFBVUk3bkRfVFNmOFc0?oc=5",
-   "source": "Kriptofoni",
-   "published": "2026-12-28T08:42:00Z",
    "image": "",
    "also": [],
    "sub": ""

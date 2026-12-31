@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T05:22:05Z",
+ "generated": "2026-12-31T05:25:45Z",
  "news": [
   {
    "name": "TopOn",
@@ -64,28 +64,6 @@
    "link": "https://github.com/moloco/moloco-sdk-ios-spm/tags",
    "seen": "2026-12-24",
    "when": "2026-12-24"
-  },
-  {
-   "name": "DT FairBid",
-   "platform": "Android",
-   "version": "3.69.0",
-   "date": "2026-12-23",
-   "source": "Maven",
-   "mediation": true,
-   "link": "https://repo1.maven.org/maven2/com/fyber/fairbid-sdk/",
-   "seen": "2026-12-23",
-   "when": "2026-12-23"
-  },
-  {
-   "name": "Moloco",
-   "platform": "Android",
-   "version": "4.16.0",
-   "date": "2026-12-23",
-   "source": "Maven",
-   "mediation": false,
-   "link": "https://repo1.maven.org/maven2/com/moloco/sdk/moloco-sdk/",
-   "seen": "2026-12-23",
-   "when": "2026-12-23"
   }
  ],
  "rows": [

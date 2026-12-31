@@ -1,15 +1,147 @@
 {
  "id": "adtech",
  "title": "Ad tech",
- "generated": "2026-12-30T05:27:31Z",
+ "generated": "2026-12-31T05:31:16Z",
  "max_age_h": 48,
  "highlights": [
+  {
+   "id": "ad3a66c138b4",
+   "title": "In-app programmatic ads: SDK mediation, fraud vectors, and attribution nuances",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWnd0Q2F1SHpQWS1CQUZBbUlscmd4Nm43WGIyUGx5UUdyM1hTNE55b2RqeWZQUEc4LUJIYThpQU1qeDlZdXp2c2I2bTNRR3VEanU3akVLd014T2U0TlR2MnVUYnhGV1RZOXZIY2dsODN3VHdvbUFhTWZsWU9pQnJaY1hQU0pJNXNqM1JhcmpGZU1RWFBMNTVVMUxPdElvS3R0Zi1ERUEyS0VTUC1lY0dISTlVUWlucWJGb1JUZW10ZUM?oc=5",
+   "source": "iTWire",
+   "published": "2026-12-30T22:59:25Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "848c50b911fb",
+   "title": "How AppLovin graduated from ad tech talisman to a would-be Madison Avenue hegemon",
+   "url": "https://digiday.com/media/how-applovin-graduated-from-ad-tech-talisman-to-a-would-be-madison-avenue-hegemon/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Digiday",
+   "published": "2026-12-31T05:01:00Z",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2024/10/mobile-ads-digiday.gif",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b05531b77f5d",
+   "title": "Snap Settles States’ Lawsuit Over Teen Use For Up to $500 Million",
+   "url": "https://www.theinformation.com/briefings/snap-settles-states-lawsuit-teen-use-500-million",
+   "source": "The Information",
+   "published": "2026-12-31T00:51:17Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e765859e9340",
+   "title": "AppLovin, Okta IBD watchlists: no CVE or breach named",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYXA3UkU1Q0E0YmZfU0hINzFRTHQ4TjdOX2J1aTJtVmNkSUhfSlJONklJVGYzZVptOHRGZVV4VDlIY1M5b2JURTdyRVNrcHdIMndrTVBMaTZ4RG1uM3pyT2Mxc1lMaDJLZ2ZqSHZkUEJvRkZ2Sl9QTTlhTko4eHlzdVVMX3NCR1o5d1cwYzRjd0NLTU9nREMtZ0VHUlNvejczZmxZ?oc=5",
+   "source": "OrcaRouter",
+   "published": "2026-12-31T00:11:54Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "66679771a837",
+   "title": "The Trade Desk Is Down 63% From Its January High. What Will It Take to Get Back to $40?",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTXB0ZUExSWxyS002emdkNDlOZktBTW9KZTVoNjZWZTJadFRoSzJrLVlNbFBqSnJfM2dCdUgzTHNkRlVqc0Z4YkFxOG5wYXc2V2dENlp1R3drMkNQTzBPaEFfdElTYlZ3ZVhWeklEcXhxc3hyWFJVZ2VfUjBMZDhkSmY1QVlaS3B4T19uZGZ3N0R4NWZWX2JZZ3Y2RTdwQi1ZRExSUTNYcXVNcXlOSFVz?oc=5",
+   "source": "TIKR.com",
+   "published": "2026-12-30T14:15:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "719746b2a836",
+   "title": "Snap agrees to pay $350M to settle child safety lawsuits",
+   "url": "https://gamesbeat.com/snap-agrees-to-pay-350m-to-settle-child-safety-lawsuits/",
+   "source": "GamesBeat",
+   "published": "2026-12-30T23:42:00Z",
+   "image": "https://gamesbeat.com/wp-content/uploads/2026/06/SPECS27_3-4_View-1.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b210ac51accc",
+   "title": "Jordi de los Pinos - Co-founder and CEO, Smadex",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iZEo4YUJmSDBXMlF2eE1OUXREeWlGd0JiVElTUE1aajFhd3gxU3Zvb1BsVk9xdGJkWDlmQldleGRHR25rSWN3dFNWT0c0QWM?oc=5",
+   "source": "yespress.io",
+   "published": "2026-12-30T19:28:17Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "8810c69d540e",
+   "title": "AppLovin Has Fallen 27% This Year. What Will It Take to Get Back to $670?",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbzVzRW9CZTRwVjZrZ2tCTmg0RXVPdlRMakZ2N2kzN0ZiOGlENzZzLXp0Y3BuakZtblpBTUJUeW02aHdLdFIzYnk2T0t5WjNXb0xpUjVBTXlOOXlqS3NZdW9IckVrdW1HdGF0WUp2UWlhd3NzNEdVdnBJYjV4TU1IT1k4MnIzUDJlWEc3NDFIU2VmbWRiRUMxNEVUOA?oc=5",
+   "source": "TIKR.com",
+   "published": "2026-12-30T14:39:03Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "25d4ce8b2bff",
+   "title": "Alex Sirois favors Newmont over AppLovin as a s...",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ25mLUozRGY4VFZSNTRlN2Vwa1BMb05aVlhleVhRYi05Y0l0VUt6ME1ZRlVkSXVpSlhYTy11MlNXUW9rWC1hVjNnM1ZkbldLV1pRanYtSkd4UTdHYTl2dHpRRC1tTGxQNHo1WXBoamd1YTl6a1p6amR4eThsOEJvLXBUbl9VeG9Qemc?oc=5",
+   "source": "Pluang",
+   "published": "2026-12-30T14:09:03Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "703ab64eb215",
+   "title": "Retail Media Meets Merchandising: How Albertsons Media Collective and Razorfish Are Driving Sales",
+   "url": "https://www.adweek.com/brand-marketing/retail-media-meets-merchandising-how-albertsons-media-collective-and-razorfish-are-driving-sales/",
+   "source": "Adweek",
+   "published": "2026-12-30T12:04:52Z",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2025/10/adspeak-article-image-1.webp?w=600&h=315&crop=1",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "ed9cde0848ef",
+   "title": "How top gaming studios find and keep the players who pay",
+   "url": "https://www.singular.net/blog/players-who-pay-mobile-game-ua/",
+   "source": "Singular",
+   "published": "2026-12-30T11:49:17Z",
+   "image": "https://www.singular.net/wp-content/uploads/2026/12/2612_Gaming_Performance_Webinar_watch_now_1920x1080-2-1024x576.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "6797891fec7b",
+   "title": "AppLovin vs. Snap: Revenue Trends Provide Key Insights for Investors About These Digital Ad Companies",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12d3B6VHViRjh6RVdZMTlsbzZCaDFsVElvbnBMNi1naDlTYWRjOXM3anVJSDBRb092NXVtSlM1eFR3Q2lqU0xUZFNHX3h0NWVTblphQWp2Y0NrR1lYaktWODFMZzhzYVZwUEZmM1pPajFSeWxRbWJUTmhkdi1KdUU?oc=5",
+   "source": "AOL.ca",
+   "published": "2026-12-30T05:28:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "d48038e93830",
    "title": "AppLovin’s Q3 2026 revenue reached $2.2 billion, above Snap’s $1.7 billion; Snap reported net income.",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUVptSFlKSkRhb2NxdkptWGVqNTJFWlV2S0ctaDU2M1VJcWprMHpHZEh0ODI5YnZwUXBsOVZFNGw1M1lTMk05ZWdldjJEanRyYW9Wdm5iTnl1RjFVVU81UFBiUlItenBoSjFRTHJ0YWdNMElaOEwwa3hKNXZuM21CVw?oc=5",
    "source": "Pluang",
    "published": "2026-12-30T05:25:42Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "9911c4896830",
+   "title": "AppLovin xStock (APPx) - $497.48",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlblR0bnB1Um1TaDlSMTBtSEZrTEp3TEhHZThSRWtMYVJ6QjA2XzlmYUpNQWdoM3NLdXNNMTJkS2FPcF9XaDFpVGlWWlV4NWNVUFlESHNkRkN6T2VRdmc?oc=5",
+   "source": "Bleap",
+   "published": "2026-12-30T03:43:00Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -25,43 +157,21 @@
    "sub": ""
   },
   {
-   "id": "130dcf3e6681",
-   "title": "Global Expansion Symposium Held in Beijing: Moloco, GatherOne, and TopOn Discuss New Growth Opportunities for Chinese Enterprises",
-   "url": "https://www.financialcontent.com/article/getnews-2026-12-30-global-expansion-symposium-held-in-beijing-moloco-gatherone-and-topon-discuss-new-growth-opportunities-for-chinese-enterprises",
-   "source": "financialcontent",
-   "published": "2026-12-29T16:00:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.bzRgUjcvYmMkJxPCfptUlg&w=640&h=360&c=14",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "4622559db748",
-   "title": "\"That Agentic Layer Cake\": Farshad Dabeshkhoy, The Trade Desk",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPXzdNSVlUUEJlV3l3eGF1c2plc3I1czFvRWZkV3RHZUI1NDFveE1DWDYwU0RGT1hLTEFkMThaM0hPQy0zTjdUbThEUzRhX0xyeUVmN0lHczlPWWtpR05CbDNHdFZYX2ZIWVdXZ2ozbWV1eU1TRHhKZG5TQ2ZBNzFIR3FzbURBMHZLV2hnTUtlSjUyRnFrU0U4d2Jfbw?oc=5",
-   "source": "www.exchangewire.com",
-   "published": "2026-12-29T15:31:05Z",
+   "id": "115973f9a6aa",
+   "title": "How AppLovin Makes Money: The Auction Behind Phone Ads",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvTjc2X0FjbGtMbDUwVE42a2lZY3JLWERVczF0amRnRzE2YmtaRks3M2tvbTdaM25oejFod2tVY2pZQlIxUkctVXBoSUFzZjNtdkw1V1BmWFFnT2dh?oc=5",
+   "source": "FourWeekMBA",
+   "published": "2026-12-29T22:42:32Z",
    "image": "",
    "also": [],
    "sub": ""
   },
   {
-   "id": "482dc7952fee",
-   "title": "Appsflyer India Private Limited",
-   "url": "https://economictimes.indiatimes.com/company/appsflyer-india-private-limited/U74999KA2018FTC113076",
-   "source": "Indiatimes",
-   "published": "2026-12-29T17:05:00Z",
-   "image": "https://economictimes.indiatimes.com/photo/83206419.cms",
-   "also": [],
-   "sub": ""
-  }
- ],
- "feed": [
-  {
-   "id": "9911c4896830",
-   "title": "AppLovin xStock (APPx) - $497.50",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlblR0bnB1Um1TaDlSMTBtSEZrTEp3TEhHZThSRWtMYVJ6QjA2XzlmYUpNQWdoM3NLdXNNMTJkS2FPcF9XaDFpVGlWWlV4NWNVUFlESHNkRkN6T2VRdmc?oc=5",
-   "source": "Bleap",
-   "published": "2026-12-29T21:23:00Z",
+   "id": "f52e2e09cbd1",
+   "title": "Appier Group Inc (4180)",
+   "url": "https://www.investing.com/equities/appier-group-financial-summary",
+   "source": "Investing",
+   "published": "2026-12-29T22:30:00Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -97,6 +207,16 @@
    "sub": ""
   },
   {
+   "id": "482dc7952fee",
+   "title": "Appsflyer India Private Limited",
+   "url": "https://economictimes.indiatimes.com/company/appsflyer-india-private-limited/U74999KA2018FTC113076",
+   "source": "Indiatimes",
+   "published": "2026-12-29T17:05:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "028a92b9ac0a",
    "title": "The Trade Desk shares fell about 60% in 2026; a buyout is possible, but no offer has been reported.",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTkJFWFA4WTRiZFNDM3VxZ2dsS042UHBadVZuOURPb2w0YTRKREgtUk9IZkFHYkFCZ3ZSRHJPN0ZnYnhyQmlWR1Q0aXBGWWRJMzNUYnhoX2ctRUNPVXE1RFZjYUp2TmhPcEhQSXg0Mk9YUllEV0NSQ3Z3ZWhKUFBLYUZSOHI1UWxRUFIxamF1NEpBV2s?oc=5",
@@ -107,11 +227,41 @@
    "sub": ""
   },
   {
-   "id": "fd2ae6f72b8b",
-   "title": "Moloco cuts pipeline runtimes 65% with Iceberg lakehouse",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX3lTMk5hVWItb1ZDWGlvQ2xFcGlKVTgwRnIyMEFhMjQ0YnZLcUhNUHNBdFJFT0M5NThseTlUVWlHaVNkSXFoMnJQbmg1aTJfSzhmYXlPWmZNQUtmUzBFSUdfekM4RUVzMGJYVG8xMDhhaE56YzlUWWFZcEJNM2ZjNHZXdTNIM1BoUXZaaQ?oc=5",
-   "source": "IT Brief Australia",
+   "id": "130dcf3e6681",
+   "title": "Global Expansion Symposium Held in Beijing: Moloco, GatherOne, and TopOn Discuss New Growth Opportunities for Chinese Enterprises",
+   "url": "https://www.financialcontent.com/article/getnews-2026-12-30-global-expansion-symposium-held-in-beijing-moloco-gatherone-and-topon-discuss-new-growth-opportunities-for-chinese-enterprises",
+   "source": "financialcontent",
    "published": "2026-12-29T16:00:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.bzRgUjcvYmMkJxPCfptUlg&pid=News",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "95aca62163ca",
+   "title": "AppsFlyer Introduces First Ad Revenue Attribution Solution for Mobile Apps",
+   "url": "https://www.bwdisrupt.com/article/appsflyer-introduces-first-ad-revenue-attribution-solution-for-mobile-apps-109783",
+   "source": "bwdisrupt",
+   "published": "2026-12-29T16:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b6366d11565f",
+   "title": "Moloco cuts pipeline runtimes 65% with Iceberg lakehouse",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbXpJb2V4aU5DWWhxalAtR3Y5RVAtVVVPLVhBcVB1ZF9pQ0kxN1NHV25HTmxNYmJGbXZndE5uMnBEenRpbkFBWGtjNUZrYTVZTEhmcE5mcWdFV3JSV0xCbG5xanJ2dDR1X25Ud1p5bXdxRUticFhuaXM5cmJRekxQLTZnY3RxTUplcGxV?oc=5",
+   "source": "IT Brief New Zealand",
+   "published": "2026-12-29T16:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "4622559db748",
+   "title": "\"That Agentic Layer Cake\": Farshad Dabeshkhoy, The Trade Desk",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPXzdNSVlUUEJlV3l3eGF1c2plc3I1czFvRWZkV3RHZUI1NDFveE1DWDYwU0RGT1hLTEFkMThaM0hPQy0zTjdUbThEUzRhX0xyeUVmN0lHczlPWWtpR05CbDNHdFZYX2ZIWVdXZ2ozbWV1eU1TRHhKZG5TQ2ZBNzFIR3FzbURBMHZLV2hnTUtlSjUyRnFrU0U4d2Jfbw?oc=5",
+   "source": "www.exchangewire.com",
+   "published": "2026-12-29T15:31:05Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -145,50 +295,13 @@
    "image": "",
    "also": [],
    "sub": ""
-  },
-  {
-   "id": "26a73644d06f",
-   "title": "More Than Half of YouTube CTV Ads Play to Empty Rooms",
-   "url": "https://adtechradar.com/2026/12/28/youtube-ads-empty-room-tvision/",
-   "source": "AdTechRadar",
-   "published": "2026-12-29T02:30:07Z",
-   "image": "https://i0.wp.com/adtechradar.com/wp-content/uploads/2026/12/2F91F6F6-1A63-470F-A6B0-A6619D940377-photo-74921C1B-27A7-4B47-ABDE-FC240286230E.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "a56d724d69ab",
-   "title": "$300 million TikTok Settlement Payment Routed Through Commerce Department to Fund Trump Projects",
-   "url": "https://www.theinformation.com/briefings/300-million-tiktok-settlement-payment-routed-commerce-department-fund-trump-projects",
-   "source": "The Information",
-   "published": "2026-12-28T23:15:47Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "e870f7d85823",
-   "title": "AppLovin is up 74.1% in the fourth quarter while Nvidia falls 37.9%",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUGxWZnBlYTlnRXJNcDU3dWJ2Q29KbzZaZllKbjBETG1KeklKN2JmcmF0OVhLNkxTZ29CYXlQaXhlNVIwS1B1ZzBHQlpWMms2YUdEdThlVEVONVAzd1dLZFo1ZUdqcFo1Y1g3RW8zVlBLSHRfM01PdUhxeGViMXpwNTBudHE2eG5X?oc=5",
-   "source": "Opening Bell Daily",
-   "published": "2026-12-28T12:46:14Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "7085f173d520",
-   "title": "AdExchanger’s Top 10 Guest Columns Of 2026: The Year Of Agentic AI Hot Takes",
-   "url": "https://www.adexchanger.com/opinion/adexchangers-top-10-guest-columns-of-2026-the-year-of-agentic-ai-hot-takes/",
-   "source": "AdExchanger",
-   "published": "2026-12-28T05:45:09Z",
-   "image": "https://www.adexchanger.com/wp-content/uploads/2026/12/opinion-mouth-megaphone.jpg",
-   "also": [],
-   "sub": ""
   }
  ],
  "sources": 62,
  "sources_failed": [
-  "Lancaric"
+  "Gamigion",
+  "Lancaric",
+  "Naavik",
+  "VideoWeek"
  ]
 }
