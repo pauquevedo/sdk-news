@@ -1,49 +1,179 @@
 {
  "id": "ios",
  "title": "iOS",
- "generated": "2026-12-31T05:21:09Z",
+ "generated": "2027-01-01T05:21:34Z",
  "max_age_h": 48,
  "highlights": [
   {
-   "id": "7f44c7cf14e7",
-   "title": "Develop iPhone Apps Without Mac - Preview with Codex, Install with Xcode",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTFN2YlNtaGtKalBHT3NYc0lOR3hmSkRabDBQLW9sRlA4OWtNS0tfUVJoajBRaV9QVGJJSjVvZGt2UHRYb3V3MUoyZHRiUzNBSTNfMk1BMjlOZFlCUFE4bFpIdS1QalFPNnhKd01ZX25WTnBzU1hWU2ZVVkRFcy1BeXJNeFhGc290cGU4cDRmS05PMFFBX0piTGY2QmdKNFgwRXlzLVM0WWxWcHhFX2UxamVjNndyZ1dGd1ZIUk5QVE9neHk0NGE4VkJsYm1TdDlLQ01MWk1zblFsRllNV2VnUjU4ZVVNdzFFNlo0ZGhkdGZSSDcxZ2Fz?oc=5",
-   "source": "rswebsols",
-   "published": "2026-12-30T07:00:00Z",
+   "id": "ca4fae610687",
+   "title": "Fonelora Releases iPhone Unavailable Fix Guide for iOS 27: How to Reset Without Passcode",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQRkg1UF96aTJ4Zmk5WTIxSURMT0VfRTlwLW1BT2l4V0x1ZlBFUUZrUkpRMzJrSnRyWWMxb2dFNDZJUzd6R19WclBqWktCdkRIQmgwQkVXVXU5S3Rpa0RNMnVnQTl5RTZZcW84d0FjdGlqMkNINDAtcmJaZUF0dDExTnNCRUdOaWctM3ZIcHVWZlRaT21EaEQyeXdsblBSakRrVUNsQlBvNEFqbkJhTnZGaHdBSUI3bVZsWjdaTDhOZ3BRZV80VXI5QVZCb0VOeDYxZFIxZ1ZHdDFUM0xaQzVsVVlxS1BYQ254Y0Q0N05IbnpSMnhPSGRsWlJfa3RTdFRBT2hsNG9VYzJBMnhnQkE?oc=5",
+   "source": "Hastings Tribune",
+   "published": "2026-12-30T13:08:40Z",
    "image": "",
    "also": [
-    "The Daily Scrum News",
-    "Observatorio Blockchain",
-    "NewsBricks"
+    "Herald Bulletin",
+    "couriernews.com",
+    "Temple Daily Telegram"
    ],
    "sub": ""
   },
   {
-   "id": "83b450ba6e6f",
-   "title": "Fonelora Updates iPhone and iPad MDM Bypass Tool with iOS 27 Support",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOaWFWSjFLYUNlRXI1bUxDd0NzRFNWeC1DOHJxaHYycHloQjBrQmhnUjUzZ1E4ZXlkVW1VN3Q1SWNqemZSNjNhd0dCMVpLdGpVM2dhdkM4UUNveWN6WDQyS3prSTRGSzRIYUc4SzFRaDZ6T09mM1FROGF6UkxjOHdLYWJGUEc1MXVuNkMxU21pQUhuVk5zcDdDbFBIcTBsRWZHT1F4NTlIYjhFX3RJeWR3SE94aUlhemd5MW1Oa1BvLWUzOXVjZzBHTllIYlpzcUFydTViMldyMlROWVRXU3k1cjNpcFVtTjVVU2ZN?oc=5",
-   "source": "hngnews.com",
-   "published": "2026-12-30T14:08:18Z",
+   "id": "c4044889682e",
+   "title": "Unpaid App Store Proceeds",
+   "url": "https://mjtsai.com/blog/2026/12/31/unpaid-app-store-proceeds/",
+   "source": "Michael Tsai",
+   "published": "2026-12-31T21:35:38Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "75a8d8905cee",
+   "title": "Apple Intelligence on iPhone Annoying You? How to Turn Off Features in iOS 27",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdUtpZkh6LWpKU0o1b1AwQmM5NjI5TE9NYXRZUTlfSy1zWTdjb0Fzal9ndHFreDRsY1NDVXU0VWI2UXF0YlBGWmwxVlpYUDRWUG5YRXNhQ2txNGxJMEFsdm1CM2Z0VzZYSkhhaVowb2lyX0xvVlEzX05Nbnk3M2dma0xnNWFpZkc3VjRZbw?oc=5",
+   "source": "CNET",
+   "published": "2026-12-31T19:00:14Z",
    "image": "",
    "also": [
-    "Temple Daily Telegram",
-    "crossville-chronicle.com",
-    "couriernews.com"
+    "Arageek"
    ],
    "sub": ""
   },
   {
-   "id": "68c6aed8d26a",
-   "title": "iOS 27 adds an all-new app to your iPhone’s Home Screen",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOXzNTeUU4YmFaWnV6Q1NmWGNvY2ZZdmFhWjdRUGhfbnFuSURHa0Nsbm9JT2pLNUZWNTA0WHo3NnBfSXBnVEVIZ3E1ZVNoODF2MXU2YlNYZjI5Rk9XempPV20zR1FmM1NuSnJGQjU0OVBIN3NlaE1ueG13Xzc0Skc1SkZueW9FWlk3SnZ5bTk3aw?oc=5",
+   "id": "33929b7cf0c1",
+   "title": "iVerify says first-known iOS 27 exploit chain is being used in live attacks",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1acTRwcUFjXzlFOXdpMVZ5QmxvUzBOdHFYdl96aVNOS1ktNG9IcURGZTVNTy11MlBDenJ4ZDE0Wkh4Q3lQNnhLOGhfV2dJZXBCRFdLNF9JbzFHVWJvcGVOdS12eVhWS1hxaC1vQjhpblR0aE52WEd0WA?oc=5",
+   "source": "Crypto Briefing",
+   "published": "2026-12-31T18:39:19Z",
+   "image": "",
+   "also": [
+    "CyberScoop"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "47e57f5ec8c3",
+   "title": "Microsoft warns of iOS 27 feature bypassing web protection",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONFZzRkxKWElfam16MEU4QWZVdWdZNGZPTHdVdzJnWGR2WlRNYkpqaFlQbDAwUy1qNGo1NWIzaG15UEtGb0dnRHJma0N6Wm5ZRVN3WmNRSGd0QlliczYxZXM4aFJ6c0d5emJGV3JickVrUUZ2RmZSNUdHOHROakRfdHdiQVdvTWExeFA3bDh3dTBUUQ?oc=5",
+   "source": "SC Media",
+   "published": "2026-12-30T18:39:42Z",
+   "image": "",
+   "also": [
+    "GBHackers News"
+   ],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "97081d232588",
+   "title": "NSA Statement on PQC Urgency",
+   "url": "https://mjtsai.com/blog/2026/12/31/nsa-statement-on-pqc-urgency/",
+   "source": "Michael Tsai",
+   "published": "2026-12-31T21:35:34Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "9002431298a3",
+   "title": "Claude App’s Sift and “Glistening Summit” Data Collection",
+   "url": "https://mjtsai.com/blog/2026/12/31/claude-apps-sift-and-glistening-summit-data-collection/",
+   "source": "Michael Tsai",
+   "published": "2026-12-31T21:34:07Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "1ebd836138dc",
+   "title": "iOS 27 brings AI descriptions for Home camera clips to higher iCloud+ tiers",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZzdyTm42Si1hajBXb2Q1OGJ6ZDFQSWxFcVhBTjVJSnh1a1dsLWJsU0M0QTdUVVhaT0J4YmRiVkdIbXZGQnp5SUJiLXRaTW9vZndDMURCdmlybGoxSF92ZnpKUEJCZ2RoTGU3bDMzMlJ6aDBEN08zb0RkTm1ZUHpKZEhwR0xiZXpkNG1saURDa191TGFXTXpTR2R2MENrU3NGSnRB?oc=5",
+   "source": "Arageek",
+   "published": "2026-12-31T20:33:07Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b47060291a17",
+   "title": "iOS 27.4 features and later: Here’s what Apple has announced is coming",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZHRWVzBNWFZfTGFiaWE3aXlRdDJ2U080aU1qd0FUQm1xSDhnRTlDR2w2SUp2Tm5wR2pLOXlHYlUzMkJWdmVuU2hPbVFydnZ4N1BKay1VWVAtamY1YTZCT08tRlhZcmcwZVNoTk1xNUhYZk9hM0tvcTNvLWFPU1dXV0ZUU3RwTDJxWTM1NDFLcjBKZTdFS3NHdl9xLU1ONGFQbFE?oc=5",
    "source": "9to5Mac",
-   "published": "2026-12-30T12:15:00Z",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/siri-ai-27-light.jpg?quality=82&strip=all&w=1600",
-   "also": [
-    "Arageek",
-    "KarloBag.eu",
-    "Letem světem Applem"
-   ],
+   "published": "2026-12-31T17:10:00Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-hero-02.jpg?quality=82&strip=all&w=1600",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "7e793191990a",
+   "title": "What macOS Would Look Like if Apple Had Bought Be Instead of NeXT",
+   "url": "https://www.macrumors.com/2026/12/31/what-macos-would-look-like-if-apple-bought-be/",
+   "source": "MacRumors",
+   "published": "2026-12-31T16:51:37Z",
+   "image": "https://images.macrumors.com/article-new/2026/12/retromac-mac-os-x-beos.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "9c4f1f999158",
+   "title": "iCloud+ has new perk in iOS 27 if you pay for more storage",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeHNVRnRhNDJxZ3NBWFhkeHhSTmtVdFJXN1A3VDZacVRmczdSaldtanZfSEF3c3g0VGVsQVkyOGc2SGdFLXhXNFNSc3FCaEEzRUYzcC1JRlp3dF9HTjljNVRSOFp5R0lOcWl4LVRSVnZvVXZXTUhEeW9fakR6cGt4bEYyRlJmc29NMF9vMDhRcmI1QWs?oc=5",
+   "source": "9to5Mac",
+   "published": "2026-12-31T16:07:00Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/icloud-ios-27-blue.jpg?quality=82&strip=all&w=1600",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "0fb6cf57d955",
+   "title": "What new features can we look forward to in iOS 28?",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaElFd29Sb0l0LVdVNTlLWS1Nd3EzZ0w1LU1uLUpCdW44cFhSdGkxV19Ya2stSmFPWnlicmR2VWNTcmNUOXBsQ3B1WlZ5ZXpQemNTcEJIS0JuQzZuODRtb3JTMWhxRjN5SlJzbENrZlpVODY1Q3pNUG9DWWJ0VXBTdkxVM195VTQwbWRGV3ItNVBjdGNMSUN3?oc=5",
+   "source": "Letem světem Applem",
+   "published": "2026-12-31T12:07:49Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "e7b177afcc83",
+   "title": "iOS 27.3.1 Fixes an iPhone Flaw Hackers May Have Used. Which iPhones Are Still Exposed?",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YMXlRWXZYWWJSVVM2MFJCOWV5U1MycXdnMmpZYVAwbnZMMXF0RDM5WVJvWlo3ejVLT25EaWZxVDdZeGUxVXowcE5NUDRVc1hXMmVNcDZUUmpXNmxMbEI4VU11WjE?oc=5",
+   "source": "Memeburn",
+   "published": "2026-12-31T10:27:47Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "53fe1e05e997",
+   "title": "Apple Introduces App Store Age Verification Rules in California",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc0R3MTFKWkpqOEN5NVZHMkVBUk82YWhHLXFIcDJNc0Q4U19mdFotYmxoR1VxU2JjNl9EQ0w5TGhMR2YyZC0wS2J3OS03bmNlcXJmVFo3VWNJYXRhWFpvZWVteE5GNzkwdHpHcjJneTlDQnRpR1lHVjlqQU5sYWtGM2ZHdm5kaVZyTktwYWlHNi1QTzk5Yi12U0JOclNiY0R0enpKZjdKSGlJRE1ueXM0WHBUdG9famps?oc=5",
+   "source": "IT Voice Media",
+   "published": "2026-12-31T07:29:18Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "5e920d9bdb6e",
+   "title": "[Pitch] Generalizing array & dictionary literals to work with ownership",
+   "url": "https://forums.swift.org/t/pitch-generalizing-array-dictionary-literals-to-work-with-ownership/92117",
+   "source": "Swift Forums",
+   "published": "2026-12-31T04:47:02Z",
+   "image": "https://global.discourse-cdn.com/swift/original/1X/0a90dde98a223f5841eeca49d89dc9f57592e8d6.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "aaf8a063ba21",
+   "title": "d0wnp0ur: Attackers Build an iOS 27 Exploit Kit Live",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5iOUVVcGV6VHl4WlhJYV82cmI1d0doTTR4aXhaMjNwRUtWMnRwRGNKdF8zV213bUVwMENMRWl3cC0xcWdIbG9IRy1IdmxKTmczR3hZdjMwOUpFVFFxemN1MlNRcGxBak05ZkczOWJhOFpOM3U2dUNUb0ZfbW8?oc=5",
+   "source": "iVerify",
+   "published": "2026-12-31T00:00:00Z",
+   "image": "",
+   "also": [],
    "sub": ""
   },
   {
@@ -57,57 +187,11 @@
    "sub": ""
   },
   {
-   "id": "058a0b57b612",
-   "title": "Four hidden Apple Photos features in iOS 27 that many iPhone users may miss",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUWt1NV9UTHkybzlMY0V0V0NTb0VReG1rdUUyRnpscWo5b3hRa3dORW9qUFBQMkcwaVVHOHhiTG01enFibHJ0ZjJkYVBfOXpOcEZwRTIzcUFlYjlHRHdONF8yOWlmdXZPWnAyUGhVcGJIUlFVeWxBM3B4TVgyajJacTdobF9KT19iNzVBa3Jxc0lEa2lCZEhTazJYbXNERU14enhHNw?oc=5",
-   "source": "Arageek",
-   "published": "2026-12-30T19:32:04Z",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-photos-app-icon-ios-27-colors.jpg?quality=82&strip=all&w=1600",
-   "also": [
-    "9to5Mac",
-    "Meteora Web",
-    "International Business Times Australia"
-   ],
-   "sub": ""
-  }
- ],
- "feed": [
-  {
-   "id": "5e920d9bdb6e",
-   "title": "[Pitch] Generalizing array & dictionary literals to work with ownership",
-   "url": "https://forums.swift.org/t/pitch-generalizing-array-dictionary-literals-to-work-with-ownership/92117",
-   "source": "Swift Forums",
-   "published": "2026-12-31T04:47:02Z",
-   "image": "https://global.discourse-cdn.com/swift/original/1X/0a90dde98a223f5841eeca49d89dc9f57592e8d6.png",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "3404f3fd3f3c",
    "title": "WKWebView Phones Home",
    "url": "https://mjtsai.com/blog/2026/12/30/wkwebview-phones-home/",
    "source": "Michael Tsai",
    "published": "2026-12-30T22:16:01Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "0e19efe7233f",
-   "title": "PlayStation AI Training",
-   "url": "https://mjtsai.com/blog/2026/12/30/playstation-ai-training/",
-   "source": "Michael Tsai",
-   "published": "2026-12-30T22:15:41Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "b145e740e8cf",
-   "title": "1Password AutoFill Leaked Info",
-   "url": "https://mjtsai.com/blog/2026/12/30/1password-autofill-leaked-info/",
-   "source": "Michael Tsai",
-   "published": "2026-12-30T22:15:36Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -133,11 +217,11 @@
    "sub": ""
   },
   {
-   "id": "47e57f5ec8c3",
-   "title": "Microsoft warns of iOS 27 feature bypassing web protection",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONFZzRkxKWElfam16MEU4QWZVdWdZNGZPTHdVdzJnWGR2WlRNYkpqaFlQbDAwUy1qNGo1NWIzaG15UEtGb0dnRHJma0N6Wm5ZRVN3WmNRSGd0QlliczYxZXM4aFJ6c0d5emJGV3JickVrUUZ2RmZSNUdHOHROakRfdHdiQVdvTWExeFA3bDh3dTBUUQ?oc=5",
-   "source": "SC Media",
-   "published": "2026-12-30T18:39:42Z",
+   "id": "5406499b729a",
+   "title": "iBolo64 Project Claims to Run iOS 27 on Windows PCs [Video]",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTHY4dWRSWE5Cb09FS0lWcDUxaFJWWlJuM1JfNVhMNHBuaVl0V3N3SFRIZDY2XzZPdi1qbFVlbGc3VUluQzZ4c0U3cDJqNGZVck5RQXdDRXpiSTdPd1ZRNE5JNUJGalFzaktfXzZaQTYzbUpCQkd3S09HYU1YeTJVYnR6WlV1ekNnamxpR1JpaU10RkU3QlE?oc=5",
+   "source": "iClarified",
+   "published": "2026-12-30T18:06:54Z",
    "image": "",
    "also": [],
    "sub": ""
@@ -150,18 +234,17 @@
    "published": "2026-12-30T17:27:48Z",
    "image": "",
    "also": [
-    "KarloBag.eu",
-    "SecNews.gr"
+    "KarloBag.eu"
    ],
    "sub": ""
   },
   {
-   "id": "5406499b729a",
-   "title": "iBolo64 Project Claims to Run iOS 27 on Windows PCs [Video]",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTHY4dWRSWE5Cb09FS0lWcDUxaFJWWlJuM1JfNVhMNHBuaVl0V3N3SFRIZDY2XzZPdi1qbFVlbGc3VUluQzZ4c0U3cDJqNGZVck5RQXdDRXpiSTdPd1ZRNE5JNUJGalFzaktfXzZaQTYzbUpCQkd3S09HYU1YeTJVYnR6WlV1ekNnamxpR1JpaU10RkU3QlE?oc=5",
-   "source": "iClarified",
-   "published": "2026-12-30T17:22:31Z",
-   "image": "",
+   "id": "61c912a24b3c",
+   "title": "Apple Photos in iOS 27 has four hidden features that are easy to miss",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTEZNSEUwcDF4b291T3lWSjdQSVdCY2ZCMnU2Y1F3YjhEUDg3LTVhVVBlUnFidnZhekJCb05BTHZWWVZTMThxN2t5Zi1jNFhMS0dZZmVidTVKUkpmQnVCYlFjbGV4MmlRb0ktZmtnbUw4REJiUUhNUXB0VXZyQ2VqRnE3N1ZUN0s5YjRpaWtLb3JDZEkzNnlGVzIwanh3ZkpkTXI0?oc=5",
+   "source": "9to5Mac",
+   "published": "2026-12-30T16:51:00Z",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-photos-app-icon-ios-27-colors.jpg?quality=82&strip=all&w=1600",
    "also": [],
    "sub": ""
   },
@@ -176,26 +259,6 @@
    "sub": ""
   },
   {
-   "id": "7b8361c062ba",
-   "title": "iOS 27 adds new Messages app setting I instantly started using",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObmFPOXBuZjZwZW9zRkhEeFdFZTQzUFc1TEc0OEUwYjBwNUhTTml1TG8xWmhFbl91YVdtUEtaVG55U3hkN0pSR1NBdnJwTzhLNVI5YnJMNk1XVmNCWjJNMnlsT002bHVKTF85MmRGcERUTTEzSFBPOVBhUklOMEs3OXdNalpQd2RtSTl1OWs0a25sNXNqbVAtNXZB?oc=5",
-   "source": "9to5Mac",
-   "published": "2026-12-30T15:45:00Z",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/messages-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "11ea7233b32c",
-   "title": "iOS 27.4 hints at button change on future iPhone models",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ2FmbllsSEswSkNTNkpjRnF4UXJ1NDhSRV9YTjQ3MFdqYUV0UDJYcnJNUzY2dkxSWnlkRzNpeFBMYVVVYWU3NGVEWWx0akhkZDl2WmZOakJSWWxYbC1GQUJGTVhYcWJyOG9fVDhrY0hsb0piSDB2X0FCRGlITEtXbDJ6Q3lVWnNMdzdXbWNKNFA?oc=5",
-   "source": "9to5Mac",
-   "published": "2026-12-30T15:20:00Z",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/iphone-17-purple-hand.jpg?quality=82&strip=all&w=1600",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "74052c8784b5",
    "title": "How to reduce manual errors in mobile releases",
    "url": "https://www.runway.team/blog/reduce-manual-errors-mobile-releases",
@@ -206,16 +269,16 @@
    "sub": ""
   },
   {
-   "id": "ea9733c32026",
-   "title": "Fonelora Releases iPhone Unavailable Fix Guide for iOS 27: How to Reset Without Passcode",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQRDZ4YV9tWUhLaEZuRVNlSUZRTEVSTGFrQklUdXBRTFAzVUg0Qk9TNjl2ZHFXdE5kRWdidnBHWk9OdDVhZWYzMFRfQ2stRU1Xdkt4ZXI4NzlnWEd1TkU2LTFxYVB6ekZkaXhMcUdGWmljTEl3WlQwekEzLWZFRGxnQjJxNHhna2RRY3NUQ2V6X2lkTUhuU21fRTZWM1VSTW9iZmRCbFd6aTcxNFVkaTlNcHlTaFhGS1VvN3VLbHE5ZThEOFZrTHlIRnRtVVpIN0lfdllTVVF2aEhBeXY3WnVhSGZHZUx0N1J4Uy1IaWpFMTdFREZxZVllelFDd0JPSk5PNHowSmdfYmppcHNFOERPQ1k1S2I?oc=5",
-   "source": "Herald Bulletin",
-   "published": "2026-12-30T13:08:40Z",
+   "id": "83b450ba6e6f",
+   "title": "Fonelora Updates iPhone and iPad MDM Bypass Tool with iOS 27 Support",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOaWFWSjFLYUNlRXI1bUxDd0NzRFNWeC1DOHJxaHYycHloQjBrQmhnUjUzZ1E4ZXlkVW1VN3Q1SWNqemZSNjNhd0dCMVpLdGpVM2dhdkM4UUNveWN6WDQyS3prSTRGSzRIYUc4SzFRaDZ6T09mM1FROGF6UkxjOHdLYWJGUEc1MXVuNkMxU21pQUhuVk5zcDdDbFBIcTBsRWZHT1F4NTlIYjhFX3RJeWR3SE94aUlhemd5MW1Oa1BvLWUzOXVjZzBHTllIYlpzcUFydTViMldyMlROWVRXU3k1cjNpcFVtTjVVU2ZN?oc=5",
+   "source": "hngnews.com",
+   "published": "2026-12-30T14:08:18Z",
    "image": "",
    "also": [
-    "couriernews.com",
-    "Tahlequah Daily Press",
-    "The Batesville Daily Guard"
+    "Star Beacon",
+    "Temple Daily Telegram",
+    "Richmond Register"
    ],
    "sub": ""
   },
@@ -248,9 +311,7 @@
    "source": "shattered.io",
    "published": "2026-12-30T09:55:35Z",
    "image": "",
-   "also": [
-    "iPhone in Canada"
-   ],
+   "also": [],
    "sub": ""
   },
   {
@@ -260,9 +321,17 @@
    "source": "Appleosophy",
    "published": "2026-12-30T07:20:00Z",
    "image": "",
-   "also": [
-    "remio"
-   ],
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "7f44c7cf14e7",
+   "title": "Develop iPhone Apps Without Mac - Preview with Codex, Install with Xcode",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTFN2YlNtaGtKalBHT3NYc0lOR3hmSkRabDBQLW9sRlA4OWtNS0tfUVJoajBRaV9QVGJJSjVvZGt2UHRYb3V3MUoyZHRiUzNBSTNfMk1BMjlOZFlCUFE4bFpIdS1QalFPNnhKd01ZX25WTnBzU1hWU2ZVVkRFcy1BeXJNeFhGc290cGU4cDRmS05PMFFBX0piTGY2QmdKNFgwRXlzLVM0WWxWcHhFX2UxamVjNndyZ1dGd1ZIUk5QVE9neHk0NGE4VkJsYm1TdDlLQ01MWk1zblFsRllNV2VnUjU4ZVVNdzFFNlo0ZGhkdGZSSDcxZ2Fz?oc=5",
+   "source": "rswebsols",
+   "published": "2026-12-30T07:00:00Z",
+   "image": "",
+   "also": [],
    "sub": ""
   },
   {
@@ -281,138 +350,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeHZDaDgwaGtnMF9kaU9vTVhNa25pdXFaS2Rlak9ZMmZyU3ZKcW43eWFTeGlxZUZKaU9yYXJVQVpoZG1zUURTdHFpVndnZjk2ZkhNTmxXM1IwemxHQ0t2THdSNm1KRHVKQ09aVEwwSjZUNjBCX3dVX0t1NDVocjB3SWdpUEk0aE93c3g3NE5qSFdiMU4xaGlvT29oMHRGbnBWTjhudU93aWhoWHFwVmdZeFh5TVo0MkQ5?oc=5",
    "source": "Vietnam.vn",
    "published": "2026-12-30T05:23:21Z",
-   "image": "",
-   "also": [
-    "AppleMagazine"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "e7b177afcc83",
-   "title": "iOS 27.3.1 Fixes an iPhone Flaw Hackers May Have Used. Which iPhones Are Still Exposed?",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YMXlRWXZYWWJSVVM2MFJCOWV5U1MycXdnMmpZYVAwbnZMMXF0RDM5WVJvWlo3ejVLT25EaWZxVDdZeGUxVXowcE5NUDRVc1hXMmVNcDZUUmpXNmxMbEI4VU11WjE?oc=5",
-   "source": "Memeburn",
-   "published": "2026-12-30T01:14:02Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "8590b1f3d141",
-   "title": "AirPods Pro 3 Consuming GBs of System Data",
-   "url": "https://mjtsai.com/blog/2026/12/29/airpods-pro-3-consuming-gbs-of-system-data/",
-   "source": "Michael Tsai",
-   "published": "2026-12-29T21:54:46Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "a16a2a1366e0",
-   "title": "How to ship mobile apps with less friction and more confidence",
-   "url": "https://www.runway.team/blog/how-to-ship-mobile-apps-with-less-friction-and-more-confidence",
-   "source": "Runway",
-   "published": "2026-12-29T20:12:56Z",
-   "image": "https://cdn.prod.website-files.com/673c92fc0293a3095a860d84/673c92fc0293a3095a86187a_opengraph-release-friction.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "d829e2da808c",
-   "title": "Microsoft Defender fails to block malicious sites on iOS 27 iPhones",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcF9ZYzBIZjNwd2JDVENVLU5EdWxvS29wLXFrN3BsckRadUVsNHhIbGJfdmYySFhlUzFvMEEwZ2I5dk94RDluNlh3ZnpQSmFlS294aGJGTmpLYkxUZzJmNkltQklaaXRoNUdtVWVJVi1PR3E5Y1VmZnJrRGkwdFhwOXlHOU1pNDNzRnZLa2U4VjdsZw?oc=5",
-   "source": "MLQ.ai",
-   "published": "2026-12-29T20:10:47Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "24bf454cb180",
-   "title": "How to improve visibility and coordination across your mobile release process",
-   "url": "https://www.runway.team/blog/how-to-improve-visibility-and-coordination-across-your-mobile-release-process",
-   "source": "Runway",
-   "published": "2026-12-29T19:57:14Z",
-   "image": "https://cdn.prod.website-files.com/673c92fc0293a3095a860d84/699dec1fb1cdd2df4d37e749_runway_how%20to%20improve%20visibility%20in%20mobile%20release%20management%20(2).png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "3d6e2d32021c",
-   "title": "Reviews API Launches Reviews Monitoring API for Developers, Agencies and Reputation Monitoring Platforms to Build and Track Reviews Into Their App and Software",
-   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxObHlqVU92NGdiZmNmYUxMN0NaT2pPcE5iaEd5UW0zeFNXeHVNMFRXcmx3c3BqeFBFd0oydTJYNVNvcWFBWWFnV2Q5N3pwR24yNlNIS2pXM1dDNV9MWFFjVWl3ejM0VXhRYnJQZk4weEZqdzEtT2J4QmxPYmJRR1phWVdTcTdkWFlocERsellVbWpjYlJuTTJjVHJiNUxWbDZVX2I5c3JlakZIbU1wQy1YQlYyaHN0QklKN3VsS1NNd19NRGtaUUNydVFJdV9acU1kekJnQ0NUcXFvdUhSLV9LcWk1RWxTajdBeDFkV085TENrUzZ1MTNvSVk4ZFU3bnZVOElGZEFYX0ljZE5yS05jQ0ZPUU5WUkg3Y2hrMDNnTndMdDVFdF90RGIwSzBPWXc5Rnd1WjhweGczSmh5?oc=5",
-   "source": "Business Insider",
-   "published": "2026-12-29T19:16:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "53565b052e21",
-   "title": "Apple’s quiet overhaul of iOS 27: Liquid Glass, Ask to Browse, and everyday speed gains",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcHVaemV6QTdkcUdqN1NsSktJZXVDV3p5Sy1iRXVNa05Oa2dRcDZqUlZTVmdIYUVOUVF0QmFISEpNWnZYTzBwT252QkJiQnBOc2QxamhrSEpSZ2lJdXBJYkZxVTVPOWU3YkdfUWtDN3BGOUlVSngwV1VGSW1MdE5HbUljM3RFcjBrQk9jcm1JZ2llX216SzRHdmdzRnV5bnVXcVNndFczVWhucFFsdDR6UGhFSWFIeFZaa3BsMdIBwgFBVV95cUxPSk1ndnRVSUJMTlFBQlo2UmtOenBLLVk5QTIya0FuMVhpeFgyemt1amlhNGNZODBSV2pMVGdiNXMyZENqNEZpeFNINGRJZThSNUhQWVA2T1o5U0FUbFNleXVoYkNuajZpSGprZkRfWXBWWXlpVGhvM3NuYnp2ckliZTA4VHNRcDJ0YmFINmNEcEdpR1ozZUljZzUxb1pjSFRaSmlQS0w3czNzUWlib1RmNG8yTHVCMExEcUtNcmo0MEV4QQ?oc=5",
-   "source": "MacDailyNews",
-   "published": "2026-12-29T19:00:22Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "4b52134b29f7",
-   "title": "Democratizing Access to Top-Tier Language Models: The Strategic Logic Behind Developer Ecosystem Building",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84XzhpSndWSFJ3OHEtTkktcW93a0xTc1huWVNLWERZRkhvS2ZhbHp1NU9hZVdaYXV1X3FISEhqR0NuNlpTa3ZnWWRmNHVHR1ZING9wMHNEYw?oc=5",
-   "source": "Baidu AI Cloud",
-   "published": "2026-12-29T18:27:36Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "48c548fe0084",
-   "title": "iOS 27 leak: Apple reportedly tested a switch to stop icons filling gaps",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9rUHNhX2ktUTJBU2RzV0g3SUVyS29hOEdhdDhxY0RaNy1OU20tMkEwdUlleF9Rd2Vwd3U1WlNPajRpbUVt?oc=5",
-   "source": "Digg",
-   "published": "2026-12-29T17:11:40Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "320a0ef779e3",
-   "title": "iOS 27’s paste button gets a year-end victory lap",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5BdVhjOThHWWlyOGZHVXBuSnpQX0JadFVfekE4QmNhWFgxX2xfSGZlR2xoRTY2bWhRZXFNZVVpSDg5Zll2?oc=5",
-   "source": "Digg",
-   "published": "2026-12-29T17:11:32Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "c8bf8f88c2a1",
-   "title": "iOS 27 has five new iPhone features I’ve been really loving",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMW1lbjVTVW12T1JMalJaakNzWVFvSXMyTVZjTW1wZWx4bzAtdnNWcjlsSlRjVW5ra0c3cG92emdscEJrbFk1Tm9weDFnV09IS204Rk1Oa2NuTkpERjZRNlJYWnN0WlZONzZrVTZGNm5tYVFVdkJTRDNZdHh0dUdwbkJwYkhNaXFkV3NnT0c1VXdWVDQy?oc=5",
-   "source": "9to5Mac",
-   "published": "2026-12-29T15:05:00Z",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-18-pro-black-ios-27-official-apple.jpg?quality=82&strip=all&w=1600",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "b8830def39ee",
-   "title": "Apple looks to rid App Store of ‘rip-off’ scam apps that trick users into paying large sums",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51WVJUSGxYOGhlVWJYUDlPQmxPa0pUV0hJU1BRQlpoR1NGVkVibGFoVWZqMVI0eE9JZHFmVUoyS3ROX01ZVnFRYzk4MXNJTzZEYzVIR0tPWlZmekFjOTVjSUVvbHlyZ2hDWlFxVmRB?oc=5",
-   "source": "Mashable",
-   "published": "2026-12-29T10:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "13a23d384c98",
-   "title": "Is your iPhone listening to you? Check these 5 iOS 27 privacy and security settings right now",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYzlsN2xnQ1JzejdtbllLLVphODROanpiOXdsLWwyVnB0b0RjV1RqMTE0YnJiOWtTNFdyQ3R3V2d3Z2N5WDZ6T3ZpcE1PaTh2MXRxOU5HUGREOV82U01QYkVOVWNpeE1sNXc3UFQ1VUdaYmE4eEptQkhSRWxVWHhtRng0X3JRZUdvdS1JeGNlc256RjNNa1VGbGxiYjJISGd3MWVNVWlhTzJlcTFDZWltSmNNT21pTGJKQWVYTUhXaFd2dUdrWXdHTXpTRUR5QQ?oc=5",
-   "source": "Tom's Guide",
-   "published": "2026-12-29T07:00:00Z",
    "image": "",
    "also": [],
    "sub": ""

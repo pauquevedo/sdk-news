@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T05:32:08Z",
+ "generated": "2027-01-01T05:29:54Z",
  "new_days": 14,
  "news": [
   {
@@ -29,19 +29,6 @@
    "source": "fal.ai"
   },
   {
-   "name": "Comfy Tatami Image-to-Material",
-   "lab": "Comfy Org",
-   "kind": "Image",
-   "tasks": [
-    "image editing"
-   ],
-   "when": "2026-12-23",
-   "link": "https://fal.ai/models/comfy-org/tatami/image-to-material",
-   "image": "https://v3b.fal.media/files/b/0ab783fc/WKyvN7NSIKk9lTLuIo_mi.jpg",
-   "note": "Predict PBR materials from images using Comfy's Tatami",
-   "source": "fal.ai"
-  },
-  {
    "name": "Qwen Image 3.5",
    "lab": "Alibaba",
    "kind": "Image",
@@ -53,6 +40,19 @@
    "link": "https://fal.ai/models/alibaba/qwen-image-3.5/text-to-image",
    "image": "https://v3b.fal.media/files/b/0ab793bd/osYMdOjdUE7It1CKyOErx.jpg",
    "note": "Qwen Image 3.5 generates images from text prompts at resolutions up to 4.2 megapixels. Supports transparent backgrounds, optional prompt expansion, and up to six output images per ",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Comfy Tatami Image-to-Material",
+   "lab": "Comfy Org",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-12-23",
+   "link": "https://fal.ai/models/comfy-org/tatami/image-to-material",
+   "image": "https://v3b.fal.media/files/b/0ab783fc/WKyvN7NSIKk9lTLuIo_mi.jpg",
+   "note": "Predict PBR materials from images using Comfy's Tatami",
    "source": "fal.ai"
   },
   {
@@ -159,46 +159,6 @@
    "link": "https://fal.ai/models/bytedance/seedance-2.6/flash/text-to-video",
    "image": "https://v3b.fal.media/files/b/0ab6dc01/jmlHeUX5xYdnG5VijffbR.jpg",
    "note": "Dreamina Seedance 2.6 Flash is the fast tier of Seedance 2.6. It generates 4 to 30 second video with native audio from a text prompt at 720p or 1080p.",
-   "source": "fal.ai"
-  },
-  {
-   "name": "MAI-Voice-2.1-Flash",
-   "lab": "Microsoft",
-   "kind": "Audio",
-   "tasks": [
-    "text to speech"
-   ],
-   "when": "2026-12-17",
-   "link": "https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech",
-   "image": "https://v3b.fal.media/files/b/0ab6d7d4/xMbNbDlemx_L1ArTn8HwX_mai-thumb-6.jpg",
-   "note": "MAI-Voice-2.1-Flash is Microsoft's low-latency expressive text-to-speech model for voice agents, with prebuilt voices and speaking styles across 28 locales.",
-   "source": "fal.ai"
-  },
-  {
-   "name": "Meshy T3 Preview",
-   "lab": "Meshy",
-   "kind": "3D",
-   "tasks": [
-    "text to 3D",
-    "image to 3D"
-   ],
-   "when": "2026-12-17",
-   "link": "https://fal.ai/models/meshy/t3-preview/text-to-3d",
-   "image": "https://v3b.fal.media/files/b/0ab6cf46/0jyJjmcBvyz4gXeIskn1k.jpg",
-   "note": "Meshy T3 Preview generates a 3D mesh from a text prompt of up to 800 characters. It defaults to mostly four-sided faces and also supports triangle meshes, optional textures and hum",
-   "source": "fal.ai"
-  },
-  {
-   "name": "Pixelcut Expand",
-   "lab": "Pixelcut",
-   "kind": "Image",
-   "tasks": [
-    "image editing"
-   ],
-   "when": "2026-12-17",
-   "link": "https://fal.ai/models/pixelcut/expand",
-   "image": "https://v3b.fal.media/files/b/0ab6d07a/JcYzB-crSF8uBBlcZkSEP.jpg",
-   "note": "Pixelcut Expand extends images beyond their original borders, generating surrounding content that continues the scene’s lighting, surfaces, and perspective. It supports independent",
    "source": "fal.ai"
   }
  ],
@@ -749,19 +709,6 @@
    "source": "fal.ai"
   },
   {
-   "name": "Comfy Tatami Image-to-Material",
-   "lab": "Comfy Org",
-   "kind": "Image",
-   "tasks": [
-    "image editing"
-   ],
-   "when": "2026-12-23",
-   "link": "https://fal.ai/models/comfy-org/tatami/image-to-material",
-   "image": "https://v3b.fal.media/files/b/0ab783fc/WKyvN7NSIKk9lTLuIo_mi.jpg",
-   "note": "Predict PBR materials from images using Comfy's Tatami",
-   "source": "fal.ai"
-  },
-  {
    "name": "Qwen Image 3.5",
    "lab": "Alibaba",
    "kind": "Image",
@@ -773,6 +720,19 @@
    "link": "https://fal.ai/models/alibaba/qwen-image-3.5/text-to-image",
    "image": "https://v3b.fal.media/files/b/0ab793bd/osYMdOjdUE7It1CKyOErx.jpg",
    "note": "Qwen Image 3.5 generates images from text prompts at resolutions up to 4.2 megapixels. Supports transparent backgrounds, optional prompt expansion, and up to six output images per ",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Comfy Tatami Image-to-Material",
+   "lab": "Comfy Org",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-12-23",
+   "link": "https://fal.ai/models/comfy-org/tatami/image-to-material",
+   "image": "https://v3b.fal.media/files/b/0ab783fc/WKyvN7NSIKk9lTLuIo_mi.jpg",
+   "note": "Predict PBR materials from images using Comfy's Tatami",
    "source": "fal.ai"
   },
   {
@@ -964,19 +924,6 @@
    "source": "fal.ai"
   },
   {
-   "name": "Recraft Vectorize Pro",
-   "lab": "Recraft",
-   "kind": "Image",
-   "tasks": [
-    "image editing"
-   ],
-   "when": "2026-11-14",
-   "link": "https://fal.ai/models/recraft/vectorize/pro",
-   "image": "https://v3b.fal.media/files/b/0ab270bd/oTuamnuG02YxLqVKYlEtK.jpg",
-   "note": "Recraft Vectorize Pro converts raster images into editable SVG vectors, preserving sharp corners, straight lines, and smooth curves.",
-   "source": "fal.ai"
-  },
-  {
    "name": "Recraft V4.1 Flash V2",
    "lab": "Recraft",
    "kind": "Image",
@@ -987,6 +934,19 @@
    "link": "https://fal.ai/models/recraft/v4.1/flash/v2/text-to-image",
    "image": "https://v3b.fal.media/files/b/0ab270b6/hlBeC3_fh5Ue5LqqkAye7.jpg",
    "note": "Recraft V4.1 Flash V2 generates raster images from text prompts, including photography, illustrations, and mixed-media compositions, with controls for image size, color palette, an",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Recraft Vectorize Pro",
+   "lab": "Recraft",
+   "kind": "Image",
+   "tasks": [
+    "image editing"
+   ],
+   "when": "2026-11-14",
+   "link": "https://fal.ai/models/recraft/vectorize/pro",
+   "image": "https://v3b.fal.media/files/b/0ab270bd/oTuamnuG02YxLqVKYlEtK.jpg",
+   "note": "Recraft Vectorize Pro converts raster images into editable SVG vectors, preserving sharp corners, straight lines, and smooth curves.",
    "source": "fal.ai"
   },
   {
@@ -2395,14 +2355,6 @@
    }
   },
   {
-   "lab": "Comfy Org",
-   "Image": {
-    "name": "Comfy Tatami Image-to-Material",
-    "when": "2026-12-23",
-    "link": "https://fal.ai/models/comfy-org/tatami/image-to-material"
-   }
-  },
-  {
    "lab": "Alibaba",
    "Image": {
     "name": "Qwen Image 3.5",
@@ -2423,6 +2375,14 @@
     "name": "HappyWan Prime US",
     "when": "2026-12-08",
     "link": "https://fal.ai/models/alibaba/happy-wan/us/prime/text-to-video"
+   }
+  },
+  {
+   "lab": "Comfy Org",
+   "Image": {
+    "name": "Comfy Tatami Image-to-Material",
+    "when": "2026-12-23",
+    "link": "https://fal.ai/models/comfy-org/tatami/image-to-material"
    }
   },
   {
@@ -2517,19 +2477,6 @@
    }
   },
   {
-   "lab": "Topaz Labs",
-   "Video": {
-    "name": "Topaz Bit Depth Video",
-    "when": "2026-12-16",
-    "link": "https://fal.ai/models/topaz/bit-depth/video"
-   },
-   "Image": {
-    "name": "Topaz Upscale Image",
-    "when": "2026-08-11",
-    "link": "https://fal.ai/models/topaz/upscale/image/creative"
-   }
-  },
-  {
    "lab": "Google",
    "Audio": {
     "name": "Lyria 4",
@@ -2545,6 +2492,19 @@
     "name": "Gemini Omni Flash 1.2",
     "when": "2026-11-05",
     "link": "https://fal.ai/models/google/gemini-omni-flash/v1.2/text-to-video"
+   }
+  },
+  {
+   "lab": "Topaz Labs",
+   "Video": {
+    "name": "Topaz Bit Depth Video",
+    "when": "2026-12-16",
+    "link": "https://fal.ai/models/topaz/bit-depth/video"
+   },
+   "Image": {
+    "name": "Topaz Upscale Image",
+    "when": "2026-08-11",
+    "link": "https://fal.ai/models/topaz/upscale/image/creative"
    }
   },
   {
@@ -2737,7 +2697,7 @@
  "counts": {
   "3D": 43,
   "Audio": 73,
-  "Image": 203,
+  "Image": 202,
   "Video": 165
  },
  "note": "Dates are the day each model was listed in fal.ai's or OpenRouter's public catalogue."

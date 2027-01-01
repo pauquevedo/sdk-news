@@ -1,7 +1,7 @@
 {
  "id": "dsps",
  "title": "DSPs & networks",
- "generated": "2026-12-31T05:21:09Z",
+ "generated": "2027-01-01T05:21:34Z",
  "max_age_h": 48,
  "highlights": [
   {
@@ -17,12 +17,224 @@
    "sub": ""
   },
   {
+   "id": "b452a370b783",
+   "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaW5hQjR4aW5UTWc4ak5pVTdrSDVXak16ZnNyNjNYaWtiUFcyVVJac0ZUSmpoNU04dmJ5bktfNnNRV2k5aFhTRTd4VFQ5eVRuSUZoZ3pUMXk0OWdnT2pXaWNLOEo3TXpNQUMyM1NYTkNLTjNzV0lTUDhqYnIxODBvVE9FSnUwYm0weFJyeHhTeHpQOXpMVFhQbzNsTUhNa0xwem5peV9fV1BGU2FFanZ1MEVJb2J6eVFEM1hpRVgtdlZteHVESWdz?oc=5",
+   "source": "Microsoft",
+   "published": "2026-12-31T20:00:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
    "id": "ad3a66c138b4",
    "title": "In-app programmatic ads: SDK mediation, fraud vectors, and attribution nuances",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWnd0Q2F1SHpQWS1CQUZBbUlscmd4Nm43WGIyUGx5UUdyM1hTNE55b2RqeWZQUEc4LUJIYThpQU1qeDlZdXp2c2I2bTNRR3VEanU3akVLd014T2U0TlR2MnVUYnhGV1RZOXZIY2dsODN3VHdvbUFhTWZsWU9pQnJaY1hQU0pJNXNqM1JhcmpGZU1RWFBMNTVVMUxPdElvS3R0Zi1ERUEyS0VTUC1lY0dISTlVUWlucWJGb1JUZW10ZUM?oc=5",
    "source": "iTWire",
    "published": "2026-12-30T22:59:25Z",
    "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "f9e6c17952a9",
+   "title": "Trade Desk and Uber Are Down 30%+ From Their Highs: Which Is the Better Buy?",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUFpVUUphZ2tackpuMVk2cFVuR2JZLTZYU0wtRE5zLUpyX210RkI3MlVmbVN2ZExkZnRZYV9RVC0yMC1ZUC0yd25HMTFPNmlCLTdFdWt1MlFzZ05oY1hLUnd0ZWg5azBRaTl5blQ2a0tyckJRTDQ3RC1VUmRYX3ZHQ0xLalRkWW1CN3VaUV9FSkE4X3V1aXZBaUhCRGJXclBpSXMxbTRlbVpMSEIxYXY0c2VwODBKRUNjeWlGYWhQcXNhbXhPbWZFSEFWWnZlY05VM1JwY1hB?oc=5",
+   "source": "TIKR.com",
+   "published": "2026-12-31T17:48:45Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "439b32e72a01",
+   "title": "Essential Garmin Smartwatch Settings to Adjust Straight Out of The Box",
+   "url": "https://www.geeky-gadgets.com/garmin-fenix-9-pro-settings/",
+   "source": "Geeky Gadgets",
+   "published": "2026-12-31T01:00:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.2hrH8USO4vocmD6zwcI_3A&w=640&h=360&c=14",
+   "also": [],
+   "sub": ""
+  }
+ ],
+ "feed": [
+  {
+   "id": "50f20ef220d0",
+   "title": "What Changed in App Attribution in 2026, and What to Check Before 2027",
+   "url": "https://www.airbridge.io/en/blog/app-attribution-2026-changes",
+   "source": "Airbridge",
+   "published": "2027-01-01T05:17:25Z",
+   "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/app-attribution-2026-changes-banner-1796288893509.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "08d6bbdac323",
+   "title": "What Still Works When Users Deny ATT? SKAdNetwork, AdAttributionKit and AdServices Explained",
+   "url": "https://www.airbridge.io/en/blog/what-works-without-att-consent",
+   "source": "Airbridge",
+   "published": "2027-01-01T05:17:25Z",
+   "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/what-works-without-att-consent-banner-1796289025048.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "fa107e9ad5d0",
+   "title": "Do Any Mobile Attribution Platforms Offer a Real Free Trial?",
+   "url": "https://www.airbridge.io/en/blog/mmp-free-trial",
+   "source": "Airbridge",
+   "published": "2027-01-01T05:17:25Z",
+   "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/mmp-free-trial-blog-banner2x-1793860261329.png",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "f361d6d6a409",
+   "title": "Unifying Ten AI Security Engines: Hardening Agentic Workflows, Vibe-Coded Apps, and Multi-Cloud Stacks + Video",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE13bmRIUzYwZGNEUW90SU1hVWRtM2hqR1pkMVNSeHZTYzZCU2Z6c1Nydms5TFhqTWRzUl9N?oc=5",
+   "source": "Howl.Link",
+   "published": "2026-12-31T17:27:17Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "258483f8aebb",
+   "title": "Local connected TV advertising projected to grow 14.3% in 2027",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ3J2YkdKZDFwdWFINkZreHBGeW5YTjQ4aG9qM19laEF3M01Yc09SMnBvVzE5QXBFZXl2X3VWeW9yN2dNMGtNQk9vbm1jRE9qV0x1NW1OakxUX0UweWhnLTY3aS16S0RGSUpyeTFYSXY4VFhPeElNXzU0bE9aVFFlbUU4cU1LRGYyeE9hYkJVejJseTdZRHRzOXlaZ0U1R2ZTeHAzVXhTWGtIUmFwX0tZ?oc=5",
+   "source": "Editor and Publisher",
+   "published": "2026-12-31T14:48:08Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "f958769bf459",
+   "title": "STRENGTHENING ACTIONS TAKEN TO ADJUST IMPORTS OF AUTOMOBILES AND THEIR PARTS INTO THE UNITED STATES",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
+   "source": "The White House",
+   "published": "2026-12-31T13:31:00Z",
+   "image": "https://www.whitehouse.gov/wp-content/uploads/2025/03/WH47-Presidential-Actions-Social-Share-Card.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "46bea25d1283",
+   "title": "Virality out, Retail Media In? FMCG's 2027 ad rupee wants proof",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdGRld1BzT3Y1WkxFR0FhSjB5V0RidHpqaDU0Qko5NkphZUhVQVlUZGRwMUU1b0V1bDdLbU1oQ3RyVFgzQkxrc0gydllZTWdFYlJhRHlreDFDUmxxZnZvUU9lVFpDUnY3ZEZtODlLbTdfYklScVZ4Y3FTOUJ4R25jOExJd01ZcC0xc1o4SFdhMFg5MWlYM2ZYSnhSOFVuWEQydWdxX2tVZmw1Nk0xSk1fd3BLeUszb1Fvb3pIeS1CVnNOdjRxZlZ4StIBzgFBVV95cUxOM0dEcVRKQzZYelJsNkJzTVRGZE41NTN4dk44MkJIRTlRYzNQbDlCS3l0VVpnTUo0aGNma3c0ZDRlbFFDSXpVSzl6V0VuU29uNnNJNGpqT2M0TXFzLWdtVm1FcGJCcmxsU3RPbWpYVGZJN0NWSjIxd096cUpMVkxMeVdlUUdfekdQSWJZcjFIZU1ES0drazFWMngxSmpUc0JWUnR3T2FKN1l0OS0xdnNISTVfVEh0VmxJY3dtZHk0MDFxUjVhaURVZnhzZ04xUQ?oc=5",
+   "source": "Storyboard18",
+   "published": "2026-12-31T09:31:02Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "6e9ca15474e0",
+   "title": "Yaron Nahari - Co-founder and former CEO, Bigabid",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAzX2VLSUhPZ2dNZ3NMa2hDcW9wVTNZT1JpcmhsZ1JFekh0N0VBbEFYR01sVk82N0JMRHViUDBJR0JEQXhPZWlB?oc=5",
+   "source": "yespress.io",
+   "published": "2026-12-31T09:21:19Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "5def6e2b3d21",
+   "title": "‘Singular voice’: Comedian from Libertyville who performed at Just For Laughs, taught at The Second City dies at 39",
+   "url": "https://www.lakemchenryscanner.com/2026/12/31/singular-voice-comedian-from-libertyville-who-performed-at-just-for-laughs-taught-at-the-second-city-dies-at-39/",
+   "source": "Lake and McHenry County Scanner",
+   "published": "2026-12-31T09:15:00Z",
+   "image": "https://www.lakemchenryscanner.com/wp-content/uploads/2026/12/chris-condren-libertyville-comedian-cover-lmcs3906896c40.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "5ec1ff5acf76",
+   "title": "Agentic AI in Finance: The Hardest Question Is Who Has Authority to Act",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaGJCcGFSeUJXU29pbGVCLTNqcjJXc1dOdlFXUWpBWkQ0MEFTOUp6THdoNlFJVzBBXzF5b2wydjNPRVp5YllmVWxiNVp6RUh6Z1pNR2g4VWRaSVJMb2ZvUGgtMDliTWxjSnBPZ3NzYVFQa2cwbmtRejdQbjlZSUh4MXNSUVB3MXFhV3dpU0JOak9rWkQ1UkdkT3hBdVdBVER2MU1EYjJpdTFrTzZWdkJhSw?oc=5",
+   "source": "Global Banking & Finance Review",
+   "published": "2026-12-31T08:16:39Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "65af8e04c451",
+   "title": "Osmos - Retail Media Operating System",
+   "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE1Cb2RRMWtCSGx1ak9MeHd1N1JvZzVaVTMwMVgtRmJMaUtSaDRZU1dZUTJiQVY2MHJwdzBma0N3?oc=5",
+   "source": "yespress.io",
+   "published": "2026-12-31T07:30:29Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "fb1486e6aa7c",
+   "title": "Velocity-based training: Adjust your weights day to day for more consistent strength gains",
+   "url": "https://www.msn.com/en-gb/health/fitness-and-exercise/velocity-based-training-adjust-your-weights-day-to-day-for-more-consistent-strength-gains/ar-AA2kFNS8",
+   "source": "Men's Health on MSN",
+   "published": "2026-12-31T04:00:42Z",
+   "image": "https://www.bing.com/th?id=ONUT.9Aez7BwTmRR9-lOlshcbGg&w=640&h=360&c=14",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "89138fe358f9",
+   "title": "Will We Permit Malicious Bots To Roam The Agentic Ad Ecosystem? 12/31/2026",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdF9PQlpHQ3ZMQjQ1T21SWDlQT0syZFBOeVd4VGo3OHdMU1RQbkxuNl9XXy1FSTlmNlhpNHkwbXBvWk5xdExWcV9oUUViWE9SLW5WZTZweElkTkR1bF9GYW9lWnExUDVRRXI4UzctazRHUjl1RzBvQjBVbGhaTl9aOUtBYkhWSWdRTmwwMVdjWDNyaXhlMmxRbWFmT1pYUGhKVXV3aFVKY09NYnZ0MlduSWpJU1BKR2J3Y3Vwb1RTWUE?oc=5",
+   "source": "MediaPost",
+   "published": "2026-12-31T03:52:25Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "b05531b77f5d",
+   "title": "Snap Settles States’ Lawsuit Over Teen Use For Up to $500 Million",
+   "url": "https://www.theinformation.com/briefings/snap-settles-states-lawsuit-teen-use-500-million",
+   "source": "The Information",
+   "published": "2026-12-31T00:51:17Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "df8038f7d94f",
+   "title": "Nissan Magnite vs Skoda Kylaq",
+   "url": "https://www.zigwheels.com/compare-cars/nissan-magnite-vs-skoda-kylaq",
+   "source": "ZigWheels",
+   "published": "2026-12-30T23:59:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "719746b2a836",
+   "title": "Snap agrees to pay $350M to settle child safety lawsuits",
+   "url": "https://gamesbeat.com/snap-agrees-to-pay-350m-to-settle-child-safety-lawsuits/",
+   "source": "GamesBeat",
+   "published": "2026-12-30T23:42:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "1b65ffc0e23f",
+   "title": "Agentic AI Workflows in Instructional Design: Rethinking Course Engineering and Securing Autonomous Authoring Pipelines + Video",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1NenFMS1I0ci1wZUFvOVRxZnktMWwzajQ5M0poZVhXNEZXRzBzakdrVTZ4UUVidV8xQV8w?oc=5",
+   "source": "Howl.Link",
+   "published": "2026-12-30T22:06:49Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "96a7acde685e",
+   "title": "Weekly protein report: Global meat markets adjust to changing production, export conditions",
+   "url": "https://www.thepoultrysite.com/articles/weekly-protein-report-usda-introduces-breeding-heifer-insurance-to-accelerate-cattle-herd-rebuilding",
+   "source": "The Poultry Site",
+   "published": "2026-12-30T17:29:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.B0I6bKvKgrCeY9umKu8jKA&pid=News",
    "also": [],
    "sub": ""
   },
@@ -39,78 +251,6 @@
    "sub": ""
   },
   {
-   "id": "b05531b77f5d",
-   "title": "Snap Settles States’ Lawsuit Over Teen Use For Up to $500 Million",
-   "url": "https://www.theinformation.com/briefings/snap-settles-states-lawsuit-teen-use-500-million",
-   "source": "The Information",
-   "published": "2026-12-31T00:51:17Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "1b65ffc0e23f",
-   "title": "Agentic AI Workflows in Instructional Design: Rethinking Course Engineering and Securing Autonomous Authoring Pipelines + Video",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1NenFMS1I0ci1wZUFvOVRxZnktMWwzajQ5M0poZVhXNEZXRzBzakdrVTZ4UUVidV8xQV8w?oc=5",
-   "source": "Howl.Link",
-   "published": "2026-12-30T22:06:49Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  }
- ],
- "feed": [
-  {
-   "id": "50f20ef220d0",
-   "title": "What Changed in App Attribution in 2026, and What to Check Before 2027",
-   "url": "https://www.airbridge.io/en/blog/app-attribution-2026-changes",
-   "source": "Airbridge",
-   "published": "2026-12-31T05:14:06Z",
-   "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/app-attribution-2026-changes-banner-1796288893509.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "08d6bbdac323",
-   "title": "What Still Works When Users Deny ATT? SKAdNetwork, AdAttributionKit and AdServices Explained",
-   "url": "https://www.airbridge.io/en/blog/what-works-without-att-consent",
-   "source": "Airbridge",
-   "published": "2026-12-31T05:14:06Z",
-   "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/what-works-without-att-consent-banner-1796289025048.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "fa107e9ad5d0",
-   "title": "Do Any Mobile Attribution Platforms Offer a Real Free Trial?",
-   "url": "https://www.airbridge.io/en/blog/mmp-free-trial",
-   "source": "Airbridge",
-   "published": "2026-12-31T05:14:06Z",
-   "image": "https://qhzcaeifhsdzzjpnbdqr.supabase.co/storage/v1/object/public/assets/blog/mmp-free-trial-blog-banner2x-1793860261329.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "719746b2a836",
-   "title": "Snap agrees to pay $350M to settle child safety lawsuits",
-   "url": "https://gamesbeat.com/snap-agrees-to-pay-350m-to-settle-child-safety-lawsuits/",
-   "source": "GamesBeat",
-   "published": "2026-12-30T23:42:00Z",
-   "image": "https://gamesbeat.com/wp-content/uploads/2026/06/SPECS27_3-4_View-1.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "3727f6eca57e",
-   "title": "Will We Permit Malicious Bots To Roam The Agentic Ad Ecosystem? 12/31/2026",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRE1heTJFZ1ByQzVFVk9fSnZqZWZBcUo3R28zZFMxYl9ZbFBoT3RqMktpaFk0cDNSaGtPY3NNSENTZXpkVFhYdmhkSVI0V2toaGZCSkNLajZSWDQ5ZzQ4NlBGTDMzYXF1dEhCU2VxV1FucU1pbkt5eVJxRTVQTkJyMXlGWkdyVFJpQ21aZlRKbjRfa3dmVS1EQWRFWHVSR185Q05KRFNQR21sU0V5?oc=5",
-   "source": "MediaPost",
-   "published": "2026-12-30T21:06:37Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "66679771a837",
    "title": "The Trade Desk Is Down 63% From Its January High. What Will It Take to Get Back to $40?",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTXB0ZUExSWxyS002emdkNDlOZktBTW9KZTVoNjZWZTJadFRoSzJrLVlNbFBqSnJfM2dCdUgzTHNkRlVqc0Z4YkFxOG5wYXc2V2dENlp1R3drMkNQTzBPaEFfdElTYlZ3ZVhWeklEcXhxc3hyWFJVZ2VfUjBMZDhkSmY1QVlaS3B4T19uZGZ3N0R4NWZWX2JZZ3Y2RTdwQi1ZRExSUTNYcXVNcXlOSFVz?oc=5",
@@ -121,32 +261,12 @@
    "sub": ""
   },
   {
-   "id": "3cecfb044882",
-   "title": "FURTHER STRENGTHENING ACTIONS TAKEN TO ADJUST IMPORTS OF COPPER INTO THE UNITED STATES",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
-   "source": "The White House",
-   "published": "2026-12-30T13:39:00Z",
-   "image": "https://www.whitehouse.gov/wp-content/uploads/2025/03/WH47-Presidential-Actions-Social-Share-Card.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "5e462450e065",
    "title": "Carnell Tate's unsure status casts cloud over Week 17: How can Titans adjust?",
    "url": "https://www.msn.com/en-us/news/other/carnell-tates-unsure-status-casts-cloud-over-week-17-how-can-titans-adjust/ar-AA2kCNEp",
    "source": "Sports Illustrated on MSN",
    "published": "2026-12-30T12:00:03Z",
-   "image": "https://www.bing.com/th?id=ONUT.76DeQh9_rlg98_3YgoVYVw&w=640&h=360&c=14",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "14da9ad508e6",
-   "title": "Nissan Magnite vs Renault Kiger",
-   "url": "https://www.zigwheels.com/compare-cars/nissan-magnite-vs-renault-kiger",
-   "source": "ZigWheels",
-   "published": "2026-12-30T11:04:00Z",
-   "image": "",
+   "image": "https://www.bing.com/th?id=ONUT.76DeQh9_rlg98_3YgoVYVw&pid=News",
    "also": [],
    "sub": ""
   },
@@ -161,16 +281,6 @@
    "sub": ""
   },
   {
-   "id": "9bb08846298e",
-   "title": "CEOs & Founders to Take Centre Stage at India Agentic AI, MarTech & CX Week 2027",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQTZLWG80VmJyS2NMS05ScDlGMGh0N1d4OWxRZXlSSWlNaXBMNUhjckhucnFvU19vN2RHN1g1Ui1GZTR0c2R3T3VkamRqUksxOUt4aUM0WTNxMkI2ZTFpUTdSYWpsNHlWb0xFOGx2QzVaN1VhaUI4UFNLTWFrYnJPOWZTLWhuMXdqWTdPX1FWLXZaSEg5NXkxXzFneFRESE5rMGdPYmZ6YlhDb0IzMnpSeWcwbGxSdlNWelEwZS1NdXVhWmpDY1pRZjJfVXpUdw?oc=5",
-   "source": "Exchange4Media",
-   "published": "2026-12-30T10:40:18Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
    "id": "0d6be6970e02",
    "title": "The enterprise value shift: How the rise of agentic commerce is reframing the role of CX, marketing, and brand as proven growth drivers",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR011MEZnYUJBcTQtZkd1aWVvNVoxNHZTMkd3eUdXRlFQUmZmWFJJUFhfOFFqM3FVVTJLVlNtYUszTnhEQzBocnpiU3VuaFVjeW5HNElaN3FBdDJEb0JFdVNHSWw5R05zc3hfU0VDVms0OXZ3QUNlbU5neUpLdGhaUVd3T1hvZzVHcmhWR3VDS1NfaDRueVRieFZGV1F1bDlUTlhxNjlxTUNvVUwtVUlZNTZZNDdTcTUxTWRQX2Q3dVFtVGM?oc=5",
@@ -179,233 +289,12 @@
    "image": "",
    "also": [],
    "sub": ""
-  },
-  {
-   "id": "132c6bccf572",
-   "title": "Entrust Acquires PlainID to Build the Enterprise Trust Layer for Agentic AI",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDRLekYyMmZtSEdsNEdSTXFnSDBvTlpNSVpBU29uMXR5b0hELWZUNWxaaVdVbDdLOU9rVlY4b3l5S2NyQURoNEdwMDBrSzdBMjNnT3hmaEQ5VTlwa0RZQXl2aTdRZTF6c3lBOGIxSkZOYmt6bjhQRHJqTE9WcEJOd09DNzlibDBySEVVNExHaFoyT1JVNHZFZWh6R0tnT3FXUXc?oc=5",
-   "source": "VMblog",
-   "published": "2026-12-30T02:08:29Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "15778dd40163",
-   "title": "The Barber Shop Marketing Closes 2026 with Award-Winning Creative, Marketing Innovation and a Forward-Looking Strategy for 2027",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcF9LOERmdTNneHBQOC1waUlKY0JCSExPZHFhYWZweHYyNWN5bUVxQ2RnTDJhejZJWHAyblc5TEhrbE9DOENSbFBqM3c3WmNSY3BMTkZtemJHMG0wMlhoMGtJQU5VTlMxNTF5VjVWWFdKTFVMcS12WmZJQ2t5eU0zQXg3LXNieldEZWFRZFlqb0Y5bnAzS2hkajlQZnlKeXhrSW9CU2Y1U2JiUWxuV09OMDVGY0hRUU1zMHp2Q2ZkRXNTRmJLRElQbnhwY2lBVU12NjAxSGxQenlydWd5RTBsdy1XcUo?oc=5",
-   "source": "Newswire",
-   "published": "2026-12-30T01:10:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "ad5a954eb011",
-   "title": "IndraMind to buy Graphext's technology assets for agentic AI",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNDlKTnJwUXJaZEpKR3hqN1dUQ3Z2elJlY0E4LWYwdXk0cklKWFJfMU93YmE3MHhjQXBucEY3M1BSYkYyNkRpcmtVYVZlYWk4Vm84bWVNZGFTdGt0dmkxMzNZUy1JdlppdHdYNDAwbkpMa1h1YmEySXFuQ3hVd3NMeXpMNnVLUExIaGpZcFl1ZVdYWjFuQmNLbg?oc=5",
-   "source": "SaasRise",
-   "published": "2026-12-30T00:55:59Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "70bca08dbd40",
-   "title": "Russell Brand's wife says she 'prays everyday' as he struggles to adjust to prison life",
-   "url": "https://www.themirror.com/entertainment/russell-brand-prison-wife-youtube-2146020",
-   "source": "The Mirror US",
-   "published": "2026-12-30T00:37:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.ffr0YWhh4TBI0Wdlvfx5ig&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "f52e2e09cbd1",
-   "title": "Appier Group Inc (4180)",
-   "url": "https://www.investing.com/equities/appier-group-financial-summary",
-   "source": "Investing",
-   "published": "2026-12-29T22:30:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "3bc382fee87d",
-   "title": "What's behind The Trade Desk's latest 3.7% share pullback?",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSGlXTTVCRnVhMV96T0FJVllKRTI5QUFXckkxdlBXTXA3ZU9VbkNHSFpaSmpScDBXRGJTS1BqdVowRjlNelJ1YldmdFFIamtWc3BNMXZWMVVpa094czFJeXp0LThZM3pJdTlRRHhNVl9fUy0yZU1rRGY0eVpXb3JYRERuX3FlU0lIQ1dfMA?oc=5",
-   "source": "Traders Union",
-   "published": "2026-12-29T18:53:38Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "482dc7952fee",
-   "title": "Appsflyer India Private Limited",
-   "url": "https://economictimes.indiatimes.com/company/appsflyer-india-private-limited/U74999KA2018FTC113076",
-   "source": "Indiatimes",
-   "published": "2026-12-29T17:05:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "fc74b5e98d5f",
-   "title": "Ascertain Raises $24M to Scale Agentic AI for Healthcare",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUEFxbGd5RXlsTHVxbzU3TmFpT2VkV2NjSjJmbTRjeVZsVUpWaWl5XzRKUG5Fc1lEZl93cEIyTHBERl9EeUVYLVhDeVpYWEV0VWxJcjAtQjA3WU9OcnJGYXM5Ty12aEFVdDlOMXhhSzhtYmp1WndpaG5qSWlTWW1KdG9BZw?oc=5",
-   "source": "SaasRise",
-   "published": "2026-12-29T16:56:14Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "ed8b2a83cc6d",
-   "title": "Small businesses adjust to post Christmas slow down",
-   "url": "https://www.msn.com/en-us/news/other/small-businesses-adjust-to-post-christmas-slow-down/ar-AA2kzjiA",
-   "source": "KELO Sioux Falls on MSN",
-   "published": "2026-12-29T16:11:07Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "95aca62163ca",
-   "title": "AppsFlyer Introduces First Ad Revenue Attribution Solution for Mobile Apps",
-   "url": "https://www.bwdisrupt.com/article/appsflyer-introduces-first-ad-revenue-attribution-solution-for-mobile-apps-109783",
-   "source": "bwdisrupt",
-   "published": "2026-12-29T16:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "4622559db748",
-   "title": "\"That Agentic Layer Cake\": Farshad Dabeshkhoy, The Trade Desk",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPXzdNSVlUUEJlV3l3eGF1c2plc3I1czFvRWZkV3RHZUI1NDFveE1DWDYwU0RGT1hLTEFkMThaM0hPQy0zTjdUbThEUzRhX0xyeUVmN0lHczlPWWtpR05CbDNHdFZYX2ZIWVdXZ2ozbWV1eU1TRHhKZG5TQ2ZBNzFIR3FzbURBMHZLV2hnTUtlSjUyRnFrU0U4d2Jfbw?oc=5",
-   "source": "www.exchangewire.com",
-   "published": "2026-12-29T15:31:05Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "6f85600be4d9",
-   "title": "The Cost of Delay in Agentic Shopping: New Data on AI Discovery and Retail Media",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRWJ3T1dndWtEVnRiUlJBeE9icnRkX1BlTUFMQnk3amViZUIwSmREM2ppc3BBbnkxYzFpVllXZVBrRTRFb0Z4TGNiTEpYUWItSkxBanFBNDJ4Y2dvbHh1SVA4V0FCVFFLNmszU2JYNFVuX0dBTmVVNHNFYk1vVVUtTlRtS1l6U1M5MDVGNV9YNmtvQ2Z5YnNB?oc=5",
-   "source": "Consumer Goods Technology",
-   "published": "2026-12-29T14:28:55Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "19422ab73772",
-   "title": "How much do apps sell for? App valuation multiples and worked examples (2027)",
-   "url": "https://tenjin.com/blog/how-much-do-apps-sell-for/",
-   "source": "Tenjin",
-   "published": "2026-12-29T13:51:33Z",
-   "image": "https://tenjin.com/wp-content/uploads/2026/12/app-valuation-multiples.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "59e85549975a",
-   "title": "Off-Site Retail Media: Reach Beyond Walled Gardens",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lWWV0dFlnMXFnekZRVVRncjBrMGMyelhNRUFNNlUtTG5TaVhkdE1pek1lRnRIRmZ3THR4Tm5nbVhRUGVOWXl1dV9BNTdySG4wUnFOd3dzWFdHNE9RMEM2WjMxZTlQWG1acjFOQmpOa2pLU3RZYzQ4?oc=5",
-   "source": "365 Retail",
-   "published": "2026-12-29T13:13:38Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "f590556a0b08",
-   "title": "How Can Christian Families Adjust When College Students Come Home For Breaks?",
-   "url": "https://www.crosswalk.com/headlines/contributors/guest-commentary/christian-families-college-students-coming-home.html",
-   "source": "Crosswalk",
-   "published": "2026-12-29T11:39:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.xCx13bMR76h9kiuZkHRvYw&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "cf90bbd8393b",
-   "title": "Programmatic DOOH In 2026: Did Data Finally Change The Way Brands Buy Outdoor Media",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWVl3V0prbUd6aWZKZF9mTGdEb3Jrclo1RnlXMGJqQVFVN1l6aDMyY3p5WWFGMzMtam9oRmFsTmJtUF8wZnFFZjhlNHBmQml3bGZnX0xwekExYWVyY2RhaV9uUllTMUZ0bzdJcHQ5Zkt2My1mUHNJSU00VHFxU2F0UXo4YmZ1amE2TUc1bUZsV01rWTNUV3VELTd0WjFETXdhYlIyN1dHc3Bsdy1DRUNJcEdIRW9qclE0VkRpaUxEWWlUY01Oa3FrejJ6MF8?oc=5",
-   "source": "Everything Experiential",
-   "published": "2026-12-29T11:12:35Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "7693dc1cf109",
-   "title": "Agentic Commerce Gets Neutral Rails To Transact 12/15/2026",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZkJxVGZZMGNROHFkQU9ETWZoZzhJZHFocE5QWGwyb2tJVVdJbTcxcGFpTTJHY1hseG1QNUpocjVSeEpSRGZsNm56bnM0MjExWVFZY1VyQnFwQ1lzLU5VU2NEU3cwMTh0VVpXTE4yZTZucFU2b0ZqT3IyTHdoQlFPVEJKdGJUb09vWnNDeUJfRU9NcXhPSHZJTVVob1NsT0tXTXRZemE0XzgyOWQ2NFJZSXhHZ2UxNEt1OWtEcmZB?oc=5",
-   "source": "MediaPost",
-   "published": "2026-12-29T09:23:22Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "4f461468d6bd",
-   "title": "CTV Dossier 2026 Review: Five structural shifts to watch out for",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZTNfcFZlRmxhSl9XUF9LcWNhUEEzblljdkNaRGNSVmNIa0V5SWQ3bHRWanJqN2NmanotdWNGamg2ZHNYZzRWem9BVXZGRldoeDA3MUhDRUhYaVhTdWVWdm53QVl2RlpiQ0NKZjI4Wk9qa0Rmb2VWOTJhbWhQVnF1LVBMY2xlOGQ5cHR3bEdYS1VIQ2lwdUhSVldKMG5iV01sNEppNG5pbVV1WUZIU1VSQVhyUll6aXc3Y1BpRXB2Ry1OTkhCS3dULTJFcmRvQdIB0wFBVV95cUxNdF9DT0s5cHh1WTNPLXBqR3l4OWNDdjdWUnVZVnRQTGFWWTZiSWN1c3lQakI4eDZ1QXczd1hWUTB6clR0djJ5dVRtekt0R0ZlRHNYU2Rkb3JsaXhBeDV3ZWFualBPZ0REUFBwM3FfbmdYM1EyT3YwUWtDZUtsbTlJWm5nYWJoVy1kNEhuaUpaam5keWxxdG9YSS1RTkR3dmlIZkRxenJlYXphNDBNV0ZGWjBSeHRsTGVocHVaUjJQc2laTDE0WDdjSFkxNERzT09zdzJJ?oc=5",
-   "source": "ET BrandEquity",
-   "published": "2026-12-29T08:50:06Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "03a9e66af086",
-   "title": "Grapes Worldwide eyes GCC expansion in 2027 as agentic AI reshapes the future of marketing",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaDVyQWRBTlNUdFJmUVN5TEVLdFQyQnowbmV6VjBtVFJEUUpKMnlLbkQwM0Nmd21JSlhuN0NBRGJmcjVtNkNYTlIybUNoSFhwdDF5STlkREM0VUZmV0VYMko0ajIzbmpmVTZHRk85aTQ5SWVsVFNCNzFWRDFMNUtXOW50ajV3TlptZ05uR3E5SzFwMG1WS2pCcnFJSml1VWVpaUxfRzZWM3d4SVIwY3VUQk5od1dyQjNrczVkQ0FfM2h5M3JQSFFyNjA1X3VoVFlCOENzWGxmYUxaaVJFd0lTYTN2UGdXNGc?oc=5",
-   "source": "Zawya",
-   "published": "2026-12-29T07:21:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "3c2934dd9aee",
-   "title": "Tetra TV Marks 2026 With CTV Consultancy Expansion and Launch of Tetra TV Labs, Home of Lucky TV",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWTZNOG9OanJqOE0wbE1fVnJVYUs4U1g1dVRNeGJYUjM3WHZHaFo1TDNKTHRuOGh3eFdmaWY4R2JoSkt3ZHpMcld5THNFeGxRNGRSZ1pyclViSUZtNEt0VE9WOVpwdF8wd0U2ZzB6NF9pMEVpWDNJS0U5RVBQeHRVTzctcGNHNVZINGxnMGVkemRwaG1iUjB2R2dqbXJEVWE2cmZnd28yYUlzbE5xWHpMUGlKVU5hdw?oc=5",
-   "source": "The National Law Review",
-   "published": "2026-12-29T06:11:10Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "6b27c7fdac39",
-   "title": "While YouTube wins CTV budgets, more than half its ads play to empty rooms, US data shows",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT3dfcm9rVzFGMXRKU0NJNzlmR2VBT1JuWUNieXdfd29IVk5wNVB5ZC1wTnB6U0lfOUpqMEZGM3hjal8zYkJNUVAxcjJHdHAzQkU4TlYzUFJRNnA2NURrdkFDVGkwRGVTYlVDbFFMNldMdlZIWXp2alB0TUFYM0pwNDhIaWJFallIZ2xUeXFIcjVIaEZJZk1pdjExSUJKZjM4amNScmZVeXRmNHpzMHdtUWJTQmhYVnRacEpHSE50UDVJYVJvVEVGZE1vX1NYQdIB0wFBVV95cUxPa0NNeXVacV9mSFd3ekE0TVFxdWtPUEVoTXV1OGJ2aVo3Wm9PcUNlc1JnT0RlZEQzOVVGb004SUVTdDEzanIxbTFuYXJCUEFrV25lZ3c3UFJMYzIxZURTNlAxWmh3T1lkUWllRnBZVTloUU82NVlGUHJJYkZJWVRCZC1oOFdmU2lKVDUtODVOa2FBTjhldjlkeVA3VmRIUVZxcGN5cmtHQzYwWkpqRy1jTnBEUjZUcFpUbTlhVkdQeUhCQVpVdWdGZy1uaGpfN3MxaVRn?oc=5",
-   "source": "Storyboard18",
-   "published": "2026-12-29T05:56:27Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "5a438c33f60c",
-   "title": "Criteo Shareholders Approve Merger for Planned US Redomiciliation",
-   "url": "https://www.securities.io/criteo-shareholders-approve-merger-for-planned-us-redomiciliation/",
-   "source": "Securities.io",
-   "published": "2026-12-29T05:23:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.nbQPV9vYHF5Cd4hyE65rWA&pid=News",
-   "also": [],
-   "sub": ""
   }
  ],
  "sources": 54,
  "sources_failed": [
-  "Gamigion",
-  "Lancaric",
   "Naavik",
+  "Tenjin",
   "VideoWeek"
  ]
 }

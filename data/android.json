@@ -1,39 +1,26 @@
 {
  "id": "android",
  "title": "Android",
- "generated": "2026-12-31T05:21:09Z",
+ "generated": "2027-01-01T05:21:34Z",
  "max_age_h": 48,
  "highlights": [
   {
-   "id": "50543b9fe20f",
-   "title": "Which Video Should Play When You Stop Halfway Through a Swipe?",
-   "url": "https://proandroiddev.com/which-video-should-play-when-you-stop-halfway-through-a-swipe-bf87bbd27a72?source=rss----c72404660798---4",
+   "id": "71a88314d02e",
+   "title": "Migrating Android to Compose Multiplatform",
+   "url": "https://proandroiddev.com/migrating-android-to-compose-multiplatform-f53c58e8ba06?source=rss----c72404660798---4",
    "source": "ProAndroidDev",
-   "published": "2026-12-29T15:51:54Z",
-   "image": "https://cdn-images-1.medium.com/max/1024/1*n5GzPL5zRymHnDgTVJ1VHQ.png",
+   "published": "2026-12-31T16:40:22Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*tkTpex93UD_4I0PFoPPLGg.png",
    "also": [],
    "sub": ""
   },
   {
-   "id": "254d59eb8d34",
-   "title": "Android 18 Could Make It Easier to Check Your Phone Battery Level From a Car or Watch",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY2ozZGxRR2IyWkdyNi1OUzcxSkVTTVI1UG9KX3JnTWFzVUdqb0NtQjF0c3VJWmRxTzdEVnpFbXc4Mk9DSjlIMERZVmhiaUE2T1ZwaWRlUXFQZ19QaktvMVJ3WXNScmQwOXhUV1VMNGJkZFBsc0hscE50Nk4tLVp1NUE4dzlIaW5VOHIwbVl1TUtvTzlMUFhoNXNoVDBUdi1KZDZfZmlSWHpwVFdHdzh6NWJvdGp3THI3Rzk1V1RTeGtFVmFNVENSNm80aw?oc=5",
-   "source": "Android Headlines",
-   "published": "2026-12-29T19:38:45Z",
-   "image": "https://www.androidauthority.com/wp-content/uploads/2024/05/google-pixel-8a-tips-battery-percentage-indicator.jpg",
-   "also": [
-    "ShiftDelete.Net",
-    "Android Authority"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "151ecae523cf",
-   "title": "Securing Android's network connections for the quantum era",
-   "url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era",
-   "source": "Android Developers",
-   "published": "2026-12-29T16:14:07Z",
-   "image": "https://developer.android.com/static/blog/assets/Strapi_12_28_26_1_c4a6059682_GxRNt.webp",
+   "id": "918e2d8c1a12",
+   "title": "How to Fix Android Studio ‘SDK Missing’ Error?",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByZmFCWXJSNFV2YnNHSVpXc0VzYmdvWENic05kRy1FUVhxc080MVVIMExGZGx5ZzlYQmNmMmUwZ05FakRZclZyZmtwQTJXa1o2RFZIWHZNZDdpaFdZazFtdWlqQQ?oc=5",
+   "source": "Appuals",
+   "published": "2026-12-31T18:51:11Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -48,12 +35,22 @@
    "sub": ""
   },
   {
-   "id": "d5266b61addf",
-   "title": "LastApp’s App Simulator Enables Browser-Based iOS Testing for Windows Developers",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWjBsbVZHWHNQdlFuNmdjR3hYc003bkU0aFhfeUZfcEwyQ3p0WjJrUm1DUG9PVWdWeW81YmJ6T2t2NVlTM0x3Q0QwUGc2dDRYM1p4UkU0d05lNHFnZDlUWm80ZHpfUUQ1U0R5Z08xSXdNS2pvbDZSSkJ2ZVpHSFh0bE03YUF1bVl5eWlGWkNVbUtlQUMxNFNUX1JpR3lrYUV6SVFOYUNzV3dkeFJJUXgwcUJLeW5Xd3JDOWc?oc=5",
-   "source": "BNO News",
-   "published": "2026-12-30T04:42:07Z",
-   "image": "",
+   "id": "1808cf6d902d",
+   "title": "Not just Android 18: Google brings quantum-resistant encryption to Android 12+ phones as well",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVVFvWFJ5RU5IS191REdBVFE2WHBZbEplMUlJY1RobmowQ2oyazZiLUtuS1lEeWJScjNCTlB4VS05V094SGdjVW4yUURrQVN5V0xIMjdCMVpNa2ctV3ZOeXZIS0ZEUUdJWF94Y3g2Y0RpaWp4QTVITTA2WWpuRE9TSTZHY0FRRXhwdlJOMGFB?oc=5",
+   "source": "Android Authority",
+   "published": "2026-12-30T05:59:00Z",
+   "image": "https://www.androidauthority.com/wp-content/uploads/2026/09/Android-phone-showing-app-pairs-on-home-screen-scaled.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "61e8daa26de6",
+   "title": "Zero-Tap Sign-In Restoration: A Complete Guide for Android Developers",
+   "url": "https://proandroiddev.com/zero-tap-sign-in-restoration-a-complete-guide-for-android-developers-c9cdd7ad6739?source=rss----c72404660798---4",
+   "source": "ProAndroidDev",
+   "published": "2026-12-31T16:38:23Z",
+   "image": "https://cdn-images-1.medium.com/max/1024/1*yLbQQkubKeUDJH9GOnXkug.png",
    "also": [],
    "sub": ""
   }
@@ -66,106 +63,6 @@
    "source": "Android Authority",
    "published": "2026-12-30T18:29:05Z",
    "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/chrome-on-android-settings-redesign.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "1808cf6d902d",
-   "title": "Not just Android 18: Google brings quantum-resistant encryption to Android 12+ phones as well",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVVFvWFJ5RU5IS191REdBVFE2WHBZbEplMUlJY1RobmowQ2oyazZiLUtuS1lEeWJScjNCTlB4VS05V094SGdjVW4yUURrQVN5V0xIMjdCMVpNa2ctV3ZOeXZIS0ZEUUdJWF94Y3g2Y0RpaWp4QTVITTA2WWpuRE9TSTZHY0FRRXhwdlJOMGFB?oc=5",
-   "source": "Android Authority",
-   "published": "2026-12-30T05:59:00Z",
-   "image": "https://www.androidauthority.com/wp-content/uploads/2026/09/Android-phone-showing-app-pairs-on-home-screen-scaled.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "e6c5549fe6ef",
-   "title": "build-2.5.20-dev-9434",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9434",
-   "source": "Kotlin releases",
-   "published": "2026-12-30T01:04:49Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "20dd223327f5",
-   "title": "The Startup Crashes Your Kill Switch Never Sees",
-   "url": "https://proandroiddev.com/the-startup-crashes-your-kill-switch-never-sees-77d004413932?source=rss----c72404660798---4",
-   "source": "ProAndroidDev",
-   "published": "2026-12-30T00:59:10Z",
-   "image": "https://cdn-images-1.medium.com/max/1024/1*uP6FuNiNj2nR8nYtlKNhpA.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "2ff3f9190b7d",
-   "title": "Android Battery Percentage Over Bluetooth: Cars Read 93% as Full; Report Finds Disabled Beta 2 Code",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcjhVTG91UEM4d05fLVpQeVotTTBOcTRxa0lsM2RYT1VBUWxzeUtyNTJQclFvSWpkQ3VUMFlRWFNZZjcwNW9IaXA0NlE2T3p1RE9Ldy1XU0paQkhvV1dLQmZLanpKUnE1NGgwNmx5WjZEZlJlbElyVk1lSzRKYmJHdmlvQ2RJRkF2eFRIRFFxZDFVSjl0Q1kyTmZFaHVLNnZGZjBCRU92NVpMSnJtbzNEbk13UklnN1IyUzNyOU02R3BHSTg2U1RaOFFocDBXTWtjZTlhdkE1S0F0RXg0QzdMSE9B?oc=5",
-   "source": "Tech Times",
-   "published": "2026-12-30T00:34:18Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "95c736f75bd3",
-   "title": "build-2.5.20-dev-9433",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9433",
-   "source": "Kotlin releases",
-   "published": "2026-12-29T23:43:00Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "b530a1affc17",
-   "title": "build-2.5.20-dev-9430",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9430",
-   "source": "Kotlin releases",
-   "published": "2026-12-29T21:02:07Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "6d7ab95b1c43",
-   "title": "build-2.5.20-dev-9427",
-   "url": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.20-dev-9427",
-   "source": "Kotlin releases",
-   "published": "2026-12-29T20:13:06Z",
-   "image": "https://repository-images.githubusercontent.com/3432266/7e79bf80-7aa6-11eb-9cbd-d7bda7eaf1aa",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "fbbb7c66d492",
-   "title": "Testing the Recipe: Unit Testing MVI & Compose",
-   "url": "https://proandroiddev.com/testing-the-recipe-unit-testing-mvi-compose-bf09f34b5add?source=rss----c72404660798---4",
-   "source": "ProAndroidDev",
-   "published": "2026-12-29T15:50:20Z",
-   "image": "https://cdn-images-1.medium.com/max/1024/1*AJp7gnEhuImwi6GsihXvfQ.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "11e493d2b98b",
-   "title": "Migration Debt: From Fragments/Views to Compose",
-   "url": "https://proandroiddev.com/migration-debt-from-fragments-views-to-compose-241d85d29d7e?source=rss----c72404660798---4",
-   "source": "ProAndroidDev",
-   "published": "2026-12-29T15:48:52Z",
-   "image": "https://cdn-images-1.medium.com/max/1024/1*cvgiBA6sAii6cQDepkMjDg.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "88a024e153d8",
-   "title": "No Android 18 for Galaxy S23 Ultra, Galaxy A54 and These Samsung Phones",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5meEZCc3llcEtMdkZDc29YQ3R2TzlQWFJQQlA4TVRRRkx3YnZrampSS241V281T0xyeGpyVEd3LUJwTENsczBfSjdSWVQ0S1pLN3NHRGdibG45cF9LRWdhUThqRXhwZHhpZnd6ZXp6NHFoWDd4aHQ1NS1Xbw?oc=5",
-   "source": "RM Update",
-   "published": "2026-12-29T12:30:09Z",
-   "image": "",
    "also": [],
    "sub": ""
   }

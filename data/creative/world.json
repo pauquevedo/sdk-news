@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T05:32:45Z",
+ "generated": "2027-01-01T05:30:24Z",
  "cities": [
   {
    "id": "sanfrancisco",
@@ -13,29 +13,29 @@
     "temp": 10,
     "feels": 8,
     "code": 3,
-    "wind": 8,
+    "wind": 7,
     "is_day": 0,
     "days": [
      {
-      "date": "2026-12-30",
-      "code": 65,
-      "max": 14,
-      "min": 9,
-      "rain": 86
-     },
-     {
       "date": "2026-12-31",
-      "code": 63,
+      "code": 61,
       "max": 13,
-      "min": 8,
-      "rain": 93
+      "min": 9,
+      "rain": 75
      },
      {
       "date": "2027-01-01",
+      "code": 61,
+      "max": 11,
+      "min": 8,
+      "rain": 48
+     },
+     {
+      "date": "2027-01-02",
       "code": 3,
       "max": 12,
-      "min": 7,
-      "rain": 58
+      "min": 8,
+      "rain": 99
      }
     ]
    }
@@ -49,32 +49,32 @@
    "lon": 2.1686,
    "tz": "Europe/Madrid",
    "weather": {
-    "temp": 10,
-    "feels": 8,
-    "code": 0,
-    "wind": 7,
+    "temp": 8,
+    "feels": 5,
+    "code": 3,
+    "wind": 8,
     "is_day": 0,
     "days": [
-     {
-      "date": "2026-12-31",
-      "code": 3,
-      "max": 14,
-      "min": 9,
-      "rain": 0
-     },
      {
       "date": "2027-01-01",
       "code": 3,
       "max": 13,
-      "min": 7,
+      "min": 8,
       "rain": 0
      },
      {
       "date": "2027-01-02",
-      "code": 3,
+      "code": 80,
       "max": 17,
-      "min": 10,
-      "rain": 19
+      "min": 12,
+      "rain": 23
+     },
+     {
+      "date": "2027-01-03",
+      "code": 3,
+      "max": 14,
+      "min": 8,
+      "rain": 13
      }
     ]
    }
@@ -88,32 +88,32 @@
    "lon": 11.582,
    "tz": "Europe/Berlin",
    "weather": {
-    "temp": 6,
-    "feels": 3,
-    "code": 61,
-    "wind": 12,
+    "temp": 2,
+    "feels": -3,
+    "code": 2,
+    "wind": 17,
     "is_day": 0,
     "days": [
-     {
-      "date": "2026-12-31",
-      "code": 61,
-      "max": 7,
-      "min": 2,
-      "rain": 100
-     },
      {
       "date": "2027-01-01",
       "code": 80,
       "max": 6,
-      "min": 1,
-      "rain": 70
+      "min": 2,
+      "rain": 60
      },
      {
       "date": "2027-01-02",
       "code": 80,
-      "max": 5,
+      "max": 6,
       "min": 0,
-      "rain": 58
+      "rain": 43
+     },
+     {
+      "date": "2027-01-03",
+      "code": 85,
+      "max": 1,
+      "min": -1,
+      "rain": 61
      }
     ]
    }
@@ -127,32 +127,32 @@
    "lon": 13.405,
    "tz": "Europe/Berlin",
    "weather": {
-    "temp": 7,
-    "feels": 4,
-    "code": 61,
-    "wind": 14,
+    "temp": 4,
+    "feels": 0,
+    "code": 2,
+    "wind": 17,
     "is_day": 0,
     "days": [
      {
-      "date": "2026-12-31",
-      "code": 80,
-      "max": 9,
-      "min": 4,
-      "rain": 98
-     },
-     {
       "date": "2027-01-01",
-      "code": 61,
+      "code": 80,
       "max": 6,
-      "min": 1,
-      "rain": 88
+      "min": 2,
+      "rain": 100
      },
      {
       "date": "2027-01-02",
-      "code": 85,
+      "code": 80,
       "max": 4,
       "min": 1,
       "rain": 100
+     },
+     {
+      "date": "2027-01-03",
+      "code": 3,
+      "max": 4,
+      "min": 1,
+      "rain": 10
      }
     ]
    }
@@ -166,22 +166,15 @@
    "lon": 116.4074,
    "tz": "Asia/Shanghai",
    "weather": {
-    "temp": -6,
-    "feels": -13,
-    "code": 1,
-    "wind": 21,
+    "temp": -4,
+    "feels": -9,
+    "code": 0,
+    "wind": 7,
     "is_day": 1,
     "days": [
      {
-      "date": "2026-12-31",
-      "code": 3,
-      "max": 1,
-      "min": -11,
-      "rain": 0
-     },
-     {
       "date": "2027-01-01",
-      "code": 0,
+      "code": 1,
       "max": -3,
       "min": -13,
       "rain": 0
@@ -189,8 +182,15 @@
      {
       "date": "2027-01-02",
       "code": 2,
-      "max": 3,
+      "max": 2,
       "min": -9,
+      "rain": 0
+     },
+     {
+      "date": "2027-01-03",
+      "code": 1,
+      "max": 5,
+      "min": -7,
       "rain": 0
      }
     ]
@@ -208,49 +208,35 @@
     "temp": 32,
     "feels": 36,
     "code": 51,
-    "wind": 4,
+    "wind": 5,
     "is_day": 1,
     "days": [
-     {
-      "date": "2026-12-31",
-      "code": 51,
-      "max": 32,
-      "min": 25,
-      "rain": 57
-     },
      {
       "date": "2027-01-01",
       "code": 51,
       "max": 33,
       "min": 24,
-      "rain": 25
+      "rain": 51
      },
      {
       "date": "2027-01-02",
       "code": 53,
       "max": 33,
-      "min": 26,
-      "rain": 90
+      "min": 25,
+      "rain": 92
+     },
+     {
+      "date": "2027-01-03",
+      "code": 55,
+      "max": 32,
+      "min": 25,
+      "rain": 84
      }
     ]
    }
   }
  ],
  "holidays": [
-  {
-   "date": "2026-12-30",
-   "city": "Manila",
-   "name": "Rizal Day",
-   "local": "Araw ng Kamatayan ni Dr. Jose Rizal",
-   "national": true
-  },
-  {
-   "date": "2026-12-31",
-   "city": "Manila",
-   "name": "Last Day of The Year",
-   "local": "Huling Araw ng Taon",
-   "national": true
-  },
   {
    "date": "2027-01-01",
    "city": "Barcelona",

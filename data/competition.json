@@ -1,9 +1,31 @@
 {
  "id": "competition",
  "title": "Competition",
- "generated": "2026-12-31T05:21:09Z",
+ "generated": "2027-01-01T05:21:34Z",
  "max_age_h": 48,
  "highlights": [
+  {
+   "id": "f5589193a5f6",
+   "title": "AppLovin Is Down 20% in 2026 Despite 55% Growth. Its $1.5 Billion Criteo Bid Targets Europe",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTzdpWU1Ib0kyaUhOd1BNbTcwYnRkU2RWYTE2VUtMRUxkNlllRkZhTmNiR25Sc0VrVUczaW8tVHFURXBSZ2hrWFMzek9tdVpESzFSN1Q0WmQzWDhzcVhGVWdQcXNNY0poNUkxT0xZSHNoQWJnTHJCa2Nyd3NLUUxvRmxlUzlnelNqQVJKa3RaVFEyZDhwT3R5akZ4Z2VvZ0R5d3lWNjFsRkJ4VlVvUU1ReEt4MA?oc=5",
+   "source": "TIKR.com",
+   "published": "2026-12-31T18:38:14Z",
+   "image": "",
+   "also": [
+    "MarkHub24"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "9911c4896830",
+   "title": "AppLovin xStock (APPx) - $486.46",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlblR0bnB1Um1TaDlSMTBtSEZrTEp3TEhHZThSRWtMYVJ6QjA2XzlmYUpNQWdoM3NLdXNNMTJkS2FPcF9XaDFpVGlWWlV4NWNVUFlESHNkRkN6T2VRdmc?oc=5",
+   "source": "Bleap",
+   "published": "2027-01-01T03:02:00Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "848c50b911fb",
    "title": "How AppLovin graduated from ad tech talisman to a would-be Madison Avenue hegemon",
@@ -11,6 +33,16 @@
    "source": "Digiday",
    "published": "2026-12-31T05:01:00Z",
    "image": "https://digiday.com/wp-content/uploads/sites/3/2024/10/mobile-ads-digiday.gif",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "52a0c8e364ea",
+   "title": "Major iPhone malware attack discovered on leading news websites, investigation traces it to Indian ad network",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY1hTOUNFWXJ2bktEVG51WWRXWjh1SUY3cGdBb3NIdG9HbmFzc0w1WmlJYWRUR0k3Wm0tNjhNS3J2TFMwblFMU2FaRTNVT2J3TjlQNkF3Rk0wUnhkSDNqMGlPRGxjVHZfZFNMOG9iVk4xc3R6VXdUSzdNeXhlLUllMDNaLWtEazNRaWs1UXlnQXF6ZE5ZNURPclJVRDY0SVRScW9EbG5pdV9EOThOSE0zaS1sQTQyVTk1M1HSAb8BQVVfeXFMTXBPWUFMRjd1TWFjNnZKdm9rLTA5Z0JkVWZFU3JEMHQ1cWhNb21nYmFiclRIQXNCelVEZDlGSlI0V1JwVDhHNmRXeEdURGVqYVpXYlc4V1NPbGI3TnJHU2FGd2VOeDBJdkVqVVl5TjR6WjVqMWxfdm91Nk1ISWJ3ZnlEeS13WV9DdUNYcVh0UHhCY3dvYXF0aGJ2M3JSaHJCTlYtQS1FSExZVUViN2toRS1wTVhiVFZaUm5ocjBuUXM?oc=5",
+   "source": "Storyboard18",
+   "published": "2026-12-31T07:15:26Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -23,7 +55,9 @@
    "image": "",
    "also": [],
    "sub": ""
-  },
+  }
+ ],
+ "feed": [
   {
    "id": "8810c69d540e",
    "title": "AppLovin Has Fallen 27% This Year. What Will It Take to Get Back to $670?",
@@ -45,17 +79,15 @@
    "sub": ""
   },
   {
-   "id": "c1b4195c5598",
-   "title": "Verve Group Media SE",
-   "url": "https://markets.ft.com/data/equities/tearsheet/summary?s=VRVX:GER",
-   "source": "Financial Times",
-   "published": "2026-12-30T05:05:00Z",
+   "id": "b9c0ead1ffcf",
+   "title": "AppLovin Corp (6RV.HM) Company Profile & Facts - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50b1Nza2xza2FjQzV3VlNRNUtRU2g0Y2dJSUVLSVRfTVV3VWM5MHZCbHF0eTFzYmc1RThwZnpyLV9FQ1pHbnpqbUhrTnc4eDFYNktMVTlqXzM2X3Y4ZVI4?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-30T07:18:22Z",
    "image": "",
    "also": [],
    "sub": ""
-  }
- ],
- "feed": [
+  },
   {
    "id": "d48038e93830",
    "title": "AppLovin’s Q3 2026 revenue reached $2.2 billion, above Snap’s $1.7 billion; Snap reported net income.",
@@ -65,92 +97,10 @@
    "image": "",
    "also": [],
    "sub": ""
-  },
-  {
-   "id": "9911c4896830",
-   "title": "AppLovin xStock (APPx) - $497.48",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlblR0bnB1Um1TaDlSMTBtSEZrTEp3TEhHZThSRWtMYVJ6QjA2XzlmYUpNQWdoM3NLdXNNMTJkS2FPcF9XaDFpVGlWWlV4NWNVUFlESHNkRkN6T2VRdmc?oc=5",
-   "source": "Bleap",
-   "published": "2026-12-30T03:43:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "115973f9a6aa",
-   "title": "How AppLovin Makes Money: The Auction Behind Phone Ads",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvTjc2X0FjbGtMbDUwVE42a2lZY3JLWERVczF0amRnRzE2YmtaRks3M2tvbTdaM25oejFod2tVY2pZQlIxUkctVXBoSUFzZjNtdkw1V1BmWFFnT2dh?oc=5",
-   "source": "FourWeekMBA",
-   "published": "2026-12-29T22:42:32Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "7f69e81fd2f2",
-   "title": "96% of Criteo Votes Clear a Step to AppLovin’s $27.50 Offer",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR1N2YTNydlVBLTFNSTNXRmdKaElKTHZ3NkZnbkpLZVRoMC1uRnZaWHd0TVU5aGpmUlh4dnZCUm80Y0ZCc2phMXJvVGg4X2R2cldRMXFFdjdGZmtUdzdEbjZoZ3FsdDktOFlDVXBxYlp3ampHTWpxMjdVRFpLaldnVEtBeXhRUDN2bkRoQlVpc05MQ3lqV29EY3FYM1h0X3M?oc=5",
-   "source": "FourWeekMBA",
-   "published": "2026-12-29T20:14:02Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "2d37ca4071c1",
-   "title": "Liftoff Mobile Inc (L0K.HM) Options Chain - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WMXY4aV9MbkdISUw0NWN1WHliSGNkOXJqaUJMOFpZRko3eld6dWEwY0YtTkN5U0FzcEYweGlxRFNSOHBiMk1jMVRGY3BxM19qRngxbEVaQkxFaW1vS0gw?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-29T19:09:27Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "b6366d11565f",
-   "title": "Moloco cuts pipeline runtimes 65% with Iceberg lakehouse",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbXpJb2V4aU5DWWhxalAtR3Y5RVAtVVVPLVhBcVB1ZF9pQ0kxN1NHV25HTmxNYmJGbXZndE5uMnBEenRpbkFBWGtjNUZrYTVZTEhmcE5mcWdFV3JSV0xCbG5xanJ2dDR1X25Ud1p5bXdxRUticFhuaXM5cmJRekxQLTZnY3RxTUplcGxV?oc=5",
-   "source": "IT Brief New Zealand",
-   "published": "2026-12-29T16:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "82d2c32cd6ef",
-   "title": "Criteo wins 96% vote to become American. AppLovin is waiting",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOekxMZXV4MkJOb3J3SlpKNXVhbWVFR0JHUGtaeF9tLURXTWlsMFBIb0NsbDNMTXNkcnBWN0JwUnRhcTBXai1KeU5BcVEzZGVLak1kcjZMNlY3ektibEk0OU9kb2pGT25aNmhDZmU4bUZyT2pOcUVPY0NoVkhQWW5pYWZ3?oc=5",
-   "source": "PPC Land",
-   "published": "2026-12-29T14:27:51Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "86b179ee98d1",
-   "title": "Liftoff App of the Day",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWS1YyVHhIdmV5TkdtMWlxNFRBOURlM2ZNUUUwX0MxaHlmVlMzWVlpZTdfZ2EweXVYZVpRTnV6MUQxdHNWNTBkSVZZWHZxbkZWS1J1b0Z4dFJfY1Q1cnVHdERUcHJzbGM?oc=5",
-   "source": "App Developer Magazine",
-   "published": "2026-12-29T12:00:23Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "54e5eb8539d9",
-   "title": "Ad tech startup InMobi becomes India's second profitable unicorn",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvbXp3M2dSQjB2OG5GeGZsSUxLTkQ4VVFGZFhWSEZmclcwcU1FOHM3MkYxTVp5bjhZeGNVUk5pV1FhQUFseGZSWGd4NVpHZndoa0RHeWVXNlV2dl9Gb0ZpU25RSEo5aUdBT3k3aWVDdWc?oc=5",
-   "source": "Mashable",
-   "published": "2026-12-29T10:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
   }
  ],
  "sources": 62,
  "sources_failed": [
-  "Gamigion",
-  "Lancaric",
   "Naavik",
   "VideoWeek"
  ]

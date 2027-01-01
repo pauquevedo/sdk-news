@@ -1,6 +1,17 @@
 {
- "generated": "2026-12-31T05:25:45Z",
+ "generated": "2027-01-01T05:22:34Z",
  "news": [
+  {
+   "name": "Pangle",
+   "platform": "Android",
+   "version": "8.4.0.9",
+   "date": "2026-12-31",
+   "source": "Maven",
+   "mediation": false,
+   "link": "https://artifact.bytedance.com/repository/pangle/com/pangle/global/pag-sdk/",
+   "seen": "2026-12-31",
+   "when": "2026-12-31"
+  },
   {
    "name": "TopOn",
    "platform": "Android",
@@ -32,38 +43,6 @@
    "link": "https://repo1.maven.org/maven2/com/applovin/applovin-sdk/",
    "seen": "2026-12-28",
    "when": "2026-12-28"
-  },
-  {
-   "name": "Mintegral",
-   "platform": "Android",
-   "version": "17.2.41",
-   "date": "2026-12-24",
-   "source": "Maven",
-   "mediation": false,
-   "link": "https://dl-maven-android.mintegral.com/repository/mbridge_android_sdk_oversea/com/mbridge/msdk/oversea/mbridge_android_sdk/",
-   "seen": "2026-12-24",
-   "when": "2026-12-24"
-  },
-  {
-   "name": "Pangle",
-   "platform": "Android",
-   "version": "8.5.0.4",
-   "date": "2026-12-24",
-   "source": "Maven",
-   "mediation": false,
-   "link": "https://artifact.bytedance.com/repository/pangle/com/pangle/global/pag-sdk/",
-   "seen": "2026-12-24",
-   "when": "2026-12-24"
-  },
-  {
-   "name": "Moloco",
-   "platform": "iOS",
-   "version": "4.14.0",
-   "date": "",
-   "source": "Swift Package Manager",
-   "link": "https://github.com/moloco/moloco-sdk-ios-spm/tags",
-   "seen": "2026-12-24",
-   "when": "2026-12-24"
   }
  ],
  "rows": [
@@ -180,13 +159,13 @@
   {
    "name": "Pangle",
    "platform": "Android",
-   "version": "8.5.0.4",
-   "date": "2026-12-24",
+   "version": "8.4.0.9",
+   "date": "2026-12-31",
    "source": "Maven",
    "mediation": false,
    "link": "https://artifact.bytedance.com/repository/pangle/com/pangle/global/pag-sdk/",
-   "seen": "2026-12-24",
-   "when": "2026-12-24"
+   "seen": "2026-12-31",
+   "when": "2026-12-31"
   },
   {
    "name": "InMobi",
