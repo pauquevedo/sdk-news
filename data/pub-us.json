@@ -1,9 +1,31 @@
 {
  "id": "pub-us",
  "title": "Publishers · US",
- "generated": "2027-01-01T05:21:34Z",
+ "generated": "2027-01-02T10:03:23Z",
  "max_age_h": 48,
  "highlights": [
+  {
+   "id": "d3518c816728",
+   "title": "App Growth Marketer Ar.Bhavesh Panse on Hiring Top Growth Talent in San Francisco",
+   "url": "https://pnndigital.com/lifestyle/app-growth-marketer-ar-bhavesh-panse-on-hiring-top-growth-talent-in-san-francisco/",
+   "source": "pnndigital",
+   "published": "2027-01-01T16:00:00Z",
+   "image": "https://pnndigital.com/wp-content/uploads/2027/01/PNN-1-1.jpg",
+   "also": [
+    "The Tribune"
+   ],
+   "sub": ""
+  },
+  {
+   "id": "080fac58fcd3",
+   "title": "Xbox CEO Asha Sharma praises AI game tools for lowering barriers to game development",
+   "url": "https://gamesbeat.com/xbox-ceo-asha-sharma-praises-ai-game-tools-for-lowering-barriers-to-game-development/",
+   "source": "GamesBeat",
+   "published": "2027-01-02T04:49:00Z",
+   "image": "https://gamesbeat.com/wp-content/uploads/2026/02/xbox-ceo.jpg",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "9d9f84a88a16",
    "title": "From agent ads to human loyalty: Publishers make their 2027 bold calls",
@@ -15,27 +37,13 @@
    "sub": ""
   },
   {
-   "id": "bca09da99ab7",
-   "title": "ByteDance 2026 Gaming Summit: 8% Overall Growth, 19% Mini-Game Gain and Key Industry Shifts",
-   "url": "https://www.gamigion.com/bytedance-2026-gaming-summit-8-overall-growth-19-mini-game-gain-and-key-industry-shifts/",
-   "source": "Gamigion",
-   "published": "2026-12-31T14:50:05Z",
-   "image": "https://media.licdn.com/dms/image/v2/D5612AQHU0puxPARs6A/article-inline_image-shrink_1500_2232/B56aLMc8_jJ0AQ-/0/1798726473007?e=1800489600&v=beta&t=49vzJ8ZulCiEPsXsRuY0RuR7MduotuYhQcimV1L63q8",
+   "id": "17bb55ea5e28",
+   "title": "ChatGPT and AI apps squeeze India’s traditional astrologers",
+   "url": "https://www.observerbd.com/news/617965",
+   "source": "The Daily Observer",
+   "published": "2027-01-01T15:23:00Z",
+   "image": "https://www.bing.com/th?id=ONUT.sRHds3TekUtdcdKfWsRmXQ&w=640&h=360&c=14",
    "also": [],
-   "sub": ""
-  },
-  {
-   "id": "d4a9e7bd2463",
-   "title": "Zypp Electric Expands Mobility-Led Outdoor Advertising Platform Zypp Ads",
-   "url": "https://www.energetica-india.net/news/zypp-electric-expands-mobility-led-outdoor-advertising-platform-zypp-ads",
-   "source": "Energetica India",
-   "published": "2026-12-30T16:00:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.AYv1v_dh7KE40SCZnKmkrA&w=640&h=360&c=14",
-   "also": [
-    "IMPACT Magazine",
-    "Energetica India Magazine",
-    "MediaNews4U"
-   ],
    "sub": ""
   },
   {
@@ -47,19 +55,29 @@
    "image": "https://media.pocketgamer.biz/images/142965/90668/stuart-dinsey_l660.jpg",
    "also": [],
    "sub": ""
-  },
-  {
-   "id": "680f877c56ff",
-   "title": "AdExchanger’s Top 10 Comics Of 2026",
-   "url": "https://www.adexchanger.com/comic-strip/adexchangers-top-10-comics-of-2026/",
-   "source": "AdExchanger",
-   "published": "2026-12-31T06:00:56Z",
-   "image": "https://www.adexchanger.com/wp-content/uploads/2026/01/coffee-context-protocol-AI-comic-featured.jpg",
-   "also": [],
-   "sub": ""
   }
  ],
  "feed": [
+  {
+   "id": "a05f5e6b98bc",
+   "title": "Games that could potentially dethrone GTA VI | commentary",
+   "url": "https://gamesbeat.com/games-that-could-potentially-dethrone-gta-vi-commentary/",
+   "source": "GamesBeat",
+   "published": "2027-01-01T12:44:07Z",
+   "image": "https://gamesbeat.com/wp-content/uploads/2025/05/cyberpunk-2077-17.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "4a3f41ae3946",
+   "title": "Badland Party Google Play Freemium Launch",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeWRjZkw0a201a18wbkVZV05meDB4aXEyeFlpRDhsbGlGS21lSmt1RHNJWXY1djZnVWxYcHpHdWJpMXVjbHVndFZxTDAxdVJEdzVWejZzQzJpVWlYTnhndF9GYzBoc0FhVGNhOERWZVl0YXEtSkV4Uk5FQnBNZWtWRQ?oc=5",
+   "source": "App Developer Magazine",
+   "published": "2026-12-31T23:30:08Z",
+   "image": "",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "4325310a3f11",
    "title": "Bryant Francis' top 10 games of 2026",
@@ -67,6 +85,16 @@
    "source": "Game Developer",
    "published": "2026-12-31T23:19:25Z",
    "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt14383ef1aa57adbc/6b36e2ef0fe72b2c6fd0b074/ss_43c8cf3875cb6643ac7d8244e9fd39381609814a.1920x1080.jpg?width=720&quality=80&disable=upscale",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "9c1dd3db382f",
+   "title": "App Marketing Strategy Elite Hoops",
+   "url": "https://appdevelopermagazine.com/app-marketing-strategy-elite-hoops/",
+   "source": "App Developer Magazine",
+   "published": "2026-12-31T18:49:00Z",
+   "image": "https://news-cdn.moonbeam.co/stargate/?w=1200&q=72&p=/app-marketing-strategy-elite-hoops-play-designer-photo_nljmtm9z.jpg",
    "also": [],
    "sub": ""
   },
@@ -81,22 +109,12 @@
    "sub": ""
   },
   {
-   "id": "f8c09026165a",
-   "title": "Tencent’s 2026 New Year Letter: Gaming Gets One Line, AI Gets Three Sections",
-   "url": "https://www.gamigion.com/tencents-2026-new-year-letter-gaming-gets-one-line-ai-gets-three-sections/",
-   "source": "Gamigion",
-   "published": "2026-12-31T14:43:56Z",
-   "image": "https://www.gamigion.com/wp-content/uploads/2026/12/1798725551365-1240x698.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "f6426a01ade0",
-   "title": "10 biggest gaming moments that defined 2026",
-   "url": "https://www.msn.com/en-in/news/other/10-biggest-gaming-moments-that-defined-2026/ar-AA2kHwFV",
-   "source": "DualShockers on MSN",
-   "published": "2026-12-31T14:30:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.bcXcbd60s9fRrsp97JGnmQ&w=640&h=360&c=14",
+   "id": "e8f942fccd7d",
+   "title": "What game industry executives are predicting for 2027",
+   "url": "https://gamesbeat.com/what-game-industry-executives-are-predicting-for-2027/",
+   "source": "GamesBeat",
+   "published": "2026-12-31T13:00:00Z",
+   "image": "https://gamesbeat.com/wp-content/uploads/2026/12/GTAVI-40-1024x576.png",
    "also": [],
    "sub": ""
   },
@@ -107,6 +125,16 @@
    "source": "GamesBeat",
    "published": "2026-12-31T12:17:43Z",
    "image": "https://gamesbeat.com/wp-content/uploads/2026/12/Steam-1.jpg",
+   "also": [],
+   "sub": ""
+  },
+  {
+   "id": "966f367779a2",
+   "title": "UK Subscription Rules Change Apps",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wU2puSUhtSXhOcmNWc1ZGVHdrMEwwdnZhcEVsVkc5WlpyOUhKQkVCdzVOOUZlTG4zOTJJeHBhOTJJZGVLUVZ6cVJKTmViT19DVFFKZnBKMlBEMjRNRW5kNmJUejhtajJKVXRyOXhIRlExeEktY1E?oc=5",
+   "source": "App Developer Magazine",
+   "published": "2026-12-31T11:36:32Z",
+   "image": "",
    "also": [],
    "sub": ""
   },
@@ -129,265 +157,11 @@
    "image": "https://www.bing.com/th?id=ONUT.HZa_tGiEbLB9sbNfqFMGXg&w=640&h=360&c=14",
    "also": [],
    "sub": ""
-  },
-  {
-   "id": "3b64c634a4a2",
-   "title": "HBO's 'Harry Potter' Reboot Breaks Another Streaming Record To Become \"Biggest Series Ever\"",
-   "url": "https://www.yahoo.com/entertainment/tv/articles/hbos-harry-potter-reboot-breaks-162523526.html",
-   "source": "Yahoo",
-   "published": "2026-12-31T08:25:00Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/df9398f221f59e164411df167ac09e9663a44734cb737a6b74624946ec5418c7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmovieweb_873%2F730f5ba26a8f7a91f16c5658519087c3.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "d69defc4c655",
-   "title": "Epic Games Store officially makes co-op FPS free to claim for limited time",
-   "url": "https://www.polygon.com/epic-games-store-free-games-december-31-2026-pc-download/",
-   "source": "Polygon",
-   "published": "2026-12-31T08:13:00Z",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/01/payday-3-keyart.jpg?w=1600&h=900&fit=crop",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "096f2c459632",
-   "title": "Big Play: Gaming market attracting larger audiences, more money",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTy1iazBjUVEySHBmVEw4T1NQVmZKT0FkeWdBZHBlbjY0dzBQbEdMZjFGbEpuM2JaREMxbkU3b3ZZa0NmVHJCWWVqTHFHZVpDQ1hpZHpRa2tuanIwc2RaVm03UlBXeVZSd0Y5SzR0VTl4VUVRWDdZUlNNdmQ3dlY0RXpQbklfLWlsRXFBc1JCVk44MzYyczd4YU4xOTdmMXVCYXM2T25Cb1RsUQ?oc=5",
-   "source": "tele.net",
-   "published": "2026-12-31T07:51:50Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "68cf87fa51ea",
-   "title": "Estoty’s I Am Cat: Vacation Ranks #1 in US RPG Charts!",
-   "url": "https://www.gamigion.com/estotys-i-am-cat-vacation-ranks-1-in-us-rpg-charts/",
-   "source": "Gamigion",
-   "published": "2026-12-31T06:50:12Z",
-   "image": "https://www.gamigion.com/wp-content/uploads/2026/12/image-253-1240x168.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "3622b3e30191",
-   "title": "Disney Goes Merge, Township Without the Farm & Tidy Room Clones!",
-   "url": "https://www.gamigion.com/disney-goes-merge-township-without-the-farm-tidy-room-clones/",
-   "source": "Gamigion",
-   "published": "2026-12-31T06:23:17Z",
-   "image": "https://www.gamigion.com/wp-content/uploads/2026/12/image-248.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "d171b143886f",
-   "title": "Steam Market 2026?",
-   "url": "https://www.gamigion.com/steam-market-2026/",
-   "source": "Gamigion",
-   "published": "2026-12-31T06:16:19Z",
-   "image": "https://www.gamigion.com/wp-content/uploads/2026/12/image-247.png",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "e8f942fccd7d",
-   "title": "What game industry executives are predicting for 2027",
-   "url": "https://gamesbeat.com/what-game-industry-executives-are-predicting-for-2027/",
-   "source": "gamesbeat",
-   "published": "2026-12-31T05:00:00Z",
-   "image": "https://gamesbeat.com/wp-content/uploads/2026/12/GTAVI-40-1024x576.png",
-   "also": [
-    "GamesBeat"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "919d0506c4ee",
-   "title": "I stopped trusting Google Play Store star ratings and started doing these 4 checks instead",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2d3E5MFMwN29Na0hXZHM5ZWlRWExNZ0Z3NmFMSTgwaGRjOHEtRGg5VVMxaDR1YjM3djlMX04xTW9VMmdHb2Z6VDVNQVBqUjBxWkdlXzFYRVc5LUtUNXAxMDZkc2liUVpxNXVoLQ?oc=5",
-   "source": "Android Police",
-   "published": "2026-12-31T00:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "690afc3abdc3",
-   "title": "From SportVille to an Evergreen Game: How SuperCity Has Been …",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMWNkX09QdDdCaXhYYllLWGdSWFo2cXVNVHBQVmlIWFVtWnBZWUI0NTNVclM5VTYyLTV4X1Zobi00WlRpQXpMdWcyNkUtX01DR0N6STlFZ1JvbVpPRUV4VVJhMXowblh5QTJ4a0dfb1B1R1VoRTcxYmZoOFp4MVdBalhzWGtkTTh1X3E4Sk5tQkhrZVd6QTdXMFZGRy1tN1h0TFJPWmh6Sno?oc=5",
-   "source": "GameDev.net",
-   "published": "2026-12-30T20:34:48Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "b98c6a7a8620",
-   "title": "In 2026, the global video game market will earn more than expected, according to analytics",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZmQzNUk2ODRkaEpQS1l6YVNSamVNR29XWWc0NlhKLW9SMm9OTDZQMXdkNVk3RlEyQXVqYjlNMVV2V0c3c3dmZ1VyT25NUEtqS3hFakF2d2NUczA3cnlOUkU0SlFseU1pb0hWd2M4R1lyTFV1R2lPRndIUHJ2ZGlpS2YxeU1jdm9ROHktelY1VEhxb3FUVF9SbmEwTlpiSkZYRGZSWTNfQnZITi1oY1E?oc=5",
-   "source": "GameDev.net",
-   "published": "2026-12-30T19:32:57Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "13029027c66f",
-   "title": "UbiFun Studio brings Dekaron M development and operations in-house",
-   "url": "https://www.msn.com/en-us/gaming/mobile-games/ubifun-studio-brings-dekaron-m-development-and-operations-in-house/ar-AA2kEH0x",
-   "source": "Inven Global on MSN",
-   "published": "2026-12-30T18:39:21Z",
-   "image": "https://www.bing.com/th?id=ONUT.TAhGOVbW-eEOvHWwEyQQCA&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "b3cf43e4f561",
-   "title": "My App Makes $25K/Month With This Simple Marketing Strategy｜Starter Story",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44Nlhvdnp6blZEWWFhSTFNSWFfZEY3ME5pUXh5aHRBemVWNmJOTmw3eE5McHcxWVdWdEc0WWRwcHpNVUpKUVUtOGhIRkJQdUtOMldmOXVBWUZ6aWJzZlJB?oc=5",
-   "source": "finance.biggo.com",
-   "published": "2026-12-30T18:00:20Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "d214da0476b9",
-   "title": "Zypp Electric Turns Its EV Fleet into a Nationwide, Tech-Enabled Advertising Network.",
-   "url": "https://www.passionateinmarketing.com/zypp-electric-turns-its-ev-fleet-into-a-nationwide-tech-enabled-advertising-network/",
-   "source": "passionateinmarketing.com",
-   "published": "2026-12-30T16:00:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.75Z-d7J29hoislsupunGcQ&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "410f0b17f4c5",
-   "title": "Amir Satvat: Games industry layoffs could hit 20,000 in 2027",
-   "url": "https://www.pocketgamer.biz/amir-satvat-games-industry-layoffs-could-hit-20000-in-2027/",
-   "source": "PocketGamer.biz",
-   "published": "2026-12-30T15:38:00Z",
-   "image": "https://media.pocketgamer.biz/images/141186/90664/amir-satvat-gamescom-2026_l660.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "e8c262048d6d",
-   "title": "Isa Muhammad's top stories of 2026: EA joins Savvy Entertainment, Brian Ward's exit, Syria's first steps and more",
-   "url": "https://www.pocketgamer.biz/isa-muhammads-top-stories-of-2026-ea-joins-savvy-entertainment-brian-wards-exit-the-esports-world-cup-and-more/",
-   "source": "PocketGamer.biz",
-   "published": "2026-12-30T15:34:00Z",
-   "image": "https://media.pocketgamer.biz/images/142736/90513/isa-muhammads-top-stories-of-2026_l660.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "7e54c6aa1f43",
-   "title": "UK Subscription Rules Change Apps",
-   "url": "https://appdevelopermagazine.com/uk-subscription-rules-change-apps/",
-   "source": "App Developer Magazine",
-   "published": "2026-12-30T15:30:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.OieIxq-U7VCXOa9-7-_LWQ&pid=News",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "6d1d6eb9c52b",
-   "title": "Our 15th annual predictions: The fate of gaming in 2027 | The DeanBeat",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWkJqZ2R4SEt4R01HcElVVXhWZUVwMHBvRzZ5Si10X3h1blZEVG1SNDhxUUE1NVJpM29jUnpRWDJCUWR4eVp2QnFfY0h0WjFBT0YweFRKR1ZrWUpocTFXVWo1NV9oSWpreHpSUldSNFJOenpSdWotYjg0YVhFUmd3X082c3JUWTZxRU5IUklnZXNYeVQ3?oc=5",
-   "source": "GamesBeat",
-   "published": "2026-12-30T14:33:03Z",
-   "image": "https://gamesbeat.com/wp-content/uploads/2026/11/gta-vi-1024x459.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "01b66a32e61f",
-   "title": "Resident Evil Requiem and Crimson Desert ranked among the highest-grossing games on Steam in 2026",
-   "url": "https://gameworldobserver.com/2026/12/30/resident-evil-requiem-and-crimson-desert-ranked-among-the-highest-grossing-games-on-steam-in-2026",
-   "source": "Game World Observer",
-   "published": "2026-12-30T13:47:05Z",
-   "image": "https://gameworldobserver.com/wp-content/uploads/2026/12/Resident-Evil-Requiem-768x432.jpg",
-   "also": [
-    "App2Top"
-   ],
-   "sub": ""
-  },
-  {
-   "id": "ab81ff44be5e",
-   "title": "Game industry executives and observers on the biggest themes and challenges of 2026",
-   "url": "https://gamesbeat.com/game-industry-executives-and-observers-on-the-biggest-themes-and-challenges-of-2026/",
-   "source": "GamesBeat",
-   "published": "2026-12-30T13:00:00Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "b2f71bde39f3",
-   "title": "Waywright App of the Day",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nTmVlZlpRdF9yWmZxYjloZHI4dEJLYWVWRXVFamdEejRhOHhoZ3Vvam5sSDJWdC1UejVJbzY0Sm5DVVNFLW5sWEJYM0pCVVFxUTY5ZnNCWWpDMzF6TlV1TjBFaTU5NnpONWc?oc=5",
-   "source": "App Developer Magazine",
-   "published": "2026-12-30T12:00:14Z",
-   "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "6fd2ac081b68",
-   "title": "LEGO's global games head Fredrik Löving to speak at PGC London",
-   "url": "https://www.pocketgamer.biz/fredrik-lving-to-speak-at-pgc-london/",
-   "source": "PocketGamer.biz",
-   "published": "2026-12-30T11:30:00Z",
-   "image": "https://media.pocketgamer.biz/images/142867/90577/fredrik-loving-lego_l660.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "1b14474cca10",
-   "title": "The cyberpunk action game SPINE has been added to wishlists over 700,000 times",
-   "url": "https://app2top.com/news/the-cyberpunk-action-game-spine-has-been-added-to-wishlists-over-700-000-times-300762.html",
-   "source": "App2Top",
-   "published": "2026-12-30T11:02:25Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/spine-768x432.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "3bed668bfc90",
-   "title": "Postal III, “Corsairs” and other games by “Akella” have been removed from sale on Steam",
-   "url": "https://app2top.com/news/postal-iii-corsairs-and-other-games-by-akella-have-been-removed-from-sale-on-steam-300751.html",
-   "source": "App2Top",
-   "published": "2026-12-30T10:22:16Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/Postal-III-768x404.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "97963717e734",
-   "title": "In 2027, an additional 20,000 gaming specialists might face layoffs",
-   "url": "https://app2top.com/news/in-2027-an-additional-20-000-gaming-specialists-might-face-layoffs-300727.html",
-   "source": "App2Top",
-   "published": "2026-12-30T06:42:01Z",
-   "image": "https://app2top.com/wp-content/uploads/2026/12/uvol-neniya-768x452.jpg",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "6223ad7b755e",
-   "title": "How to Check a Subscription App or Website Before You Hand Over Your Card",
-   "url": "https://www.tech-critter.com/how-to-check-a-subscription-app-or-website-before-you-hand-over-your-card/",
-   "source": "Tech Critter",
-   "published": "2026-12-30T06:36:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.AsCV8eX2fjFl0yTYZmhKhQ&pid=News",
-   "also": [],
-   "sub": ""
   }
  ],
  "sources": 56,
  "sources_failed": [
-  "Naavik",
-  "VideoWeek"
+  "Gamigion",
+  "Lancaric"
  ]
 }

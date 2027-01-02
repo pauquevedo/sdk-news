@@ -1,9 +1,19 @@
 {
  "id": "android",
  "title": "Android",
- "generated": "2027-01-01T05:21:34Z",
+ "generated": "2027-01-02T10:03:23Z",
  "max_age_h": 48,
  "highlights": [
+  {
+   "id": "baca213466d9",
+   "title": "Android Studio Stingray 1 RC 2 now available",
+   "url": "https://androidstudio.googleblog.com/2026/12/android-studio-stingray-1-rc-2-now.html",
+   "source": "Android Studio",
+   "published": "2027-01-01T07:18:26Z",
+   "image": "https://4.bp.blogspot.com/-mCmVQQTHNyY/WvXzt24fYAI/AAAAAAAAJIc/HPOvJli3pV4gemKxdMsHbzQ4x8x7TXriwCLcBGAs/s1600/studio-icon-canary-home_2x.png",
+   "also": [],
+   "sub": ""
+  },
   {
    "id": "71a88314d02e",
    "title": "Migrating Android to Compose Multiplatform",
@@ -15,32 +25,24 @@
    "sub": ""
   },
   {
-   "id": "918e2d8c1a12",
-   "title": "How to Fix Android Studio ‘SDK Missing’ Error?",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByZmFCWXJSNFV2YnNHSVpXc0VzYmdvWENic05kRy1FUVhxc080MVVIMExGZGx5ZzlYQmNmMmUwZ05FakRZclZyZmtwQTJXa1o2RFZIWHZNZDdpaFdZazFtdWlqQQ?oc=5",
-   "source": "Appuals",
-   "published": "2026-12-31T18:51:11Z",
+   "id": "1623ab623549",
+   "title": "Android Developer Verification Goes Global in January 2027",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZW5uMFh4bFdyM0NOcS04UUt5Yl91Wk9UdVFWVEp1bXh3R25FWGtYekRPakdUOEFHYnJ5MUVCRVQwUF8zRFd0M2hjSzZJT2xTeF9fc2NvYzJpZ3lMQ2tTemg2emxtLVZreTdMR3lwRUp4cTJ4ZXY2Vi0yc0dNNzlKQmc4YkRKek9IWEVYakJ0NA?oc=5",
+   "source": "TechnoSports Media Group",
+   "published": "2027-01-01T23:13:38Z",
    "image": "",
-   "also": [],
+   "also": [
+    "gHacks"
+   ],
    "sub": ""
   },
   {
-   "id": "6428c563b670",
-   "title": "Android Developer Verification Hits 4 Countries in 2027",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcHJJZTEyN0tQdE9PaGFtZmd1cFNYY2dBOE1WLVo5cHdMS21PVGFCSVhOaHg2bkpDblN0cFhzR0J3NkZyV0pFVzFyeXZWTWs3LXFHNnNkdnMwTC03RXd2LVpCamdWQTdsVHk1bXZidEtqOHIxQ3prOXgweTlFVUtHYl94Sm9NMnZSWlFLajdhQjZ1U2tySVlBZGlKNA?oc=5",
-   "source": "shattered.io",
-   "published": "2026-12-30T08:35:42Z",
+   "id": "b7eb3cff827f",
+   "title": "Play Age Signals API",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FdWhuamNlUHdPdnhhcS1VRjE2NF9TR1E1aWtHbjhGZWVaSG9FNzl0SlBPTlZ2Yl9FdTQ5Mk1PenBWV1pQYXA4aVNLd3hQSDA?oc=5",
+   "source": "PPC Land",
+   "published": "2027-01-01T18:42:28Z",
    "image": "",
-   "also": [],
-   "sub": ""
-  },
-  {
-   "id": "1808cf6d902d",
-   "title": "Not just Android 18: Google brings quantum-resistant encryption to Android 12+ phones as well",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVVFvWFJ5RU5IS191REdBVFE2WHBZbEplMUlJY1RobmowQ2oyazZiLUtuS1lEeWJScjNCTlB4VS05V094SGdjVW4yUURrQVN5V0xIMjdCMVpNa2ctV3ZOeXZIS0ZEUUdJWF94Y3g2Y0RpaWp4QTVITTA2WWpuRE9TSTZHY0FRRXhwdlJOMGFB?oc=5",
-   "source": "Android Authority",
-   "published": "2026-12-30T05:59:00Z",
-   "image": "https://www.androidauthority.com/wp-content/uploads/2026/09/Android-phone-showing-app-pairs-on-home-screen-scaled.jpg",
    "also": [],
    "sub": ""
   },
@@ -57,12 +59,12 @@
  ],
  "feed": [
   {
-   "id": "b02906fa59f3",
-   "title": "Chrome’s colorful Settings redesign is ready for you to try, no Canary required",
-   "url": "https://www.androidauthority.com/chrome-android-colorful-settings-redesign-flag-3751088/",
-   "source": "Android Authority",
-   "published": "2026-12-30T18:29:05Z",
-   "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/chrome-on-android-settings-redesign.jpg",
+   "id": "918e2d8c1a12",
+   "title": "How to Fix Android Studio ‘SDK Missing’ Error?",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByZmFCWXJSNFV2YnNHSVpXc0VzYmdvWENic05kRy1FUVhxc080MVVIMExGZGx5ZzlYQmNmMmUwZ05FakRZclZyZmtwQTJXa1o2RFZIWHZNZDdpaFdZazFtdWlqQQ?oc=5",
+   "source": "Appuals",
+   "published": "2026-12-31T18:51:11Z",
+   "image": "",
    "also": [],
    "sub": ""
   }

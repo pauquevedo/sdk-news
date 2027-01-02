@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T05:29:54Z",
+ "generated": "2027-01-02T10:09:16Z",
  "new_days": 14,
  "news": [
   {
@@ -131,34 +131,6 @@
    "link": "https://fal.ai/models/tbc/mischief/mischief-1/image-to-video",
    "image": "https://v3b.fal.media/files/b/0ab72c3c/-voaJ5CI8W1e07ODNvZ46.jpg",
    "note": "TBC mischief 1 is the world's first neuron-derived video model. Generate videos 5x faster at a fraction of the cost, so you can explore more ideas, experiment freely, and make more",
-   "source": "fal.ai"
-  },
-  {
-   "name": "Seedance 2.6",
-   "lab": "Bytedance",
-   "kind": "Video",
-   "tasks": [
-    "text to video",
-    "image to video"
-   ],
-   "when": "2026-12-18",
-   "link": "https://fal.ai/models/bytedance/seedance-2.6/text-to-video",
-   "image": "https://v3b.fal.media/files/b/0ab6dbbf/mG_RkPxnA0JHuRuIUhoTa.jpg",
-   "note": "Dreamina Seedance 2.6 generates 4 to 30 second video with native audio from a text prompt at 720p, 1080p or 4K.",
-   "source": "fal.ai"
-  },
-  {
-   "name": "Seedance 2.6 Flash",
-   "lab": "Bytedance",
-   "kind": "Video",
-   "tasks": [
-    "text to video",
-    "image to video"
-   ],
-   "when": "2026-12-18",
-   "link": "https://fal.ai/models/bytedance/seedance-2.6/flash/text-to-video",
-   "image": "https://v3b.fal.media/files/b/0ab6dc01/jmlHeUX5xYdnG5VijffbR.jpg",
-   "note": "Dreamina Seedance 2.6 Flash is the fast tier of Seedance 2.6. It generates 4 to 30 second video with native audio from a text prompt at 720p or 1080p.",
    "source": "fal.ai"
   }
  ],
@@ -924,19 +896,6 @@
    "source": "fal.ai"
   },
   {
-   "name": "Recraft V4.1 Flash V2",
-   "lab": "Recraft",
-   "kind": "Image",
-   "tasks": [
-    "text to image"
-   ],
-   "when": "2026-11-14",
-   "link": "https://fal.ai/models/recraft/v4.1/flash/v2/text-to-image",
-   "image": "https://v3b.fal.media/files/b/0ab270b6/hlBeC3_fh5Ue5LqqkAye7.jpg",
-   "note": "Recraft V4.1 Flash V2 generates raster images from text prompts, including photography, illustrations, and mixed-media compositions, with controls for image size, color palette, an",
-   "source": "fal.ai"
-  },
-  {
    "name": "Recraft Vectorize Pro",
    "lab": "Recraft",
    "kind": "Image",
@@ -947,6 +906,19 @@
    "link": "https://fal.ai/models/recraft/vectorize/pro",
    "image": "https://v3b.fal.media/files/b/0ab270bd/oTuamnuG02YxLqVKYlEtK.jpg",
    "note": "Recraft Vectorize Pro converts raster images into editable SVG vectors, preserving sharp corners, straight lines, and smooth curves.",
+   "source": "fal.ai"
+  },
+  {
+   "name": "Recraft V4.1 Flash V2",
+   "lab": "Recraft",
+   "kind": "Image",
+   "tasks": [
+    "text to image"
+   ],
+   "when": "2026-11-14",
+   "link": "https://fal.ai/models/recraft/v4.1/flash/v2/text-to-image",
+   "image": "https://v3b.fal.media/files/b/0ab270b6/hlBeC3_fh5Ue5LqqkAye7.jpg",
+   "note": "Recraft V4.1 Flash V2 generates raster images from text prompts, including photography, illustrations, and mixed-media compositions, with controls for image size, color palette, an",
    "source": "fal.ai"
   },
   {
